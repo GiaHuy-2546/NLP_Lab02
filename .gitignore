@@ -1,0 +1,19 @@
+# Python & Jupyter
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+
+# Datasets and archives (too large for Git)
+oprb_test/
+*.tar.gz
+*.tar
+*.gz
+*.jpg
+*.png.tmp
+
+# Environments
+.env
+.venv
+env/
+venv/
