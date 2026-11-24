@@ -1,0 +1,323 @@
+category,sample_id,image_path,gt_path,occlusion_type,occlusion_density,model_id,gpu_id,status,prediction,ground_truth,latency_sec,generated_tokens,possibly_truncated,cer,wer,token_precision,token_recall,token_f1,gt_words,pred_words
+text,Black_Ink__0p5pct__1.tar_1601.00226.gz_RCSurveyFinal2_12_ori,/kaggle/working/oprb_test/text/img/Black_Ink__0p5pct__1.tar_1601.00226.gz_RCSurveyFinal2_12_ori.jpg,/kaggle/working/oprb_test/text/gt/Black_Ink__0p5pct__1.tar_1601.00226.gz_RCSurveyFinal2_12_ori.txt,Black_Ink,0p5pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"It turns out that the Paley-Wiener space \( PW \) can be viewed as a certain type of model space. We follow [48]. Let
+\[
+\Psi(z) := \exp\left(2\pi \frac{z+1}{z-1}\right)
+\]
+be the atomic inner function with point mass at \( z = 1 \) and with weight \( 2\pi \),
+\[
+(\mathscr{F} f)(x) := \frac{1}{\sqrt{2\pi}} \int_{\mathbb{R}} e^{-ixt} f(t) dt,
+\]
+the Fourier transform on \( L^2(\mathbb{R}) \), and
+\[
+J: L^2(m) \to L^2(\mathbb{R}), \quad (Jg)(x) = \frac{1}{\sqrt{\pi}} \frac{1}{x+i} f\left(\frac{x-i}{x+i}\right).
+\]
+It is well known that \( \mathscr{F} \) is a unitary operator on \( L^2(\mathbb{R}) \) and a change of variables will show that \( J \) is a unitary map from \( L^2(m) \) onto \( L^2(\mathbb{R}) \). It is also known [48, p. 33] that
+\[
+(\mathscr{F} J) \mathcal{K}_\Psi = L^2.
+\]
+If
+\[
+T: L^2[0, 2\pi] \to L^2[-\pi, \pi], \quad (Th)(x) = h(x + \pi)
+\]
+is the translation operator then
+\[
+(T \mathscr{F} J) \mathcal{K}_\Psi = L^2[-\pi, \pi]
+\]
+and
+\[
+(\mathscr{F} T \mathscr{F} J) \mathcal{K}_\Psi = PW.
+\]
+Thus the Paley-Wiener space is an isometric copy of a certain model space in a prescribed way. An important set associated with an inner function is its boundary spectrum
+\[
+\sigma(\Theta) := \left\{ \xi \in \mathbb{T}: \lim_{z \to \xi} |\Theta(z)| = 0 \right\}.
+\]
+Using the factorization of \( \Theta \) into a Blaschke product and a singular inner function, one can show that when \( \sigma(\Theta) \neq \mathbb{T} \), there is a two-dimensional open neighborhood \( \Omega \) containing \( \mathbb{T} \setminus \sigma(\Theta) \) such that \( \Theta \) has an analytic continuation to \( \Omega \).
+
+Functions in model spaces can have more regularity than generic functions in \( H^2 \). Indeed, a result of Moeller [38] says every function in \( \mathcal{K}_\Theta \) follows the behavior of its corresponding inner functions and has an analytic continuation to a two-dimensional open neighborhood of \( \mathbb{T} \setminus \sigma(\Theta) \). In fact, one can say a little bit more. Indeed, for every \( \xi \in \mathbb{T} \setminus \sigma(\Theta) \) the evaluation functional \( E_\xi f = f(\xi) \) is continuous on \( \mathcal{K}_\Theta \) with
+\[
+\|E_\xi f\| = \sqrt{|\Theta'(\xi)|}.
+\]
+Thus","A SURVEY ON REVERSE CARLESON MEASURES 13 (cid:18) (cid:19) It turns out that the Paley-Wiener space P W can be viewed as a certain type of model space. We follow [48]. Let z + 1 Ψ(z) := exp 2π − (cid:90) z 1 be the atomic inner function with point mass at z = 1 and with weight 2π, √1 − (F f)(x) := e ixtf(t)dt, 2π R (cid:0) (cid:1) R the Fourier transform on L2( ), and − → R √1 1 x i J : L2(m) L2( ), (Jg)(x) = f . π x + i x + i R It is well known that F is a unitary operator on L2( ) and a change of variables will show that R J is a unitary map from L2(m) onto L2( ). It is also known [48, p. 33] that K (F J) = L2[0, 2π]. Ψ If → − T : L2[0, 2π] L2[ π, π], (T h)(x) = h(x + π) is the translation operator then K − (T F J) = L2[ π, π] Ψ and K (F T F J) = P W. Ψ Thus the Paley-Wiener space is an isometric copy of a certain model space in a prescribed way. An important set associated with an inner function is its boundary spectrum (cid:26) (cid:27) ∈ T | | (6.1) σ(Θ) := ξ : lim Θ (z) = 0 . → z ξ Using the factorization of Θ into a Blaschke product and a singular inner function, one can show (cid:54) T T \ that when σ(Θ) = , there is a two-dimensional open neighborhood Ω containing σ(Θ) such that Θ has an analytic continuation to Ω. Functions in model spaces can have more regularity than generic functions in H2. Indeed, a K result of Moeller [38] says every function in follows the behavior of its corresponding inner Θ T \ functions and has an analytic continuation to a two dimensional open neighborhood of σ(Θ). ∈ T \ In fact, one can say a little bit more. Indeed, fo(cid:112)r every ξ σ(Θ) the evaluation functional K E f = f(ξ) is continuous on with ξ Θ (cid:107) (cid:107) | (cid:48) | E = Θ (ξ) . ξ Thus ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",126.67413204899998,784,False,0.5298957761930884,0.5326370757180157,0.6109589041095891,0.5822454308093995,0.5962566844919786,383,365
+text,Black_Ink__0p5pct__1.tar_1601.00274.gz_Power_Series_--_an_elementary_approach_34_ori,/kaggle/working/oprb_test/text/img/Black_Ink__0p5pct__1.tar_1601.00274.gz_Power_Series_--_an_elementary_approach_34_ori.jpg,/kaggle/working/oprb_test/text/gt/Black_Ink__0p5pct__1.tar_1601.00274.gz_Power_Series_--_an_elementary_approach_34_ori.txt,Black_Ink,0p5pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"homeomorphic to some Euclidean space. A line-free closed convex set C may be expressed as a sum of its characteristic cone and the convex hull of its extreme points ext(C). We shall not spend any further space about such results or notions of convex bodies, which are strictly speaking not needed here. However, they provide helpful background and in this regard we find the availability of good expositions of basics of convex bodies in sufficient abundance, including the systematic encyclopaedic volume [10] which however for the most part restricts attention to compact convex bodies. Basics of unbounded convex bodies with proofs and references can be found in [6] or from the much older article [20]. Among basic examples of bounded convex sets are those with respect to any norm. Of course all norms on the finite dimensional V are equivalent but they are far from being affinely equivalent - note that convexity is preserved by invertible affine maps of V - in the sense that one cannot be obtained from the other by an affine change of variables. Convexity may also be considered on spheres. To introduce this quickly, consider the unit sphere centered at the origin in R^N denoted S^{N-1} and a subset C thereof. If the cone consisting of rays through the origin and passing through points p, as p varies through C, happens to be a convex cone in R^N, then we say that C is a spherically convex subset of S^{N-1}. A spherical-geometric way of checking convexity of a subset A of the sphere, is to check for every pair of points x,y in A with y ≠ ±x that the set A contains the smaller arc of the great circle on S^{N-1} connecting x and y. We next pass onto the notion of convex functions.
+
+Definition 3.1. Let X be a convex set. A function f:X → (-∞,+∞] is termed convex if 
+f(λ_1x_1 + λ_2x_2) ≤ λ_1f(x_1) + λ_2f(x_2)
+for all pairs of positive numbers λ_1, λ_2 with λ_1 + λ_2 = 1 and x_1, x_2 ∈ X. Equivalently, a function is convex iff its epigraph
+{(x,t) ∈ V ⊗ R : x ∈ X, t ≥ f(x)}
+is a convex set.
+
+Theorem 3.2. If f is a convex function on V, then
+X = {x ∈ V : f(x) < ∞}
+is a convex set and f is continuous in the relative interior of X i.e., in the interior of X in ah(X).
+
+Remark 3.3. It is not always possible to redefine f at boundary points of X in ah(X), so as to have f become continuous with values in (-∞,+∞].
+
+This problem is redressed by taking the lower-semicontinuous regularization.
+
+Proposition. Let f be a convex function on V. Define for all x ∈ V:
+f_1(x) = liminf_{y→x} f(y)
+
+Then f_1 is convex and f_1(x) ≤ f(x) for all x, with equality if x lies in the interior of X = {x ∈ V : f(x) < ∞} in ah(X) or interior in V \ X. The function f_1 is lower semi-continuous and is termed the lower semi-continuous regularization of f.
+
+If f is not given to be defined on all of V but given on a convex set X, we first extend by setting its values equal to +∞ at all points where it is not apriori given i.e., on V \ X; the above proposition then applies to furnish its lower semicontinuous regularization. The role of lower semi-continuity here is explained as follows. While the epigraph of a function f is convex iff its","homeomorphic to some Euclidean space. A line-free closed convex set C may be expressed as a sum of its characteristic cone and the convex hull of its extreme points ext(C). We shall not spend any further space about such results or notions of convex bodies, which are strictly speak- ing not needed here. However, they may provide helpful background and in this regard we ﬁnd the availability of good expositions of basics of convex bodies in suﬃcient abundance, including the systematic encyclopaedic volume [10] which however for the most part restricts attention to compact convex bodies. Basics of unbounded convex bodies with proofs and references can be found in [6] or from the much older article [20]. Among basic examples of bounded convex sets are balls with respect to any norm. Of course all norms on the ﬁnite dimensional V are equivalent; but they are far from being aﬃnely equivalent – note that convexity is preserved by invertible aﬃne maps of V – in the sense that one cannot be obtained from the other by an aﬃne change of variables. Convexity may also be considered on spheres. To introduce this quickly, R − consider the unit sphere centered at the origin in N denoted SN 1 and a subset C thereof. If the cone consisting of rays through the origin and passing through points p, as p varies through R C, happens to be a convex cone in N, then we say that C is a spherically convex subset of − SN 1. A spherical-geometric way of checking convexity of a subset A of the sphere, is to check ∈ (cid:54) ± for every pair of points x, y A with y = x that, the set A contains the smaller arc of the − great circle on SN 1 connecting x and y. We next pass onto the notion of convex functions. → −∞ ∞ Deﬁnition 3.1. Let X be a convex set. A function f : X ( , + ] is termed convex if ≤ f(λ x + λ x ) λ f(x ) + λ f(x ) 1 1 2 2 1 1 2 2 ∈ for all pairs of positive numbers λ , λ with λ +λ = 1 and x , x X. Equivalently, a function 1 2 1 2 1 2 is convex iﬀ its epigraph { ∈ ⊕ R ∈ ≥ } (x, t) V : x X, t f(x) is a convex set. Theorem 3.2. If f is a convex function on V , then { ∈ ∞} X = x V : f(x) < is a convex set and f is continuous in the relative interior of X i.e, in the interior of X in ah(X). Remark 3.3. It is not always possible to redeﬁne f at boundary points of X in ah(X), so as to −∞ ∞ have f become continuous with values in ( , + ]. This problem is redressed by taking the lower-semicontinuous regularization. ∈ Proposition 3.4. Let f be a convex function on V . Deﬁne for all x V : f (x) = lim inf f(y) 1 → y x ≤ { ∈ Then f is convex and f (x) f(x) for all x, with equality if x lies in the interior of X = x 1 ∞} 1 \ V : f(x) < in ah(X) or interior in V X. The function f is lower semi-continuous and is 1 termed the lower semi-continuous regularization of f. If f is not given to be deﬁned on all of V but given on a convex set X, we ﬁrst extend by ∞ \ setting its values equal to + at all points where it is not apriori given i.e., on V X; the above proposition then applies to furnish its lower semicontinuous regularization. The role of lower semi-continuity here is explained as follows. While the epigraph of a function f is convex iﬀ its 35",134.10035638899996,818,False,0.07463154593916588,0.20606060606060606,0.9256756756756757,0.8303030303030303,0.8753993610223642,660,592
+text,Black_Ink__0p5pct__1.tar_1701.00049.gz_massivefinal_7_ori,/kaggle/working/oprb_test/text/img/Black_Ink__0p5pct__1.tar_1701.00049.gz_massivefinal_7_ori.jpg,/kaggle/working/oprb_test/text/gt/Black_Ink__0p5pct__1.tar_1701.00049.gz_massivefinal_7_ori.txt,Black_Ink,0p5pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"where $\tilde{p}_{j}^{\mu}\equiv\tilde{p}^{\mu}(y_{j},z_{j},\tilde{z}_{j})$ is given by (2.6) satisfying $\tilde{p}_{i}^{2}=-1$. By construction $\tilde{\mathcal{A}}_{\Delta_{1},\ldots,\Delta_{n}}(w_{i},\tilde{w}_{i})$ transforms covariantly under $SL(2,\mathbb{C})$,
+
+$\tilde{\mathcal{A}}_{\Delta_{1},\ldots,\Delta_{n}}\left(\frac{aw_{i}+b}{cw_{i}+d},\frac{\bar{a}\tilde{w}_{i}+\bar{b}}{\bar{c}\tilde{w}_{i}+d}\right)=\left(\prod_{i=1}^{n}|cw_{i}+d|^{2\Delta_{i}}\right)\tilde{\mathcal{A}}_{\Delta_{1},\ldots,\Delta_{n}}(w_{i},\tilde{w}_{i})\,.$
+
+2.2 Analytic Continuation and the Massless Wavefunction
+
+The integral expression (2.10) is only a formal definition for the conformal primary wavefunction since the integral is divergent for real mass $m$. More rigorously, we should define our conformal primary wavefunction by analytic continuation of the integral expression (2.10) from an unphysical region. When the mass is purely imaginary $m\in-i\mathbb{R}_{+}$ and $X^{\mu}$ lies inside the future lightcone, the outgoing wavefunction (2.10) is convergent and can be evaluated as
+
+$\begin{aligned}&\phi_{\Delta_{m}}^{\pm}(X^{\mu};w,\bar{w})=\frac{4\pi}{|m|}\frac{(\sqrt{-X^{2}})^{\Delta-1}}{(-X^{\mu}q_{\mu})^{\Delta}}K_{\Delta-1}\left(|m|\sqrt{-X^{2}}\right),\\&\text{if }\quad X^{0}>0,\quad X^{\mu}X_{\mu}<0,\quad m\in-i\mathbb{R}_{+},\end{aligned}$
+
+where $q^{\mu}$ is a null vector in $\mathbb{R}^{1,3}$ defined as
+
+$q^{\mu}=\left(1+|w|^{2},w+\bar{w},-i(w-\bar{w}),1-|w|^{2}\right).$
+
+After landing on the Bessel function expression (2.15), we can then analytically continue it to real mass $m$ and other regions in $\mathbb{R}^{1,3}$,
+
+$\phi_{\Delta_{m}}^{\pm}(X^{\mu};w,\bar{w})=\frac{4\pi}{im}\frac{(\sqrt{-X^{2}})^{\Delta-1}}{(-X^{\mu}q_{\mu}+\epsilon i)^{\Delta}}K_{\Delta-1}\left(im\sqrt{-X^{2}}\right).\,$
+
+We have introduced an $i\epsilon$ prescription to regularize the integral (2.10) in the case of real mass $m$. In practice, the integral representation (2.10) will however prove to be more convenient to compute the scattering amplitudes of these conformal primary wavefunctions.
+
+We note that at late times inside the future lightcone, the wave equation takes the asymptotic form
+
+$(\partial^{\mu}\partial_{\mu}-m^{2})\phi=(-\partial_{t}^{2}-\frac{3}{\tau}\partial_{\tau}-m^{2}+\cdots)\phi,\quad\tau^{2}=-X^{\mu}X_{\mu}\to\infty.\,$","≡ − A where pˆµ pˆµ(y , z , z¯ ) is given by (2.6) satisfying pˆ2 = 1. By construction ˜ ··· (w , w¯ ) j j j j C i ∆1, ,∆n i i transforms covariantly under SL(2, ), (cid:32) (cid:33) (cid:18) (cid:19) (cid:89) A aw + b a¯w¯ + ¯b n | | A ˜ ··· i , i = cw + d 2∆i ˜ ··· (w , w¯ ) . (2.14) ∆1, ,∆n cw + d c¯w¯ + d¯ i ∆1, ,∆n i i i i i=1 2.2 Analytic Continuation and the Massless Wavefunction The integral expression (2.10) is only a formal deﬁnition for the conformal primary wave- function since the integral is divergent for real mass m. More rigorously, we should deﬁne our conformal primary wavefunction by analytic continuation of the integral expression (2.10) ∈ − R from an unphysical region. When the mass is purely imaginary m i and Xµ lies inside + the future lightcone, the outgoing wavefunction (2.10) is convergent and can be evaluated as (cid:16) (cid:17) √ − − √ 4π ( X2)∆ 1 | | − φ+ (Xµ; w, w¯) = | | − K − m X2 , ∆,m m ( Xµq )∆ ∆ 1 µ ∈ − R if X0 > 0 , XµX < 0 , m i , (2.15) µ + R where qµ is a null vector in 1,3 deﬁned as (cid:0) (cid:1) | | − − − | | qµ = 1 + w 2, w + w¯, i(w w¯), 1 w 2 . (2.16) After landing on the Bessel function expression (2.15), we can then analytically continue R (cid:16) (cid:17) it to real mass m and other regions in 1,3, √ − − √ ± 4π ( X2)∆ 1 − φ (Xµ; w, w¯) = − ∓ K − im X2 . (2.17) ∆,m im ( Xµq i(cid:15))∆ ∆ 1 µ We have introduced an i(cid:15) prescription to regularize the integral (2.10) in the case of real mass m. In practice, the integral representation (2.10) will however prove to be more convenient to compute the scattering amplitudes of these conformal primary wavefunctions. We note that at late times inside the future lightcone, the wave equation takes the asymptotic form − − − 3 − · · · − → ∞ (∂µ∂ m2)φ = ( ∂2 ∂ m2 + )φ , τ2 = XµX . (2.18) µ τ τ τ µ 7 ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",146.53888347100008,890,False,0.6038894575230297,0.6111111111111112,0.875,0.3888888888888889,0.5384615384615385,432,192
+text,Black_Ink__0p5pct__1.tar_1601.00431.gz_Isnf_3_ori,/kaggle/working/oprb_test/text/img/Black_Ink__0p5pct__1.tar_1601.00431.gz_Isnf_3_ori.jpg,/kaggle/working/oprb_test/text/gt/Black_Ink__0p5pct__1.tar_1601.00431.gz_Isnf_3_ori.txt,Black_Ink,0p5pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"1.3 Main result
+
+In the described setting, the main result can be stated as follows
+
+Theorem 1.1. Suppose that one of the following conditions are satisfied:
+
+I. Time decay: \(a > 0\).
+
+II. Linearity in \(y\) and non-resonance: \(a = 0\) and the perturbation is linear in \(y\), denoted by \((Ly)\), i.e., of the form \(f(x,y,t) = y \cdot g(x,t)\). In addition, the vector \(\Lambda := (\lambda_1, \ldots, \lambda_n)\) satisfies the non-resonance condition
+
+\[
+\max_{l=1,\ldots,n}\left(|\Re(\mathcal{U}(\alpha,e_l,\Lambda))^{-1}|\right) \leq \gamma |\alpha|^{\tau}, \quad \forall \alpha \in \mathbb{R}^n,
+\]
+
+where \(\mathcal{U}(\alpha,\beta,\Lambda) := (\alpha - \beta) \cdot \Lambda\), for some \(\gamma > 0\) and \(\tau \geq n\). \(e_l\) stands for the \(l\)-th vector of the canonical basis of \(\mathbb{R}^n\).
+
+Then it is possible to determine \(R_* < R_* < R_0 \leq R^{16}\) and a family of canonical transformations \((x,y,\eta) \mapsto \mathcal{M}(x^{(\infty)},y^{(\infty)},\eta^{(\infty)}), \mathcal{M}: \mathcal{D}_{R_*} \to \mathcal{D}_{R_0}\), analytic on \(\mathcal{D}_{R_*}\) for all \(t \in \mathbb{R}^+\), casting the Hamiltonian (1) into the strong normal form
+
+\[
+H^{(\infty)}(x^{(\infty)},y^{(\infty)},\eta^{(\infty)}) = h(x^{(\infty)},y^{(\infty)},\eta^{(\infty)}).
+\]
+
+Remark 1.2. It is immediate to recognize the similarity between (4) and the standard Diophantine condition. Clearly, all the vectors \(\Lambda\) whose real part is a Diophantine vector satisfy condition (4), no matter what the imaginary part is. Hence the set of vectors satisfying (4) is, a fortiori, a full-measure set.
+
+As anticipated in the introduction, we stress that condition (4) is stronger than the non-resonance condition imposed in [Pis74] and it is not satisfied in the case of purely imaginary \(\Lambda\).
+
+Remark 1.3. As usual done in the Lie series method, see e.g. [Gi03], the transformation \(\mathcal{M}\) will be constructed as the limit (defined, at the moment, only at a formal level)
+
+\[
+\mathcal{M} := \lim_{j \to \infty} \mathcal{M}^{(j)} \circ \mathcal{M}^{(j-1)} \circ \ldots \circ \mathcal{M}^{(0)},
+\]
+
+where \(\mathcal{M}^{(j)} := \exp(\mathcal{L}_{\chi^{(j)}}) \equiv \text{Id} + \sum_{k \geq 1} (s^1)^{-1} \mathcal{L}_{\chi^{(j)}}^k\) and \(\mathcal{L}_{\chi^{(j)}} := \{\chi^{(j)}, \chi^{(j)}\}\), the generating sequence \(\{\chi^{(j)}\}_{j \in \mathbb{N}}\), where \(\chi^{(j)} = \chi^{(j)}(x,y,t)\), see [GZ92], is meant to be determined.
+
+We will show (see Lemma 3.3) that in the case of a perturbation which is \((Ly)\), it is possible to show that \(\chi^{(j)}(x,y,t)\) is \((Ly)\) as well, for all \(j \in \mathbb{N}\). In such a case, it is easy to check by induction that \(x^{(j)} = \mathcal{M}^{(jmathbb{N}\), where \(\chi^{(j)} = \chi^{(j)}(x,y,t)\), see [G229], that in the determined.
+
+We will show (see Lemma 3.3) that in the case of a perturbation which is \((Ly)\), it is possible to show that \(\chi^{(j)}(x,y,t)\) is \((Ly)\) as well, for all \(j \in \mathbb{N}\). In such a case, it is to easy to show by induction that \(x^{(0)} = \mathcal{M}x}(x^{(j+1)}\) does not depend on the variable \(y\), for all \(j\). Hence the composition \(x \equiv x^{(0)} = \mathcal{M}x^{(\infty)}; \mathcal{M}x^{(x^{(\infty)},t)}\) does not depend on \(y^{(\infty)}\) i.e., is an analytic map \(\mathcal{M}_x : \bar{\mathcal{Q}}_{R_*} \to \bar{\mathcal{Q}}_{R_0}\) parametrised by \(t\), where \(\bar{\mathcal{Q}}_{R} := \{x \in \mathbb{C}^n : |x| \leq R\}\). This will play a key role in the next section.
+
+1.4 The corollary
+
+Let us consider the following non-linear system
+
+\[
+\dot{v} = Av + g(v,t),
+\]
+
+where \(v \in \mathbb{R}^n\), \(A\) is a \(n \times n\) matrix with real entries and the function \(g\) is such that \(\partial_v^p g(0,t)\) for all \(v \in \mathbb{N}^n\) such that \(|v| \leq 1\) i.e., \(g\) is at least quadratic in \(v\). We restrict ourselves to the","1.3 Main result In the described setting, the main result can be stated as follows Theorem 1.1. Suppose that one of the following conditions are satisﬁed: I. Time decay: a > 0. II. Linearity in y + non-resonance: a = 0 and the perturbation is linear in y, denoted by (Ly), · i.e. of the form f(x, y, t) = (cid:0)y g(x, t). In ad(cid:1)dition, the vector Λ := (λ1, . . . , λn), satisﬁes the non-resonance condition max |(cid:60)U(α, e , Λ)|−1 ≤ γ|α|τ, ∀α ∈ Nn, (4) l l=1,...,n U − · ≥ − where (α, β, Λ) := (α β) Λ, for some γ > 0 and τ n. e stands for the l th vector l R of the canonical basis of n. ≤ Then it is possible to determine R∗, R with 0 < R∗ < R R16 and a family of canonical M ∞ 0∞ ∞ M D 0 → D D ttr∈anRsf+o,rmcaasttiionngsth(xe,Hy,aηm)il=tonian(x((1))i,nyt(o t)h, ηe(st)r)o,ng no:rmaRl∗form R0, analytic on R∗ for all ∞ ∞ ∞ ∞ ∞ ∞ ∞ H( )(x( ), y( ), η( )) = h(x( ), y( ), η( )). (5) Remark 1.2. It is immediate to recognize the similarity between (4) and the standard Dio- phantine condition. Clearly, all the vectors Λ whose real part is a Diophantine vector, satisfy condition (4), no matter what the imaginary part is. Hence the set of vectors satisfying (4) is, a fortiori, a full-measure set. As anticipated in the introduction, we stress that condition (4) is stronger than the non-resonance condition imposed in [Pus74] and it is not satisﬁed in the case of purely imaginary Λ. M Remark 1.3. As usually done in the Lie series method, see e.g. [Gio03], the transformation will be constructed as the limit (deﬁned, at the moment, only at a formal level) M M ◦ M − ◦ ◦ M :=(cid:80)lim (j) (j 1) . . . (0), (6) →∞ j M L ≡ − L L {· } where (j) := exp( ) Id + ≥ (s!) 1 s and := , χ(j) . The generating sequence { } χ(j) s 1 χ(j) χ(j) χ(j) ∈N, where χ(j) = χ(j)(x, y, t), see [GZ92], is meant to be determined. j We will show (see the proof of Lemma 3.3) that in the case of a perturbation which is (Ly), it is possible to show that χ(j)(x, y, t) is (Ly) as well, for all j ∈ N. In such a case, it is easy to M check by induction that x(j) = (j)x(j+1) does not depend on the variable y, for all j. Hence ≡ M ∞ M ∞ ∞ the composition x x(0) = x( ) =: (x( ), t) does not depend on y( ) i.e. is an analytic map Mx : Q˜R∗ → Q˜R0 parametrised by tx, where Q˜R := {x ∈ Cn : |x| ≤ R}. This will play a key role in the next section. 1.4 The corollary Let us consider the following non-linear system v˙ = Av + g(v, t), (7) where v ∈ Rn, A is a n × n matrix with real entries and the function g is such that ∂νg(0, t) ≡ 0 for all ν ∈ Nn such that |ν| ≤ 1 i.e. g is at least quadratic in v. We restrict oursevlves to the 4",233.07417081200003,1411,False,0.6520912547528517,0.5230496453900709,0.603290676416819,0.5851063829787234,0.5940594059405941,564,547
+text,Black_Ink__2p0pct__10.tar_1801.04155.gz_De_Coster_-_Fernandez_-_Article_1_-_11-01-2018_2_ori,/kaggle/working/oprb_test/text/img/Black_Ink__2p0pct__10.tar_1801.04155.gz_De_Coster_-_Fernandez_-_Article_1_-_11-01-2018_2_ori.jpg,/kaggle/working/oprb_test/text/gt/Black_Ink__2p0pct__10.tar_1801.04155.gz_De_Coster_-_Fernandez_-_Article_1_-_11-01-2018_2_ori.txt,Black_Ink,2p0pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"We can state the following result.
+
+Theorem 1.3. Assume that (A1) holds. Then (P0) has a solution if, and only if, mp > 0.
+
+Theorem 1.3 provides, so to say, a characterization in term of a first eigenvalue of the existence of solution to (P0). This result again improves, for μ constant, [8] and it allows to observe that, in case h ≤ 0, (P0) has always a solution while the case h ≥ 0 is the ""worse"" case for the existence of a solution. In case h changes sign, the negative part of h ""helps"" in order to have a solution to (P0). We give in Appendix , sufficient conditions on h+ in order to ensure mp > 0.
+
+Remark 1.1. Observe that the sufficient part of Theorem 1.3 is direct. Indeed, if mp > 0 then m+ p,0 > 0 and m− p,0 < 0, and Theorem 1.1 implies that (P0) has a solution.
+
+Remark 2. We see, combining Theorems 1.1 and 1.3, that if (P0) has a solution then (Pλ) has a solution for any λ > 0. Moreover this solution is unique by Theorem 1.2.
+
+Now, we turn to the study the non-coercive case, namely when λ > 0. First, using mainly variational techniques we prove the following result.
+
+Theorem 1.4. Assume that (A1) holds and suppose that (P0) has a solution. Then there exists Λ > 0 such that, for any 0 < λ < Λ, (Pλ) has at least two solutions.
+
+As we shall see in Corollary 9.4, the existence of a solution to (P0) is, in some sense, necessary for the existence of a solution when λ > 0.
+
+Next, considering stronger regularity assumptions, we derive informations on the structure of the set of solutions in the non-coercive case. These informations complement Theorem 1.4. We denote by γ1 > 0 the first eigenvalue of the problem
+
+and, under the assumptions
+
+we state the following theorem.
+
+Theorem 1.5. Assume that (A2) holds and suppose that (P0) has a solution. Then:
+
+If h ≤ 0, for every λ > 0, (Pλ) has at least two solutions u1, u2 with u1 ≪ 0;
+
+If h ≥ 0, then u0 ≫ 0 and there exists λ ∈ (0, γ1) such that:
+
+for every 0 < λ < λ̅, (Pλ) has at least two solutions satisfying u1 ≥ u0;
+
+for λ = λ̅, (Pλ̅) has at least one solution satisfying u ≥ u0;
+
+for any λ > λ̅, (Pλ̅) has no non-negative solution.","A P-LAPLACIAN PROBLEM WITH CRITICAL GROWTH IN THE GRADIENT 3 We can state the following result. Theorem 1.3. Assume that (A ) holds. Then (P ) has a solution if, and only if, m > 0. 1 0 p Theorem 1.3 provides, so to say, a characterization in term of a ﬁrst eigenvalue of the existence of solution (cid:8) to (P ). This result again improves, for µ constant, [8] and it allows to observe that, in case h 0, (P ) has 0 (cid:9) 0 always a solution while the case h 0 is the “worse” case for the existence of a solution. In case h changes sign, the negative part of h “helps” in order to have a solution to (P ). We give in Appendix , suﬃcient 0 conditions on h+ in order to ensure m > 0. p Remark 1.1. Observe that the suﬃcient part of Theorem 1.3 is direct. Indeed, if m > 0 then m+ > 0 and − p p,0 m > 0 and Theorem 1.1 implies that (P ) has a solution. p,0 0 Remark 1.2. We see, combining Theorems 1.1 and 1.3, that if (P ) has a solution then (P ) has a solution ≤ 0 λ for any λ 0. Moreover this solution is unique by Theorem 1.2. Now, we turn to the study the non-coercive case, namely when λ > 0. First, using mainly variational techniques we prove the following result. Theorem 1.4. Assume that (A ) holds and suppose that (P ) has a solution. Then there exists Λ > 0 such 1 0 that, for any 0 < λ < Λ, (P ) has at least two solutions. λ As we shall see in Corollary 9.4, the existence of a solution to (P ) is, in some sense, necessary for the 0 existence of a solution when λ > 0. Next, considering stronger regularity assumptions, we derive informations on the structure of the set of solutions in the non-coercive case. These informations complement Theorem 1.4. We denote by γ > 0 the 1 ﬁrst eigenvalue of the problem − | | − ∈ (1.2) ∆ u = γc(x) u p 2u , u W1,p(Ω) , p 0  and, under the assumptions ⊂ R ≥ C Ω N, N 2 , is a bounded domain with ∂Ω of class 2, ∞ (A ) c and h belong to L (Ω) , 2 (cid:9) c 0 and µ > 0 , we state the following theorem. Theorem 1.5. Assume that (A ) holds and suppose that (P ) has a solution. Then: • (cid:8) 2 0 (cid:28) If h 0, for every λ > 0, (P ) has at least two solutions u , u with u 0. • (cid:9) (cid:29) λ ∈ 1 2 1 If h 0, then u 0 and there exists λ (0, γ ) such that: 0 1 ≥ – for every 0 < λ < λ, (P ) has at least two solutions satisfying u u ; λ ≥ i 0 – for λ = λ, (P ) has at least one solution satisfying u u ; λ 0 – for any λ > λ, (P ) has no non-negative solution. λ ##LTLine## ##LTLine## ##LTLine## ##LTLine##",107.83959897499994,653,False,0.19136051675413807,0.3467889908256881,0.891566265060241,0.6788990825688074,0.7708333333333334,545,415
+text,Black_Ink__2p0pct__10.tar_1701.04498.gz_17Jan14PaperOne_22_ori,/kaggle/working/oprb_test/text/img/Black_Ink__2p0pct__10.tar_1701.04498.gz_17Jan14PaperOne_22_ori.jpg,/kaggle/working/oprb_test/text/gt/Black_Ink__2p0pct__10.tar_1701.04498.gz_17Jan14PaperOne_22_ori.txt,Black_Ink,2p0pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"SYNCHRONIZATION FOR AN INFINITE CLASS OF CONTINUED FRACTION TRANSFORMATIONS 23
+
+Figure 10: Naive calculations for f(Θ₁(313)). From left to right, finding:
+(31)∞ < (31312)∞; (3131)∞ > (313121)∞; (313121)∞ < (31312131)∞.
+Beginning of second copies of words are marked with a dot.
+
+Given by r₁(α) = A^kC · r₀(α). That is, the first simplified digit of r₀(α) is k. In other words, Θ₁ = [ζₖ₁, ωₖ₁].
+
+Being a fixed point, r₀(ωₖ₁) = k, k₂, ..., is purely periodic with period k. However that is not a Tₐ-admissible expansion, as were it so then r₁(α) for this value of α would equal r₀. But, r₀(α) ≠ Iₐ!
+
+(2) Suppose c > 1. By definition, |c| = e, that is v = e₁ is full branched. Therefore, for each k, wₖe is such that r₀(ωₖe) is the fixed point of (A^kC)^e. Of course, (A^kC)^e has the same fixed point as A^kC. That is, ωₖe = ωₖ₁. Related to this, there are values of α sufficiently close to ωₖ₁ so that for each of these α, the first c simplified digits of r₀(α) are all equal to k. Equivalently, r₀(α), r₁(α), ..., re(α) are all in Δₐ(k, 1). And, this is also to say that d̅(k, c) gives the first c simplified digits of r₀(α). The reader should easily find e in the complement of Θe inside of Θ₁.
+
+Consider v = 111. We consider each prefix in turn. Of course u = 1 is full branched. We next compare (11)∞ = 11·11·11 ··· with 1∞; by our convention for powers, we certainly find that (11)∞ < 1∞. We next compare (11)∞ with (111)∞ = 111·111·11 ··· = 121212 ···; certainly (11)∞ < (111)∞. Therefore, f(111) = 11. Compare with Figure 11.
+
+Consider v = Θ₁(313) = 313(121)13. Arguing just as for the previous case, find that (31)∞ is the minimal element of {3∞, (31)∞, (313)∞}. Since 3131 = (31)², we certainly have that (31)∞ = (3131)∞, and thus this latter is our current candidate for the maximal length full branched prefix of v. We compare it with (31312)∞. We find that these infinite words agree in their first four letters, but in the fifth (a ""c_j"" position) they differ. Confer Figure 11. Since 31313 < 31315, we find that (3131)∞ < (31315)∞. We now compare (3131)∞ with (313121)∞. Confer Figure 10. We find that (313121)∞ is the smaller. One easily sees that it is also smaller than (3131213)∞. We now compare it with (31312131)∞. Confer Figure 10. Again, (313121)∞ is the smaller. One easily sees that also (313121)∞ < v∞. Therefore, f(v) = (313121)∞.
+
+The following shows that certain phenomena illustrated in the above examples hold in general.
+
+Lemma 28: If v ∈ V is a length greater than one, then f(v) has even length. In this case, for each k ∈ N, a simplified digit expansion for r₀(ωₖv) is d̅(k, f(u))∞.
+
+Proof: Our convention for powers of words shows that any prefix u of odd length greater than one, thus having initial letter c₁ and final letter some c₂, has its second power ending the letter c₁ + c₁. Already u² is larger than the prefix (c₁d₁)∞. The first statement holds.
+
+For any word u = c₁d₁ · · · d_j, we have
+d̅(k, u∞) = [k^e₁, (k + 1)d₁, · · · , (k + 1)d_j]∞ = d̅(k, u)∞.
+
+Thus, d̅(k, v) is defined to be (d̅(k, f(u))∞; the result holds.","SYNCHRONIZATION FOR AN INFINITE CLASS OF CONTINUED FRACTION TRANSFORMATIONS 23 · · · ··· · ··· · 3 1 3 1 3 1 3 1 3 1 3 1 3 1 3 1 3 1 3 1 2 1 3 1 3 1 2 1 · · ··· 3 1 3 1 2+3 1 3 1 3 3 1 3 1 2 1 3 1 3 3 1 3 1 2 1 3 1 3 1 3 Figure 10. Naive calculations for f( Θ (313) ). From left to right, ﬁnding: ∞ ≺ ∞ ∞ (cid:31) 1∞ ∞ ≺ ∞ (31) (31312) ; (3131) (313121) ; (313121) (31312131) . The beginning of second copies of words are marked with a dot. · given by r (α) = AkC r (α). That is, the ﬁrst simpliﬁed digit of r (α) is k. In other 1 0 0 words, I = [ζ , ω ). k,1 k,1 k,1 Being a ﬁxed point, r (ω ) = k, k, . . . , is purely periodic with period k. Note 0 k,1 however that this is not a T -admissible expansion, as were it so then r for this value α ∈ I 1 of α would equal r . But, r (α) / ! 0 0 α (2) ow suppose c > 1. By deﬁnition, f(c) = c, that is v = c is full branched. Therefore, for 1 each k, ω is such that r (ω ) is the ﬁxed point of (AkC)c. Of course, (AkC)c has k,c 0 k,c the same ﬁxed point as AkC. That is, ω = ω . Related to this, there are values of α k,c k,1 suﬃciently close to ω so that for each of these α, the ﬁrst c simpliﬁed digits of r (α) k,1 0 are all equal to k. Equivalently, r (α), r (α), . . . , r (α) are all in ∆ (k, 1). And, this 0 1 c α is also to say that d(k, c) gives the ﬁrst c simpliﬁed digits of r (α). The reader should 0 easily ﬁnd α in the complement of I inside of I . k,c k,1 (3) Consider v = 111. We consider each preﬁx in turn. Of course u = 1 is full-branched. We ∞ · · · · · · ∞ next compare (11) = 11 11 11 with 1 ; by our convention for powers, we certainly ∞ ≺ ∞ ∞ ∞ · · · · · · ﬁnd that (11) 1 . We next compare (11) with (111) = 111 111 111 = · · · ∞ ≺ ∞ 121212 ; certainly (11) (111) . Therefore, f(111) = 11. Compare this with Figure 11. (4) Consider v = Θ (313) = 313(1213)13. Arguing just as for the previous case, we ﬁnd ∞ 1 { ∞ ∞ ∞} that (31) is the minimal element of 3 , (31) , (313) . Since 3131 = (31)2, we ∞ ∞ certainly have that (31) = (3131) , and thus this latter is our current candidate for ∞ the maximal length full branched preﬁx of v. We compare it with (31312) . We ﬁnd that these inﬁnite words agree in their ﬁrst four letters, but in the ﬁfth (a “c ”-position) they ≺ ∞ ≺j ∞ diﬀer. Confer Figure 10. Since 31313 31315, we ﬁnd that (3131) (31315) . We ∞ ∞ ∞ thus now compare (3131) with (313121) . Confer Figure 10. we ﬁnd that (313121) ∞ is the smaller. One easily sees that is it also smaller than (3131213) . We now compare ∞ ∞ it with (31312131) . See Figure 10. Again, (313121) is the smaller. One easily sees ∞ ≺ ∞ ∞ that also (313121) v . Therefore, f(v) = (313121) . The following shows that certain phenomena illustrated in the above examples hold in general. ∈ V Lemma 28. If v is of length greater than one, then f(v) has even length. In this case, for ∈ N ∞ each k , a simpliﬁed digit expansion for r (ω ) is d(k, ( f(v) ) ). 0 k,v Proof. Our convention for powers of words shows that any preﬁx u of odd length greater than one, thus having initial letter c and ﬁnal letter some c , has its second power including the 1 ∞i letter c + c . Already u2 is larger than the preﬁx (c d ) . The ﬁrst statement thus holds. j 1 · · · 1 1 For any word u = c d d , we have 1 1 j ∞ · · · ∞ ∞ d(k, u ) = [kc1, (k + 1)d1, , (k + 1)dj] = d(k, u ) . ∞ (cid:3) Thus, since ω is deﬁned to be ( d(k, f(u) ) ) , the result holds. k,v ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",196.7674839,1174,False,0.2363686686963742,0.4776839565741858,0.7964912280701755,0.5476477683956574,0.6490350250178699,829,570
+text,Black_Ink__2p0pct__100.tar_1408.1634.gz_plasma_1_ori,/kaggle/working/oprb_test/text/img/Black_Ink__2p0pct__100.tar_1408.1634.gz_plasma_1_ori.jpg,/kaggle/working/oprb_test/text/gt/Black_Ink__2p0pct__100.tar_1408.1634.gz_plasma_1_ori.txt,Black_Ink,2p0pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"general perturbation methods have been developed. Such methods are similar to those employed for the Maxwell equations and are typically based on the multipolar expansion [4], involving several approximations and assumptions:
+
+(a) Linearization of the field equations.
+
+(b) Far field approximation.
+
+(c) No retardation in the source.
+
+(d) Symmetry of plane wave or spherical wave.
+
+(e) Transverse-traceless (TT) gauge.
+
+These approximations have of course a limited validity and in certain cases are not adequate. In our recent work [5] we proposed a method which requires only the linearity assumption (a) and relaxes the others, and we used it to compute the emission of a Weber bar. In practice, we computed exactly the retarded potential integrals, $\phi_{\mathrm{r}}$, in the harmonic gauge, without imposing the TT gauge. We found an explicit expression for the metric tensor, and not only for the irradiated energy-momentum, and stressed the importance of appropriate boundary conditions imposed at the ends of the bar. We compared the response to the field of a ""generalized"" two-rings detector with the response computed in the (TT) gauge, and found that they are the same, because the longitudinal components of the metric $h_{i j}$ are present in the harmonic gauge have no physical effects on the detector.
+
+In this work we apply the general method of [5] to a problem which is relatively new and physically interesting, namely the computation of the gravitational emission of a plasma wave. The wave is modelled through an analogy with an oscillating string, whose length is larger than the wavelength of the gravitational emission. We discuss the validity and the limitations of this analogy, considering the concrete example of an Alfvén wave in the solar corona and we obtain analytical and numerical results for the far field and the near field (the latter to be published in a separate paper).
+
+The crucial first step of our method is the explicit construction of a full conserved $T^{\mu \nu}$ tensor (Sect.). In the usual solution procedure of the linearized Einstein equations for far-field waves, the only relevant components of the source are the mass-energy density $T^{00}$ and its multipoles [1, 4]. This is true, however, only if all the approximations listed above are valid. If we are instead interested, for instance, into the near field or into sources with internal interference, we will need all the components of $T^{\mu \nu}$.
+
+Furthermore, we would like to stress that even if one works in the multipole approximation and assigns the $T^{00}$ component in such a way that the conservation of total momentum and angular","2 general perturbation methods have been developed. Such methods are similar to those employed for the Maxwell equations and are typically based on the multipolar expansion [4], involving several approximations and assumptions: (a) Linearization of the ﬁeld equations. (b) Far ﬁeld approximation. (c) No retardation in the source. (d) Symmetry of plane wave or spherical wave. (e) Transverse-traceless (TT) gauge. These approximations have of course a limited validity and in certain cases are not adequate. In our recent work [5] we proposed a method which requires only the linearity assumption (a) and relaxes the others, and we used it to compute the emission of a Weber bar. In practice, we computed exactly the retarded potential integrals, working in the harmonic gauge, without imposing the TT gauge. We found an explicit expression for the metric tensor, and not only for the irradiated energy-momentum, and stressed the importance of appropriate boundary conditions imposed at the ends of the bar. We compared the response to the ﬁeld of a “generalized” two-rings detector with the response computed in the (local) TT gauge, and found that they are the same, because the longitudinal components of the metric which are present in the harmonic gauge have no physical eﬀects on the detector. In this work we apply the general method of [5] to a problem which is relatively new and physically interesting, namely the computation of the gravitational emission of a plasma wave. The wave is modelled through an analogy with an oscillating string, whose length is larger than the wavelength of the gravitational emission. We discuss the validity and the limitations of this analogy, considering the concrete example of an Alfven wave in the solar corona and we obtain analytical and numerical results for the far ﬁeld and the near ﬁeld (the latter to be published in a separate paper). The crucial ﬁrst step of our method is the explicit construction of a full conserved T µν tensor (Sect. ). In the usual solution procedure of the linearized Einstein equations for far-ﬁeld waves, the only relevant components of the source are the mass-energy density T 00 and its multipoles [1, 4]. This is true, however, only if all the approximations listed above are valid. If we are instead interested, for instance, into the near ﬁeld or into sources with internal interference, we will need all the components of T µν. Furthermore, we would like to stress that even if one works in the multipole approximation and assigns the T 00 component in such a way that the conservation of total momentum and angular",89.55810865099988,554,False,0.027575641516660282,0.04205607476635514,0.9693396226415094,0.9602803738317757,0.9647887323943661,428,424
+text,Black_Ink__2p0pct__100.tar_1506.08581.gz_Arxiv_makantasis_4_ori,/kaggle/working/oprb_test/text/img/Black_Ink__2p0pct__100.tar_1506.08581.gz_Arxiv_makantasis_4_ori.jpg,/kaggle/working/oprb_test/text/gt/Black_Ink__2p0pct__100.tar_1506.08581.gz_Arxiv_makantasis_4_ori.txt,Black_Ink,2p0pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"In order to not express any specific preference about the form of the Gaussian components through the introduction of priors, we use uninformative priors by setting the values of hyperparameters $m_0$, $\beta_0$, $a_0$ and $b_0$ to appropriate values as shown in Section .
+
+Having defined the parametric form of observed data, latent variables and parameters distributions, our goal is to approximate the posterior distribution $p(\mathbf{Y}|\mathbf{X})$ and the model evidence $p(\mathbf{X})$, where $\mathbf{Y}=\{\mathbf{Z},\boldsymbol{\varpi},\boldsymbol{\mu},\boldsymbol{\tau}\}$ is the set with distribution $q(\mathbf{Y})$, which contains all model latent variables and parameters. Based on the Bayes rule, which states that $p(\mathbf{X})p(\mathbf{Y}|\mathbf{X})=p(\mathbf{X},\mathbf{Y})$ the logarithm of distribution $p(\mathbf{X})$ can be expressed as
+
+\begin{equation}
+\ln p(\mathbf{X}) = \int q(\mathbf{Y}) \ln \frac{p(\mathbf{X},\mathbf{Y})}{q(\mathbf{Y})} d\mathbf{Y} -
+\end{equation}
+
+\begin{equation}
+- \int q(\mathbf{Y}) \ln \frac{p(\mathbf{Y}|\mathbf{X})}{q(\mathbf{Y})} d\mathbf{Y}
+\end{equation}
+
+\begin{equation}
+= \mathcal{L}(q) + KL(q||p)
+\end{equation}
+
+where $KL(q||p)$ is the Kullback-Leibler divergence between $q(\mathbf{Y})$ and $p(\mathbf{Y}|\mathbf{X})$ distributions and $\mathcal{L}(q)$ is the lower bound of $\ln p(\mathbf{X})$. Since $KL(q||p)$ is a non-negative quantity, equals to zero only if $q(\mathbf{Y})$ is equal to $p(\mathbf{Y}|\mathbf{X})$, maximization of $\ln p(\mathbf{X})$ is equivalent to minimizing of $KL(q||p)$. For minimizing $KL(q||p)$ and estimating $p(\mathbf{X})$ we exploit the EM algorithm, as shown in Section.
+
+By making the assumption, based on variational inference, that the distribution $q(\mathbf{Y})$ can be factorized over $M$ disjoint sets such as $q(\mathbf{Y})=\prod_{i=1}^{M}q_i(\mathbf{Y}_i)$, as shown in [1], the optimal solution $q_j^*(\mathbf{Y}_j)$ corresponds to the minimization of $KL(q||p)$ is given by
+
+\begin{equation}
+\ln q_j^*(\mathbf{Y}_j) = \mathbb{E}_{i\neq j}[\ln p(\mathbf{X},\mathbf{Y})] + \mathcal{C}
+\end{equation}
+
+where $\mathbb{E}_{i\neq j}[\ln p(\mathbf{X},\mathbf{Y})]$ is the expectation of the joint distribution over all variables $\mathbf{Y}_j$ for $j\neq i$ and $\mathcal{C}$ is a constant. $P(\mathbf{Y}_j)$ is modeled through (12).
+
+Following, we present the analytical solution for the optimal distributions $q_j^*(\mathbf{Y}_j)$ for model parameters and latent variables. The optimal distributions $q^*(\mathbf{Z}),q^*(\boldsymbol{\varpi}),q^*(\boldsymbol{\tau})$ and $q^*(\boldsymbol{\mu}|\boldsymbol{\tau})$.
+
+3. OPTIMAL MODEL PARAMETER DISTRIBUTIONS
+
+According to (5), (6), (8) and the factorized form of all random variables can be factorized as follows
+
+\begin{equation}
+p(\mathbf{X},\mathbf{Z},\boldsymbol{\varpi},\boldsymbol{\mu},\boldsymbol{\tau}) = p(\mathbf{X}|\mathbf{Z},\boldsymbol{\mu},\boldsymbol{\tau})p(\mathbf{Z}|\boldsymbol{\varpi})
+\end{equation}
+
+\begin{equation}
+p(\boldsymbol{\varpi})p(\boldsymbol{\mu}|\boldsymbol{\tau})p(\boldsymbol{\tau})
+\end{equation}
+
+$\mathbf{X}$ corresponds to the set of the observed variables. All proofs are given in Appendix.
+
+3.1. Optimal $q^*(\mathbf{Z})$ distribution
+
+Using (11) and the factorized form of (12) the distribution of the optimized factor $q^*(\mathbf{Z})$ is given by a Multinomial distribution of the form","In order to not express any speciﬁc preference about the form of the Gaussian components through the introduction of priors, we use uninformative priors by setting the values of hyperparameters m , β , a and b to appropriate values as shown 0 0 0 0 in Section . Having deﬁned the parametric form of observed data, latent variables and parameters distributions, our goal is to approx- | { } imate the posterior distribution p(Y X) and the model evidence p(X), where Y = Z, (cid:36), µ, τ is the set with distribution | q(Y ), which contains all model latent variables and parameters. Based on the Bayes rule, which states that p(X)p(Y X) = p(X, Y ) the logarithm of distribution p(X) can be expressed as (cid:90) (cid:90) p(X, Y ) − ln p(X) = q(Y ) ln dY (10a) q(Y ) | − p(Y X) q(Y ) ln dY q(Y ) L || = (q) + KL(q p) (10b) || | L where KL(q p) is the Kullback-Leibler divergence between q(Y ) and p(Y X) distributions and (q) is the lower bound of || | ln p(X). Since KL(q p) is a non negative quantity, equals to zero only if q(Y ) is equal to p(Y X), maximization of ln p(X) || || is equivalent to minimizing of KL(q p). For minimizing KL(q p) and estimating p(X) we exploit the EM algorithm, as shown in Section . (cid:81) By making the assumption, based on variational inference, that the distribution q(Y ) can be factorized over M disjoint sets ∗ || such as q(Y ) = M q (Y ), as shown in [1], the optimal solution q (Y ) corresponds to the minimization of KL(q p) is i=1 i i j j given by ∗ E C ln q (Y ) = (cid:54) [ln p(X, Y )] + (11) j j i=j E (cid:54) C where (cid:54) [ln p(X, Y )] is the expectation of the joint distribution over all variables Y for j = i and is a constant. i=j j P(X, Y ) is modeled through (12). ∗ In the following, we present the analytical solution for the optimal distributions q (Y ) for model parameters and latent ∗ ∗ ∗ ∗ | j j variables, i.e. the optimal distributions q (Z), q ((cid:36)), q (τ) and q (µ τ). 3. OPTIMAL MODEL PARAMETER DISTRIBUTIONS According to (5), (6), (8) and (9), the joint distribution of all random variables can be factorized as follows | | p(X, Z, (cid:36), µ, τ) =p(X Z, µ, τ)p(Z (cid:36)) (12) | p((cid:36))p(µ τ)p(τ) X corresponds to the set of the observed variables. All proofs are given in Appendix . ∗ 3.1. Optimal q (Z) distribution ∗ Using (11) and the factorized form of (12) the distribution of the optimized factor q (Z) is given by a Multinomial distri- bution of the form ##LTLine## ##LTLine##",183.65306715600002,1131,False,0.5586569579288025,0.4350515463917526,0.760989010989011,0.5711340206185567,0.6525323910482921,485,364
+text,Sim__11.tar_1801.04400.gz_ms4a_3_ori,/kaggle/working/oprb_test/text/img/Sim__11.tar_1801.04400.gz_ms4a_3_ori.jpg,/kaggle/working/oprb_test/text/gt/Sim__11.tar_1801.04400.gz_ms4a_3_ori.txt,Sim,11.tar_1801.04400.gz_ms4a_3_ori,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"Simulations obtained using the two extrapolation approaches are then compared with the radio observations.
+
+2. Observations
+
+2.1. Event Selection
+
+In this section we describe observations of the solar flare selected for analysis. There were several main criteria of the event selection:
+
+i. Availability of the NoRH and NoRP observations of the nonthermal microwave emission. The microwave spectrum peak should be observed at the frequencies below 17 GHz to allow determination of the high-frequency slope, which reflects the nonthermal electrons spectral index.
+
+ii. Availability of the RHESSI HXR observations above 50 keV with a sufficient count rate needed for spectroscopy and imaging.
+
+iii. A clear spatial inversion of the polarization sign in the 17 GHz NoRH microwave images.
+
+iv. The presence of double HXR emission sources in the RHESSI images (they usually correspond to the footpoints of the magnetic loops where nonthermal electrons precipitate into chromosphere) to define the flare loop system.
+
+v. Strong photospheric electric currents determined from the HMI vector magnetograms (see Section i) near the flare emission sources; such currents are necessary for the formation of a twisted magnetic configuration.
+
+vi. Flare location in the central part of the solar disk ($\lesssim$ 300' from the center).
+
+vii. AIA images in the 94 and 335 Å (the less sensitive) channels should not be saturated during the impulsive phase; this is necessary for proper detection of the flaring loops. Thus we consider moderately powerful solar flares: high C and low M classes.
+
+We have found several events satisfying the criteria. In this article we consider one example to develop the analysis technique: SOL2011-02-11 event of GOES M1.7 class, with the peak (according to GOES data) at 03:31 UT. The flare occurred in active region NOAA 11974 with the heliographic coordinates S13E07.
+
+2.2. Temporal Evolution
+
+Figure 1 shows the temporal evolution of the selected flare (around the impulsive phase) at different wavelengths. In particular, Figure 1a shows temporal profiles of the RHESSI HXR count rates in the 25 - 50 and 50 - 100 keV energy bands. HXR peaked at around 03:27:39 UTC and the total duration of the impulsive phase (according to the 25 - 50 keV data) was about 100 seconds.
+
+Figures 1b - d show the NoRH and RSTN radio light curves (NoRP measures both the emission intensity and circular polarization, while RSTN records the intensity only). Radio emission peaked at the same time as the HXR; most likely, it was produced by the same nonthermal electrons. Radio observations (see also right panel of Figure 6) reveal two distinctive spectral ranges: below and above ≈ 1 GHz, the emission was much more intense than at higher frequencies (the maximum flux was at 610 MHz of about 10^4 sfl);","Sharykin I.N. et al. simulations obtained using the two extrapolation approaches are then compared with the radio observations. 2. Observations 2.1. Event Selection In this section we describe observations of the solar ﬂare selected for analysis. There were several main criteria of the event selection: i. Availability of the NoRH and NoRP observations of the nonthermal mi- crowave emission. The microwave spectrum peak should be observed at the frequencies below 17 GHz to allow determination of the high-frequency slope, which reﬂects the nonthermal electrons spectral index. ii. Availability of the RHESSI HXR observations above 50 keV with a suﬃcient count rate needed for spectroscopy and imaging. iii. A clear spatial inversion of the polarization sign in the 17 GHz NoRH microwave images. iv. The presence of double HXR emission sources in the RHESSI images (they usually correspond to the footpoints of the magnetic loops where nonthermal electrons precipitate into chromosphere) to deﬁne the ﬂare loop system. v. Strong photospheric electric currents determined from the HMI vector mag- netograms (see Section i) near the ﬂare emission sources; such currents are necessary for the formation of a twisted magnetic conﬁguration. (cid:46) (cid:48)(cid:48) vi. Flare location in the central part of the solar disk ( 300 from the center). vii. AIA images in the 94 and 335 ˚A (the less sensitive) channels should not be saturated during the impulsive phase; this is necessary for proper detection of the ﬂaring loops. Thus we consider moderately powerful solar ﬂares: high C and low M classes. We have found several events satisfying the criteria. In this article we consider one example to develop the analysis technique: SOL2011-02-11 event of GOES M1.7 class, with the peak (according to GOES data) at 03:31 UT. The ﬂare occurred in active region NOAA 11974 with the heliographic coordinates S13E07. 2.2. Temporal Evolution Figure 1 shows the temporal evolution of the selected ﬂare (around the im- pulsive phase) at diﬀerent wavelengths. In particular, Figure 1a shows temporal − − proﬁles of the RHESSI HXR count rates in the 25 50 and 50 100 keV energy bands. HXR peaked at around 03:27:39 UT, and the total duration of − the impulsive phase (according to the 25 50 keV data) was about 100 seconds. Figures 1b – d show the NoRP and RSTN radio light curves (NoRP measures both the emission intensity and circular polarization, while RSTN records the intensity only). Radio emission peaked at the same time as the HXR; most likely, it was produced by the same nonthermal electrons. Radio observations (see also right panel of Figure 6) reveal two distinctive spectral ranges: below ≈ and above 1 GHz. Below 1 GHz, the emission was much more intense than at higher frequencies (the maximum ﬂux was at 610 MHz of about 104 sfu); SOLA: ms4a.tex; 30 May 2020; 16:43; p. 4 ##LTLine##",105.07996881999998,657,False,0.0513262142611092,0.08280254777070063,0.9688888888888889,0.9256900212314225,0.9467969598262759,471,450
+text,Sim__110.tar_1507.04434.gz_paper_40_ori,/kaggle/working/oprb_test/text/img/Sim__110.tar_1507.04434.gz_paper_40_ori.jpg,/kaggle/working/oprb_test/text/gt/Sim__110.tar_1507.04434.gz_paper_40_ori.txt,Sim,110.tar_1507.04434.gz_paper_40_ori,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"Pouquet, A., Frisch, U., & Leorat, J. 1976, Journal of Fluid Mechanics, 77, 321
+
+Prusa, J. M., Smolarkiewicz, P. K., & Wyszogrodzki, A. A. 2008, Comput. Fluids, 37, 1193
+
+Racine, É., Charbonneau, P., Ghizaru, M., Bouchat, A., & Smolarkiewicz, P. K. 2011, ApJ, 735, 46
+
+Rüdiger, G., Kitchatinov, L. L., Küker, M., & Schultz, M. 1994, Geophysical and Astrophysical Fluid Dynamics, 78, 247
+
+Santos-Lima, R., Guerrero, G., de Gouveia Dal Pino, E. M., Lazarian, & Xu, S. 2015, in prep.
+
+Schad, A., Timmer, J., & Roth, M. 2013, ApJ, 778, L38
+
+Schou, J., Antia, H. M., Basu, S., et al. 1998, ApJ, 505, 390
+
+Schinner, M., Rädler, K.-H., Schmitt, D., Rheinhardt, M., & Christensen, U. 2005, Astronomische Nachrichten, 326, 245
+
+Simitev, R. D., Kosovichev, A. G., & Busse, F. H. 2015, ApJ, 810, 80
+
+Smolarkiewicz, P. K. 2006, International Journal for Numerical Methods in Fluids, 50, 1123
+
+Smolarkiewicz, P. K., & Charbonneau, P. 2013, J. Comput. Phys., 236, 608
+
+Smolarkiewicz, P. K., & Margolin, L. G. 2007 (Cambridge University Press), 413
+
+Steffen, M., & Freytag, B. 2007, Astronomische Nachrichten, 328, 1054
+
+Sur, S., Shukurov, A., & Subramanian, K. 2007, MNRAS, 377, 874
+
+Tayler, R. J. 1973, MNRAS, 161, 365
+
+Ulrich, R. K. 2010, ApJ, 725, 658
+
+Vishniac, E. T., & Shapovalov, D. 2014, ApJ, 780, 144
+
+Warnecke, J., Käpylä, P. J., Käpylä, M. J., & Brandenburg, A. 2014, ApJ, 796, L12
+
+Yoshimura, H. 1975, ApJ, 201, 740
+
+Zhao, J., Bogart, R. S., Kosovichev, A. G., Duvall, Jr., T. L., & Hartlep, T. 2013, ApJ, 774, L29","– 41 – Pouquet, A., Frisch, U., & Leorat, J. 1976, Journal of Fluid Mechanics, 77, 321 Prusa, J. M., Smolarkiewicz, P. K., & Wyszogrodzki, A. A. 2008, Comput. Fluids, 37, 1193 ´ Racine, E., Charbonneau, P., Ghizaru, M., Bouchat, A., & Smolarkiewicz, P. K. 2011, ApJ, 735, 46 Ru¨diger, G., Kitchatinov, L. L., Ku¨ker, M., & Schultz, M. 1994, Geophysical and Astrophys- ical Fluid Dynamics, 78, 247 Santos-Lima, R., Guerrero, G., de Gouveia Dal Pino, E. M., Lazarian, & Xu, S. 2015, in prep. Schad, A., Timmer, J., & Roth, M. 2013, ApJ, 778, L38 Schou, J., Antia, H. M., Basu, S., et al. 1998, ApJ, 505, 390 Schrinner, M., R¨adler, K.-H., Schmitt, D., Rheinhardt, M., & Christensen, U. 2005, As- tronomische Nachrichten, 326, 245 Simitev, R. D., Kosovichev, A. G., & Busse, F. H. 2015, ApJ, 810, 80 Smolarkiewicz, P. K. 2006, International Journal for Numerical Methods in Fluids, 50, 1123 Smolarkiewicz, P. K., & Charbonneau, P. 2013, J. Comput. Phys., 236, 608 Smolarkiewicz, P. K., & Margolin, L. G. 2007 (Cambridge University Press), 413 Steﬀen, M., & Freytag, B. 2007, Astronomische Nachrichten, 328, 1054 Sur, S., Shukurov, A., & Subramanian, K. 2007, MNRAS, 377, 874 Tayler, R. J. 1973, MNRAS, 161, 365 Ulrich, R. K. 2010, ApJ, 725, 658 Vishniac, E. T., & Shapovalov, D. 2014, ApJ, 780, 144 Warnecke, J., Ka¨pyla¨, P. J., Ka¨pyla¨, M. J., & Brandenburg, A. 2014, ApJ, 796, L12 Yoshimura, H. 1975, ApJ, 201, 740 Zhao, J., Bogart, R. S., Kosovichev, A. G., Duvall, Jr., T. L., & Hartlep, T. 2013, ApJ, 774, L29 This preprint was prepared with the AAS LATEX macros v5.2. ##LTLine##",131.6786670219999,800,False,0.0666247642991829,0.11785714285714285,0.96484375,0.8821428571428571,0.9216417910447761,280,256
