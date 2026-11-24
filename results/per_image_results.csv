@@ -321,3 +321,523 @@ Warnecke, J., Käpylä, P. J., Käpylä, M. J., & Brandenburg, A. 2014, ApJ, 796
 Yoshimura, H. 1975, ApJ, 201, 740
 
 Zhao, J., Bogart, R. S., Kosovichev, A. G., Duvall, Jr., T. L., & Hartlep, T. 2013, ApJ, 774, L29","– 41 – Pouquet, A., Frisch, U., & Leorat, J. 1976, Journal of Fluid Mechanics, 77, 321 Prusa, J. M., Smolarkiewicz, P. K., & Wyszogrodzki, A. A. 2008, Comput. Fluids, 37, 1193 ´ Racine, E., Charbonneau, P., Ghizaru, M., Bouchat, A., & Smolarkiewicz, P. K. 2011, ApJ, 735, 46 Ru¨diger, G., Kitchatinov, L. L., Ku¨ker, M., & Schultz, M. 1994, Geophysical and Astrophys- ical Fluid Dynamics, 78, 247 Santos-Lima, R., Guerrero, G., de Gouveia Dal Pino, E. M., Lazarian, & Xu, S. 2015, in prep. Schad, A., Timmer, J., & Roth, M. 2013, ApJ, 778, L38 Schou, J., Antia, H. M., Basu, S., et al. 1998, ApJ, 505, 390 Schrinner, M., R¨adler, K.-H., Schmitt, D., Rheinhardt, M., & Christensen, U. 2005, As- tronomische Nachrichten, 326, 245 Simitev, R. D., Kosovichev, A. G., & Busse, F. H. 2015, ApJ, 810, 80 Smolarkiewicz, P. K. 2006, International Journal for Numerical Methods in Fluids, 50, 1123 Smolarkiewicz, P. K., & Charbonneau, P. 2013, J. Comput. Phys., 236, 608 Smolarkiewicz, P. K., & Margolin, L. G. 2007 (Cambridge University Press), 413 Steﬀen, M., & Freytag, B. 2007, Astronomische Nachrichten, 328, 1054 Sur, S., Shukurov, A., & Subramanian, K. 2007, MNRAS, 377, 874 Tayler, R. J. 1973, MNRAS, 161, 365 Ulrich, R. K. 2010, ApJ, 725, 658 Vishniac, E. T., & Shapovalov, D. 2014, ApJ, 780, 144 Warnecke, J., Ka¨pyla¨, P. J., Ka¨pyla¨, M. J., & Brandenburg, A. 2014, ApJ, 796, L12 Yoshimura, H. 1975, ApJ, 201, 740 Zhao, J., Bogart, R. S., Kosovichev, A. G., Duvall, Jr., T. L., & Hartlep, T. 2013, ApJ, 774, L29 This preprint was prepared with the AAS LATEX macros v5.2. ##LTLine##",131.6786670219999,800,False,0.0666247642991829,0.11785714285714285,0.96484375,0.8821428571428571,0.9216417910447761,280,256
+text,Sim__110.tar_1606.03580.gz_nonlinear_12_ori,/kaggle/working/oprb_test/text/img/Sim__110.tar_1606.03580.gz_nonlinear_12_ori.jpg,/kaggle/working/oprb_test/text/gt/Sim__110.tar_1606.03580.gz_nonlinear_12_ori.txt,Sim,110.tar_1606.03580.gz_nonlinear_12_ori,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"This shows the Hölder stability of the inverse problem (6.5) for stationary experiments. As a next step, we will now extend these results to the instationary case by a perturbation argument as proposed in [12] for a related inverse heat conduction problem.
+
+If the variation of the boundary data g(t) with respect to time is sufficiently small, then the exponential stability estimates of [18], one may deduce that
+
+\[
+\|p(t)-\bar{p}(t)\|_{H^{1}}+\|u(t)-\bar{u}(t)\|_{H^{1}} \leq\varepsilon.
+\]
+
+The solution (p(t), u(t)) is always close to the stationary state (\(\bar{p}(t), \bar{u}(t)\)) with corresponding boundary data \(\bar{u}(0,t)=\bar{u}(1,t)=g(t)\). Using \(\triangle p(t)=p(0,t)-\bar{p}(1,t)=-\int_{0}^{1}\partial_{x}p(y,\bar{y})\) and the Cauchy-Schwarz inequality leads to
+
+\[
+|\triangle p(t)-a(g(t))|=|\triangle p(t)-\triangle \bar{p}(t)|\leq\|p(t)-\bar{p}(t)\|_{H^{1}(0,1)}\leq\varepsilon.
+\]
+
+From the definition of the nonlinear and the linear forward operators, we deduce that
+
+\[
+F(a)=Ka+O(\varepsilon).
+\]
+
+Remark 6.1: As indicated above, the error \(\varepsilon\) can be made arbitrarily small by a proper design of the experiment, i.e., by slow variation of the boundary data g(t). The term \(O(\varepsilon)\) can therefore be considered as an additional measurement error, and thus the parameter a can be determined approximately with the formula (6.3) for the stationary experiments. As a consequence of the stability of the linear inverse problem, we further obtain
+
+\[
+\|a-\bar{a}\|_{H^{2}(\underline{y},\overline{y})}\leq C_{i}^{\prime}\|F(a)-F(\bar{a})\|_{L^{2}(0,T)}^{\gamma}+C_{\gamma}^{\prime\prime}\varepsilon^{\gamma}.
+\]
+
+In summary, we may thus expect that the identification from the nonlinear experiments is stable and unique, provided that the experimental setup is chosen appropriately.
+
+With the aid of the stability results in [18] and similar reasoning as above, one can show that the linearized operator satisfies
+
+\[
+F^{\prime}(a)h=Kh+O(\varepsilon)\|h\|_{H^{2}(\underline{y},\overline{y})}.
+\]
+
+A similar expansion is then also valid for the adjoint operator, namely
+
+\[
+F^{\prime}(a)^{*}w=K^{*}w+O(\varepsilon)\|w\|_{L^{2}(0,T)}.
+\]
+
+This follows since \(L=F^{\prime}(a)-K\) is linear and bounded by a multiple of \(\varepsilon\), and so is the adjoint \(L^{*}=F^{\prime}(a)^{*}-K^{*}\). In order to verify the approximate source condition (5.4), it suffices to consider the condition z=K*w for the linear problem. From the explicit representation (6.4) of the operator K, this can be translated directly to a smoothness","PARAMETER IDENTIFICATION IN A SEMILINEAR HYPERBOLIC SYSTEM 13 This shows the H¨older stability of the inverse problem (6.5) for stationary experiments. As a next step, we will now extend these results to the instationary case by a perturbation argument as proposed in [12] for a related inverse heat conduction problem. If the variation of the boundary data g(t) with respect to time is suﬃciently small, then from the exponential stability estimates of [18], one may deduce that (cid:107) − (cid:107) (cid:107) − (cid:107) ≤ p(t) p¯(t) + u(t) u¯(t) ε. (6.7) H1 H1 (cid:82) Hence the solution (p(t), u(t)) is always close to the stationary state (p¯(t), u¯(t)) with the (cid:52) − corresponding boundary data u¯(0, t) = u¯(1, t) = g(t). Using p(t) = p(0, t) p(1, t) = − 1 ∂ p(y, t)dy and the Cauchy-Schwarz inequality leads to 0 x |(cid:52) − | |(cid:52) − (cid:52) | ≤ (cid:107) − (cid:107) ≤ p(t) a(g(t)) = p(t) p¯(t) p(t) p¯(t) ε. (6.8) H1(0,1) From the deﬁnition of the nonlinear and the linear forward operators, we deduce that F (a) = Ka + O(ε). (6.9) Remark 6.1. As indicated above, the error ε can be made arbitrarily small by a proper design of the experiment, i.e., by slow variation of the boundary data g(t). The term O(ε) can therefore be considered as an additional measurement error, and thus the parameter a can be determined approximately with the formula (6.3) for the stationary experiments. As a consequence of the stability of the linear inverse problem, we further obtain (cid:107) − (cid:107) ≤ (cid:48) (cid:107) − (cid:107) (cid:48)(cid:48) a a˜ C F (a) F (a˜) γ + C εγ. (6.10) H2(u,u) γ L2(0,T) γ In summary, we may thus expect that the identiﬁcation from the nonlinear experiments is stable and unique, provided that the experimental setup is chosen appropriately. With the aid of the stability results in [18] and similar reasoning as above, one can show that the linearized operator satisﬁes (cid:48) (cid:107) (cid:107) F (a)h = Kh + O(ε h ). H2(u,u) A similar expansion is then also valid for the adjoint operator, namely (cid:48) ∗ ∗ (cid:107) (cid:107) F (a) w = K w + O(ε w ). L2(0,T) (cid:48) − This follows since L = F (a) K is linear and bounded by a multiple of ε, and so is the ∗ (cid:48) ∗ − ∗ adjoint L = F (a) K . In order to verify the approximate source condition (5.4), it ∗ thus suﬃces to consider the condition z = K w for the linear problem. From the explicit respresentation (6.4) of the operator K this can be translated directly to a smoothness ##LTLine## ##LTLine## ##LTLine## ##LTLine##",127.9503912539999,784,False,0.33242080563159954,0.3917748917748918,0.8808777429467085,0.6082251082251082,0.7195902688860435,462,319
+text,Sim__110.tar_1507.04794.gz_3G_19_ori,/kaggle/working/oprb_test/text/img/Sim__110.tar_1507.04794.gz_3G_19_ori.jpg,/kaggle/working/oprb_test/text/gt/Sim__110.tar_1507.04794.gz_3G_19_ori.txt,Sim,110.tar_1507.04794.gz_3G_19_ori,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"This must be equal to
+
+\[
+\mu_{g,\bar{h}}^{-1}\mathcal{F}\left(\begin{array}{c}
+\star \\
+\begin{array}{c}
+\text{ }\\
+\begin{array}{c}
+\text{ }\\
+\end{array} \\
+\text{ }\end{array}\\
+\begin{array}{c}
+\text{ }\\
+\begin{array}{c}
+\text{ }\\
+\end{array} \\
+\text{ }\end{array}\\
+\begin{array}{c}
+\text{ }\\
+\begin{array}{c}
+\text{ }\\
+\end{array} \\
+\text{ }\end{array}\\
+\begin{array}{c}
+\text{ }\\
+\begin{array}{c}
+\text{ }\\
+\end{array} \\
+\text{ }\end{array}\\
+\begin{array}{c}
+\text{ }\\
+\begin{array}{c}
+\text{ }\\
+\end{array} \\
+\text{ }\end{array}\\
+\begin{array}{c}
+\text{ }\\
+\begin{array}{c}
+\text{ }\\
+\end{array} \\
+\text{ }\end{array}\\
+\begin{array}{c}
+\text{ }\\
+\begin{array}{c}
+\text{ }\\
+\end{array} \\
+\text{ }\end{array}\\
+\begin{array}{c}
+\text{ }\\
+\begin{array}{c}
+\text{ }\\
+\end{array} \\
+\text{ }\end{array}\\
+\begin{array}{c}
+\text{ }\\
+\begin{array}{c}
+\text{ }\\
+\end{array} \\
+\text{ }\end{array}\\
+\begin{array}{c}
+\text{ }\\
+\begin{array}{c}
+\text{ }\\
+\end{array} \\
+\text{ }\end{array}\\
+\begin{array}{c}
+\text{ }\\
+\begin{array}{c}
+\text{ }\\
+\end{array} \\
+\text{ }\end{array}\\
+\begin{array}{c}
+\text{ }\\
+\begin{array}{c}
+\text{ }\\
+\end{array} \\
+\text{ }\end{array}\\
+\begin{array}{c}
+\text{ }\\
+\begin{array}{c}
+\text{ }\\
+\end{array} \\
+\text{ }\end{array}\\
+\begin{array}{c}
+\text{ }\\
+\begin{array}{c}
+\text{ }\\
+\end{array} \\
+\text{ }\end{array}\\
+\begin{array}{c}
+\text{ }\\
+\begin{array}{c}
+\text{ }\\
+\end{array} \\
+\text{ }\end{array}\\
+\begin{array}{c}
+\text{ }\\
+\begin{array}{c}
+\text{ }\\
+\end{array} \\
+\text{ }\end{array}\\
+\begin{array}{c}
+\text{ }\\
+\begin{array}{c}
+\text{ }\\
+\end{array} \\
+\text{ }\end{array}\\
+\begin{array}{c}
+\text{ }\\
+\begin{array}{c}
+\text{ }\\
+\end{array} \\
+\text{ }\end{array}\\
+\begin{array}{c}
+\text{ }\\
+\begin{array}{c}
+\text{ }\\
+\end{array} \\
+\text{ }\end{array}\\
+\begin{array}{c}
+\text{ }\\
+\begin{array}{c}
+\text{ }\\
+\end{array} \\
+\text{ }\end{array}\\
+\begin{array}{c}
+\text{ }\\
+\begin{array}{c}
+\text{ }\\
+\end{array} \\
+\text{ }\end{array}\\
+\begin{array}{c}
+\text{ }\\
+\begin{array}{c}
+\text{ }\\
+\end{array} \\
+\text{ }\end{array}\\
+\begin{array}{c}
+\text{ }\\
+\begin{array}{c}
+\text{ }\\
+\end{array} \\
+\text{ }\end{array}\\
+\begin{array}{c}
+\text{ }\\
+\begin{array}{c}
+\text{ }\\
+\end{array} \\
+\text{ }\end{array}\\
+\begin{array}{c}
+\text{ }\\
+\begin{array}{c}
+\text{ }\\
+\end{array} \\
+\text{ }\end{array}\\
+\begin{array}{c}
+\text{ }\\
+\begin{array}{c}
+\text{ }\\
+\end{array} \\
+\text{ }\end{array}\\
+\begin{array}{c}
+\text{ }\\
+\begin{array}{c}
+\text{ }\\
+\end{array} \\
+\text{ }\end{array}\\
+\begin{array}{c}
+\text{ }\\
+\begin{array}{c}
+\text{ }\\
+\end{array} \\
+\text{ }\end{array}\\
+\begin{array}{c}
+\text{ }\\
+\begin{array}{c}
+\text{ }\\
+\end{array} \\
+\text{ }\end{array}\\
+\begin{array}{c}
+\text{ }\\
+\begin{array}{c}
+\text{ }\\
+\end{array} \\
+\text{ }\end{array}\\
+\begin{array}{c}
+\text{ }\\
+\begin{array}{c}
+\text{ }\\
+\end{array} \\
+\text{ }\end{array}\\
+\begin{array}{c}
+\text{ }\\
+\begin{array}{c}
+\text{ }\\
+\end{array} \\
+\text{ }\end{array}\\
+\begin{array}{c}
+\text{ }\\
+\begin{array}{c}
+\text{ }\\
+\end{array} \\
+\text{ }\end{array}\\
+\begin{array}{c}
+\text{ }\\
+\begin{array}{c}
+\text{ }\\
+\end{array} \\
+\text{ }\end{array}\\
+\begin{array}{c}
+\text{ }\\
+\begin{array}{c}
+\text{ }\\
+\end{array} \\
+\text{ }\end{array}\\
+\begin{array}{c}
+\text{ }\\
+\begin{array}{c}
+\text{ }\\
+\end{array} \\
+\text{ }\end{array}\\
+\begin{array}{c}
+\text{ }\\
+\begin{array}{c}
+\text{ }\\
+\end{array} \\
+\text{ }\end{array}\\
+\begin{array}{c}
+\text{ }\\
+\begin{array}{c}
+\text{ }\\
+\end{array} \\
+\text{ }\end{array}\\
+\begin{array}{c}
+\text{ }\\
+\begin{array}{c}
+\text{ }\\
+\end{array} \\
+\text{ }\end{array}\\
+\begin{array}{c}
+\text{ }\\
+\begin{array}{c}
+\text{ }\\
+\end{array} \\
+\text{ }\end{array}\\
+\begin{array}{c}
+\text{ }\\
+\begin{array}{c}
+\text{ }\\
+\end{array} \\
+\text{ }\end{array}\\
+\begin{array}{c}
+\text{ }\\
+\begin{array}{c}
+\text{ }\\
+\end{array} \\
+\text{ }\end{array}\\
+\begin{array}{c}
+\text{ }\\
+\begin{array}{c}
+\text{ }\\
+\end{array} \\
+\text{ }\end{array}\\
+\begin{array}{c}
+\text{ }\\
+\begin{array}{c}
+\text{ }\\
+\end{array} \\
+\text{ }\end{array}\\
+\begin{array}{c}
+\text{ }\\
+\begin{array}{c}
+\text{ }\\
+\end{array} \\
+\text{ }\end{array}\\
+\begin{array}{c}
+\text{ }\\
+\begin{array}{c}
+\text{ }\\
+\end{array} \\
+\text{ }\end{array}\\
+\begin{array}{c}
+\text{ }\\
+\begin{array}{c}
+\text{ }\\
+\end{array} \\
+\text{ }\end{array}\\
+\begin{array}{c}
+\text{ }\\
+\begin{array}{c}
+\text{ }\\
+\end{array} \\
+\text{ }\end{array}\\
+\begin{array}{c}
+\text{ }\\
+\begin{array}{c}
+\text{ }\\
+\end{array} \\
+\text{ }\end{array}\\
+\begin{","    This must be equal to      ∗   gh gh gh − F − − µg,1h (cid:63) Vgh = µg,1h (cid:63) Vg∗h = µg,1hθgh (cid:63)V(gh)−1 . gh gh gh − − − This means that we must have µ µ − − = (θ θ 1θ ) 1 = [(dθ)(g, h)] 1. g,h g 1,h 1 g gh h Remark 5.11. The signiﬁcance of the ﬁnal formula in Corollary 5.10 is that there is a strong S relation between the structure constants of •. R ◦ S Corollary 5.12. On , we have Φ Φ = Φ , and similarly for the Ψ ’s on ±. n g h gh g n, ∈ S ◦ Proof. Given x , start with the diagram for Φ Φ (x), use Relation (2), and apply Corollary n,+ g h − 5.10. We will get alternating contributions of µ and µ = µ 1, which cancel, leaving us with ∈ S g,h g,h g,h the diagram for Φ (x). The proof for y − is similar. gh n, S 5.2 Bases for 3,+ S | | We now deﬁne some distinguished elements for . When G is odd, we show these elements S 3,+ | | form a basis for . We then prove Theorem D and Conjecture 4.15 in the case G is odd. 3,+ 1 We use the notation p∅ = e = . 1 [3] ∈ ∪ {∅} ∈ Deﬁnition 5.13. For i, j G and g, h, k G, deﬁne p (cid:63) p j (cid:96) (cid:63) 1 α = and β = p . i,j Tr(p )1/2 Tr(p )1/2 h,k,(cid:96) k i j p (cid:63) p i h The following facts are straightforward. Facts 5.14. { } C (1) The elements α form a system of matrix units for the copy of M| | ( ) corresponding to I S S i,j G +1 = e . 3,+ 2,+ 2 2,+ (cid:104) (cid:105) (cid:48) (cid:48) (cid:48) (2) The inner product β , β (cid:48) (cid:48) (cid:48) is zero unless g = g , h = h , and k = k . g,h,k g ,h ,k ∈ ∅ ∅ (3) For all g G, we have Ψ (α ) = α , where we deﬁne g2 = . g i,j g2i,g2j ∈ (4) For all g G, we have Ψ (β ) = β . g h,k,(cid:96) g2h,g2k,g2(cid:96) I S Lemma 5.15. If PI is the orthogonal projection onto in , then PI (β ) = c α 3,+ 3,+ 3,+ 3,+ h,k,(cid:96) h,k,(cid:96) h,(cid:96) where (cid:63) p (cid:96) (cid:63) 1 c = p . h,k,(cid:96) k [3] (cid:63) p h 20 ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",332.318512887,2048,True,1.9188660801564028,1.0708154506437768,0.01,0.01072961373390558,0.010351966873706004,466,500
+text,Sim__110.tar_1606.03745.gz_csG-9_arxiv_8_ori,/kaggle/working/oprb_test/text/img/Sim__110.tar_1606.03745.gz_csG-9_arxiv_8_ori.jpg,/kaggle/working/oprb_test/text/gt/Sim__110.tar_1606.03745.gz_csG-9_arxiv_8_ori.txt,Sim,110.tar_1606.03745.gz_csG-9_arxiv_8_ori,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"Lemma 3.3. Let $c > 0$, $\beta > 1$ and
+\[ I_{\text{app}}(a,b) = \int_0^\infty \left(\frac{s + \sqrt{4ab + s^2}}{2a}\right)^{2(\beta-1)} \frac{e^{-cs^2} ds}{\sqrt{4ab + s^2}}, \quad a, b > 0. \]
+Then
+\[ I_{\text{app}}(a,b) \approx \frac{(1+4ab)^{\beta-3/2}}{\left(\frac{4ab}{s}\right)^{\beta-1}}. \]
+
+Proof: Observe that $0 \leq s \leq \sqrt{4ab + s^2}$. Thus with $h(x)$ and $\gamma = \beta - 3/2$ from Lemma 3.1 we have
+\[ 2^{-2(\beta-1)} a^{-2(\beta-1)} \leq \frac{I_{\text{app}}(a,b)}{h(4ab)} \leq a^{-2(\beta-1)}. \]
+
+The assertion follows by Lemma 3.1.
+Proof of Theorem 1.6: By substitution $u = (a/b)r$ we obtain
+\[ I_{\text{app}}(b) = (a/b)^{1-\beta} \int_0^\infty r^{-\beta+1} e^{-cab\left[\sqrt{r}-\frac{1}{r}\right]^2} \frac{dr}{r}. \]
+By change of variables from $r$ to $1/r$ we get
+\[ f(a,b) = (a/b)^{1-\beta} \int_0^\infty r^{-\beta-1} e^{-cab\left[\sqrt{r}-\frac{1}{r}\right]^2} \frac{dr}{r}. \]
+Finally, let $\sqrt{r} - 1/\sqrt{r} = s/\sqrt{ab}$, then $\left(\sqrt{r} - s/\sqrt{4ab}\right)^2 = 1 + s^2/(4ab)$. Note that $\sqrt{r} > s/\sqrt{4ab}$, hence
+\[ r = \left(s/\sqrt{4ab} + \sqrt{1+s^2/(4ab)}\right)^2 = \left(s + \sqrt{4ab + s^2}\right)^2/(4ab), \]
+and
+\[ dr = 2\left(s + \sqrt{4ab + s^2}\right)\left(1 + s/\sqrt{4ab + s^2}\right)ds/(4ab) \]
+\[ = 2\left(s + \sqrt{4ab + s^2}\right)^2ds/\left(4ab\sqrt{4ab + s^2}\right) \]
+\[ = 2rds/\sqrt{4ab + s^2}. \]
+This gives
+\[ f(a,b) = 2\int_{-\infty}^\infty \left(\frac{s + \sqrt{4ab + s^2}}{2a}\right)^{2(\beta-1)} \frac{e^{-cs^2} ds}{\sqrt{4ab + s^2}}. \]
+By splitting the last integral we have
+\[ f(a,b) = 2\int_0^\infty \left(\frac{s + \sqrt{4ab + s^2}}{2a}\right)^{2(\beta-1)} \frac{e^{-cs^2} ds}{\sqrt{4ab + s^2}} \]
+\[ + 2\int_0^\infty \left(\frac{-s + \sqrt{4ab + s^2}}{2a}\right)^{2(\beta-1)} \frac{e^{-cs^2} ds}{\sqrt{4ab + s^2}}. \]
+Since $\beta > 1$ and $0 \leq -s + \sqrt{4ab + s^2} \leq s + \sqrt{4ab + s^2}$, we have","SHARP GAUSSIAN ESTIMATES 9 (cid:32) (cid:33) (cid:90) Lemma 3.3. Let c > 0, β > 1 and √ − ∞ 2(β 1) − s + 4ab + s2 √e cs2 ds I (a, b) = , a, b > 0 . app 2a 4ab + s2 0 Then − β≈,c (1 + 4ab)β 3/2 Iapp(a, b) − . √ a2(β 1) ≤ ≤ − Proof. Observe that 0 s 4ab + s2. Thus with h(x) and γ = β 3/2 from Lemma 3.1 we have − − − − ≤ I (a, b) ≤ − − (10) 2 2(β 1)a 2(β 1) app a 2(β 1) . h(4ab) (cid:3) The assertion follows by Lemma 3.1. (cid:90) Proof of Theorem 1.6. By substitution u = (a/b)(cid:104)r we ob(cid:105)tain ∞ √ f(a, b) = (a/b)1−β r−β+1e−cab r−√1r 2 dr . (cid:90)0 r By change of variables from r to 1/r we get (cid:104) (cid:105) ∞ √ f(a, b) = (a/b)1−β rβ−1(cid:16)e−cab r−√1r 2 d(cid:17)r . r √ √ √ 0 √ √ − − 2 Finally, we√(cid:16)let r √1/(cid:112)r = s/ ab, t(cid:17)hen (cid:16) r (cid:112)s/ 4ab (cid:17)= 1 + s2/(4ab). Note that r > s/ 4ab, hence √ 2 2 r = s/ 4a(cid:16)b + (cid:112)1 + s2/(4(cid:17)ab(cid:16)) = (cid:112)s + 4ab(cid:17)+ s2 /(4ab) , and (cid:16) (cid:112) (cid:17) (cid:16) (cid:112) (cid:17) dr = 2 s + 4ab + s2 1 + s/ 4ab + s2 ds/(4ab) (cid:112) 2 = 2 s + 4ab + s2 ds/ 4ab 4ab + s2 = 2r ds/ 4ab + s2 . (cid:32) (cid:33) (cid:90) This gives √ − ∞ 2(β 1) − s + 4ab + s2 √e cs2ds f(a, b) = 2 . −∞ 2a 4ab + s2 (cid:32) (cid:33) (cid:90) By splitting the last integral we have √ − ∞ 2(β 1) − s + 4ab + s2 √e cs2ds (cid:32) (cid:33) f(a, b) =(cid:90)2 2a 4ab + s2 0 √ − ∞ − 2(β 1) − s + 4ab + s2 √e cs2ds +2 . 2a 4ab + s2 0 √ √ ≤ − ≤ Since β > 1 and 0 s + 4ab + s2 s + 4ab + s2, we have ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",153.12339515000008,921,False,0.8003010536879077,0.7660098522167488,0.4349593495934959,0.26354679802955666,0.32822085889570557,406,246
+text,Through_Dust__0p5pct__105.tar_1804.06186.gz_sub_2_ori,/kaggle/working/oprb_test/text/img/Through_Dust__0p5pct__105.tar_1804.06186.gz_sub_2_ori.jpg,/kaggle/working/oprb_test/text/gt/Through_Dust__0p5pct__105.tar_1804.06186.gz_sub_2_ori.txt,Through_Dust,0p5pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"Proposition 1.1: Let k denote the positive integer such that k = min{j ∈ N : 10^j > n}, i.e., k = [log(n)] + 1. If n < 2 × 10^(k-1), the value of P(L_n = 1) is:
+
+1/n (∑_{i=0}^{k-2} ∑_{j∈{i, j}} (b - 8(10^j - 1)/a) + ∑_{i=0}^{k-1} b/8(10^(i+1)-1)/a).
+
+Otherwise, the value of P(L_n = 1) is:
+
+1/n (∑_{i=0}^{k-2} ∑_{j∈{i, j}} (b - 8(10^j - 1)/a) + ∑_{i=0}^{k-1} b/8(10^(i+1)-1)/a).
+
+Proof: Let us denote by D_n the random variable from Ω_n to [1, n] that maps each element ω of Ω_n to the first component of ω. It returns the number obtained on the first throw of the unbiased n-sided die. For each i ∈ [1, n], we have:
+
+P(D_n = i) = 1/n.
+
+According to the Law of total probability, we state:
+
+P(L_n = 1) = ∑_{i=1}^n P(L_n = 1 | D_n = i) P(D_n = i).
+
+Thereupon two cases appear in determining the value of P(L_n = 1 | D_n = i), for i ∈ [1, n]. Let us study the first case where the leading digit of i is 1. Let k_i be the positive integer such that k_i = min{j ∈ N : 10^j > i} in both cases. Among the first 10^(k_i-1) non-zero integers (all lower than i), the number of integers whose leading digit is one is (if k_i ≥ 2):
+
+∑_{t=0}^{k_i-2} 10^t = 1 × (1 - 10^(k_i-1))/10 = (10^(k_i-1) - 1)/9.
+
+This equality still holds for k_i = 1. Such types of sum would be considered null in the rest of the article. From 10^(k_i-1) to i, there exist i - 10^(k_i-1) + 1 additional integers whose leading digit is one. It may be inferred:
+
+P(L_n = 1 | D_n = i) = 1/i ((10^(k_i-1) - 1)/9 + i - 10^(k_i-1) + 1) = (i - 8(10^(k_i-1) - 1)/9)/i,
+
+the leading digit of i being here 1.
+
+In the second case, consider the integers i whose leading digits are different from 1. Among the first 2 × 10^(k_i-1) - 1 non-zero integers (i is greater than or equal to 2 × 10^(k_i-1)), the number of integers whose leading digit is one is:
+
+∑_{t=0}^{k_i-1} 10^t = (10^(k_i) - 1)/9.","{ ∈ N Proposition 1.1. Let k denote the positive integer such that k = min j : } (cid:98) (cid:99) × − 10j > n , i.e. k = log(n) + 1. If n < 2 10k 1, the value of P(L = 1) is: n (cid:16) (cid:88) (cid:88) (cid:88) (cid:88) (cid:17) 1 k−2 2×10l−1 b − 810l−1 10l+1−1 10l+1−1 n b − 810k−1−1 ( 9 + 9 ) + 9 . n l=0 b=10l b a=2×10l a b=10k−1 b Otherwise the value of P(L = 1) is: n (cid:16) (cid:88) (cid:88) (cid:88) (cid:88) (cid:88) (cid:17) 1 k−2 2×10l−1 b − 810l−1 10l+1−1 10l+1−1 2×10k−1−1 b − 810k−1−1 n 10k−1 ( 9 + 9 )+ 9 + 9 . n l=0 b=10l b a=2×10l a b=10k−1 b a(cid:74)=2×1(cid:75)0k−1 a Proof. Let us denote by D the random variable from Ω to 1, n that maps n n (cid:74) (cid:75) each element ω of Ω to the ﬁrst component of ω. It returns the number obtained n ∈ on the ﬁrst throw of the unbiased n-sided die. For each i 1, n , we have: 1 P(D = i) = . (1) n n According to the Law of total probability, we state: (cid:88) n | P(L = 1) = P(L = 1 D = i) P(D = i) . (2) n n n n i=1 (cid:74) (cid:75) | Thereupon two cases appear in determining the value of P(L = 1 D = i), ∈ n n for i 1, n . Let us study the ﬁrst case where the leading digit of i is 1. Let { ∈ N } k be the positive integer such that k = min j : 10j > i in both cases. i − − i Among the ﬁrst 10ki 1 1 non-zero integers (all lower than i), the number of ≥ integers whose leadi(cid:88)ng digit is one is (if k 2): i ki−2 × 1 − 10ki−1 10ki−1 − 1 10t = 1 − = . 1 10 9 t=0 This equality still holds true for k = 1. Such types of sum would be considered i − − − null in the rest of the article. From 10ki 1 to i, there exist i 10ki 1 + 1 additional integers whose leading digit is one. It may be inferred that: | 1 10ki−1 − 1 − − i − 810ki−1−1 P(L = 1 D = i) = ( + i 10ki 1 + 1) = 9 , (3) n n i 9 i the leading digit of i being here 1. In the second case, we consider the integers i whose leading digits are diﬀer- × − − ent from 1. Among the ﬁrst 2 10ki 1 1 non-zero integers (i is greater than × − or equal to 2 10ki 1), the nu(cid:88)mber of integers whose leading digit is one is: − − ki 1 10ki 1 10t = . 9 t=0 3 ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",122.67360074200019,757,False,0.4268085106382979,0.5261121856866537,0.7377049180327869,0.5222437137330754,0.6115515288788222,517,366
+text,Through_Dust__0p5pct__106.tar_1606.01876.gz_nsquiver-MRL-accepted_8_ori,/kaggle/working/oprb_test/text/img/Through_Dust__0p5pct__106.tar_1606.01876.gz_nsquiver-MRL-accepted_8_ori.jpg,/kaggle/working/oprb_test/text/gt/Through_Dust__0p5pct__106.tar_1606.01876.gz_nsquiver-MRL-accepted_8_ori.txt,Through_Dust,0p5pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"(20) 0 → F̅i k → V → V̅ → 0
+
+which is trivial on Ṽj for all j ≠ i. Explicitly, Λ(v; i; k) is the set of triples (x, p, q) where x ∈ Λ(Ṽi)k, p : Ṽi → Ṽi is surjective, q : F̅ik → V is injective, and ker p = im q = ker x̄i. Consider the obvious projections
+
+(21) Λ(¯v)i,0 ≁ π̅i Λ(¯v)i,0 × Surj(Ṽi, Ṽi) ≁ π̅i Λ(v; i; k) ≁ π̅i Λ(v)i,k,
+
+where Surj(Ṽi, Ṽi) is the space of surjective linear maps. The following generalizes [Ks97, Lemma 5.2.3] (see also [Lus91, §12]).
+
+Proposition 3.10. π1 is a locally trivial fiber bundle with fibers isomorphic to GL(Ṽi) × GL(F̅ik).
+
+π2 is a locally trivial fiber bundle with fibers isomorphic to GL(F̅ik) × Hom(F̅dim V′−dim Ṽi, F̅ik).
+
+In particular, this gives a bijection between Irr Λ(¯v)i,0 and Irr Λ(v)i,k.
+
+Remark 3.11. The Hom(F̅dim V′−dim Ṽi, F̅ik) in the fiber of π2 is because, to extend an element of Λ(Ṽ) to an element of Λ(V), where V = Ṽ ⊕ F̅ik, one must choose a map from V′ to F̅ik, subject to the condition that its kernel contains im x̄i.
+
+Proof of Proposition 3.10. Let r = dim V′ − dim Ṽi. Fix the following data:
+
+• An isomorphism ψ : Ṽi ⊗ F̅ik → Ṽi. Let W = ψ(Ṽi) ⊂ Ṽi, and let ψ1 : Ṽi → W be the resulting isomorphism. Consider also the isomorphism m : F̅ik → Ṽi/W and the projection map π : Ṽi → Ṽi/W.
+• An injective map t : F̅i → Ṽi.
+
+For all x in some open dense subset of Λ(v; i; k), Ṽi = W ⊕ ker x̄i, Let
+
+πker x̄i : Ṽi → ker x̄i, and πW : Ṽi → W
+
+be the corresponding projections. Notice that πker x̄i is well defined on Ṽi/W, and
+
+πker x̄i ∘ π|ker x̄i = Id, π ∘ πker x̄i = IdṼi/W.
+
+First consider π1. The map
+
+(x, p, q) → (x, p ∘ ψ1, m−1 ∘ π ∘ q)","CRYSTALS AND MODULATED GRAPHS 10009 (20) 0 → Fk → V → V¯ → 0 i (cid:54) which is trivial on V for all j = i. Explicitly, Λ(v; i; k) is the set of triples (x, p, q) where x ∈ Λ(V ) , p :j V (cid:55)→ V¯ is surjective, q : Fk (cid:55)→ V is injective, and ker p = i;k i i i im q = ker x . Consider the obvious projections i ←− × ←− −→ (21) Λ(v) π3 Λ(v¯) Surj(V , V¯ ) π2 Λ(v; i; k) π1 Λ(v) , i;0 i;0 i i i;k where Surj(V , V¯ ) is the space of surjective linear maps. The following generalizes i i § [KS97, Lemma 5.2.3] (see also [Lus91, 12]). Proposition 3.10. π is a locally trivial ﬁber bundle with ﬁbers isomorphic to 1 GL(V¯ ) × GL(Fk). i i π is a locally trivial ﬁber bundle with ﬁbers isomorphic to 2 GL(Fk) × Hom(FdimV i−dimV i, Fk). i i i In particular, this gives a bijection between Irr Λ(v) and Irr Λ(v) . i;0 i;k Remark 3.11. The Hom(FdimV i−dimV i, Fk) in the ﬁber of π is because, to extend an element of Λ(V¯ ) to an eliement of Λ(V )i, where V = V¯ ⊕ F2 k, one must choose a i map from V¯ i to Fk, subject to the condition that its kernel contains im x˜ . i i − Proof of Proposition 3.10. Let r = dim V i dim V¯ . Fix the following data: • ⊕ F → i ⊂ An isomorphism ψ : V k V . Let W = ψ(V ) V , and let ψ : → i i i i i 1 V W be the resulting isomorphism. Consider also the isomorphism i F → → m : k V /W and the projection map π : V V /W. • i i F → i i An injective map ι : r (cid:44) V i. i ⊕ For all x in some open dense subset of Λ(v; i; k), V = W ker x . Let i i → → (22) π : V ker x , and π : V W kerxi i i W i be the corresponding projections. Notice that π is well deﬁned on V /W, and kerxi i ◦ | ◦ (23) π π = Id, π π = Id . kerxi kerxi kerxi Vi/W First consider π . The map 1 → ◦ − ◦ ◦ (24) (x, p, q) (x, (p ψ , m 1 π q)) 1 ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",116.78729348299998,727,False,0.2847826086956522,0.5033112582781457,0.7217391304347827,0.5496688741721855,0.6240601503759398,453,345
+text,Through_Stamp__111.tar_1409.0177.gz_chung.2015.03.09final_2_ori,/kaggle/working/oprb_test/text/img/Through_Stamp__111.tar_1409.0177.gz_chung.2015.03.09final_2_ori.jpg,/kaggle/working/oprb_test/text/gt/Through_Stamp__111.tar_1409.0177.gz_chung.2015.03.09final_2_ori.txt,Through_Stamp,111.tar_1409.0177.gz_chung.2015.03.09final_2_ori,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"introduce a new sparse model based on Pearson correlation. Although various sparse models have been proposed for other correlations such as partial correlations [8][H][49] and canonical correlations [4], the sparse version of the Pearson correlation was not often studied.
+
+(i) We introduce persistent homology in the proposed sparse model for the first time. We explicitly show that persistent homological structures can be found in the sparse model. This paper differs substantially from our previous study [58], which studies the persistent homology in graphs and networks. However, sparse models and sparse networks were never considered previously.
+
+(ii) We show that the identification of persistent homological structures can yield greater computational speed and efficiency in solving the proposed sparse Pearson correlation model without any numerical optimization. Note that most sparse models require numerical optimization for minimizing L1-norm penalty, which can be a computational bottleneck for solving large scale problems. There are few attempts at speeding up the computation for sparse models. By identifying block diagonal structures in the estimated (inverse) covariance matrix, it is possible to bypass the numerical optimization in the penalized log-likelihood method [56][78]. LASSO (least absolute shrinkage and selection operator) can be done without numerical optimization if the design matrix is orthogonal [77]. The proposed method substantially differs from [56][78] in that we do not need to assume the data to follow normality since there is no need to specify the likelihood function. Further the cost functions we are optimizing are different. The proposed method also differs from [75] in that our problem is not orthogonal.
+
+As an application of the proposed method, we applied the techniques to the quantification of interregional white matter abnormality in stress-exposed children's magnetic resonance images (MRI). Early and severe childhood stress, such as experiences of abuse and neglect, have been associated with a range of cognitive deficits [33][67][53] and structural abnormalities [39][57][59]. However, little is known about the underlying biological mechanisms leading to cognitive problems in these children [61] due to the difficulties in the existing methods that do not have enough discriminating power. However, we demonstrate that the proposed method is very well suited to this problem.
+
+2 Methods
+
+2.1 Sparse Correlations
+
+Correlations. Consider measurement vector x_j on node j. If we center and rescale the measurement x_j such that
+
+∥x_j∥^2 = x_j'x_j = 1,
+
+the sample correlation between nodes i and j is given by x_i'x_j. Since the data is normalized, the sample covariance matrix is reduced to the sample correlation matrix.
+
+Consider the following linear regression between nodes j and k (k ≠ j):
+
+x_j = γ_{jk}x_k + ε_j.","introduce a new sparse model based on Pearson correlation. Although various sparse models have been proposed for other correlations such as partial correla- tions [8, 41, 49] and canonical correlations [4], the sparse version of the Pearson correlation was not often studied. (ii) We introduce persistent homology in the proposed sparse model for the ﬁrst time. We explicitly show that persistent homological structures can be found in the sparse model. This paper diﬀers substantially from our previ- ous study [48], which studies the persistent homology in graphs and networks. However, sparse models and sparse networks were never considered previously. (iii) We show that the identiﬁcation of persistent homological structures can yield greater computational speed and eﬃciency in solving the proposed sparse Pearson correlation model without any numerical optimization. Note that most sparse models require numerical optimization for minimizing L1-norm penalty, which can be a computational bottleneck for solving large scale problems. There are few attempts at speeding up the computation for sparse models. By identi- fying block diagonal structures in the estimated (inverse) covariance matrix, it is possible to bypass the numerical optimization in the penalized log-likelihood method [56, 78]. LASSO (least absolute shrinkage and selection operator) can be done without numerical optimization if the design matrix is orthogonal [75]. The proposed method substantially diﬀers from [56, 78] in that we do not need to assume the data to follow normality since there is no need to specify the like- lihood function. Further the cost functions we are optimizing are diﬀerent. The proposed method also diﬀers from [75] in that our problem is not orthogonal. As an application of the proposed method, we applied the techniques to the quantiﬁcation of interregional white matter abnormality in stress-exposed children’s magnetic resonance images (MRI). Early and severe childhood stress, such as experiences of abuse and neglect, have been associated with a range of cognitive deﬁcits [60, 67, 53] and structural abnormalities [43, 37, 36]. However, little is known about the underlying biological mechanisms leading to cognitive problems in these children [61] due to the diﬃculties in the existing methods that do not have enough discriminating power. However, we demonstrate that the proposed method is very well suited to this problem. 2 Methods 2.1 Sparse Correlations Correlations. Consider measurement vector x on node j. If we center and j rescale the measurement x such that j (cid:107) (cid:107) (cid:48) x 2= x x = 1, j j j (cid:48) the sample correlation between nodes i and j is given by x x . Since the data is i j normalized, the sample covariance matrix is reduced to the sample correlation matrix. (cid:54) Consider the following linear regression between nodes j and k (k = j): x = γ x + (cid:15) . (1) j jk k j 3",93.25662018799994,574,False,0.048217317487266556,0.1271551724137931,0.9487179487179487,0.8771551724137931,0.9115341545352743,464,429
+text,White_Burnt__0p5pct__100.tar_1804.04458.gz_eccv2018submission_5_ori,/kaggle/working/oprb_test/text/img/White_Burnt__0p5pct__100.tar_1804.04458.gz_eccv2018submission_5_ori.jpg,/kaggle/working/oprb_test/text/gt/White_Burnt__0p5pct__100.tar_1804.04458.gz_eccv2018submission_5_ori.txt,White_Burnt,0p5pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"These are attractive because their expressiveness is controlled by the number of coefficients N, rather than the spatial size of the filter. These have been applied to scale-spaces/pyramids in Simoncelli et al. [32], and have been placed on firm theoretical ground by Teo [33] in his PhD thesis. It has also been shown that for certain transformations, such as scalings (or more generally non-compact groups), exact steering is only possible if N = ∞. In this case, Perona [34] showed that he could approximate Equation 7 using an SVD formulation. Like our method, all these works display handcrafted linear equivariance to a predefined set of transformations.
+
+2D Rotation Invariant Neural Networks For CNNs, as mentioned, most works have focused on 2D rotations. Fisel & Gatica-Perez [7], Laptev et al. [12], and Gonzalez et al. [11] average classifier predictions on multiple rotated copies of an input. Sifre & Mallat [8] and Oyallon & Mallat [9] use a scattering network [35] for roto-translation invariant classification. Every layer of these networks is locally (patch-wise) rotation invariant, performing a pre-determined wavelet transform averaging responses over rotation. Cotter and Kingsbury [36] recently suggested, however, that these networks lack discriminativeness, partially from the phase removal and partially from the fact that the wavelet transforms are not optimized per-task, which our method can handle.
+
+2D Rotation Equivariant Neural Networks Henriques & Vedaldi [14] and Esteves et al. [15] perform a log-polar transform of the input, which converts scalings and rotations about a single point into a translation. Applying a standard translation equivariant CNN to this representation is then equivalent to rotations and scalings about the image center. This is only equivariant to global rotations, and does not generalize to 3D. For locally equivariant methods Dieleman et al. [10] maintain multiple rotated feature maps at every layer of e - work; whereas, Cohen & Welling [2] rotate the filters. In the same paper, Cohen ann-Welling also extended this method to finite groups and later generalized it to arbitrary compact groups in [5]. Worrall et al. [3] generalized the filter rotation method to continuous rotations, using circular Fourier transforms to compute continuous rotation responses with a finite number of filters. At the same time Zhou et al. [16] extended the filter rotation method to non-90° rotations using bilinear interpolation. Gonzalez et al. [13] do similar, but also pool over rotations and use a representation similar to [3]. Weiler et al. [17] so far have the best solution to rotate filters, using steerable filters to solve the interpolation problem. Our method can be seen as an instance of Cohen & Welling [2] adapted to 3D rotation and translation.
+
+Deeply Learned Equivariance There are many papers which also focus on learning equivariance. Tangent Prop by Simard et al. [24] is a classic example of an invariance inducing regularizer. Hinton et al. [37] introduced the transforming autoencoder to build latent spaces with equivariant structure. More recently, Worrall et al. [26] extended this method by imposing explicit transformation rules on the latent space.","6 D. Worrall and G. Brostow (cid:88) N w (x)= α (θ)φ (x). (7) θ n n n=1 These are attractive because their expressiveness is controlled by the number of coefficients N, rather than the spatial size of the filter. These have been applied to scale-spaces/pyramids in Simoncelli et al. [32], and have been placed on firm theoretical ground by Teo [33] in his PhD thesis. It has also been shown that for certain transformations, such as scalings (or more generally non-compact groups), ∞ exact steering is only possible if N = . In this case, Perona [34] showed that he could approximate Equation 7 using an SVD formulation. Like our method, all these works display handcrafted linear equivariance to a predefined set of transformations. 2D Rotation Invariant Neural Networks For CNNs, as mentioned, most works have focussed on 2D rotations. Fasel & Gatica-Perez [7], Laptev et al.[12], and Gonzalez et al.[11] average classifier predictions on multiple rotated copies of an input. Sifre & Mallat [8] and Oyallon & Mallat [9] use a scattering network [35] for roto-translation invariant classification. Every layer of these networks is locally (patch-wise) rotation invariant, performing a pre-determined wavelet transform averaging responses over rotation. Cotter and Kingsbury [36] recently suggested, however, that these networks lack discriminativeness, partially from the phase removal and partially from the fact that the wavelet transforms are not optimized per-task, which our method can handle. 2D Rotation Equivariant Neural Networks Henriques & Vedaldi [14] and Esteves et al.[15] perform a log-polar transform of the input, which converts scalings and rotations about a single point into a translation. Applying a standard translation equivariant CNN to this representation is then equivariant to rotations and scalings about the image center. This is only equivariant to global rotations, and does not generalize to 3D. For locally equivariant methods Dieleman et al.[10] maintain multiple rotated feature maps at every layer of a network; whereas, Cohen & Welling [2] rotate the filters. In the same paper, Cohen and Welling also extended this method to finite groups and later generalized this to arbitrary compact groups in [5]. Worrall et al.[3] generalized the filter rotation method to continuous rotations, using circular Fourier transforms to compute continuous rotation responses with a finite number of filters. At ◦ the same time Zhou et al.[16] extended the filter rotation method to non-90 rotations using bilinear interpolation. Gonzalez et al.[13] do similar, but also pool over rotations and use a representation similar to [3]. Weiler et al.[17] so far have the best solution to rotate filters, using steerable filters to solve the interpolation problem. Our method can be seen as an instance of Cohen & Welling [2] adapted to 3D rotation and translation. Deeply Learned Equivariance There are many papers which also focus on learning equivariance. Tangent Prop by Simard et al.[24] is a classic example of an invariance inducing regularizer. Hinton et al.[37] introduced the transforming autoencoder to build latent spaces with equivariant structure. More recently, Worrall et al.[26] ex- tended this method by imposing explicit transformation rules on the latent space.",114.236138751,716,False,0.03184713375796178,0.10588235294117647,0.934,0.9156862745098039,0.9247524752475247,510,500
+text,White_Burnt__1p0pct__102.tar_1408.2471.gz_water_waves_arxiv_1_ori,/kaggle/working/oprb_test/text/img/White_Burnt__1p0pct__102.tar_1408.2471.gz_water_waves_arxiv_1_ori.jpg,/kaggle/working/oprb_test/text/gt/White_Burnt__1p0pct__102.tar_1408.2471.gz_water_waves_arxiv_1_ori.txt,White_Burnt,1p0pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"stagnation points excludes the possibility of a flow-reversal. These flows represent significant examples of rotational waves and our purpose is to pursue their in-depth study. We present a penalization method that selects from the family of solutions to a reformulation of the governing equations genuine waves. This permits us to provide accurate simulations of the surface water wave but also of the main flow characteristics (fluid velocity components, pressure) beneath it.
+
+2 Preliminaries
+
+In this section we present the governing equations for periodic travelling water waves in a flow of constant vorticity over a flat bed. We briefly discuss the reformulation from [6] that leads, by means of bifurcation theory, to the existence of waves of small and large amplitude.
+
+2.1 Steady two-dimensional water waves
+
+Let us first discuss the governing equations for two-dimensional waves travelling at constant speed and without change of shape at the surface of a layer of water above a flat bed, in a flow of constant vorticity. Two-dimensionality means that the waves propagate in a fixed horizontal direction, say $X$, and the flow presents no variation in the horizontal direction orthogonal to the direction of wave propagation. For this reason, it suffices to analyse a vertical cross-section of the flow, parallel to the direction of wave propagation. To model sea waves of large amplitude the assumptions of inviscid flow in a fluid of constant density are appropriate and the effects of surface tension are negligible – see the discussion in [4]. The assumption of a flat bed $Y=-d$ is also reasonable for a considerable proportion of the Earth's sea floor. Consequently, the cross-section of the fluid domain is of the form
+
+$\mathcal{D}(t)=\{(X,Y):X\in\mathbb{R}\text{ and }-d<y<\xi(X-c t)\}$,
+
+where $c>0$ is the wave speed, $d>0$ is the average depth and $\xi$ is the free surface. Setting the density of the water $\rho\equiv 1$, the incompressible Euler equations for the velocity field $(U(X-c t,Y),V(X-c t,Y))$ and the pressure $P(X-c t,Y)$ are
+
+$\left.\begin{array}{ll}\frac{\partial U_{X}+V_{Y}}{}+\frac{\partial V_{X}-U Y}{\partial X}=\frac{\partial P_{X}}{\partial X}, & \text { in } \mathcal{D}(t), \\ \frac{\partial(U-c) U_{X}+V U_{Y}}{\partial X}=-P_{X}, & \text { in } \mathcal{D}(t), \\ \frac{\partial(U-c) V_{X}+V V_{Y}}{\partial X}=-P_{Y}-g, & \text { in } \mathcal{D}(t).\end{array}\right.$","stagnation points excludes the possibility of a ﬂow-reversal. These ﬂows rep- resent signiﬁcant examples of rotational waves and our purpose is to pursue their in-depth study. We present a penalization method that selects from the family of solutions to a reformulation of the governing equations genuine waves. This permits us to provide accurate simulations of the surface water wave but also of the main ﬂow characteristics (ﬂuid velocity components, pressure) beneath it. 2 Preliminaries In this section we present the governing equations for periodic travelling water waves in a ﬂow of constant vorticity over a ﬂat bed. We brieﬂy discuss the reformulation from [6] that leads, by means of bifurcation theory, to the existence of waves of small and large amplitude. 2.1 Steady two-dimensional water waves Let us ﬁrst discuss the governing equations for two-dimensional waves travelling at constant speed and without change of shape at the surface of a layer of water above a ﬂat bed, in a ﬂow of constant vorticity. Two- dimensionality means that the waves propagate in a ﬁxed horizontal direc- tion, say X, and the ﬂow presents no variation in the horizontal direction orthogonal to the direction of wave propagation. For this reason, it suﬃces to analyse a vertical cross-section of the ﬂow, parallel to the direction of wave propagation. To model sea waves of large amplitude the assumptions of inviscid ﬂow in a ﬂuid of constant density are appropriate and the eﬀects of surface tension are negligible – see the discussion in [4]. The assumption − of a ﬂat bed Y = d is also reasonable for a considerable proportion of the Earth’s sea ﬂoor. Consequently, the cross-section of the ﬂuid domain is of the form D { ∈ R − − } (t) = (X, Y ) : X and d < y < ξ(X ct) , where c > 0 is the wave speed, d > 0 is the average depth and ξ is the free ≡ surface. Setting the density of the water ρ 1, the incompressible Euler − − equations for the velocity ﬁeld (U(X ct, Y ), V (X ct, Y )) and the pressure −  P (X ct, Y ) are  U + V = 0 , X− Y − D (U c)U + V U = P , in (t) , (2.1) − X Y − X− (U c)V + V V = P g , X Y Y 2",98.75323313199988,610,False,0.19561157796451914,0.2518518518518518,0.8543417366946778,0.7530864197530864,0.8005249343832022,405,357
+text,White_Burnt__1p0pct__102.tar_1507.00297.gz_paper_2_ori,/kaggle/working/oprb_test/text/img/White_Burnt__1p0pct__102.tar_1507.00297.gz_paper_2_ori.jpg,/kaggle/working/oprb_test/text/gt/White_Burnt__1p0pct__102.tar_1507.00297.gz_paper_2_ori.txt,White_Burnt,1p0pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"Then we define Fermi-like coordinates [7] on M' as follows [3]. First pick some point p on the geodesic γ. Let E(u) = ℓ, and pick a non-null vector E(γ) at p such that E(γ)·ℓ = 1, and two unit spacelike vectors E(x) and E(y) at p, perpendicular to E(u) and E(γ) and to each other, giving a pseudo-orthonormal tetrad. Then the point q = (u, v, x, y) in these coordinates is found by traveling unit distance along the geodesic generated by vE(x) + xE(x) + yE(y), parallel transporting E(u), and then unit distance along the geodesic generated by uE(u).
+
+We suppose that the curvature inside the tubular neighborhood M' obeys the null convergence condition, RabcdVαVβ ≥ 0 for any null vector V. This will be true if the matter generating this curvature obeys the null energy condition, Eq. (2).
+
+We require that in M' the curvature is smooth and obeys the bounds,
+
+|Rabcd| < Rmax,
+
+and
+
+|Rabcd, α| < R′max, |Rabcd, β| < R″max, |Rabcd, γ| < R‴max,
+
+in the coordinate system described above, where the greek indices α, β, γ, … take values v, x, y but not u, and Rmax, R′max, R″max, R‴max are finite numbers but not necessarily small. These bounds need not apply outside M'.
+
+Finally, we consider a quantum scalar field in M. Inside M' it is massless, free, and minimally coupled but outside M' we allow interactions and different curvature couplings. For further details see Sec. II E of Ref. [3].
+
+The theorem
+
+Theorem 1. Let (M, g) be a spacetime and γ an achiral null geodesic and suppose that around γ there is a tubular neighborhood M'. We suppose that the curvature is bounded in the sense of Sec. and the causal structure of M' is not affected by conditions out [3]. Let Tab be the renormalized expectation value of the stress-energy tensor of a minimally coupled quantum field in some Hadamard state ω.
+
+Then the ANEC integral,
+
+A = ∫−∞∞ dXτabαℓβ(Γ(λ))
+
+cannot converge uniformly to negative values on all geodesics Γ(λ) in M'.
+
+The parallelogram
+
+We will use the (u, v, x, y) coordinates of the Fermi-like coordinate system defined in Sec.. Let r be a positive number small enough such that whenever |v|, |x|, |y| < r, the point (0, v, x, y) is inside the tubular neighborhood M' defined in Sec.. Then the point (u, v, x, y) ∈ M' for any u. Define the points
+
+Φ(u, v, 0, 0),
+
+with v fixed and u varying. Write the ANEC integral
+
+A(v) = ∫−∞∞ duTuu(Φ(u, v)).
+
+As in Ref. [3] we suppose that, contrary to Theorem 1, converges uniformly to negative values, and show that this leads to a contradiction.","(cid:48) Then we deﬁne Fermi-like coordinates [7] on M as follows [3]. First pick some point p on the geodesic γ. Let E = (cid:96), and pick a null vector E at p such that Ea (cid:96) = 1, and two (u) (v) (v) a unit spacelike vectors E and E at p, perpendicular to E and E and to each other, (x) (y) (u) (v) giving a pseudo-orthonormal tetrad. Then the point q = (u, v, x, y) in these coordinates is found by traveling unit distance along the geodesic generated by vE + xE + yE , (v) (x) (y) parallel transporting E , and then unit distance along the geodesic generated by uE . (u) (cid:48) (u) We suppose that the curvature inside the tubular neighborhood M obeys the null con- ≥ vergence condition, R V aV b 0 for any null vector V . This will be true if the matter ab generating this curvature obeys the null energy condition, Eq. (2). (cid:48) We require that in M the curvature is smooth and obeys the bounds, | | R < R , (3) abcd max and | | (cid:48) | | (cid:48)(cid:48) | | (cid:48)(cid:48)(cid:48) R < R , R < R , R < R , (4) abcd,α max abcd,αβ max abcd,αβγ max in the coordinate system described above, where the greek indices α, β, γ, . . . take values (cid:48) (cid:48)(cid:48) (cid:48)(cid:48)(cid:48) v, x, y but not u, and R , R , R , R are ﬁnite numbers but not necessarily small. max max max (cid:48) max These bounds need not apply outside M . (cid:48) Finally, we consider a quantum scalar ﬁeld in M. Inside M it is masseless, free, and (cid:48) minimally coupled but outside M we allow interactions and diﬀerent curvature couplings. For further details see Sec. II E of Ref. [3]. B. The theorem Theorem 1. Let (M, g) be a spacetime and γ an achronal null geodesic and suppose that (cid:48) around γ there is a tubular neighborhood M . We suppose that the curvature is bounded (cid:48) (cid:48) in the sense of Sec. and the causal structure of M is not aﬀected by conditions outside M [3]. Let T be the renormalized expectation value of the stress-energy tensor of a minimally ab (cid:90) coupled quantum ﬁeld in some Hadamard state ω. Then the ANEC integral, ∞ A = dλT (cid:96)a(cid:96)b(Γ(λ)) (5) ab −∞ (cid:48) cannot converge uniformly to negative values on all geodesics Γ(λ) in M . C. The parallelogram We will use the (u, v, x, y) coordinates of the Fermi-like coordinate system deﬁned in | | | | | | Sec. . Let r be a positive number small enough such that whenever v , x , y < r, the (cid:48) point (0, v, x, y) is inside the tubular neighborhood M deﬁned in Sec. . Then the point ∈ (cid:48) (u, v, x, y) M for any u. Deﬁne the points Φ(u, v) = (u, v, 0, 0) , (6) (cid:90) with v ﬁxed and u varying. Write the ANEC integral ∞ A(v) = du T (Φ(u, v)) . (7) uu −∞ As in Ref. [3] we suppose that, contrary to Theorem 1, Eq. (7) converges uniformly to negative values, and show that this leads to a contadiction. 3",114.693329748,717,False,0.2006324666198173,0.30341113105924594,0.8669623059866962,0.7019748653500898,0.7757936507936507,557,451
+text,White_Burnt__2p0pct__102.tar_1804.04919.gz_draft_for_paper_v4_3_ori,/kaggle/working/oprb_test/text/img/White_Burnt__2p0pct__102.tar_1804.04919.gz_draft_for_paper_v4_3_ori.jpg,/kaggle/working/oprb_test/text/gt/White_Burnt__2p0pct__102.tar_1804.04919.gz_draft_for_paper_v4_3_ori.txt,White_Burnt,2p0pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"Φ₀,μ = (1.01+0.26−0.23) × 10^-18 GeV^-1 cm^-2 s^-1 sr^-1,
+γ = 2.19 ± 0.1,
+
+which suggests a hard spectrum close to the theoretically preferred E^-2. The spectral discrepancy between the HSE and TG datasets is approximately at 3σ level, cf. [1.2] and [1.3].
+
+(iii) Gamma-ray Constraint: Both pp and pγ interactions lead to the production of charged and neutral pions. While the charged pions decay to give neutrinos, the neutral pions decay to give photons, which contribute to the high-energy diffuse gamma-ray spectrum in the TeV to PeV range and above. Since the gamma-ray flux energies are related to the observed extraterrestrial neutrino flux, the observed extra-terrestrial neutrino flux is also a calculable prediction of the gamma-ray flux; see Ref. [30] for a review on the multi-messenger approach to UHE neutrinos. A comparison with the experimental upper limits on the all-sky diffuse gamma-ray flux seems to favor the single-component best fit given by Eq. [1.2]. See Section 4 for more details.
+
+These issues have led us to question the simple, single power-law hypothesis and instead entertain the possibility of a break in the neutrino spectrum [32][39], analogous to (and may be corresponding to [39][43]) the break in the CR spectrum [11]. A two-component flux can arise either from (a) purely astrophysical sources, such as one galactic and one extragalactic component [12][33][39][45][46], or (b) due to some beyond Standard Model (SM) contribution to the astrophysical neutrino flux, e.g., from heavy dark matter (DM) decay [47][63]. For specific model examples of decaying heavy DM, see e.g., [64][75]. The decaying heavy DM interpretation was initially invoked to explain the mild excess in the PeV energy range and the lack of events in the multi-PeV range, especially near the Glashow resonance of 6.3 PeV [76][78]. However, after the publication of the TG data sample with one event at (2.6 ± 0.3) PeV deposited energy which corresponds to 8.7 PeV median expected muon neutrino energy [79], the PeV DM hypothesis seems less favored. On the other hand, the attention has now shifted to the 40-200 TeV region of the HSE data sample which exhibits a ~2σ excess with respect to a single power-law with γ = 2 [55][56]. This becomes an important feature if one wants to simultaneously explain the HSE and TG data samples, because the TG data prefers a hard spectrum close to E^-2, cf. Eq. [1.2].
+
+In this paper, we make a comparative study of the two-component hypothesis for the purely astrophysical and astrophysical + DM scenarios. For the flavor composition ratio of the astrophysical neutrinos at the source, we consider the canonical (1 : 2 : 0), as well as the muon-damped (0 : 1 : 0) case. For the DM-induced component, we assume a simplified fermionic DM model with a direct Yukawa coupling to the neutrinos. A statistical likelihood analysis is performed with the combined IceCube 6-year HSE and 8-year TG data sets [5]. We find that:
+
+1. Very high-energy gamma rays cascade against the infrared and microwave extragalactic background light (EBL), and could end up in the currently accessible energy range.
+2. It is interesting to note that the ANTARES 9-year shower data [31] also exhibits a slight excess in the same energy range, although the overall significance of their events with respect to the expected atmospheric background is below 2σ.","× − − − − − ± Φ = (1.01+−0.26) 10 18 GeV 1cm 2s 1sr 1 , γ = 2.19 0.1 , (1.3) 0,µ 0.23 − which suggests a hard spectrum close to the theoretically preferred E 2. The spectral discrepancy between the HESE and TG datasets is approximately at 3σ level, cf. (1.2) and (1.3). (iii) Gamma-ray Constraint: Both pp and pγ interactions lead to the production of charged and neutral pions. While the charged pions decay to give neutrinos, the neutral pions decay to give photons, which contribute to the high-energy diﬀuse gamma-ray spectrum in the TeV to PeV range and above1. Since the gamma-ray and neutrino energies are related [27–29], the observed extra-terrestrial neutrino ﬂux leads to a calculable prediction of the gamma-ray ﬂux; see Ref. [30] for a review on the multi-messenger approach to UHE neutrinos. A comparison with the experimental upper limits on the all-sky diﬀuse gamma-ray ﬂux seems to disfavor the single-component bestﬁt given by Eq. (1.2). See Section for more details. These issues have led us to question the simple, single power-law hypothesis and instead entertain the possibility of a break in the neutrino spectrum [32–39], analogous to (and may be corresponding to [39–43]) the break in the CR spectrum [44]. A two-component ﬂux can arise either from (a) purely astrophysical sources, such as one galactic and one extragalactic component [12, 33, 39, 45, 46], or (b) due to a some beyond Standard Model (SM) contribution to the astrophysical neutrino ﬂux, e.g. from heavy dark matter (DM) decay [47–63]. For speciﬁc model examples of decaying heavy DM, see e.g. [64–75]. The decaying heavy DM interpretation was initially invoked to explain the mild excess in the PeV energy range and the lack of events in the multi-PeV range, especially near the Glashow resonance of 6.3 PeV [76– ± 78]. However, after the publication of the TG data sample with one event at (2.6 0.3) PeV deposited energy which corresponds to 8.7 PeV median expected muon neutrino energy [79], the PeV DM hypothesis seems less favored. On the other hand, the attention has now ∼ shifted to the 40-200 TeV region of the HESE data sample, which exhibits a 2σ excess, with respect to a single power-law with γ = 2 [55, 56, 62].2 This becomes an important feature if one wants to simultaneously explain the HESE and TG data samples, because the − TG data prefers a hard spectrum close to E 2, cf. Eq. (1.3). In this paper, we make a comparative study of the two-component hypothesis for the purely astrophysical and astrophysical+DM scenarios. For the ﬂavor composition ratio of the astrophysical neutrinos at the source, we consider the canonical (1 : 2 : 0), as well as the muon-damped (0 : 1 : 0) case. For the DM-induced component, we assume a simpliﬁed fermionic DM model with a direct Yukawa coupling to the neutrinos. A statistical likelihood analysis is performed with the combined IceCube 6-year HESE and 8-year TG data sets [5]. We ﬁnd that 1Very high-energy gamma rays cascade against the infrared and microwave extragalactic background light (EBL), and could easily end up in the currently accessible energy range 2It is interesting to note that the ANTARES 9-year shower data [31] also exhibits a slight excess in the same energy range, although the overall signiﬁcance of their events with respect to the expected atmospheric background is below 2σ. – 3 – ##LTLine##",137.5481559320001,856,False,0.06359065365276545,0.1555944055944056,0.907608695652174,0.8758741258741258,0.8914590747330962,572,552
