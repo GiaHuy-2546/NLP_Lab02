@@ -2,16 +2,23 @@
 
 Đánh giá hiệu năng và tính bền vững của các mô hình Vision-Language Models (VLM) và Optical Character Recognition (OCR) trên tập dữ liệu ảnh tài liệu bị che khuất **OPRB (Occluded Pages Restoration Benchmark)**.
 
-## Cấu trúc thư mục:
+## Cấu trúc thư mục
 - `LabOCR.pdf`: Đặc tả chi tiết đề bài và yêu cầu nộp báo cáo.
-- `OPRB_Qwen2_5_VL_3B_Sample_Evaluation.ipynb`: Notebook đánh giá tập mẫu (50 ảnh) hỗ trợ **Dual GPU (T4x2)** trên Kaggle và **tự động đồng bộ kết quả (Resume & Push)** lên GitHub.
-- `OPRB_Qwen2_5_VL_3B_Test_Evaluation.ipynb`: Notebook gốc cho việc đánh giá toàn diện.
-- `results/`: Thư mục chứa kết quả thực nghiệm tự động đẩy từ Kaggle/Colab về (`per_image_results.csv`, `summary_by_category.csv`, plots, ...).
+- `OPRB_Qwen2_5_VL_3B_DualAcc_12h.ipynb`: **Notebook chính (Production)** — chạy ở chế độ `Native FP16 + batch=2 + AntiLoop + Time-Guard 11.2h`, hỗ trợ chia khoảng `START_IDX..END_IDX` để **2 tài khoản Kaggle chạy song song trong 1 phiên 12h** (~3.600 – 4.000 ảnh) và tự động đồng bộ/gộp kết quả qua GitHub.
+- `OPRB_Qwen2_5_VL_3B_Fast_Evaluation.ipynb`: Notebook bản thử nghiệm tối ưu FP16 + stratified sharding.
+- `OPRB_Qwen2_5_VL_3B_Sample_Evaluation.ipynb`: Notebook bản thử nghiệm 4-bit NF4 ban đầu.
+- `OPRB_Qwen2_5_VL_3B_Test_Evaluation.ipynb`: Notebook tham khảo gốc của môn học.
+- `results/`: Thư mục lưu kết quả thực nghiệm (`results/qwen2_5_vl_3b/part_*.csv` và file tổng hợp).
 
-## Cách chạy trên Kaggle với Dual T4 (T4x2):
-1. Tải file `OPRB_Qwen2_5_VL_3B_Sample_Evaluation.ipynb` lên Kaggle.
-2. Tại menu bên phải (Settings):
-   - **Accelerator**: Chọn `GPU T4 x2`.
-   - **Internet**: Chọn `On`.
-3. Trong mục **Add-ons -> Secrets**, tạo một secret tên `GITHUB_TOKEN` chứa GitHub Personal Access Token (với quyền `repo`), hoặc điền trực tiếp vào biến `GITHUB_TOKEN` trong Cell số 3.
-4. Bấm **Run All** hoặc **Save Version (Save & Run All)**. Kết quả sẽ được tự động push về thư mục `results/` trên repo này!
+## Hướng dẫn chạy 2 Tài khoản Kaggle song song trong 1 phiên 12h
+1. Upload file `OPRB_Qwen2_5_VL_3B_DualAcc_12h.ipynb` lên cả 2 tài khoản Kaggle.
+2. Cấu hình Kaggle trên cả 2 acc:
+   - **Accelerator**: `GPU T4 x2`
+   - **Internet**: `On`
+   - **Add-ons → Secrets**: Tạo secret `GITHUB_TOKEN` (PAT có quyền `repo`).
+3. Tại **Cell 3** của từng tài khoản, chỉ cần đặt khoảng ảnh không trùng nhau:
+   - **Acc 1 (chạy từ đầu):** `START_IDX = 0`, `END_IDX = 1800` *(hoặc `0 .. 2000`)*
+   - **Acc 2 (chạy khoảng tiếp theo):** `START_IDX = 1800`, `END_IDX = 3600` *(hoặc `2000 .. 4000`)*
+4. Bấm **Save Version → Save & Run All (Commit)** đồng thời trên cả 2 tài khoản!
+   - Cứ mỗi 100 ảnh, mỗi acc tự push file riêng (`part_0000_1800.csv` và `part_1800_3600.csv`) lên GitHub.
+   - Cell 10 & 11 tự động gộp toàn bộ các file `part_*.csv` thành bộ kết quả tổng hợp và biểu đồ.
