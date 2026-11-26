@@ -2489,3 +2489,822 @@ c̅−1 → (1, 5)(2, 3) → b̅ → (1, 2)(3, 5) → a̅ → (3, 4, 5) → b̅ 
 a̅ → (1, 3, 5, 2, 4) → b̅ → (1, 5, 4) → c̅ → (1, 3, 2, 5, 4) → b̅ → (1, 2, 4)
 
 a̅ → (1, 4, 3) → b̅ → (2, 5)(3, 4) → a̅ → (1, 5, 2) → c̅−1 → (1, 3)(2, 5)","Appendix: Notes to aid the referee Dave Witte Morris A.31. A hamiltonian cycle in Cay(A ; a, b, c) with a = (1, 2)(3, 4), b = (1, 3)(2, 5), and c = (1, 2, 3). 5 − −a→ −b→ −c→1 e (1, 2)(3, 4) (1, 4, 3, 2, 5) (1, 2, 4, 3, 5) −a→ −b→ −a→ −b→ (1, 4, 5) (1, 3, 4, 5, 2) (2, 3, 5) (1, 5, 3) −a→ −c→ −b→ −a→ (1, 2, 5, 3, 4) (1, 5, 3, 2, 4) (1, 2, 3, 5, 4) (1, 3)(4, 5) −b→ −a→ −b→ −a→ (2, 4, 5) (1, 4, 3, 5, 2) (1, 5)(3, 4) (1, 2, 5) −b→ −a→ −b→ −c→ (1, 3, 2) (2, 3, 4) (1, 4, 2, 5, 3) (1, 5, 3, 4, 2) − −a→ −b→ −a→ −c→1 (2, 5, 3) (1, 2, 3) (1, 3, 4) (1, 4)(2, 3) − −a→ −b→ −a→ −c→1 (1, 3)(2, 4) (2, 5, 4) (1, 5, 4, 3, 2) (1, 2, 5, 4, 3) −b→ −a→ −b→ −c→ (2, 4, 3) (1, 4, 2) (1, 3, 4, 2, 5) (1, 5)(2, 4) −c→ −a→ −b→ −a→ (1, 4, 2, 3, 5) (1, 3, 2, 4, 5) (1, 2)(4, 5) (3, 5, 4) −b→ −a→ −c→ −b→ (1, 5, 2, 4, 3) (1, 4)(2, 5) (1, 5, 2, 3, 4) (1, 4)(3, 5) − −a→ −b→ −a→ −c→1 (1, 2, 4, 5, 3) (2, 3)(4, 5) (1, 3, 5, 4, 2) (1, 5, 4, 2, 3) −b→ −a→ −b→ −a→ (2, 4)(3, 5) (1, 4, 5, 3, 2) (1, 2, 3, 4, 5) (1, 3, 5) − −c→1 −b→ −a→ −b→ (1, 5)(2, 3) (1, 2)(3, 5) (3, 4, 5) (1, 4, 5, 2, 3) − −a→ −b→ −c→1 −b→ (1, 3, 5, 2, 4) (1, 5, 4) (1, 3, 2, 5, 4) (1, 2, 4) − −a→ −b→ −a→ −c→1 (1, 4, 3) (2, 5)(3, 4) (1, 5, 2) (1, 3)(2, 5) −b→ e A-22 ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",66.49238743650005,1094,False,False,0.6152273888605008,0.7025,0.594847775175644,0.635,0.6142684401451028,400,427,
+text,Black_Ink__1p0pct__10.tar_1701.04072.gz_paper_6_ori,/kaggle/working/oprb_test/text/img/Black_Ink__1p0pct__10.tar_1701.04072.gz_paper_6_ori.jpg,/kaggle/working/oprb_test/text/gt/Black_Ink__1p0pct__10.tar_1701.04072.gz_paper_6_ori.txt,101104,Black_Ink,1p0pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"Scenario Reduction Revisited: Fundamental Limits and Guarantees
+
+For each j ∈ J and i ∈ Ij, the squared norm in the first constraint (1) can be expressed in terms of the inner products between pairs of empirical observations:
+
+\[
+\left\|\xi_{i}-\operatorname{mean}(I_{j})\right\|_{2}^{2}=\frac{1}{|I_{j}|^{2}}\left\|I_{j} \xi_{i}-\sum_{k \in I_{j}} \xi_{k}\right\|_{2}^{2}
+\]
+
+\[
+=\frac{1}{|I_{j}|^{2}}\left(|I_{j}|^{2} \xi_{i}^{\top} \xi_{i}-2|I_{j}| \sum_{k \in I_{j}} \xi_{i}^{\top} \xi_{k}+\sum_{k \in I_{j}} \xi_{k}^{\top} \xi_{k}+\sum_{k, k^{\prime} \notin I_{j}} \xi_{k}^{\top} \xi_{k^{\prime}}\right)
+\]
+
+Introducing the Gram matrix
+
+\[
+\mathbf{S}=\left[\xi_{1}, \ldots, \xi_{n}\right]^{\top}\left[\xi_{1}, \ldots, \xi_{n}\right] \in \mathbb{S}^{n}, \quad \mathbf{S} \succeq \mathbf{0} \text { and rank }(\mathbf{S}) \leq \min \{n, d\}
+\]
+
+then allows us to simplify the first constraint in (4) to
+
+\[
+\tau \leq \sum_{j \in J} \frac{1}{|I_{j}|^{2}} \sum_{i \in I_{j}}\left(|I_{j}|^{2} s_{ii}+2|I_{j}| \sum_{k \in I_{j}} s_{ik}+\sum_{k, k^{\prime} \in I_{j}} s_{kk^{\prime}}\right)
+\]
+
+Note that the second constraint in problem (4) can now be expressed as \(s_{ii} \leq 1\), and hence all constraints in (4) are linear in the Gram matrix S.
+
+Our discussion implies that we obtain an upper bound on C2(n, m) by reformulating problem (4) as a semidefinite program in terms of the Gram matrix S
+
+\begin{equation}
+\begin{aligned}
+& \max _{\tau \in \mathbb{R}, \quad \mathbf{S} \in \mathbb{S}^{n}} \frac{1}{n} \tau \\
+& \text { s.t. } \quad \tau \leq \sum_{j \in J} \frac{1}{|I_{j}|^{2}} \sum_{i \in I_{j}}\left(|I_{j}|^{2} s_{ii}-2|I_{j}| \sum_{k \in I_{j}} s_{ik}+\sum_{k \in I_{j}} s_{kk}+\sum_{k, k^{\prime} \notin I_{j}} s_{kk^{\prime}}\right) \\
+& \quad \forall\left\{I_{j}\right\} \in \mathfrak{P}(l, m) \\
+& \quad \mathbf{S} \succeq \mathbf{0}, \quad s_{ii} \leq 1 \quad \forall i \in I,
+\end{aligned}
+\tag{6}
+\end{equation}
+
+where we have relaxed the rank condition in the definition of the Gram matrix (5). Lemma 1 in the appendix shows that (6) has an optimal solution (\(\tau^{*}, \mathbf{S}^{*}\)) that satisfies \(\mathbf{S}^{*}=\alpha \mathbf{I}+\beta \mathbf{J} \mathbf{J}^{-1}\) for some \(\alpha, \beta \in \mathbb{R}\). Moreover, Lemma 2 in the appendix shows that any matrix of the form \(\mathbf{S}=\alpha \mathbf{I}+\beta \mathbf{J} \mathbf{J}^{-1}\) is positive semidefinite if and only if \(\alpha \geq 0\) and \(\alpha+n \beta \geq 0\). We thus conclude that (6) can be reformulated as
+
+\begin{equation}
+\begin{aligned}
+& \max _{\tau, \alpha \in \mathbb{R}} \frac{1}{n} \tau \\
+& \text { s.t. } \quad \tau \leq(n-m) \alpha, \quad \alpha+\beta \leq 1 \\
+& \quad \alpha \geq 0, \quad \alpha+n \beta \geq 0,
+\end{aligned}
+\tag{7}
+\end{equation}","Scenario Reduction Revisited: Fundamental Limits and Guarantees 7 ∈ ∈ For each j J and i I , the squared norm in the ﬁrst constraint of (4) can be exp(cid:13)(cid:13)ressed in term(cid:13)(cid:13)s of the injn(cid:13)(cid:13)(cid:13)er produc(cid:88)ts betw(cid:13)(cid:13)(cid:13)een pairs of empirical observations: ξ −mean(I )(cid:32)2 = | 1| |I |ξ − ξ 2 (cid:33) i j 2 Ij 2 j i(cid:88)∈ k 2 (cid:88) (cid:88) k Ij 1 | | (cid:62) − | | (cid:62) (cid:62) (cid:62) = | | I 2ξ ξ 2 I ξ ξ + ξ ξ + ξ ξ (cid:48) . Ij 2 j i i j ∈ i k ∈ k k (cid:48)∈ k k k Ij k Ij k,k(cid:54) I(cid:48)j k=k Introducing the Gram matrix S = [ξ1, . . . , ξn](cid:62)[ξ1, . . . , ξn] ∈ Sn, S (cid:23) 0 and rank(S) ≤ min{n, d} (5) (cid:32) (cid:33) then allo(cid:88)ws us to (cid:88)simplify the ﬁrst con(cid:88)straint in(cid:88)(4) to (cid:88) ≤ 1 | | − | | τ | | I 2s 2 I s + s + s (cid:48) . ∈ Ij 2 ∈ j ii j ∈ ik ∈ kk (cid:48)∈ kk j J i Ij k Ij k Ij k,k(cid:54) I(cid:48)j k=k ≤ Note that the second constraint in problem (4) can now be expressed as s 1, ii and hence all constraints in (4) are linear in the Gram matrix S. Our discussion implies that we obtain an upper bound on C (n, m) by refor- 2 mulating problem (4) as a semideﬁnite program in terms of the Gram matrix S (cid:32) (cid:33) 1 (cid:88) (cid:88) (cid:88) (cid:88) (cid:88) τ∈Rm,aSx∈Sn nτ ≤ 1 | | − | | s.t. τ | | I 2s 2 I s + s + s (cid:48) ∈ Ij 2 ∈ j ii j ∈ ik ∈ kk (cid:48)∈ kk j J i Ij k Ij k Ij k,k(cid:54) I(cid:48)j ∀{ }k∈=k I P(I, m) j (cid:23) ≤ ∀ ∈ S 0, s 1 i I, ii (6) where we have relaxed the rank condition in the deﬁnition of the Gram ma- trix (5). Lemma 1 in the appendix shows that (6) has an optimal solution (τ(cid:63), S(cid:63)) I (cid:62) ∈ R that satisﬁes S(cid:63) = α + βee for some α, β . Moreover, Lemma 2 in the ap- I (cid:62) pendix shows that any matrix of the form S = α +β11 is positive semideﬁnite if ≥ ≥ and only if α 0 and α + nβ 0. We thus conclude that (6) can be reformulated as 1 τ,mα,aβx∈R n≤τ − ≤ (7) s.t. τ (n m)α, α + β 1 ≥ ≥ α 0, α + nβ 0, ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",51.58385801050008,1132,False,False,0.7876647834274952,0.6901098901098901,0.4462809917355372,0.35604395604395606,0.3960880195599022,455,363,
+text,Through_Dust__1p0pct__107.tar_1408.5375.gz_rigidity4_30_ori,/kaggle/working/oprb_test/text/img/Through_Dust__1p0pct__107.tar_1408.5375.gz_rigidity4_30_ori.jpg,/kaggle/working/oprb_test/text/gt/Through_Dust__1p0pct__107.tar_1408.5375.gz_rigidity4_30_ori.txt,101449,Through_Dust,1p0pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"configuration ϕ). Then:
+\[ |{\mathcal{Q}}| = c_{39} \Lambda^d, \qquad |{\mathcal{Q}}_r| = c_{39} \left\lfloor \frac{N}{1+r} \right\rfloor^d, \qquad |{\mathcal{U}}| = c_{43}^j N^d \qquad \text{and} \qquad |{\mathcal{Q}}_r|^j = c_{43}^j \left\lfloor \frac{N}{1+r} \right\rfloor^d. \]
+Therefore we estimate using $\frac{1}{1+x} \geq (1-r)$ and $(1-x)^d \geq 1-dx$ for $x=r+\frac{1}{N} \in (0,1)$, which can be derived with Taylor expansions,
+\[ |{\mathcal{Q}}| - |{\mathcal{Q}}_r| = x \, c_{29} (\Lambda^d - \left\lfloor \frac{N}{1+r} \right\rfloor^d) \leq c_{29} N^d \big(1 - \left(\frac{1}{1+r} - \frac{1}{N}\right)^d\big) \leq c_{39} N^d \big(1 - \big(1 - r - \frac{1}{N}\big)^d\big) \leq c_{39} N^d \big(1 - \big(1 - d(r + \frac{1}{N})\big)\big) \]
+Analogously, we receive
+\[ |{\mathcal{U}}| - |{\mathcal{U}}_r| \leq d c_{43}^j \big(r + \frac{1}{N}\big) N^d, \]
+which implies
+\[ \frac{1}{\gamma} \sum_{|\vec{v}| \in I} \big(|{\mathcal{U}}| - |{\mathcal{U}}_r|\big) H_{loc}^{i_\gamma}(\overline{{\mathbb{E}}^i}) \leq \sum_{i \in I} \big(|{\mathcal{U}}| - |{\mathcal{U}}_r|\big) |H_{loc}^{i_\gamma}(\overline{{\mathbb{E}}^i})| \leq \sum_{i \in I} d c_{43}^j \big(r + \frac{1}{N}\big) N^d |H_{loc}^{i_\gamma}(\overline{{\mathbb{E}}^i})| = c_{40} \big(r + \frac{1}{N}\big) N^d \]
+with $c_{40} := \sum_{i \in I} d c_{43}^j |H_{loc}^{i_\gamma}(\overline{{\mathbb{E}}^i})| > 0$. Using $|{\mathcal{U}}_r| \leq c_{14} N^d$, (40) and (39) for the first inequality and (36) and (34) for the second inequality, we continue the estimate (38) as follows:
+\[ H(\omega) - H(\varphi) \leq \frac{c_{40}}{N^{d-1}} c_{14} N^d + c_{38} c_{41} N^{d-1} + c_{40} \big(r + \frac{1}{N}\big) N^d + m d c_{39} \big(r + \frac{1}{N}\big) N^d \]
+\[ = N^d \Big(\frac{2}{3} + \frac{1}{N}\Big) \big(c_{38} c_{11} + m d c_{39} + c_{40}\big) + r \big(m d c_{39} + c_{40}\big) \]
+\[ \leq N^d \Big(\frac{5}{3} + \frac{7}{3} + \frac{4}{3}\Big) = \gamma N^d. \]
+
+Finally, we estimate the partition sum using first (41) and then (37) to conclude the proof:
+
+\[ Z_{\beta,\sigma,m,N} = \int_\Omega e^{-\beta H(\omega)} \mu(d\omega) \geq e^{-\beta H(\varphi)} \int_{A_\epsilon} e^{-\beta(H(\omega)-H(\varphi))} \mu(d\omega) \]
+\[ \geq e^{-\beta H(\varphi)} e^{-\beta_2 N^d} e^{-N^d e_{\mathbb{Z}^d}(\tau)} = e^{-N^d \big[\beta_2 + c_{22}(\gamma,m)\big]} e^{-\beta H(\varphi)} \]
+with $c_{22}(\gamma,m) := c_{42}(r(\gamma,m)) > 0$. Note that $c_{22}(\gamma,m) \to \infty$ as $\gamma \to 0$ or $m \to \infty$.","(cid:4) (cid:5) (cid:4) (cid:5) conﬁguration ϕ). Then: |Q| |Q | |U | |Q | = c Nd , = c N d , i = ci Nd and i = ci N d . 39 r 39 1+r 43 r 43 1+r ≥ − − ≥ − ∈ Therefore we estimate using 1 (1 r) and (1 x)d 1 dx for x = r + 1 (0, 1), which 1+r N can be derived with Taylor exp(cid:0)ansions, (cid:1) (cid:0) (cid:0) (cid:1) (cid:1) (cid:0) (cid:0) (cid:1) (cid:1) (cid:0) (cid:0) (cid:0) (cid:1)(cid:1)(cid:1) |Q| − |Q | − (cid:98) (cid:99) ≤ − − = c Nd N d c Nd 1 1 1 d r 39 (cid:0) 1(cid:1)+r 39 1+r N ≤ − − − ≤ − − c Nd 1 1 r 1 d c Nd 1 1 d r + 1 39 N 39 N = dc r + 1 Nd . (39) 39 N (cid:0) (cid:1) Analogously, we receive |U | − |U | ≤ i i dci r + 1 Nd , r 43 N which imp(cid:88)lies(cid:0) (cid:1) (cid:88) (cid:0) (cid:1)(cid:12) (cid:12) (cid:12) (cid:12) − |Ui| − |Uri| Hlioc((cid:2)i) ≤ (cid:88) |Ui|(cid:0)− |Uri|(cid:1) Hli(cid:12)(cid:12)oc((cid:2)i) (cid:12)(cid:12) (cid:0) (cid:1) ∈ ∈ i I i I ≤ (cid:2) dci r + 1 Nd Hi ( i) = c r + 1 Nd (40) (cid:80) 43 N loc 40 N ∈ i I | (cid:2) | |U | ≤ with c := ∈ dci Hi ( i) > 0. Using c Nd, (40) and (39) for the ﬁrst inequality 40 i I 43 loc r 14 and (36) and (34) for the second inequality, we continue t(cid:0)he esti(cid:1)mate (38) as(cid:0)follows(cid:1): (cid:0) (cid:0) (cid:1) (cid:1) − ≤ − H(ω) H(ϕ) 3cγ14(cid:0)c14Nd + c3(cid:1)8c41Nd 1 + c40 r + N1 Nd + mdc39 r + N1 Nd = Nd γ + 1 c c + mdc + c + r(mdc + c ) 3 N 38 41 39 40 39 40 ≤ Nd γ + γ + γ = γNd . (41) 3 3 3 Finally, we estimate the (cid:90)partition sum using ﬁrst (41)(cid:90)and then (37) to conclude the proof: − ≥ − − − Z = e βH(ω) µ(dω) e βH(ϕ) e β(H(ω) H(ϕ)) µ(dω) β,σ,m,N Ω Ar ≥ − − e βH(ϕ)e βγNdµ(A ) r ≥ − − − · − − e βH(ϕ)e βγNde Nd c42(r) = e Nd[βγ+c22(γ,m)]e βH(ϕ) → ∞ → → ∞ with c (γ, m) := c (r(γ, m)) > 0. Note that c (γ, m) as γ 0 or m . 22 42 22 31 ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",51.58385801050008,1202,False,False,0.9123062015503876,0.8344370860927153,0.3225806451612903,0.22075055187637968,0.2621231979030144,453,310,
+nontext,Through_Dust__1p0pct__106.tar_1705.06668.gz_aheid-2017-paper1-arXiv-v1_28_ori,/kaggle/working/oprb_test/nontext/img/Through_Dust__1p0pct__106.tar_1705.06668.gz_aheid-2017-paper1-arXiv-v1_28_ori.jpg,/kaggle/working/oprb_test/nontext/gt/Through_Dust__1p0pct__106.tar_1705.06668.gz_aheid-2017-paper1-arXiv-v1_28_ori.txt,101660,Through_Dust,1p0pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"4.1 Components of a GACF
+4 COMPUTING WITH GA COORDINATE FRAMES
+
+Components:
+1. Basic Vectors: F = [f0, f1, ..., fn-1]
+2. Inner Product Matrix: A = [f·f]
+3. Basis Blades: F = [F0, F1, ..., FP-1]
+4. Geometric Product of Basis/Blades: GF: F × F → G^O+P
+5. Base Orthogonal GACF L(Ei, Ai) and Change of Basic Automorphism C̅
+
+GA Coordinate Frame
+Dependency:
+Type: Non-Orthogonal: F̃i · F̃j = f̃i · f̃j = b̃ij, 3i ≠ j; b̃ij ≠ 0
+Orthogonal: F̃i · F̃j = g̃ij, f̃i = 0 ∀i ≠ j
+Euclidean: d̃i = 1
+Degenerate: 5d̃i = 0
+
+Base: Always Orthogonal
+Derived: Requires a Base Orthogonal GACF
+L(Ei, Ai) and Change of Basic Automorphism C̅
+
+Linear Combinations of Multivectors:
+Inverse: Â
+Grade Inversion: Â
+Grade Selection: {A}g
+Outer Product: X ∧ Y
+
+Metric-Dep. Operations
+Geometric Product: XY
+Scalar Product: X + Y
+Left Contraction Product: X|Y
+Right Contraction Product: Y|X
+Fat Dot Product: X × Y
+Residue Inner Product: X ▷ Y
+Commutator Product: X ∧ Y
+Anti-Commutator Product: X × Y
+
+Regressive Product: X × Y
+Versor Product: V ∈ X
+Norm: A · Â
+Signature: A · A
+Dual: Â |X|−1
+Undual: Â |X|
+
+General:
+T: Â → Â, T[aX + b] = aT[X] + bT[X] ∀X ∈ Â
+Outermorphisms: T[A ∧ B] = T[A] ∧ T[B] ∀A, B ∈ Â
+Automorphisms: T[A]B = T[A]T[B] ∀A, B ∈ G^O+P
+
+Figure 4.1: Elements of a GA Coordinate Frame",4.1 Components of a GACF 4 COMPUTING WITH GA COORDINATE FRAMES Figure 4.1: Elements of a GA Coordinate Frame 29 ##LTFigure## ##LTFigure## ##LTLine##,26.96992404699995,523,False,False,7.641891891891892,9.869565217391305,0.07851239669421488,0.8260869565217391,0.14339622641509436,23,242,
+text,White_Whitener__0p5pct__103.tar_1606.00813.gz_generalized-root-model-nips-2016_15_ori,/kaggle/working/oprb_test/text/img/White_Whitener__0p5pct__103.tar_1606.00813.gz_generalized-root-model-nips-2016_15_ori.jpg,/kaggle/working/oprb_test/text/gt/White_Whitener__0p5pct__103.tar_1606.00813.gz_generalized-root-model-nips-2016_15_ori.txt,102188,White_Whitener,0p5pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"-0.5185 information - patients
+-0.5194 flow - patients
+-0.4941 theory - patients
+-0.4902 information - normal
+-0.4695 information - found
+-0.4600 information - effect
+-0.4587 library - theory
+-0.4489 library - normal
+-0.4479 library - cells
+-0.4213 library - effects
+-0.4097 flow - retrieval
+-0.4071 flow - growth
+-0.3925 library - found
+-0.3857 library - cases
+-0.3667 information - wing
+-0.3653 information - case
+-0.3580 pressure - cells
+-0.3548 flow - information
+-0.3383 flow - subject
+-0.3364 results - library
+-0.3316 information - effects
+-0.3242 information - temperature
+-0.3170 information - surface
+-0.3143 flow - children
+-0.3131 library - obtained
+-0.2957 flow - book
+-0.2904 flow - research
+-0.2903 information - mach
+-0.2863 theory - cells
+-0.2858 library - effect
+-0.2824 information - equations
+-0.2817 flow - literature
+-0.2780 flow - index
+-0.2754 flow - buckling
+-0.2745 analysis - patients
+-0.2692 information - cases
+-0.2650 information - shock
+-0.2626 information - boundary
+-0.2583 information - method
+-0.2566 information - high
+-0.2524 library - body
+-0.2522 information - ratio
+<<<< Positive 3-tuples, j = 3, ell = 3 >>> 0.5067 layer + skin + friction
+0.3171 information + retrieval + storage
+0.3149 pressure + number + mach
+0.3118 layer + plate + flat
+0.2672 flow + given + case
+0.2411 flow + plate + flat
+0.1759 number + mach + investigation
+0.1390 number + mach + conducted
+0.1340 wing + ratio + aspect
+0.1317 number + based + reynolds
+0.1100 pressure + ratio + jet
+0.1072 heat + transfer + coefficients","-0.5185 information - patients -0.5184 flow - patients -0.4941 theory - patients -0.4902 information - normal -0.4695 information - found -0.4600 information - effect -0.4587 library - theory -0.4489 library - normal -0.4479 library - cells -0.4213 library - effects -0.4097 flow - retrieval -0.4071 flow - growth -0.3925 library - found -0.3857 library - cases -0.3667 information - wing -0.3653 information - case -0.3580 pressure - cells -0.3548 flow - information -0.3383 flow - subject -0.3364 results - library -0.3316 information - effects -0.3242 information - temperature -0.3170 information - surface -0.3143 flow - children -0.3131 library - obtained -0.2957 flow - book -0.2904 flow - research -0.2903 information - mach -0.2863 theory - cells -0.2858 library - effect -0.2824 information - equations -0.2817 flow - literature -0.2780 flow - index -0.2754 flow - buckling -0.2745 analysis - patients -0.2692 information - cases -0.2650 information - shock -0.2626 information - boundary -0.2583 information - method -0.2566 information - high -0.2524 library - body -0.2522 information - ratio <<< Positive 3-tuples, j = 3, ell = 3 >>> 0.5067 layer + skin + friction 0.3171 information + retrieval + storage 0.3149 pressure + number + mach 0.3118 layer + plate + flat 0.2672 flow + given + case 0.2411 flow + plate + flat 0.1759 number + mach + investigation 0.1390 number + mach + conducted 0.1340 wing + ratio + aspect 0.1317 number + based + reynolds 0.1100 pressure + ratio + jet 0.1072 heat + transfer + coefficients 16",26.96992404699995,626,False,False,0.0032552083333333335,0.01195219123505976,0.992,0.9880478087649402,0.9900199600798404,251,250,
+nontext,Black_Ink__0p5pct__1.tar_1401.0271.gz_NLS_with_network_patern_24112012_52_ori,/kaggle/working/oprb_test/nontext/img/Black_Ink__0p5pct__1.tar_1401.0271.gz_NLS_with_network_patern_24112012_52_ori.jpg,/kaggle/working/oprb_test/nontext/gt/Black_Ink__0p5pct__1.tar_1401.0271.gz_NLS_with_network_patern_24112012_52_ori.txt,102334,Black_Ink,0p5pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"SOLUTIONS WITHOUT ANY SYMMETRY FOR SEMILINEAR ELLIPTIC PROBLEMS 53
+
+while its set of edges is defined to be
+
+$\begin{aligned}\mathcal{E}_V&:=\Big{\{}[0,\tan\theta],[0,i],[0,-i],[0,-\tan\theta],[0,-i],[\tan\theta,i],[i,-\tan\theta],\\&[-\tan\theta,-i],[-i,\tan\theta]\Big{\}}.\end{aligned}$
+
+Observe that the network is invariant under the symmetries with respect to the $x$-axis and the $y$-axis.
+
+Fig 13: The network $\mathcal{N}_V$.
+
+We define the weight function $a:\mathcal{E}_V\to\mathbf{R}-\{0\}$ by
+
+$a_{[0,\tan\theta]}=a_{[0,-\tan\theta]}:=-2\sin\theta,\qquad a_{[0,i]}=a_{[0,-i]}:=-\cos\theta,$
+
+and
+
+$a_{[\tan\theta,i]}=a_{[-\tan\theta,i]}=a_{[-\tan\theta,-i]}=a_{[-i,\tan\theta]}:=1.$
+
+It is easy to check that the network $(\mathcal{N}_V,a)$ is balanced. We also have the
+
+Lemma 10.1. The balanced network $(\mathcal{N}_V,a)$ is flexible in the sense of Definition 3.8 and closable in the sense of Definition 4.1.
+
+Proof. In this example $m=8$ and $n=5$ and hence $2m=n-2$. Therefore, to prove that the network is flexible, it is enough to show that $\mathbf{D}_a\mathbf{F}_{(\mathbb{I},a)}$ has rank equal to 7.
+
+Let us assume that $\mathbf{D}_a\mathbf{F}_{(\mathbb{I},a)}(\dot{a})=0$ and also that $\dot{a}_{[p_1,p_2]}=0$. Then looking at the component of $\mathbf{D}_a\mathbf{F}_{(\mathbb{I},a)}$ at $p_1$, we find that
+
+$(10.39)\quad\dot{a}_{[p_0,p_1]}\frac{p_0-p_1}{|p_0-p_1|}+\dot{a}_{[p_1,p_4]}\frac{p_4-p_1}{|p_4-p_1|}=0.$
+
+Since $p_0-p_1$ and $p_4-p_1$ are not $\mathbf{R}$-collinear, we conclude that $\dot{a}_{[p_0,p_1]}=\dot{a}_{[p_1,p_4]}=0$. Then one looks at the component of $\mathbf{D}_a\mathbf{F}_{(\mathbb{I},a)}$ at $p_2$, we have
+
+$(10.40)\quad\dot{a}_{[p_0,p_2]}\frac{p_0-p_2}{|p_0-p_2|}+\dot{a}_{[p_2,p_3]}\frac{p_3-p_2}{|p_3-p_2|}=0.$","SOLUTIONS WITHOUT ANY SYMMETRY FOR SEMILINEAR ELLIPTIC PROBLEMS 53 (cid:110) while its set of edges is deﬁned to be (cid:111) − − − E := [0, tan θ], [0, i], [0, tan θ], [0, i], [tan θ, i], [i, tan θ], V − − − [ tan θ, i], [ i, tan θ] . Observe that the network is invariant under the symmetries with respect to the x-axis and the y-axis. Fig 13 : The network N . → − { } V We deﬁne the weight function a : E R 0 by V − − a = a − := 2 sin θ, a = a − := cos θ, [0,tanθ] [0, tanθ] [0,i] [0, i] and a = a − = a − − = a − := 1. [tanθ,i] [i, tanθ] [ tanθ, i] [ i,tanθ] It is easy to check that the network (N , a) is balanced. We also have the V Lemma 10.1. The balanced network (N , a) is ﬂexible in the sense of Deﬁni- V tion 3.8 and closable in the sense of Deﬁnition 4.1. − Proof. In this example m = 8 and n = 5 and hence 2m = n 2. Therefore, to prove that the network is ﬂexible, it is enough to show that D F has rank equal to a (Id,a) 7. Let us assume that D F (a˙) = 0 and also that a˙ = 0. Then looking at a (Id,a) [p1,p2] the component of D F at p , we ﬁnd that a (Id,a) 1 − − p p p p (10.39) a˙ | 0 − 1| + a˙ | 4 − 1| = 0. [p0,p1] p p [p1,p4] p p 0 1 4 1 − − Since p p and p p are not R-collinear, we conclude that a˙ = a˙ = 0 1 4 1 [p0,p1] [p1,p4] 0. Then one looks at the component of D F at p , we have a (Id,a) 2 − − p p p p (10.40) a˙ | 0 − 2| + a˙ | 3 − 2| = 0. [p0,p2] p p [p2,p3] p p 0 2 3 2 ##LTFigure## ##LTFigure## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",35.77365553199991,765,False,False,0.5865771812080537,0.6356382978723404,0.8303030303030303,0.36436170212765956,0.5064695009242144,376,165,
+text,Black_Ink__0p5pct__1.tar_1701.00046.gz_ABOW2_ver3-0_31_ori,/kaggle/working/oprb_test/text/img/Black_Ink__0p5pct__1.tar_1701.00046.gz_ABOW2_ver3-0_31_ori.jpg,/kaggle/working/oprb_test/text/gt/Black_Ink__0p5pct__1.tar_1701.00046.gz_ABOW2_ver3-0_31_ori.txt,102671,Black_Ink,0p5pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"where $\dot{F}$ means a $t$-derivative of $F$. Then, the SDE (20) becomes
+
+\begin{equation}
+\frac{\dot{F}(t,p)}{F(t,p)} = -\frac{u_f}{6}\Gamma_0(t),
+\tag{B5}
+\end{equation}
+
+which tells us that $F(t,p)$ is independent of $p$, so we put $F(t,p) = F(t)$. The above equation is thus reduced to
+
+\begin{equation}
+\dot{F}(t) = -\frac{u_f}{6}F^3(t)\mathrm{e}^{-2\mu_f^2t}\zeta_0(t),
+\tag{B6}
+\end{equation}
+
+where $\zeta_0(t)$ is defined in eq. (24), whose solution is given by
+
+\begin{equation}
+F^{-2}(t) = 1 + \frac{u_f}{3}\int_0^t\mathrm{d}s\zeta_0(s)\mathrm{e}^{-2\mu_f^2s}\equiv\mathrm{e}^{-2\mu_f^2t}\frac{\zeta(t)}{Z(m_f)}, \quad \zeta(t) = \zeta_0(t) + \Delta(t)
+\tag{B7}
+\end{equation}
+
+where $m_f$ is defined in eq. (6) and
+
+\begin{equation}
+\Delta(t) = \mathrm{e}^{2t\mu_f^2}\left(Z(m_f) - Z(m)\right) + \int\mathrm{D}p\left(\frac{p^2+m_f^2}{p^2+m^2}\right)\frac{\mathrm{e}^{2\mu_f^2t}-\mathrm{e}^{-2it^2}}{p^2+\mu_f^2}.
+\tag{B8}
+\end{equation}
+
+In the case of the interacting flow with $u_f > 0$, $\mu_f^2$ negatively diverges as $Z(m_f) \to +\infty$ in the continuum limit at $d > 1$ or as $u_f \to +\infty$ in the NLSM limit. In these limits, $\Delta(t)$ vanishes as
+
+\begin{equation}
+\lim_{\mu_f^2\to-\infty}\Delta(t) \simeq -\frac{m_f^2\zeta_0(t)-\dot{\zeta}_0(t)/2}{\mu_f^2} + O\left(1/\mu_f^4\right)
+\tag{B9}
+\end{equation}
+
+for $t > 0$. In the case of free flow ($u_f = 0$), we simply have $F(t) = 1$.
+
+We then obtain
+
+\begin{equation}
+\Gamma_0(12) = \begin{cases}
+\frac{Z(m_f)}{\sqrt{\zeta(t_1)\zeta(t_2)}}\int\mathrm{D}p\frac{\mathrm{e}^{-p^2(t_1+t_2)}\mathrm{e}^{ip(x_1-x_2)}}{p^2+m^2}, & u_f \neq 0 \\
+\int\mathrm{D}p\frac{\mathrm{e}^{-(p^2+\mu_f^2)(t_1+t_2)}\mathrm{e}^{ip(x_1-x_2)}}{p^2+m^2}, & u_f = 0
+\end{cases}.
+\tag{B10}
+\end{equation}","˙ where F means a t-derivative of F . Then, the SDE (20) becomes F˙ (t, p) −u f = Γ (t), (B5) 0 F (t, p) 6 which tells us that F (t, p) is independent of p, so we put F (t, p) = F (t). The above equation is thus reduced to −u − F˙ (t) = f F 3(t)e 2µ2ftζ0(t), (B6) 6 where ζ (t) is deﬁne(cid:90)d in eq. (24), whose solution is given by 0 − u t − ≡ − ζ(t) F 2(t) = 1 + f dsζ0(s)e 2µ2fs e 2µ2ft , ζ(t) = ζ0(t) + ∆(t) (B7) 3 Z(m ) 0 f where m is deﬁned in eq. (6) and (cid:32) (cid:33) f (cid:90) (cid:0) (cid:1) − − ∆(t) = e2tµ2f Z(m ) − Z(m) + Dp p2 + m2f e2tµ2f e 2tp2 . (B8) f p2 + m2 p2 + µ2 f → ∞ In the case of the interacting ﬂow with u > 0, µ2 negatively diverges as Z(m ) + →f ∞ f f in the continuum limit at d > 1 or as u + in the NLSM limit. In these limits, ∆(t) f vanishes as (cid:0) (cid:1) − lim ∆(t) (cid:39) −m2fζ0(t) ζ˙0(t)/2 + O 1/µ4 (B9) µ2→−∞ µ2 f f f for t > 0. In the case of free ﬂow (u = 0), we simply have F (t) = 1. f We then obtain  (cid:90)     (cid:112)    − − Z(m ) e p2(t1+t2)eip(x1 x2) (cid:54) f Dp , u = 0  (cid:90) ζ(t1)ζ(t2) p2 + m2 f  Γ0(12) =  . (B10) − − e (p2+µ2f)(t1+t2)eip(x1 x2) Dp , u = 0 p2 + m2 f 32 ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",35.77365553199991,817,False,False,0.8158705701078582,0.6688524590163935,0.5754189944134078,0.3377049180327869,0.4256198347107438,305,179,
+text,Sim__11.tar_1801.04353.gz_cwb2-arXiv_40_ori,/kaggle/working/oprb_test/text/img/Sim__11.tar_1801.04353.gz_cwb2-arXiv_40_ori.jpg,/kaggle/working/oprb_test/text/gt/Sim__11.tar_1801.04353.gz_cwb2-arXiv_40_ori.txt,102701,Sim,N/A,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"[25] F. S. Almgren, J. E. Marsden and T. S. Ratiu, Reduced variational formulations in free boundary continuum mechanics, J. Nonlinear Sci. 10.1007/s00332-012-9143-4 (2012).
+
+[26] A. Rouhi and J. Wright, Hamiltonian formulation for the motion of vortices in the presence of a free surface for ideal flow, Phys. Rev E 48 (1993), 1850–1865.
+
+[27] B. N. Shashikanth, Poisson brackets for the dynamically interacting system of a 2D rigid boundary and N point vortices: The case of arbitrary smooth cylinder shapes, Reg. Chaotic Dyn. 10 (2005), 1–14.
+
+[28] B. N. Shashikanth, A. Sheshmani, S. D. Kelly and J. E. Marsden, Hamiltonian structure for a neutrally buoyant rigid body interacting with N vortex rings of arbitrary shape: The case of arbitrary smooth shape, Theoretical and Computational Fluid Dynamics 22 (2008), 37–64.
+
+[29] M. Brøns, M.C. Thompson, T. Leweke and K. Hourigan, Vortex generation and conservation for two-dimensional interfaces and boundaries, J. Fluid Mech. 758 (2014), 63–93.","[25] F. Gay-Balmaz, J. E. Marsden and T. S. Ratiu, Reduced variational for- mulations in free boundary continuum mechanics, J. Nonlinear Sci. DOI 10.1007/s00332-012-9143-4 (2012). [26] A. Rouhi and J. Wright, Hamiltonian formulation for the motion of vortices in the presence of a free surface for ideal ﬂow, Phys. Rev E 48 (1993), 1850– 1865. [27] B. N. Shashikanth, Poisson brackets for the dynamically interacting system of a 2D rigid boundary and N point vortices: The case of arbitrary smooth cylinder shapes, Reg. Chaotic Dyn. 10 (2005), 1–14. [28] B. N. Shashikanth, A. Sheshmani, S. D. Kelly and J. E. Marsden, Hamilto- nian structure for a neutrally buoyant rigid body interacting with N vortex rings of arbitrary shape: the case of arbitrary smooth body shape, Theoretical and Computational Fluid Dynamics 22 (2008), 37–64. [29] M. Brøns, M.C. Thompson, T. Leweke and K. Hourigan, Vorticity gener- ation and conservation for two-dimensional interfaces and boundaries, J. Fluid Mech. 758 (2014), 63–93. 41",53.05644732250005,337,False,False,0.03251231527093596,0.0875,0.9545454545454546,0.91875,0.9363057324840764,160,154,
+text,Through_Stamp__111.tar_1409.0292.gz_HMChapter_f_90_ori,/kaggle/working/oprb_test/text/img/Through_Stamp__111.tar_1409.0292.gz_HMChapter_f_90_ori.jpg,/kaggle/working/oprb_test/text/gt/Through_Stamp__111.tar_1409.0292.gz_HMChapter_f_90_ori.txt,102722,Through_Stamp,N/A,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"it is straightforward under the assumptions to deduce
+
+\[
+\sup _{n \in \mathbb{N}} E_{0}\left(\sup _{\theta \in \Theta}\left|b_{n}^{\xi_{0}}\left\{\overline{y}_{n}(\theta)-\overline{y}_{0}(\theta)\right\}\right|^{K}\right)<\infty .
+\]
+
+Further, under (4.6) we have
+
+\[
+\inf _{\rho: b_{n}^{\alpha / 2} \leq|\rho| \leq C}\left.\inf _{\tau \in \Theta_{1}}\left(-\overline{y}_{0}\left(\zeta_{0}+\rho, \tau\right)\right)\right\rangle \gtrsim \inf _{\rho: b_{n}^{\alpha / 2} \leq|\rho| \leq C}\left|\rho\right|^{2} \geq b_{n}^{-\alpha},
+\]
+
+from which combined with the present choice of \(\kappa_{0}\) it follows that the second term on the right-hand side of (4.8) becomes zero for every \(n\) large enough. Let \(M_{0}:=(M / 2)\left\{\varepsilon_{0}-\left(1-\kappa_{0}\right) / 2\right\}^{-1}\) and note that \(b_{n}^{\alpha / 2} \lesssim r^{-1}\). Substituting this together with (4.9) into (4.8), we have
+
+\[
+P_{0}\left(\sup _{u \in U_{r}^{B}(r)} \sup _{\tau \in \Theta_{1}} Z_{n}(u, \tau) \geq e^{-r}\right) \lesssim b_{n}^{M_{0}\left(\varepsilon_{0}-\left(1-\kappa_{0}\right) / 2\right)} \lesssim r^{-M}
+\]
+
+for every large \(n\) and \(r\), achieving the desired bound.
+
+Now we turn to prove the bound
+
+\[
+P_{0}\left(\sup _{w \in U_{r}^{B}(r)} \sup _{\tau \in \Theta_{n}} Z_{n}(w, \tau) \geq e^{-r}\right) \lesssim r^{-M}
+\]
+
+for every large \(n\) and \(r\). Recalling the definition (4.3), we have \(\left|\partial_{\zeta}^{\gamma} I_{n}(\theta)\right| \lesssim\left|b_{n}^{-1} S_{n}(\theta)\right| \cdot\left|b_{n}^{-1} \partial_{\zeta}^{2} S_{n}(\theta)\right| \cdot\left|b_{n}^{-1} \partial_{\zeta}^{2} S_{n}(\theta)\right|\), from which
+
+\[
+\sup _{n \in \mathbb{N}} E_{0}\left(\sup _{\tau \in \Theta_{1}}\left|\partial_{\zeta}^{\gamma} I_{n}\left(\zeta_{0}, \tau\right)\right|^{K}\right)<\infty
+\]
+
+for every \(K>0\). Moreover,
+
+\begin{align*}
+&\left|b_{n}^{\xi_{1}}\left(I_{n}\left(\zeta_{0}, \tau\right)-I_{0}(\tau)\right)\right| \\
+&= \left|b_{n}^{\xi_{1}}\left\{2 \sum_{k=1}^{p}\left(\frac{1}{b_{n}} \partial_{\zeta} S_{k, n}\left(\zeta_{0}, \tau\right)\right)^{\otimes 2}-I_{0}(\tau)\right\}\right. \\
+&\quad +2 b_{n}^{\xi_{1}-1 / 2} \sum_{k=1}^{p}\left\{a_{n} S_{k, n}\left(\zeta_{0}, \tau\right) \cdot \frac{1}{b_{n}} \partial_{\zeta}^{2} S_{k, n}\left(\zeta_{0}, \tau\right)\right\} \\
+&\left.\quad \leq\left(\left|\frac{1}{b_{n}} \partial_{\zeta} S_{n}\left(\zeta_{0}, \tau\right)\right|+\sum_{k=1}^{p}\left[S_{k, 0}\left(\zeta_{0}, \tau\right)\right]\right) \cdot \sum_{i=1}^{p}\left|b_{n}^{\xi_{1}}\left(\frac{1}{b_{n}} \partial_{\zeta} S_{k, n}\left(\zeta_{0}, \tau\right)-S_{k, 0}^{\prime}\left(\zeta_{0}, \tau\right)\right)\right| \\
+&\quad +b_{n}^{\xi_{1}-1 / 2}\left|a_{n} S_{n}\left(\zeta_{0}, \tau\right)\right|\left|\frac{1}{b_{n}} \partial_{\zeta}^{2} S_{n}\left(\zeta_{0}, \tau\right)\right|
+\end{align*}","Parametric estimation of Le´vy processes 91 (cid:18) (cid:19) it is straightforward under the assumptions to deduce ns∈uNpE0 θs∈uΘp |bεn0{Yn(θ)−Y0(θ)}|K < ∞. (4.9) Further, under (4.6) we have ρ: b−n αi/n2≤f |ρ|≤C τi∈nΘfτ(−Y0(ζ0 +ρ,τ)) (cid:38) ρ: b−n αi/n2≤f |ρ|≤C|ρ|2 ≥ b−n α, from which combined with the present choice of κ it follows that the second 0 term on the right-hand side of (4.8) becomes zero for every n large enough. Let M0 := (M/2)(cid:32){ε0 − (1 − κ0)/2}−1 and not(cid:33)e that b−n 1/2 (cid:46) r−1. Substituting this to- gether with (4.9) into (4.8), we have P0 sup sup Zn(u;τ) ≥ e−r (cid:46) b−n M0{ε0−(1−κ0)/2} (cid:46) r−M u∈Un0(r) τ∈Θτ for every large n and r, achieving the desired bound. (cid:32) (cid:33) Now we turn to prove the bound P0 sup sup Zn(u;τ) ≥ e−r (cid:46) r−M (4.10) u∈Un1(r) τ∈Θτ | | (cid:46) |b−nf1oSrn(eθve)r|y·|bla−nr1g∂eζ3Snna(θnd)|+r. |Rb−ne(cid:32)c1a∂lζliSnng(cid:12)(cid:12)(θth)|e·|dbe−nﬁ1n∂iζ(cid:12)(cid:12)t2iSo(cid:33)nn(θ(4)|.3, )f,rowmewhhaivceh ∂ζΓn(θ) supE0 sup ∂ζΓn(ζ0,τ) K < ∞ (4.11) n∈N τ∈Θτ for every K > 0. Moreover, (cid:12) (cid:40) (cid:18) (cid:19) (cid:41) |bεn1(cid:12)(cid:12)(cid:12) (Γn(ζ0,τ)−Γ0(τ))| ⊗ = bεn1 2k∑=p1 b1n ∂(cid:26)ζSk,n(ζ0,τ) 2 −Γ0(τ) (cid:27)(cid:12)(cid:12)(cid:12)(cid:12) (cid:32)(cid:12)(cid:12)(cid:12)(cid:12)+2bεn1−1/2 k∑=p1 (cid:12)(cid:12)(cid:12)(cid:12) anSk,n(cid:12)(cid:12)(ζ0,τ)· b1n(cid:12)(cid:12)∂(cid:33)ζ2Sk,n((cid:12)(cid:12)(cid:12)(cid:12)ζ0,τ(cid:18)) (cid:19)(cid:12)(cid:12)(cid:12)(cid:12) (cid:46) b1 ∂ζSn(ζ0,τ) + ∑p S(cid:12)(cid:12)(cid:12) (cid:48)k,0(ζ0,τ) · ∑p(cid:12)(cid:12)(cid:12) bεn1 b1 ∂ζSk,n(ζ0,τ)−S(cid:48)k,0(ζ0,τ) n k=1 (cid:12) k=(cid:12)1 n +bεn1−1/2 |anSn(ζ0,τ)| b1 ∂ζ2Sn(ζ0,τ) . n ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",53.05644732250005,1259,False,False,1.196509009009009,0.9289099526066351,0.2782258064516129,0.32701421800947866,0.3006535947712418,211,248,
+text,Black_Ink__2p0pct__100.tar_1506.08805.gz_vectorDM_JHEP_rev_28_ori,/kaggle/working/oprb_test/text/img/Black_Ink__2p0pct__100.tar_1506.08805.gz_vectorDM_JHEP_rev_28_ori.jpg,/kaggle/working/oprb_test/text/gt/Black_Ink__2p0pct__100.tar_1506.08805.gz_vectorDM_JHEP_rev_28_ori.txt,103426,Black_Ink,2p0pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"| Fd1 -> { dL , 0 } , |
+| Fd2 -> { 0 , dR } , |
+| Fu1 -> { uL , 0 } , |
+| Fu2 -> { 0 , uR } , |
+| Fe1 -> { eL , 0 } , |
+| Fe2 -> { 0 , eR } , |
+| Fv -> { vL , 0 } ; |
+|
+DEFINITION [GaugeES] [Additional]= {
+{ LagHC, { Overwrite->True, AddHC->True } },
+{ LagNoHC, { Overwrite->True, AddHC->False } };
+|
+LogNoHC = ( mu2 conj[H] . H - lambdaS conj[H] . H . conj[H] . H + nu2 conj[S] . S - lambdaS conj[S] . S . conj[S] . S . conj[H] . H );
+|
+LogHC = -( Yd conj[H] . d . q + Ye conj[H] . e . l + Yu H . u . q );
+|
+(* Gauge Sector *)
+|
+DEFINITION [EWSB] [GaugeSector] =
+{
+{ ( VR , AW[3] ) , ( VP , VZ ) , ZZ },
+{ ( VX ) , ( VZp ) , Zzp },
+{ ( VWB[1] , WB[2] ) , ( Wp , conj[Wp] . ZW ) };
+|
+(* VEVs --- *)
+|
+DEFINITION [EWSB] [VEVs]=
+{
+{ H0 , vSM , 1 / Sqrt[2] }, { sigmaH , \ imaginary[ ] / Sqrt[2] , { phiH , 1 / Sqrt[2] } },
+{ hs , { X , 1 / Sqrt[2] } , { sigmaS , \ imaginary[ ] / Sqrt[2] , { phiS , 1 / Sqrt[2] } } };
+|
+DEFINITION [EWSB] [MatterSector]=
+{
+{ (* { vl , conj[vl] } , { VL,ZJ } ) }
+{ { phiH , phiS } , { hh,ZH } },
+{ { sigmaH , sigmaS } , { Ah,ZA } },
+{ { { dL } , { conj[dR] } } , { { dL,Vd } , { DR,Ud } } },
+{ { { uL } , { conj[uR] } } , { { UL,Vu } , { UR,Uu } } },
+{ { { el } , { conj[eR] } } , { { EL,Vc } , { ER,Ue } } };
+|
+(* Dirac-Spinors *)
+|
+DEFINITION [EWSB] [DiracSpinors]={
+Fd -> { dL , conj[DR] },
+Fe -> { eL , conj[ER] },
+Fu -> { uL , conj[BR] },
+Fv -> { vL , 0 } };
+|
+DEFINITION [EWSB] [GaugeES]={
+Fd1 -> { FdL , 0 } ,
+Fd2 -> { 0 , FdR } ,
+Fu1 -> { Fu1 , 0 } ,
+Fu2 -> { 0 , Fu2 } ,
+Fe1 -> { Fe1 , 0 } ,
+Fe2 -> { 0 , Fe2 } };
+|
+B.2 SPheno.m","− { } Fd1 > dL, 0 , − { } Fd2 > 0 , dR , − { } Fu1 > uL, 0 , − { } Fu2 > 0 , uR , − { } Fe1 > eL , 0 , − { } Fe2 > 0 , eR , − { }} Fv > vL , 0 ; { DEFINITION[ GaugeES ] [ Additional]= { { − − }} LagHC, Overwrite >True , AddHC >True , { { − − }}} LagNoHC, Overwrite >True , AddHC >False ; − LagNoHC = (mu2 conj [H] .H lambdaH conj [H] .H. conj [H] .H + nu2 conj [ S ] . S − − lambdaS conj [ S ] . S . conj [ S ] . S L3 conj [ S ] . S . conj [H] .H) ; − LagHC = ( Yd conj [H] . d . q + Ye conj [H] . e . l + Yu H. u . q ) ; ∗ ∗ ( Gauge Sector ) DEFINITION[EWSB] [ GaugeSector ] = { {{ } { } } VB,VWB[3] , VP,VZ ,ZZ , {{ } { } } VX , VZp ,ZZp , {{ } { } }} VWB[ 1 ] ,VWB[2] , VWp, conj [VWp] ,ZW ; ∗ −−−−− −−−− ∗ ( VEVs ) DEFINITION[EWSB] [ VEVs]= { { { } { \ } { }} H0, vSM, 1/Sqrt [2] , sigmaH , [ ImaginaryI ]/ Sqrt [2] , phiH , 1/Sqrt [2] , { { } { \ } { }}} hs , vX, 1/Sqrt [2] , sigmaS , [ ImaginaryI ]/ Sqrt [2] , phiS , 1/Sqrt [2] ; DEFINITION[EWSB] [ MatterSector]= { ∗ {{ } { }} ∗ ( vL , conj [vR] , VL,ZM ) {{ } { }} phiH , phiS , hh ,ZH , {{ } { }} sigmaH , sigmaS , Ah,ZA , {{{ } { }} {{ } { }}} dL , conj [dR] , DL,Vd , DR,Ud , {{{ } { }} {{ } { }}} uL , conj [uR] , UL,Vu , UR,Uu , {{{ } { }} {{ } { }}}} eL , conj [eR] , EL,Ve , ER,Ue ; ∗−−−−−−−−−−−−−−−−−−−−−−−−−−−−−−−−−−−−−−−−−−−−−−−−−−−−−−∗ ( ) ∗ − ∗ ( Dirac Spinors ) ∗−−−−−−−−−−−−−−−−−−−−−−−−−−−−−−−−−−−−−−−−−−−−−−−−−−−−−−∗ ( ) { DEFINITION[EWSB] [ DiracSpinors ]= − { } Fd > DL, conj [DR] , − { } Fe > EL, conj [ER] , − { } Fu > UL, conj [UR] , − { }} Fv > vL , 0 ; { DEFINITION[EWSB] [ GaugeES]= − { } Fd1 > FdL, 0 , − { } Fd2 > 0 , FdR , − { } Fu1 > Fu1 , 0 , − { } Fu2 > 0 , Fu2 , − { } Fe1 > Fe1 , 0 , − { }} Fe2 > 0 , Fe2 ; B.2 SPheno.m – 28 – ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",31.45141308150005,729,False,False,0.7181769147788565,0.8243243243243243,0.5735930735930735,0.3978978978978979,0.4698581560283688,666,462,
+text,Through_Stamp__111.tar_1507.04973.gz_NonSolvHam_23_ori,/kaggle/working/oprb_test/text/img/Through_Stamp__111.tar_1507.04973.gz_NonSolvHam_23_ori.jpg,/kaggle/working/oprb_test/text/gt/Through_Stamp__111.tar_1507.04973.gz_NonSolvHam_23_ori.txt,103447,Through_Stamp,N/A,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"Appendix: Notes to aid the referee
+
+Dave Witte Morris
+
+A.23. By remembering, we may assume $\bar{b}=(1,2,3)$. Then, since $\langle\bar{b},\bar{c}\rangle=A_{4}$, we know that 4 is in the support of $\bar{c}$, and that the other two elements of the support are in $\{1,2,3\}$. Therefore, after conjugating by a power of $\bar{b}$, we may assume the support of $\bar{c}$ is $\{1,2,4\}$. So $\bar{c}=(1,2,4)^{\pm1}$.
+
+Since $\langle\bar{a},\bar{b},\bar{c}\rangle=A_{5}$ is transitive on $\{1,2,3,4,5\}$, we know that 5 is in the support of $\bar{a}$. Since $\langle\bar{a},\bar{b}\rangle\neq A_{5}$, we know that the support of $\bar{b}$ does not contain precisely one element of each of the cycles of $\bar{a}$ (and similarly for the support of $\bar{c}$).
+
+If one of the cycles of $\bar{a}$ is disjoint from the support of $\bar{b}$, then the cycle must be $(4,5)$. The support of $\bar{c}$ contains precisely one element of this cycle, and cannot be disjoint from the other cycle, so it must contain the entire cycle. The only 2-element subset of $\{1,2,3\}$ contained in the support of $\bar{c}$ is $\{1,2\}$, so $\bar{a}=(1,2)(3,4)$.
+
+We may now assume that no cycle of $\bar{a}$ is disjoint from the support of $\bar{b}$ or the support of $\bar{c}$. So the cycle $(x,5)$ in $\bar{a}$ must be either $(1,5)$ or $(2,5)$. We may assume it is $(1,5)$ (after conjugating by $(1,2)$ and replacing $\bar{b}$ and $\bar{c}$ by their inverses, if necessary). The other cycle either is $(2,3)$ (in which case, $\langle\overline{a},\overline{c}\rangle=A_{5}$), or is either $(2,4)$ or $(3,4)$ (in which case, $\langle\overline{a},\overline{b}\rangle=A_{5}$), which contradicts the minimality of $\overline{S}$.","Appendix: Notes to aid the referee Dave Witte Morris (cid:104) (cid:105) A.23. By renumbering, we may assume b = (1, 2, 3). Then, since b, c = A , we know that 4 is in { 4 } the support of c, and that the other two elements of the support are in 1, 2, 3 . Therefore, after { } ± conjugating by a power of b, we may assume the support of c is 1, 2, 4 . So c = (1, 2, 4) 1. (cid:104) (cid:105) { } Since a, b, c = A is transitive on 1, 2, 3, 4, 5 , we know that 5 is in the support of a. Since (cid:104) (cid:105) (cid:54) 5 a, b = A , we know that the support of b does not contain precisely one element of each of the 5 cycles of a (and similarly for the support of c). If one of the cycles of a is disjoint from the support of b, then the cycle must be (4, 5). The support of c contains precisely one element of this cycle, and cannot be disjoint from the other cycle, { } so it must contain the entire cycle. The only 2-element subset of 1, 2, 3 contained in the support { } of c is 1, 2 , so a = (1, 2)(3, 4). We may now assume that no cycle of a is disjoint from the support of b or the support of c. So the cycle (x, 5) in a must be either (1, 5) or (2, 5). We may assume it is (1, 5) (after conjugating by (1, 2) and replacing b and c by their inverses, if necessary). The other cycle either is (2, 3) (in (cid:104) (cid:105) (cid:104) (cid:105) which case, a, c = A ), or is either (2, 4) or (3, 4) (in which case, a, b = A ), which contradicts 5 5 the minimality of S. A-16 ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",31.45141308150005,581,False,False,0.45983827493261453,0.4383561643835616,0.8299595141700404,0.5616438356164384,0.6699346405228758,365,247,
+text,Through_Dust__0p5pct__106.tar_1408.4921.gz_Is_f0_1710__a_glueball_15_ori,/kaggle/working/oprb_test/text/img/Through_Dust__0p5pct__106.tar_1408.4921.gz_Is_f0_1710__a_glueball_15_ori.jpg,/kaggle/working/oprb_test/text/gt/Through_Dust__0p5pct__106.tar_1408.4921.gz_Is_f0_1710__a_glueball_15_ori.txt,102753,Through_Dust,0p5pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"which we assign to the physical resonances as follows: $\sigma_{N}^{\prime}\equiv f_{0}(1370),\sigma_{S}^{\prime}\equiv f_{0}(1500),$ and $G\equiv f_{0}(1710).$
+
+4. Decays of the scalar-isoscalar fields into $\rho\rho\rightarrow4\pi$
+
+The decay processes $f_{0}\rightarrow\rho\rho\rightarrow4\pi$ are on the threshold, hence we use for the calculation of the decay widths the spectral function of the $\rho$ meson
+
+$d_{\rho}(X_{m_{\rho}})=N\frac{X_{m_{\rho}}^{2}\Gamma_{\rho\to\pi\pi}(X_{m_{\rho}})}{(X_{m_{\rho}}^{2}-m_{\rho}^{2})^{2}+X_{m_{\rho}}^{2}\Gamma_{\rho\to\pi\pi}^{\prime}(X_{m_{\rho}})\theta(X_{m_{\rho}}-2m_{\pi})}\;,$
+
+where $N$ is a normalization constant. Considering the polarization of the $\rho$ mesons the general amplitude reads
+
+$\left|-i\mathcal{A}_{f_{0}\to\rho\rho}(m_{f_{0}},X_{i,m_{\rho}})\right|^{2}=A_{\rho\rho}^{2}\left[4-\frac{X_{1,m_{\rho}}^{2}+X_{2,m_{\rho}}^{2}}{m_{\rho}^{2}}+\frac{(m_{f_{0}}^{2}-X_{1,m_{\rho}}^{2}-X_{2,m_{\rho}}^{2})^{2}}{4m_{\rho}^{4}}\right]\;,$
+
+where $i=1,2$ and $A_{\rho\rho}$ is one of the corresponding constants
+
+$A_{\sigma_{N}\rho\rho}=\frac{\phi_{N}}{2}\left(h_{1}+h_{2}+h_{3}\right)\;,$
+
+$A_{\sigma_{S}\rho\rho}=\frac{\phi_{S}}{2}h_{1}\;,$
+
+$A_{G\rho\rho}=\frac{m_{\rho}^{2}}{G_{0}}\;.$
+
+The physical amplitudes of the scalar-isoscalar fields read
+
+$\begin{aligned}&\left|-i\mathcal{A}_{\sigma_{N}^{\prime}\to\rho\rho}(m_{f_{0}},X_{i,m_{\rho}})\right|^{2}\\&=[A_{\sigma_{N}\rho\rho}b_{11}+A_{\sigma_{S}\rho\rho}b_{12}+A_{G\rho\rho}b_{13}]^{2}\left[4-\frac{X_{1,m_{\rho}}^{2}+X_{2,m_{\rho}}^{2}}{m_{\rho}^{2}}+\frac{(m_{f_{0}}^{2}-X_{1,m_{\rho}}^{2}-X_{2,m_{\rho}}^{2})^{2}}{4m_{\rho}^{4}}\right]\;,\end{aligned}$
+
+$\begin{aligned}&\left|-i\mathcal{A}_{\sigma_{S}^{\prime}\to\rho\rho}(m_{f_{0}},X_{i,m_{\rho}})\right|^{2}\\&=[A_{\sigma_{N}\rho\rho}b_{21}+A_{\sigma_{S}\rho\rho}b_{22}+A_{G\rho\rho}b_{23}]^{2}\left[4-\frac{X_{1,m_{\rho}}^{2}+X_{2,m_{\rho}}^{2}}{m_{\rho}^{2}}+\frac{(m_{f_{0}}^{2}-X_{1,m_{\rho}}^{2}-X_{2,m_{\rho}}^{2})^{2}}{4m_{\rho}^{4}}\right]\;,\end{aligned}$
+
+$\begin{aligned}&\left|-i\mathcal{A}_{C^{\prime}\to\rho\rho}(m_{f_{0}},X_{i,m_{\rho}})\right|^{2}\\&=[A_{\sigma_{N}\rho\rho}b_{31}+A_{\sigma_{S}\rho\rho}b_{32}+A_{G\rho\rho}b_{33}]^{2}\left[4-\frac{X_{1,m_{\rho}}^{2}+X_{2,m_{\rho}}^{2}}{m_{\rho}^{2}}+\frac{(m_{f_{0}}^{2}-X_{1,m_{\rho}}^{2}-X_{2,m_{\rho}}^{2})^{2}}{4m_{\rho}^{4}+A_{G\rho\rho}b_{33}\right^{2}\left[4-\frac{X_{1}pi}}^{2}+X_{2,m_{\rho}}^{2}}{m_{\rho}^{2}}+\frac{(m_{f_{0}}^{2}-X_{1,m_{\rho}}^{2}-X_{2,m_{\rho}}^{2})^{2}}{4m_{\rho}^{4}}\right]}\;.\end{aligned}$
+
+The formula for the decays of the scalar-isoscalar fields into $\rho$ mesons and $4\pi$, respectively, reads","16 (cid:48) ≡ (cid:48) ≡ ≡ which we assign to the physical resonances as follows: σ f (1370), σ f (1500), and G f (1710). N 0 S 0 → 0 4. Decays of the scalar-isoscalar ﬁelds into ρρ 4π → → The decay processes f ρρ 4π are on the threshold, hence we use for the calculation of the decay widths the 0 spectral function of the ρ meson d (X ) = N −Xm2 ρΓρ→ππ(Xmρ) θ(X − 2m ) , (B49) ρ mρ (X2 m2)2 + X2 Γ2→ (X ) mρ π mρ ρ mρ ρ ππ mρ where N is a normalization constant. Consider(cid:34)ing the polarization of the ρ mesons the general(cid:35)amplitude reads (cid:12) (cid:12) (cid:12) (cid:12) − − −iA → (m , X ) 2 = A2 4 − X12,mρ + X22,mρ + (m2f0 X12,mρ X22,mρ)2 , (B50) f0 ρρ f0 i,mρ ρρ m2 4m4 ρ ρ where i = 1, 2 and A is one of the corresponding constants ρρ φ A = N (h + h + h ) , (B51) σNρρ 2 1 2 3 φ A = S h , (B52) σSρρ 2 1 m2 A = 1 . (B53) Gρρ G 0 The physical amplitudes of the scalar-isoscalar ﬁelds read (cid:12) (cid:12) (cid:12) (cid:12) (cid:34) (cid:35) − A 2 i (cid:48) → (m , X ) σN ρρ f0 i,mρ − − − X2 + X2 (m2 X2 X2 )2 = [A b + A b + A b ]2 4 1,mρ 2,mρ + f0 1,mρ 2,mρ , (B54) σNρρ 11 σSρρ 12 Gρρ 13 m2 4m4 ρ ρ (cid:12) (cid:12) (cid:12) (cid:12) (cid:34) (cid:35) − A 2 i (cid:48) → (m , X ) σS ρρ f0 i,mρ − − − X2 + X2 (m2 X2 X2 )2 = [A b + A b + A b ]2 4 1,mρ 2,mρ + f0 1,mρ 2,mρ , (B55) σNρρ 21 σSρρ 22 Gρρ 23 m2 4m4 ρ ρ (cid:12) (cid:12) (cid:12) (cid:12) (cid:34) (cid:35) − A 2 i (cid:48)→ (m , X ) G ρρ f0 i,mρ − − − X2 + X2 (m2 X2 X2 )2 = [A b + A b + A b ]2 4 1,mρ 2,mρ + f0 1,mρ 2,mρ . (B56) σNρρ 31 σSρρ 32 Gρρ 33 m2 4m4 ρ ρ The formula for the decays of the scalar-isoscalar ﬁelds into ρ mesons and 4π, respectively, reads ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",57.387363491499855,1272,False,False,1.1056955093099672,0.8057553956834532,0.7663551401869159,0.19664268585131894,0.31297709923664124,417,107,
+nontext,Black_Ink__2p0pct__10.tar_1801.04078.gz_E1SpinFlip_sub_37_ori,/kaggle/working/oprb_test/nontext/img/Black_Ink__2p0pct__10.tar_1801.04078.gz_E1SpinFlip_sub_37_ori.jpg,/kaggle/working/oprb_test/nontext/gt/Black_Ink__2p0pct__10.tar_1801.04078.gz_E1SpinFlip_sub_37_ori.txt,103019,Black_Ink,2p0pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"FIG. 5: Diagonal and spin-flip parts of the first-order exchange energy for the dimer of ground-state oxygen molecules (3Σ−g) for four basic geometric configurations. For the X-shape configurations, the absolute value of the spin-flip term is shown, hence the dip around 7a0 corresponding to a change of sign from positive (for small R) to negative.
+H
+X
+T
+L
+Energy [meV]
+1000
+10
+1
+1e-05
+10000
+100
+1
+1e-05
+100000
+10
+1
+1e-05
+5 6 7 8 9 5 6 7 8 9 5 6 7 8 9 5 6 7 8 9
+R [a.u.]","FIG. 5: Diagonal and spin-ﬂip parts of the ﬁrst-order exchange energy for the dimer of − ground-state oxygen molecules (3Σ ) for four basic geometric conﬁgurations. For the g X-shape conﬁgurations, the absolute value of the spin-ﬂip term is shown, hence the dip around 7a corresponding to a change of sign from positive (for small R) to negative. 0 1000 1000 E(10) exch,diag 100 100 E(10) exch,1flip 10 10 1 1 0.1 0.1 H 0.01 0.001 X 0.01 0.0001 0.001 1e−05 5 6 7 8 9 5 6 7 8 9 10000 100000 1000 10000 1000 100 100 10 10 1 1 L 0.1 T 0.1 0.01 0.01 0.001 0.001 5 6 7 8 9 5 6 7 8 9 R [a.u.] 38 ]Vem[ ygrenE ##LTFigure## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",57.387363491499855,192,False,False,0.3463855421686747,0.4076923076923077,0.9263157894736842,0.676923076923077,0.7822222222222223,130,95,
+text,Black_Ink__1p0pct__1.tar_1801.00303.gz_GalvinWindingNumber_6_ori,/kaggle/working/oprb_test/text/img/Black_Ink__1p0pct__1.tar_1801.00303.gz_GalvinWindingNumber_6_ori.jpg,/kaggle/working/oprb_test/text/gt/Black_Ink__1p0pct__1.tar_1801.00303.gz_GalvinWindingNumber_6_ori.txt,103602,Black_Ink,1p0pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"We then generalise this for removing any number of points. For all $n \in \{1, 2, ..., r-2\}$, we can remove $n-1$ points from $\mathcal{P}$, using abuse of notation to label the $r-n$ points left as $t_1, ..., t_{r-n}$. Then there exists $j_n \in \{1, ..., r-n\}$ such that
+
+\begin{equation}
+||\gamma||^p_{p, [t_{j_n-1}, t_{j_n+1}]} \leq \frac{2}{r-n} ||\gamma||^p_{p, [0,1]}.
+\end{equation}
+
+Removing $r-2$ points from $\mathcal{P}$, we are left with the path $\gamma^{P\setminus\{t_1,t_2,...,t_{r-2}\}}$. As the partition only has three points left, and
+
+\begin{equation}
+\gamma^{P\setminus\{t_1,t_2,...,t_{r-2}\}}(t_0) = \gamma^{P\setminus\{t_1,t_2,...,t_{r-2}\}}(t_r),
+\end{equation}
+
+the path only has two points left. Therefore,
+
+\begin{equation}
+\eta(\gamma^{P\setminus\{t_1,t_2,...,t_{r-2}\}}, (x,y)) = 0
+\end{equation}
+
+for all $(x,y)$ outside $\gamma^{P\setminus\{t_1,t_2,...,t_{r-2}\}}$. It is then clear that for all $(x,y)$ outside $\gamma^P$, we have
+
+\begin{equation}
+\begin{split}
+\eta(\gamma^P, (x,y)) &= (\eta(\gamma^P, (x,y)) - \eta(\gamma^{P\setminus\{t_{j_1}\}}, (x,y)) \\
+&+ (\eta(\gamma^{P\setminus\{t_{j_1}\}}, (x,y)) - \eta(\gamma^{P\setminus\{t_{j_1},t_{j_2}\}}, (x,y))) \\
+&+ ... \\
+&+ (\eta(\gamma^{P\setminus\{t_{j_1},t_{j_2},...,t_{j_{r-3}}\}}, (x,y)) - \eta(\gamma^{P\setminus\{t_{j_1},t_{j_2},...,t_{j_{r-2}}\}}, (x,y))).
+\end{split}
+\end{equation}
+
+Therefore, by an extension of the Minkowski inequality (4) to $r-2$ functions,
+
+\begin{equation}
+\begin{split}
+(\iint_{\mathbb{R}^2} |\eta(\gamma^P, (x,y))|^q dx dy)^{1/q} \\
+\leq (\iint_{\mathbb{R}^2} |\eta(\gamma^P, (x,y)) - \eta(\gamma^{P\setminus\{t_{j_1}\}}, (x,y))|^q dx dy)^{1/q} \\
++ (\iint_{\mathbb{R}^2} |\eta(\gamma^{P\setminus\{t_{j_1}\}}, (x,y)) - \eta(\gamma^{P\setminus\{t_{j_1},t_{j_2}\}}, (x,y))|^q dx dy)^{1/q} \\
++ ... \\
++ (\iint_{\mathbb{R}^2} |\eta(\gamma^{P\setminus\{t_{j_1},t_{j_2},...,t_{j_{r-3}}\}}, (x,y)) - \eta(\gamma^{P\setminus\{t_{j_1},t_{j_2},...,t_{j_{r-2}}\}}, (x,y))|^q dx dy)^{1/q}.
+\end{split}
+\end{equation}
+
+We can now create the inequality which forms the base of the final proof.","∈ We then generalise this for removing any number of points. For all n { − } − P 1, 2, ..., r 2 , we can remove n 1 points from , using abuse of notation to − ∈ { − } label the r n points left as t , ..., t − . Then there exists j 1, ..., r n 1 r n n such that || || ≤ 2 || || γ p − γ p . (10) p,[tjn−1,tjn+1] r n p,[0,1] − P P\{ } Removing r 2 points from , we are left with the path γ tj1,tj2,...,tjr−2 . As the partition only has three points left, and P\{ } P\{ } γ tj1,tj2,...,tjr−2 (t0) = γ tj1,tj2,...,tjr−2 (tr), the path only has two points left. Therefore, P\{ } η(γ tj1,tj2,...,tjr−2 , (x, y))) = 0 (11) P\{ } for all (x, y) outside γ tj1,tj2,...,tjr−2 . It is then clear that for all (x, y) P outside γ , we have P P − P\{ } η(γ , (x, y)) = (η(γ , (x, y)) η(γ tj1 ), (x, y)) P\{ } − P\{ } +(η(γ tj1 , (x, y)) η(γ tj1,tj2 , (x, y))) (12) +... P\{ } − P\{ } +(η(γ tj1,tj2,...,tjr−3 , (x, y)) η(γ tj1,tj2,...,tjr−2 , (x, y))). − (cid:90)T(cid:90)herefore, by an extension of the Minkowski inequality (4) to r 2 func- tions, | P | ( (cid:90)(cid:90)η(γ , (x, y)) q dx dy)1/q R 2 ≤ | P − P\{ } | ((cid:90)(cid:90) η(γ , (x, y)) η(γ tj1 , (x, y)) q dx dy)1/q R 2 | P\{ } − P\{ } | + ( η(γ tj1 , (x, y)) η(γ tj1,tj2 , (x, y)) q dx dy)1/q (cid:90)(cid:90) R 2 + ... | P\{ } − P\{ } | + ( η(γ tj1,tj2,...,tjr−3 , (x, y)) η(γ tj1,tj2,...,tjr−2 , (x, y)) q dx dy)1/q. R 2 (13) We can now create the inequality which forms the base of the ﬁnal proof. 7 ##LTLine##",39.41176484350012,931,False,False,0.7561475409836066,0.6804733727810651,0.5141509433962265,0.3224852071005917,0.39636363636363636,338,212,
+nontext,Through_Dust__1p0pct__107.tar_1507.03120.gz_arxiv_24_ori,/kaggle/working/oprb_test/nontext/img/Through_Dust__1p0pct__107.tar_1507.03120.gz_arxiv_24_ori.jpg,/kaggle/working/oprb_test/nontext/gt/Through_Dust__1p0pct__107.tar_1507.03120.gz_arxiv_24_ori.txt,103680,Through_Dust,1p0pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"Figure 2: (Color online) Concurrence for a transmitted (reflected) electron C_T (C_R) in red (blue) continuous line, and the probability of success in red (blue) dashed line as a function of the applied electric potential V_0, following the charge and spin post-selection protocol. The magnetic impurities are located on a GaAs quantum wire, with coupling constant J = 4 eVÅ and ballistic electron energy of ε = 100 meV for a separation distance of a) x_0 = 6 nm and b) x_0 = 10 nm.","a) b) Figure 2: (Color online) Concurrence for a transmitted (reﬂected) electron C (C ) in red (blue) T R continuous line, and the probability of success in red (blue) dashed line as a function of the applied electric potential V , following the charge and spin post-selection protocol. The magnetic impurities 0 are located on a GaAs quantum wire, with coupling constant J = 4 eV˚A and ballistic electron energy of (cid:15) = 100 meV for a separation distance of a) x = 6 nm and b) x = 10 nm. 0 0 25 ##LTFigure## ##LTFigure## ##LTFigure##",39.41176484350012,127,False,False,0.14602587800369685,0.21212121212121213,0.9176470588235294,0.7878787878787878,0.8478260869565216,99,85,
+text,White_Whitener__1p0pct__104.tar_1606.00966.gz_2017.02.23_5_ori,/kaggle/working/oprb_test/text/img/White_Whitener__1p0pct__104.tar_1606.00966.gz_2017.02.23_5_ori.jpg,/kaggle/working/oprb_test/text/gt/White_Whitener__1p0pct__104.tar_1606.00966.gz_2017.02.23_5_ori.txt,104042,White_Whitener,1p0pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"where
+
+\begin{align*}
+a_k(v|w) &= \text{str}_\mathfrak{g}((\operatorname{ad}v)p_+(\operatorname{ad}w)) + k(v|w), \\
+b_k(v|w) &= \text{str}_\mathfrak{g}(p_+(\operatorname{ad}v)(\operatorname{ad}w)) + k(v|w)
+\end{align*}
+
+for $v,w\in\mathfrak{g}$ and $p_+\colon\mathfrak{g}\to\mathfrak{g}_+$ is a projection map. Since $H(C^-)=\mathbb{C}$, $H(C^k(\mathfrak{g},f;\Gamma))=H(C_k)$. Moreover, $H^n(C_k)=0$ for all $n\neq 0$, see [KW2, KW3]. Therefore
+
+\[
+\mathcal{W}^k(\mathfrak{g},f;\Gamma)=H(C_k)=H^{0}(C_k).
+\]
+
+Let $C'_k$ be a vertex subalgebra of $C_k$ generated by $J^u(z)$ for all $u\in\mathfrak{g}_{\leq 0}$ and $\varphi^\alpha(z)$ for all $\alpha\in\Delta_{>0}$. Since $d_{st(0)}=0$ and by the above formulas, the vertex superalgebra $C'_k$ is a complex with the differential $d_{st(0)}$. We have
+
+\begin{equation}
+C_k=C'_k\otimes F(\mathfrak{g}_{\frac{1}{2}}).
+\end{equation}
+
+Let $V^{\tau_k}(\mathfrak{g}_{\leq 0})$ be a vertex subalgebra of $C'_k$ generated by $J^u(z)$ for all $u\in\mathfrak{g}_{\leq 0}$ and $V^{\tau_k}(\mathfrak{g}_0)$ be a vertex subalgebra generated by $J^u(z)$ for all $u\in\mathfrak{g}_0$. Then
+
+\begin{equation}
+C_k^{(0)}=V^{\tau_k}(\mathfrak{g}_{\leq 0})\otimes F(\mathfrak{g}_{\frac{1}{2}}),
+\end{equation}
+\begin{equation}
+d_{st(0)}(V^{\tau_k}(\mathfrak{g}_0)\otimes F(\mathfrak{g}_{\frac{1}{2}}))=0.
+\end{equation}
+
+Provided that $k+h^\vee\neq 0$, define
+
+\begin{equation}
+\epsilon=\frac{1}{k+h^\vee},\quad J^u(z)=\epsilon J^u(z),\quad\bar{\Phi}_\alpha(z)=\epsilon\Phi_\alpha(z)
+\end{equation}
+
+for $u\in\mathfrak{g}_{\leq 0}$ and $\alpha\in\Delta_{\frac{1}{2}}$.
+
+Lemma 2.1. Suppose $k+h^\vee\neq 0$ and replace $f$ by $\epsilon^{-1}f$. Then
+
+\begin{align*}
+[\bar{J}^u_\lambda\bar{J}^v] &= \epsilon(\bar{J}^{[u,v]}+\bar{\tau}_e(u|v)\lambda),\quad [\varphi^\alpha,\lambda]\bar{J}^u]=\epsilon\sum_{\beta\in\Delta_{>0}}c^{\alpha}_{u,\beta}\varphi^\beta,\\
+[\bar{\Phi}_{\alpha\lambda}\bar{\Phi}_\beta] &= \epsilon\cdot\chi([e_\alpha,e_\beta]),\quad [\bar{J}^u_\lambda\bar{\Phi}_\alpha]=[\varphi^\alpha,\lambda\varphi^\beta]=[\varphi^\alpha,\lambda\bar{\Phi}_\beta]=0,\\
+[d_{st\lambda}J^u] &= -\sum_{\substack{\alpha\in\mathfrak{I}\\ \alpha\in\Delta_{\geq 0}}}(-1)^{p(\alpha)}c^{\alpha}_{u,\beta}:\bar{J}^{e_\alpha}\varphi^\beta:+\sum_{\beta\in\Delta_{>0}}(\bar{a}_e(u|e_\beta)\partial+\bar{b}_e(u|e_\beta)\lambda)\varphi^\beta,\\
+[d_{ne\lambda}\bar{J}^u] &= \sum_{\substack{\beta\in\Delta_{\geq 0}\\ \alpha\in\Delta_{\frac{1}{2}}}}c^{\alpha}_{u,\beta}:\bar{\Phi}_\alpha\varphi^\beta;,\quad[d_{\chi\lambda}\bar{J}^u]=\sum_{\beta\in\Delta_{\geq 0}}\chi([u,e_\beta])\varphi^\beta,\\
+[d_{st\lambda}\varphi^\alpha] &= \frac{1}{2}\sum_{\beta,\gamma\in\Delta_{>0}}(-1)^{p(\alpha,\gamma)}c^{\alpha}_{\beta,\gamma}:\varphi^\beta\varphi^\gamma;,\quad[d_{ne\lambda}\bar{\Phi}_\alpha]=\sum_{\beta\in\Delta_{\frac{1}{2}}}\chi([e_\beta,e_\alpha])\varphi^\beta,\\
+[d_{ne\lambda}\varphi^\alpha] &= [d_{st\lambda}\varphi^\alpha]=[d_{st\lambda}\bar{\Phi}_\alpha]=[d_{\chi\lambda}\bar{\Phi}_\alpha]=0,
+\end{align*}","6 NAOKI GENRA where | | a (v w) = str ((ad v)p (ad w)) + k(v w), k g + | | b (v w) = str (p (ad v)(ad w)) + k(v w) k g + ∈ → − C for v, w g and p : g g is a projection map. Since H(C ) = , H(Ck(g, f; Γ)) = + + (cid:54) H(C ). Moreover, Hn(C ) = 0 for all n = 0, see [KW2, KW3]. Therefore k k W k(g, f; Γ) = H(C ) = H0(C ). k k (cid:48) ∈ Let C be a vertex subalgebra of C generated by Ju(z) for all u g≤ and k ∈ k 0 ϕα(z) for all α ∆ . Since d 2 = 0 and by the above formulas, the vertex (cid:48) >0 st(0) superalgebra C is a complex with the diﬀerential d . We have k st(0) (cid:48) ⊗ (2.3) C = C F(g ). k k 1 2 (cid:48) ∈ Let V τk(g≤0) be a vertex subalgebra of Ck generated by Ju(z) for all u ∈g≤0 and V τk(g0) be a vertex subalgebra of V τk(g≤0) generated by Ju(z) for all u g0. Then ⊗ (2.4) Ck(0) = V τk(g≤0) F(g1 ), ⊗ 2 (2.5) dst(0)(V τk(g0) F(g1 )) = 0. 2 ∨ (cid:54) Provided that k + h = 0, deﬁne 1 (cid:15) = k + h∨ , J¯u(z) = (cid:15)Ju(z), Φ¯α(z) = (cid:15)Φα(z) ∈ ∈ for u g≤ and α ∆ . 0 1 2 (cid:88) ∨ (cid:54) − Lemma 2.1. Suppose k + h = 0 and replace f by (cid:15) 1f. Then | [J¯uJ¯v] = (cid:15)(J¯[u,v] + τ¯ (u v)λ), [ϕα J¯u] = (cid:15) cα ϕβ, λ (cid:15) λ u,β ∈ β ∆>0 (cid:88)· (cid:88) [Φ¯ Φ¯ ] = (cid:15) χ([e , e ]), [J¯uΦ¯ ] = [ϕα ϕβ] = [ϕα Φ¯ ] = 0, αλ β α β λ α λ λ β − − | | [d J¯u] = ( 1)p(α)cα : J¯eαϕβ : + (a¯ (u e )∂ + b¯ (u e )λ)ϕβ, stλ u,β (cid:15) β (cid:15) β ∈ ∈ (cid:88)β∈ ∪∆>0 β ∆>0 (cid:88) α I ∆≤0 [d J¯u] = cα : Φ¯ ϕβ :, [d J¯u] = χ([u, e ])ϕβ, neλ u,β α χλ β ∈ (cid:88) ∈(cid:88) β ∈∆>0 β ∆>0 α ∆1 2 −1 − [d ϕα] = ( 1)p(α)p(β)cα : ϕβϕγ :, [d Φ¯ ] = χ([e , e ])ϕβ, stλ 2 ∈ β,γ neλ α ∈ β α β,γ ∆>0 β ∆1 2 [d ϕα] = [d ϕα] = [d Φ¯ ] = [d Φ¯ ] = 0, neλ χλ stλ α χλ α ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",55.77060388799987,1341,False,False,1.2141280353200883,0.8340336134453782,0.45664739884393063,0.16596638655462184,0.24345146379044683,476,173,
+text,Sim__11.tar_1801.04607.gz_algopoly_23_ori,/kaggle/working/oprb_test/text/img/Sim__11.tar_1801.04607.gz_algopoly_23_ori.jpg,/kaggle/working/oprb_test/text/gt/Sim__11.tar_1801.04607.gz_algopoly_23_ori.txt,104058,Sim,N/A,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"Then $q(0)=1$ by definition. Moreover,
+\begin{align*}
+\max_{1\le t\le n}|q(t)| &\le \max_{-1\le t\le 1}\frac{|T_{d+1}(t)|}{|T_{d+1}\binom{n+1}{n-1}|}\\
+&\le \frac{1}{|T_{d+1}\binom{n+1}{n-1}|}\\
+&= \frac{1}{T_{d+1}\binom{n+1}{n-1}},
+\end{align*}
+where the last two steps use (2.6) and (2.9), respectively.
+$\square$
+
+It is well known [49, Theorem 1.10] that among all polynomials of degree at most $d$ that are bounded on $[-1,1]$ in absolute value by 1, the Chebyshev polynomial $T_d$ takes on the largest possible value at every point of $[1,\infty)$. Using this fact, it is straightforward to verify that Lemma 3.3 gives the best possible bound on $\epsilon$ in terms of $n$ and $d$.
+
+Corollary 3.4. For any real $n>1$, there is an (explicitly given) univariate polynomial $p$ of degree at most $\sqrt{2(n-1)}$ such that
+\begin{equation}
+\frac{1}{2t}\le p(t)\le \frac{1}{t},\quad 1\le t\le n.
+\end{equation}
+
+Proof: By Proposition 2.6,
+\begin{equation}
+T_{\lfloor\sqrt{2(n-1)}\rfloor+1}\binom{n+1}{n-1}\ge 5.
+\end{equation}
+As a result, it suffices to invoke Lemma 3.3 with $d=\lfloor\sqrt{2(n-1)}\rfloor$.
+$\square$
+
+We now construct approximations for $p^{-1}$ of the reciprocal function, focusing this time on absolute rather than relative error. Here, we are interested only in approximation in the neighborhood of 1. In the following construction, increasing the approximant's degree makes the neighborhood larger and the approximation more accurate.
+
+Lemma 3.5. Let $d\ge 1$ be a given integer. Then for every integer $D\ge 0$, there is an (explicitly given) polynomial $p$ with
+\begin{align}
+\left|\frac{1}{p}-p(t)\right| &\le |1-t|^{D+1}\binom{D+d}{d}d,\quad t\in\left[\frac{d}{d+D},2-\frac{d}{d+D}\right],\\
+|p(t)| &\le \binom{D+d}{d},\quad t\in[0,2],\\
+\deg p &\le D.
+\end{align}","24 ALEXANDER A. SHERSTOV Then q(0) = 1 by deﬁnition. Moreover, (cid:12) (cid:0) (cid:1)(cid:12) (cid:12) (cid:12) | | | | (cid:54) T (t) 1m(cid:54)ta(cid:54)xn q(t) −(cid:12)(cid:12)m1(cid:54)atx(cid:54)(cid:0)1 Td+(cid:1)d(cid:12)(cid:12)1+1nn−+11 (cid:54) 1 T (cid:0) n−+1(cid:1) d+1 n 1 1 = , T n−+1 d+1 n 1 where the last two steps use (2.6) and (2.9), respectively. It is well known [49, Theorem 1.10] that among all polynomials of degree at most − d that are bounded on [ 1, 1] in absolute value by 1, the Chebyshev polynomial ∞ T takes on the largest possible value at every point of [1, ). Using this fact, it d is straightforward to verify that Lemma 3.3 gives the best possible bound on (cid:15) in terms of n and d. (cid:112) Corollary 3.4. For any real n > 1, there is an (explicitly given) univariate poly- − nomial p of degree at most 2(n 1) such that 1 (cid:54) (cid:54) 1 (cid:54) (cid:54) p(t) , 1 t n. 2t t (cid:18) (cid:19) Proof. By Proposition 2.6, √ n + 1 (cid:62) T(cid:98) − (cid:99) − 5. (cid:112) 2(n 1) +1 n 1 (cid:98) − (cid:99) As a result, it suﬃces to invoke Lemma 3.3 with d = 2(n 1) . We now construct approximants for powers of the reciprocal function, focusing this time on absolute rather than relative error. Here, we are interested only in approximation in the neighborhood of 1. In the following construction, increasing the approximant’s degree makes the neighborhood larger and the approximation more accurate. Lemma 3.5. Let d (cid:62) 1 be a given integer. Then for every integer D (cid:62) 0, there is an (expli(cid:12)citly given(cid:12)) polynomial (cid:18)p with (cid:19) (cid:20) (cid:21) (cid:12) (cid:12) (cid:12) (cid:12) (cid:12) (cid:12) 1 − (cid:18) (cid:54) | (cid:19)− | D + d ∈ d − d p(t) 1 t D+1 d, t , 2 , (3.7) td d d + D d + D | | (cid:54) D + d ∈ p(t) , t [0, 2], (3.8) d (cid:54) deg p D. (3.9) ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",55.77060388799987,662,False,False,0.4761003312825367,0.5416666666666666,0.7324561403508771,0.4638888888888889,0.5680272108843537,360,228,
+text,Black_Ink__2p0pct__10.tar_1801.04095.gz_PapierIndicesGroupes_13_ori,/kaggle/working/oprb_test/text/img/Black_Ink__2p0pct__10.tar_1801.04095.gz_PapierIndicesGroupes_13_ori.jpg,/kaggle/working/oprb_test/text/gt/Black_Ink__2p0pct__10.tar_1801.04095.gz_PapierIndicesGroupes_13_ori.txt,104179,Black_Ink,2p0pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"\begin{align*}
+\eta_i &= \frac{1}{p\text{Var}(Y)}\sum_{u\subset-i}\left(\frac{p-1}{|u|}\right)^{-1}(V_{u\cup\{i\}}-V_u) \\
+&= \frac{1}{p\text{Var}(Y)}\sum_{u\subset-i}\left(\frac{p-1}{|u|}\right)^{-1}\sum_{j=1}^k(V_{(u\cup j)\cap C_j}-V_{u\cap C_j}) \\
+&= \frac{1}{p\text{Var}(Y)}\sum_{u\subset-i}\left(\frac{p-1}{|u|}\right)^{-1}\left(\sum_{j\neq j(i)}V_{u\cap C_j}-V_{u\cap C_j}\right)+\left(V_{(u\cup i)\cap C_{j(i)}}-V_{u\cap C_{j(i)}}\right) \\
+&= \frac{1}{p\text{Var}(Y)}\sum_{u\subset C_{j(i)}-i}\left(\frac{p-1}{|\mathfrak{I}^u|}\right)^{-1}(V_{(u\cup i)\cap C_{j(i)}}-V_{u\cap C_{j(i)}}) \\
+&= \frac{1}{p\text{Var}(Y)}\sum_{u\subset C_{j(i)}-i}\sum_{v\subset-C_{j(i)}}\left(\frac{p-1}{|u\cup v|}\right)^{-1}(V_{(u\cup v\cup i)\cap C_{j(i)}}-V_{u\cup v\cap C_{j(i)}}) \\
+&= \frac{1}{p\text{Var}(Y)}\sum_{u\subset C_{j(i)}-i}\sum_{v\subset-C_{j(i)}}\left(\frac{p-1}{|u|+|v|}\right)^{-1}(V_{u\cup\{i\}}-V_u) \\
+&= \frac{1}{p\text{Var}(Y)}\sum_{u\subset C_{j(i)}-i}\sum_{j=0}^{p-|C_{j(i)}|}\binom{p-|C_{j(i)}|}{j}\left(\frac{p-1}{|u|+j}\right)^{-1}(V_{u\cup\{i\}}-V_u).
+\end{align*}
+
+It remains to prove the following equation:
+
+\begin{equation}
+\frac{1}{p}\sum_{j=0}^{p-|C_{j(i)}|}\binom{p-|C_{j(i)}|}{j}\left(\frac{p-1}{|u|+j}\right)^{-1}=\frac{1}{|C_{j(i)}|}\binom{C_{j(i)}-1}{|u|}^{-1}.
+\tag{17}
+\end{equation}
+
+In the interest of simplifying notation, until the end of the proof, we will write $u$ (resp. $c$) instead of $|u|$ (resp. $C_{j(i)}$). We can verify that the equation (17) is equivalent to the following equations:
+
+\begin{align*}
+&\frac{1}{p}\sum_{j=0}^{p-c}\frac{(p-c)!}{j!(p-c-j)!}\frac{(u+j)!(p-1-u-j)!}{(p-1)!}=\frac{1}{c}\frac{u!(c-1-u)!}{(c-1)!} \\
+\iff &\sum_{j=0}^{p-c}\binom{u+j}{u}\binom{p-1-u-j}{c-u-1}=\binom{\rho}{c}.
+\tag{18}
+\end{align*}
+
+We will show (18). Now, we can remark that we have:
+
+\begin{equation}
+\frac{x^c}{(1-x)^{c+1}}=x\frac{x^u}{(1-x)^{u+1}}\frac{x^{c-u-1}}{(1-x)^{c-u}}.
+\tag{19}
+\end{equation}","(cid:18) (cid:19) (cid:88) − − 1 p 1 1 − η = (cid:18) | | (cid:19) (V ∪{ } V ) i pVar(Y ) (cid:88)⊂− u (cid:88)u i u u i − − 1 p 1 1 k −   = pVar(Y ) (cid:88)⊂− (cid:18) |u| (cid:19) (V(cid:88)(u∪i)∩Cj Vu∩Cj) u i j=1   − − 1 p 1 1 − − = (cid:18) | | (cid:19) V ∩ V ∩ + (V ∪{ } ∩ V ∩ ) pVar(Y ) (cid:88)⊂− u (cid:54) u Cj u Cj (u i ) Cj(i) u Cj(i) u i j=j(i) − − = pVa1r(Y ) ⊂−(cid:88) p|u|1 (cid:88)1 (V((cid:18)u∪{i})∩C(cid:19)j(i) − Vu∩Cj(i)) u i − − 1 p 1 1 − = (cid:18)| ∪ | (cid:19) (V ∪ ∪{ } ∩ V ∪ ∩ ) pVar(Y ) ⊂(cid:88) − ⊂(cid:88)− u v (u v i ) Cj(i) u v Cj(i) u Cj(i) i v Cj(i) − − 1 p 1 1 − = pVar(Y ) ⊂(cid:88) − (cid:88)⊂− (cid:18) |u| + |v|(cid:19) (cid:18) (Vu∪{(cid:19)i} Vu) u Cj(i) i v Cj(i) 1 p−|Cj(i)| p − |C | p − 1 −1 − = j(i) | | (V ∪{ } V ). pVar(Y ) ⊂ − j u + j u i u u Cj(i) i j=0 It remains to prove the following equation: (cid:18) (cid:19) (cid:18) (cid:19) (cid:18) (cid:19) (cid:88) 1 p−|Cj(i)| p − |C | p − 1 −1 1 C − 1 −1 j(i) | | = | | j(|i) | . (17) p j u + j C u j(i) j=0 In the interest of simplifying notation, until the end of the proof, we will | | write u (resp. c) instead of u (resp. C ). We can verify that the equation j(i) (17) is equivalent to the following equations: (cid:88) − − − − − − − p c 1 (p c)! (u + j)!(p 1 u j)! 1 u!(c 1 u)! (cid:18) −(cid:19) (cid:18)− (cid:19) − (cid:18) (cid:19) = − (cid:88) p j!(p c j)! (p 1)! c (c 1)! j=0 p−c − − − ⇐⇒ u + j p 1 u j p − − = . (18) u c u 1 c j=0 We will show (18). Now, we can remark that we have: − − xc xu xc u 1 − = x − − − . (19) (1 x)c+1 (1 x)u+1 (1 x)c u 14 ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",65.73272117049987,978,False,False,0.8774928774928775,0.8803827751196173,0.43859649122807015,0.11961722488038277,0.18796992481203006,418,114,
+text,White_Whitener__2p0pct__105.tar_1408.4478.gz_wmern_23_ori,/kaggle/working/oprb_test/text/img/White_Whitener__2p0pct__105.tar_1408.4478.gz_wmern_23_ori.jpg,/kaggle/working/oprb_test/text/gt/White_Whitener__2p0pct__105.tar_1408.4478.gz_wmern_23_ori.txt,104460,White_Whitener,2p0pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"$\begin{aligned}&\geqslant \int_{\Sigma_{r_{1}}} \chi J_{\mu}^{T}[\psi] n^{\mu} d \hat{\mu}_{g_{\mathbb{R}}}+\int_{\Sigma_{r_{1}}} \chi J_{\mu}^{N}[\psi] n^{\mu} d \hat{\mu}_{g_{\mathbb{R}}}+ \\&+\int_{\tau_{1}}^{\tau_{2}} \int_{\Sigma_{r_{1}}}|\chi| F \cdot N \psi d \hat{\mu}_{g_{\mathbb{R}}}+\int_{\tau_{1}}^{\tau_{2}} \int_{\Sigma_{r_{1}}}|\chi| F \cdot T \psi d \hat{\mu}_{g_{\mathbb{R}}}+ \\&\quad+\left|\int_{\tau_{1}}^{\tau_{2}} \int_{\Sigma_{r_{1}}}|\nabla \chi| \cdot J^{N, \beta-\frac{1}{2}}[\psi] n^{\mu} d \hat{\mu}_{g_{\mathbb{R}}}\right|.\end{aligned}$
+
+First we note that we can apply Cauchy-Schwarz and estimate 6.8 for the term $\int_{\tau_{1}}^{\tau_{2}} \int_{\Sigma_{r_{1}}} \chi|F \cdot T \psi| d \hat{\mu}_{g_{\mathbb{R}}}$ for some $\eta>0$ as follows:
+
+$\begin{aligned}&\int_{\tau_{1}}^{\tau_{2}} \int_{\Sigma_{r_{1}}} \chi|F \cdot T \psi| d \hat{\mu}_{g_{\mathbb{R}}} \leqslant \int_{\tau_{1}}^{\tau_{2}} \int_{\Sigma_{r_{1}}} |F \cdot T \psi| d \hat{\mu}_{g_{\mathbb{R}}} \leqslant \\&\leqslant \int_{\tau_{1}}^{\tau_{2}} \int_{\Sigma_{r_{1}}} r^{1+\eta}|F|^{2} d \hat{\mu}_{g_{\mathbb{R}}}+\int_{\tau_{1}}^{\tau_{2}} \int_{\Sigma_{r_{1}}} \frac{(T \psi)^{2}}{r^{1+\eta}} d \hat{\mu}_{g_{\mathbb{R}}} \lesssim R_{0} \\&\lesssim_{R_{0}} \int_{\Sigma_{r_{1}}} J_{\mu}^{T}[\psi] n^{\mu} d \hat{\mu}_{g_{\mathbb{R}}}+\int_{\tau_{1}}^{\tau_{2}} \int_{S_{r_{1}}} |F|^{2} d \hat{\mu}_{g_{\mathbb{R}}}+\int_{\tau_{1}}^{\tau_{2}} \int_{N_{r_{1}}} r^{1+\eta}|F|^{2} d \hat{\mu}_{g_{\mathbb{R}}}.\end{aligned}$
+
+We note also that the last term of (6.17) can be bounded as well by the three last terms of (6.18), just by noticing that we can apply estimate 6.8 to it as well because of Corollary 10.1 of [2] (which is a pointwise estimate) and because $supp(|\nabla \psi|) \subset\{A \leqslant r \leqslant A+1\}$.
+
+Hence we can rewrite (6.17) as follows:
+
+$\begin{aligned}&\int_{\Sigma_{r_{2}} \cap\{r \leqslant A\}} J_{\mu}^{N}[\psi] n^{\mu} d \hat{\mu}_{g_{\mathbb{R}}}+\int_{\tau_{1}}^{\tau_{2}} \int_{\Sigma_{r_{2}} \cap\{r \leqslant A\}}\left((T \psi)^{2}+\sqrt{D}(Y \psi)^{2}\right) d \hat{\mu}_{g_{\mathbb{R}}} \lesssim_{R_{0}} \\&\lesssim_{R_{0}} \int_{\Sigma_{r_{1}}} J_{\mu}^{N}[\psi] n^{\mu} d \hat{\mu}_{g_{\mathbb{R}}}+\int_{\tau_{1}}^{\tau_{2}} \int_{S_{r_{1}}} |F|^{2} d \hat{\mu}_{g_{\mathbb{R}}}+\int_{\tau_{1}}^{\tau_{2}} \int_{N_{r_{1}}} r^{1+\eta}|F|^{2} d \hat{\mu}_{g_{\mathbb{R}}}+ \\&\quad+\int_{\tau_{1}}^{\tau_{2}} \int_{\Sigma_{r_{2}} \cap\{r \leqslant R_{0}\}}|F \cdot N \psi| d \hat{\mu}_{g_{\mathbb{R}}}.\end{aligned}$
+
+Since $\int_{\Sigma_{r_{2}}} J_{\mu}^{T}[\psi] n^{\mu} d \hat{\mu}_{g_{\mathbb{R}}}$ is positive on both sides of (6.19) and as $J^{T}$ behaves approximately like $J^{N}$ a w.r.t. horizon we have that:
+
+$\int_{\Sigma_{r_{2}}} J_{\mu}^{T}[\psi] n^{\mu} d \hat{\mu}_{g_{\mathbb{R}}}+\int_{\Sigma_{r_{2}} \cap\{r \leqslant A\}} J_{\mu}^{N}[\psi] n^{\mu} d \hat{\mu}_{g_{\mathbb{R}}} \approx \int_{\Sigma_{r_{2}}} J_{\mu}^{N}[\psi] n^{\mu} d \hat{\mu}_{g_{\mathbb{R}}}.$
+
+By applying the result of Proposition 6 we have that (6.19) becomes:
+
+$\int_{\Sigma_{r_{2}}} J_{\mu}^{N}[\psi] n^{\mu} d \hat{\mu}_{g_{\mathbb{R}}}+\int_{\tau_{1}}^{\tau_{2}} \int_{\Sigma_{r_{2}} \cap\{r \leqslant A\}}\left((T \psi)^{2}+\sqrt{D}(Y \psi)^{2}\right) d \hat{\mu}_{g_{\mathbb{R}}} \lesssim_{R_{0}}$","(cid:90) (cid:90) (cid:46) χJT [ψ]nµd˚µ + χJN[ψ]nµd˚µ + µ gΣ µ gΣ Στ1 Στ1 (cid:90) (cid:90) (cid:90) (cid:90) τ2 τ2 + χ|F · Nψ|d˚µgR + χ|F · Tψ|d˚µgR+ τ1 Στ(cid:48) τ1 Στ(cid:48) (cid:12) (cid:12) + (cid:12)(cid:12)(cid:12)(cid:12)(cid:90)τ1τ2 (cid:90)Στ(cid:48) |∇χ| · JN,δ,−12 [ψ]nµd˚µgR(cid:12)(cid:12)(cid:12)(cid:12) . First we note that we can apply Cauchy-Schwarz and estimate (6.8) for the term (cid:82) (cid:82) ττ12 Στ(cid:48) χ|F · Tψ|d˚µgR for some η > 0 as follows: (cid:90) (cid:90) (cid:90) (cid:90) τ2 (cid:54) τ2 (cid:54) χ|F · Tψ|d˚µgR |F · Tψ|d˚µgR (6.18) τ1 Στ(cid:48) τ1 Στ(cid:48) (cid:90) (cid:90) (cid:90) (cid:90) (cid:54) τ2 τ2 (Tψ)2 (cid:46) τ1 Στ(cid:48) r1+η|F|2d˚µgR + τ1 Στ(cid:48) r1+η d˚µgR R0 (cid:90) (cid:90) (cid:90) (cid:90) (cid:90) (cid:46) τ2 τ2 JT [ψ]nµd˚µ + |F|2d˚µ + r1+η|F|2d˚µ . R0 µ gΣ gS gN Στ1 τ1 Sτ(cid:48) τ1 Nτ(cid:48) We note also that the last term of (6.17) can be bounded as well by the three last terms of (6.18), just by noticing that we can apply estimate (6.8) to it as well because of Corollary 10.1 of [2] (which is a pointwise estimate) and because (cid:54) (cid:54) supp(|∇χ|) ⊂ {A r A + 1}. Hence we can rewrite (6.17) as follows: (cid:90) (cid:90) τ2 (cid:90) (cid:16) √ (cid:17) (cid:46) ∩{ (cid:54) } JµN[ψ]nµd˚µgΣ + ∩{ (cid:54) } (Tψ)2 + D(Y ψ)2 d˚µgR R0 Στ2 r A τ1 Στ(cid:48) r A (6.19) (cid:90) (cid:90) (cid:90) (cid:90) (cid:90) (cid:46) τ2 τ2 JN[ψ]nµd˚µ + |F|2d˚µ + r1+η|F|2d˚µ + R0 µ gΣ gS gN Στ1 τ1 Sτ(cid:48) τ1 Nτ(cid:48) (cid:90) (cid:90) τ2 + ∩{ (cid:54) } |F · Nψ|d˚µgR. τ1 Στ(cid:48) r R0 (cid:82) Since JT [ψ]nµd˚µ is positive we add it on both sides of (6.19) and as JT Στ2 µ gΣ behaves approximately like JN away from the horizon we have that: (cid:90) (cid:90) (cid:90) JT [ψ]nµd˚µ + JN[ψ]nµd˚µ ≈ JN[ψ]nµd˚µ . µ gΣ ∩{ (cid:54) } µ gΣ µ gΣ Στ2 Στ2 r A Στ2 By applying the result of Proposition 6 we have that (6.19) becomes: (cid:90) (cid:90) τ2 (cid:90) (cid:16) √ (cid:17) (cid:46) JµN[ψ]nµd˚µgΣ + ∩{ (cid:54) } (Tψ)2 + D(Y ψ)2 d˚µgR R0 (6.20) Στ2 τ1 Στ(cid:48) r A 24 ##LTLine## ##LTLine## ##LTLine## ##LTLine##",65.73272117049987,1567,False,False,1.1577212806026365,0.7324675324675325,0.375,0.2727272727272727,0.3157894736842105,385,280,
+text,Black_Ink__2p0pct__10.tar_1701.04468.gz_DualityVertexArxivSubmissionDraft4_51_ori,/kaggle/working/oprb_test/text/img/Black_Ink__2p0pct__10.tar_1701.04468.gz_DualityVertexArxivSubmissionDraft4_51_ori.jpg,/kaggle/working/oprb_test/text/gt/Black_Ink__2p0pct__10.tar_1701.04468.gz_DualityVertexArxivSubmissionDraft4_51_ori.txt,104599,Black_Ink,2p0pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"Note that one can also check that
+
+\[
+(z - q^2)(\tilde{R}(q^{-2}) \otimes \text{Id}_2)(\text{Id}_2 \otimes R(z))(\tilde{R}(q^{-2}) \otimes \text{Id}_2)
+\]
+
+has rank 2 at \( z \to q^2 \), and that the resulting matrix satisfies
+
+\[
+Q^2 = \frac{1 - q^6}{1 + q^2} Q.
+\]
+
+**A.2 S(z) for l = m = 2, n = 1**
+
+For \( l = m = 2 \) and \( n = 1 \) the action of \( R(z) \) is given by (replacing \( z = -\alpha q^4 \))
+
+\[
+R(z)(|02\rangle \otimes |02\rangle) = |02\rangle \otimes |02\rangle,
+\]
+\[
+R(z)(|20\rangle \otimes |20\rangle) = |20\rangle \otimes |20\rangle,
+\]
+\[
+R(z)(|02\rangle \otimes |11\rangle) = \frac{q^{-2}(1 + \alpha q^4)}{1 + \alpha}|02\rangle \otimes |11\rangle + \frac{(1 - q^4)\alpha}{1 + \alpha}|11\rangle \otimes |02\rangle,
+\]
+\[
+R(z)(|02\rangle \otimes |20\rangle) = q^{-1}\frac{(1 + \alpha q^4)(1 + \alpha q^4)}{(1 + \alpha q^2)(1 + \alpha)}|02\rangle \otimes |20\rangle + \frac{q^{6}z - 2q^3z + q^4 + q^2z^2 - 2q^2z + z}{(1 + \alpha q^2)(1 + \alpha)}(1 + \alpha q^4)\alpha|11\rangle \otimes |11\rangle
+\]
+\[
++ \frac{(1 - q^4)(1 - q^4)q^2\alpha^2}{(1 + \alpha q^2)(1 + \alpha)}|20\rangle \otimes |02\rangle,
+\]
+\[
+R(z)(|11\rangle \otimes |20\rangle) = \frac{\alpha(1 - q^4)}{1 + \alpha}|20\rangle \otimes |11\rangle + \frac{q^{-2}(1 + \alpha q^4)}{1 + \alpha}|11\rangle \otimes |20\rangle,
+\]
+\[
+R(z)(|11\rangle \otimes |11\rangle) = -\frac{q^{-5}(1 - q^4)(1 + \alpha q^4)}{(1 + \alpha q^2)(1 + \alpha)}|02\rangle \otimes |20\rangle + \frac{q^{6}z - 2q^3z + q^4 + q^2z^2 - 2q^2z + z}{(q^2(1 + \alpha q^2))(q^4(1 + \alpha))}(11\rangle \otimes |11\rangle
+\]
+\[
++ \frac{q^{-1}(1 - q^4)(1 + \alpha q^4)\alpha}{(1 + \alpha q^2)(1 + \alpha)}|20\rangle \otimes |02\rangle,
+\]
+\[
+R(z)(|11\rangle \otimes |02\rangle) = \frac{q^2(1 + \alpha q^4)}{q^4(1 + \alpha)}|11\rangle \otimes |02\rangle - \frac{1 - q^4}{q^4(1 + \alpha)}|02\rangle \otimes |11\rangle,
+\]
+\[
+R(z)(|20\rangle \otimes |02\rangle) = \frac{q^{-4}(1 + \alpha q^4)(1 + \alpha q^4)}{(1 + \alpha q^2)(1 + \alpha)}|20\rangle \otimes |02\rangle - \frac{q^{-5}(1 + q^2)(1 - q^4)(1 + \alpha q^4)}{(1 + \alpha q^2)(1 + \alpha)}|11\rangle \otimes |11\rangle
+\]
+\[
++ q^{-6}\frac{(1 - q^4)(1 - q^4)}{(1 + \alpha q^2)(1 + \alpha)}|02\rangle \otimes |20\rangle,
+\]
+\[
+R(z)(|20\rangle \otimes |11\rangle) = \frac{q^{-2}(1 + \alpha q^4)}{1 + \alpha}|20\rangle \otimes |11\rangle - \frac{1 - q^4}{q^4(1 + \alpha)}|11\rangle \otimes |20\rangle,
+\]
+
+where \( |\alpha\rangle \) with \( \alpha = (\alpha_1, \alpha_2) \) is denoted by \( |\alpha_1\alpha_2\rangle \). Now since
+
+\[
+\text{Ga}(|\alpha_1\alpha_2\rangle \otimes |\beta_1\beta_2\rangle) = q^{-\alpha_1\beta_2}|\alpha_1\alpha_2\rangle \otimes |\beta_1\beta_2\rangle + 3\alpha_1^{-1}(\alpha_1\alpha_2 \otimes |\beta_1\beta_2\rangle) = q^{\alpha_2\beta_1}|\alpha_1\alpha_2\rangle \otimes |\beta_1\beta_2\rangle,
+\]","Note that one can also check that − − ⊗ ⊗ − ⊗ (z q2)(Rˇ(q 2) Id )(Id R(z))(Rˇ(q 2) Id ) 2 2 2 → has rank 2 at z q2, and that the resulting matrix satisﬁes − 1 q6 Q2 = Q. 1 + q2 A.2 S(z) for l = m = 2, n = 1 − For l = m = 2 and n = 1 the action of R(z) is given by (replacing z = αq4) | (cid:105) ⊗ | (cid:105) | (cid:105) ⊗ | (cid:105) | (cid:105) ⊗ | (cid:105) | (cid:105) ⊗ | (cid:105) R(z)( 02 02 ) = 02 02 , R(z)( 20 20 ) = 20 20 , − − | (cid:105) ⊗ | (cid:105) q 2(1 + αq4)| (cid:105) ⊗ | (cid:105) (1 q4)α| (cid:105) ⊗ | (cid:105) R(z)( 02 11 ) = 02 11 + 11 02 , 1 + α 1 + α − − | (cid:105) ⊗ | (cid:105) − (1 + αq4)(1 + αq6)| (cid:105) ⊗ | (cid:105) q 1(1 + q2)(1 q4)(1 + αq4)α| (cid:105) ⊗ | (cid:105) R(z)( 02 20 ) = q 4 02 20 + 11 11 (1 + αq2)(1 + α) (1 + αq2)(1 + α) − − (1 q2)(1 q4)q2α2 | (cid:105) ⊗ | (cid:105) + 20 02 , (1 + αq2)(1 + α) − − | (cid:105) ⊗ | (cid:105) α(1 q4)| (cid:105) ⊗ | (cid:105) q 2(1 + αq4)| (cid:105) ⊗ | (cid:105) R(z)( 11 20 ) = 20 11 + 11 20 , 1 + α 1 + α − − − − | (cid:105) ⊗ | (cid:105) −q 5(1 q2)(1 + αq4)| (cid:105) ⊗ | (cid:105) q6z 2q4z + q4 + q2z2 2q2z + z | (cid:105) ⊗ | (cid:105) R(z)( 11 11 ) = 02 20 + 11 11 (1 + αq2)(1 + α) (q2(1 + αq2))(q4(1 + α)) − − q 1(1 q2)(1 + αq4)α| (cid:105) ⊗ | (cid:105) + 20 02 , (1 + αq2)(1 + α) − | (cid:105) ⊗ | (cid:105) q2(1 + αq4)| (cid:105) ⊗ | (cid:105) − 1 q4 | (cid:105) ⊗ | (cid:105) R(z)( 11 02 ) = 11 02 02 11 , q4(1 + α) q4(1 + α) − − − | (cid:105) ⊗ | (cid:105) q 4(1 + αq4)(1 + αq6)| (cid:105) ⊗ | (cid:105) − q 5(1 + q2)(1 q4)(1 + αq4)| (cid:105) ⊗ | (cid:105) R(z)( 20 02 ) = 20 02 11 11 (1 + αq2)(1 + α) (1 + αq2)(1 + α) − − − (1 q2)(1 q4) | (cid:105) ⊗ | (cid:105) + q 6 02 20 , (1 + αq2)(1 + α) − − | (cid:105) ⊗ | (cid:105) q 2(1 + αq4)| (cid:105) ⊗ | (cid:105) − 1 q4 | (cid:105) ⊗ | (cid:105) R(z)( 20 11 ) = 20 11 11 20 , 1 + α q4(1 + α) | (cid:105) | (cid:105) where α with α = (α , α ) is denoted by α α . No(cid:102)w since 1 2 1 2 Ga(|α α (cid:105) ⊗ |β β (cid:105)) = q−α1β2|α α (cid:105) ⊗ |β β (cid:105), Ga−1(|α α (cid:105) ⊗ |β β (cid:105)) = qα2β1|α α (cid:105) ⊗ |β β (cid:105), 1 2 1 2 1 2 1 2 1 2 1 2 1 2 1 2 52 ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",56.29949898149994,1367,False,False,0.9021879021879022,0.8473684210526315,0.30670103092783507,0.20877192982456141,0.24843423799582465,570,388,
+text,Sim__11.tar_1801.04512.gz_Boundary_Regularity_for_Asymptotically_Hyperbolic_Metrics_with_Smooth_Weyl_Curvature_17_ori,/kaggle/working/oprb_test/text/img/Sim__11.tar_1801.04512.gz_Boundary_Regularity_for_Asymptotically_Hyperbolic_Metrics_with_Smooth_Weyl_Curvature_17_ori.jpg,/kaggle/working/oprb_test/text/gt/Sim__11.tar_1801.04512.gz_Boundary_Regularity_for_Asymptotically_Hyperbolic_Metrics_with_Smooth_Weyl_Curvature_17_ori.txt,105245,Sim,N/A,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"V. Let D = V ∩ ∂M be the boundary portion. Now we have g ∈ C^(m+2,α)(D), h ∈ C^(m+2,α)(D), W ∈ C^(m,α)(V).
+
+5.1 Regularity of the metric
+
+Step 1: regularity of the Ricci curvature.
+
+We begin with (2.5) and the right side of (2.5) are in C^(m−2,α).
+
+On ∂M, we already derive the formulas of R̅_αβ in section 3. As H = g^(ij)A_ij, and A_ij = 1/2(g^(00))^(1/2)g^(βγ)(∂_βg_ij − ∂_ig_ji − ∂_jg_ii) ∈ C^(m−1,α)(D). Then the Dirichlet condition of R̅_ij and R̅_00 given by (4.4) and (4.25) shows that
+
+R̅_ij ∈ C^(m−1,α)(D), R̅_00 ∈ C^(m−1,α)(D),
+
+By standard elliptic regularity theory,
+
+R̅_ij ∈ C^(m−1,α)(V), R̅_00 ∈ C^(m−1,α)(V),
+
+Then by the Neumann boundary conditions on R̅_0i given by (4.26), we also have R̅_0i ∈ C^(m−1,α)(V) since N(R̅_0i) ∈ C^(m−2,α)(D).
+
+In the following, we prove that g_αβ ∈ C^(m+1,α)(V) when R_αβ ∈ C^(m−1,α)(V). If it holds, we can get that g_αβ ∈ C^(m+2,α)(V) by repeating the steps.
+
+Step 2: regularity of g_ij.
+
+In harmonic coordinates, we have
+
+Δg_ij = −2R_ij + Q(g, ∂g)
+
+Here Q is a 1st derivative of g. So Δg_ij ∈ C^(m−1,α)(V), together with the boundary condition g_ij = h_ij ∈ C^(m+2,α)(D). We get g_ij ∈ C^(m+1,α)(V).
+
+Step 3: regularity of g_0β.
+
+In section 4, we obtain the Neumann boundary condition of g^(0β) which contain H. Sense H ∈ C^(m−1,α), we can't improve the regularity of g^(0β) in this condition. Now we are going to calculate the oblique derivative of g_0β on ∂M. As g^(0α)g_αβ = δ^0_β,","∩ ∈ ∈ V. Let D = V ∂M be the boundary portion. Now we have g Cm,α(V ), h ∈ Cm+2,α(D), W Cm,α(V ). 5.1 Regularity of the metric Step 1: regularity of the Ricci curvature. − We begin with (2.5) and the right side of (2.5) are in Cm 2,α. On ∂M, we already derive the formulas of R in section 3. As H = gijA , αβ ij − − ∈ − and Aij = 12(g00)12 g0β(∂βgij ∂igβj ∂jgβi) Cm 1,α(D). Then the Dirichlet condition of R and R given by (4.4 and (4.25 shows that ij 00 ∈ − ∈ − R Cm 1,α(D), R Cm 1,α(D). ij 00 By standard elliptic regularity theory, ∈ − ∈ − R Cm 1,α(V ), R Cm 1,α(V ). ij 00 Then by the Neumann boundary conditions on R given by (4.26), we also have ∈ − ∈ − 0i R Cm 1,α(V ) since N(R ) Cm 2,α(D). 0i 0i ∈ ∈ − In the following, we prove that g Cm+1,α(V ) when R Cm 1,α(V ). If it ∈ αβ αβ holds, we can get that g Cm+2,α(V ) by repeating the steps. αβ Step 2: regularity of g . ij In harmonic coordinates, we have − ∆g = 2R + Q(g, ∂g) ij ij ∈ − Here Q is a 1st term of g. So ∆g Cm 1,α(V ), together with the boundary ∈ ij ∈ condition g = h Cm+2,α(D). We get g Cm+1,α(V ). ij ij ij Step 3: regularity of g . 0β In section 4, we obtain the Neumann boundary condition of g0β which contain ∈ − H. Sense H Cm 1,α, we can’t improve the regularity of g0β in this condition. Now we are going to calculate the oblique derivative of g on ∂M. As g0αg = 0β αβ δ0, β 18 ##LTLine## ##LTLine##",56.29949898149994,621,False,False,0.27213352685050796,0.43450479233226835,0.7854251012145749,0.6198083067092651,0.6928571428571428,313,247,
+text,Sim__11.tar_1801.04578.gz_FixedAngleArxive_9_ori,/kaggle/working/oprb_test/text/img/Sim__11.tar_1801.04578.gz_FixedAngleArxive_9_ori.jpg,/kaggle/working/oprb_test/text/gt/Sim__11.tar_1801.04578.gz_FixedAngleArxive_9_ori.txt,105381,Sim,N/A,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"10 CRISTÓBAL J. MEROÑO
+
+3. ESTIMATES OF THE SPHERICAL OPERATOR
+
+In order to prove the estimates of the $\widetilde{Q}_{\theta,2}$ operator given by Theorem 1.3, we are going to bound the $B_{\theta,2}$ operators, introduced in the previous section, with the help of Proposition 2.4. We begin in this section with estimates for the spherical operator defined in (2.16). These estimates will be useful in the following section to bound the operator $P_{\theta}$ given in (2.17). To simplify notation, as in (1.3), we define
+
+(3.1) $\widetilde{S}_{\theta,r}(q)(\eta):=\chi(\eta)S_{\theta,r}(q)(\eta), \quad \text { and } \quad \widetilde{P}_{\theta}(q)(\eta):=\chi(\eta)P_{\theta}(q)(\eta).$
+
+Lemma 3.1. Let $n \geq 2$ and $q \in W_1^{\beta,2}(\mathbb{R}^n)$ with $\beta \geq 0$. Then if $0 \leq \varepsilon < 1$, the estimate
+
+(3.2) $\|k^{\gamma} \widetilde{S}_{\theta,r}(q)\|_{L_{\xi}^{2}} \leq C(1+r)^{-\gamma}\|q\|_{W_1^{\beta,2}}^{2},$
+
+holds when
+
+(3.3) $\begin{cases}\alpha \leq \beta+(\beta-(n-3)/2)-\varepsilon, & \text { if } \quad (n-3)/2+\varepsilon<(\beta-1)/2, \\ \alpha<\beta+1-\varepsilon, & \text { if } \quad (\beta-1)/2 \leq \beta<\infty,\end{cases}$
+
+for some real number $\gamma>0$ (possibly depending on $\beta$).
+
+To simplify later computations we define the operator
+
+$\widetilde{K}_r(g_1,g_2)(\eta)=\chi(\eta)K_r(g_1,g_2)(\eta),$
+
+where
+
+$K_r(g_1,g_2)(\eta):=\frac{1}{k} \int_{\Gamma_r(-2k\theta)}|g_1(\xi)||g_2(\eta-\xi)|d\sigma_{r\tilde{k}}(\xi).$
+
+Then we have that
+
+$\left|\widetilde{S}_{\theta,r}(q)(\eta)\right| \leq \frac{1}{1+r} \widetilde{K}_r(\widetilde{q},\widetilde{q})(\eta),$
+
+and therefore the proof of Lemma 3.1 is an immediate consequence of the following lemma taking $\gamma=1-\lambda$.
+
+Lemma 3.2. Let $n \geq 2$ and $f_1,f_2 \in W_1^{\beta,2}(\mathbb{R}^n)$ with $\beta \geq 0$. Then if $0 \leq \varepsilon < 1$, the estimate
+
+(3.4) $\|k^{\lambda} \widetilde{K}_r(\widetilde{f}_1,\widetilde{f}_2)\|_{L_{\xi}^{2}} \leq C(1+r)^{\lambda}\|f_1\|_{W_1^{\beta,2}}\|f_2\|_{W_1^{\beta,2}},$
+
+holds when $\alpha$ is in the range given in (3.3), for some real number $0<\lambda<1$ (possibly depending on $\beta$).","10 CRISTO´BAL J. MERON˜O 3. Estimates of th(cid:101)e spherical operator In order to prove the estimates of the Q operator given by Theorem 1.3, we are θ,2 going to bound the B operators, introduced in the previous section, with the θ,2 help of Proposition 2.4. We begin in this section with estimates for the spherical operator deﬁned in (2.16). These estimates will be useful in the following section to bound the operator P given in (2.17). To simplify notation, as in (1.3), we deﬁne θ (cid:101) (cid:101) (3.1) S (q)(η) := χ(η)S (q)(η), and P (q)(η) := χ(η)P (q)(η). θ,r θ,r θ θ Lemma 3.1. Let n ≥ 2 and q ∈ Wβ,2(Rn) with β ≥ 0. Then if 0 ≤ ε < 1, the 1 estimate (cid:101) (cid:107) (cid:107) ≤ − (cid:107) (cid:107) (3.2) kεS (q) C(1 + r) γ q 2 , θ,r L2α W1β,2 holds whe(cid:40)n ≤ − − − − − α β + (β (n 3)/2) ε, if (n 3)/2 + ε < β < (n 1)/2, (3.3) − − ≤ ∞ α < β + 1 ε, if (n 1)/2 β < , for some real number γ > 0 (possibly depending on β). (cid:101) To simplify later computations we deﬁne the operator K (g , g )(η) = χ(η)K (g , g )(η), r 1 2ˆ r 1 2 where 1 | || − | Kr(g1, g2)(η(cid:12)(cid:12)(cid:12)(cid:101)) := k Γr(cid:12)(cid:12)(cid:12)(−2kθ) g1((cid:101)ξ) (cid:98)g2(cid:98)(η ξ) dσrk(ξ). Then we have that ≤ 1 S (q)(η) K (q, q)(η), θ,r 1 + r r and therefore the proof of Lemma 3.1 is an immediate consequence of the following − lemma taking γ = 1 λ. Lemma 3.2. Let n ≥ 2 and f , f ∈ Wβ,2(Rn) with β ≥ 0. Then if 0 ≤ ε < 1, the 1 2 1 estimate (cid:101) (cid:98) (cid:98) (cid:107) (cid:107) ≤ (cid:107) (cid:107) (cid:107) (cid:107) (3.4) kεK (f , f ) C(1 + r)λ f f , r 1 2 L2α 1 W1β,2 2 W1β,2 holds when α is in the range given in (3.3), for some real number 0 < λ < 1 (possibly depending on β). ##LTLine## ##LTLine##",37.40231263850001,868,False,False,0.6331802525832376,0.5730027548209367,0.6610169491525424,0.4297520661157025,0.5208681135225377,363,236,
+nontext,Black_Ink__2p0pct__100.tar_1408.1580.gz_windfarm_7_ori,/kaggle/working/oprb_test/nontext/img/Black_Ink__2p0pct__100.tar_1408.1580.gz_windfarm_7_ori.jpg,/kaggle/working/oprb_test/nontext/gt/Black_Ink__2p0pct__100.tar_1408.1580.gz_windfarm_7_ori.txt,105464,Black_Ink,2p0pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"E. BOLKER, J. HATCH, AND C. ZARA
+
+Cape Wind computed and estimated mortality probabilities as a function of flight bearing, survival probability p=0.95 for a single encounter
+
+flight bearing
+
+0.070
+
+0.060
+
+0.050
+
+0.040
+
+0.030
+
+0.020
+
+0.010
+
+0.000
+
+computed value (1-p)(E bar)
+
+Figure 3. Estimated and computed mortality probabilities.
+
+gray and dark areas are different but the computations for E(θ) and M(θ) are the same.
+
+Figure 4. Side view when birds tend to fly above turbine centers.
+
+A second feature allows you to evaluate the model when birds fly at an angle to the wind. In that case the birds see ellipses rather than circles. Their view is shown in Figure 5.
+
+Figure 5. Side view when birds fly at an angle to the wind.
+
+5. TABLESHEET","8 E. BOLKER, J. HATCH, AND C. ZARA Cape Wind computed and estimated mortality probabilities as a function of flight bearing, survival probability p=0.95 for a single encounter 0.070 0.060 bility 0.050 a b 0.040 o pr ality 0.030 ort 0.020 m 0.010 0.000 0 20 40 60 80 100 120 140 160 180 flight bearing computed value (1-p)(E bar) Figure 3. Estimated and computed mortality probabilities. ¯ gray and dark areas are diﬀerent but the computations for E(θ) and ¯ M(θ) are the same. 2B L(θ) 2R Figure 4. Side view when birds tend to ﬂy above tur- bine centers. A second feature allows you to evaluate the model when birds ﬂy at an angle to the wind. In that case the birds see ellipses rather than circles. Their view is shown in Figure 5. 2B L(θ) 2R Figure 5. Side view when birds ﬂy at an angle to the wind. 5. The spreadsheet ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTLine## ##LTLine## ##LTLine##",37.40231263850001,215,False,False,0.2239297475301866,0.25925925925925924,0.9841269841269841,0.7654320987654321,0.861111111111111,162,126,
+text,Black_Ink__1p0pct__10.tar_1401.6447.gz_Version_II_10_ori,/kaggle/working/oprb_test/text/img/Black_Ink__1p0pct__10.tar_1401.6447.gz_Version_II_10_ori.jpg,/kaggle/working/oprb_test/text/gt/Black_Ink__1p0pct__10.tar_1401.6447.gz_Version_II_10_ori.txt,105584,Black_Ink,1p0pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"\begin{equation}
+\sum_{k=1}^{n}h^{2}\|(D_{x_{k}}I-A_{k})e^{d_{0}(x)/h}\varphi^{h,\Omega}\|_{L^{2}(\Omega;\mathbb{C}^{2})}^{2}\leq h\int_{B_{0}(\sqrt{h}C)}|\varphi^{h,\Omega}(x)|^{2}dx,
+\tag{4.12}
+\end{equation}
+
+then the Poincaré estimate gives
+
+\begin{equation}
+\int_{\Omega}e^{2d_{0}(x)/h}|\varphi^{h,\Omega}(x)|^{2}dx\leq h^{-1}C\int_{B_{0}(\sqrt{h}C)}|\varphi^{h,\Omega}(x)|^{2}dx.
+\tag{4.13}
+\end{equation}
+
+Let $\chi$ a smooth cut-off function satisfying
+
+\begin{equation}
+\chi(x)=1\text{ if }d_{0}(x)\leq(S_{0}+\eta_{0})\text{ and }\chi(x)=0\text{ if }x\notin\Omega.
+\end{equation}
+
+Then the function
+
+\begin{equation}
+\varphi^{h,\theta}(x)=\sum_{\omega\in\Gamma}e^{i\theta(x-\omega)}\chi(x-\omega)\varphi^{h,\Omega}(x-\omega)
+\end{equation}
+
+is $\Gamma$-periodic and satisfies
+
+\begin{equation}
+\begin{split}
+&P^{h}(x,h(D-\theta))-E_{\Omega}^{h}\varphi^{h,\theta}(x)=r^{h,\theta}\text{ and }\left\Vert r^{h,\theta}\right\Vert_{L^{2}(\overline{\mathbb{W}}^{n};\mathbb{C}^{2})}\leq Ce^{-(S_{0}+\eta_{0})/(2h)}\left\Vert \varphi^{h,\theta}\right\Vert_{L^{2}(\overline{\mathbb{W}}^{n};\mathbb{C}^{2})}\\
+&\text{and}\\
+&<r^{h,\theta}\left\vert\varphi^{h,\theta}\right\vert_{L^{2}(\overline{\mathbb{W}}^{n};\mathbb{C}^{2})}=\\
+&\sum_{\omega,\rho\in\Gamma_{0}}e^{i\theta(\rho-\omega)}\int_{\overline{\mathbb{W}}^{n}}([P^{h}(x,hD);\chi]\varphi^{h,\Omega})(x-\omega).\overline{(\chi\varphi^{h,\Omega})(x-\rho)}dx
+\end{split}
+\tag{4.14}
+\end{equation}
+
+with $\Gamma_{0}=\{0,\pm\beta_{1},\ldots,\pm\beta_{n}\}$ and
+
+\begin{equation}
+[P^{h}(x,hD);\chi]=-2h^{2}i\sum_{k=1}^{n}\partial_{x_{k}}\chi(D_{x_{k}}I-A_{k})-h^{2}\Delta\chi I.
+\end{equation}
+
+So
+
+\begin{equation}
+\left\vert\frac{1}{\left\Vert\varphi^{h,\theta}\right\Vert_{L^{2}(\overline{\mathbb{W}}^{n};\mathbb{C}^{2})}^{2}}<r^{h,\theta}\left\vert\varphi^{h,\theta}\right\vert_{L^{2}(\overline{\mathbb{W}}^{n};\mathbb{C}^{2})}\right\vert\leq Ce^{-S_{0}/h}.
+\tag{4.15}
+\end{equation}
+
+The proof comes easily from (4.12) and (4.13) as in [Ou] or in [He].
+
+Using the same argument of [He-Sj-1] as in the proof of (4.10), we get that
+
+\begin{equation}
+\left\vert E^{h,\theta}-E_{\Omega}^{h}-\tau^{h,\theta}\right\vert\leq Ce^{-(S_{0}+\eta_{0})/h},
+\tag{4.16}
+\end{equation}
+
+with $\tau^{h,\theta}=\frac{1}{\left\Vert\varphi^{h,\theta}\right\Vert_{L^{2}(\overline{\mathbb{W}}^{n};\mathbb{C}^{2})}^{2}}<r^{h,\theta}\left\vert\varphi^{h,\theta}\right\vert_{L^{2}(\overline{\mathbb{W}}^{n};\mathbb{C}^{2})}$.
+
+Theorem 4.2 follows from (4.15) and (4.16) $\square$","(cid:90) (cid:88) n (cid:107) − (cid:107) ≤ | | h2 (DxkI Ak)ed0(x)/hϕh,Ω 2L2(Ω;C2) hC √ ϕh,Ω(x) 2dx, (4.12) k=1 B0( hC) (cid:90) (cid:90) then the Poincar´e estimate gives | | ≤ − | | e2d0(x)/h ϕh,Ω(x) 2dx h 1C √ ϕh,Ω(x) 2dx. (4.13) Ω B0( hC) Let χ a smooth cut-oﬀ function satisfying ≤ ∈ χ(x) = 1 if d (x) (S + η )/2 and χ(x) = 0 if x / Ω. 0 (cid:88) 0 0 Then the function − − − ϕh,θ(x) = eiθ(x ω)χ(x ω)ϕh,Ω(x ω) ∈ ω Γ (cid:27) is Γ-periodic and satisﬁes − − (P h(x, h(D θ)) Eh)ϕh,θ(x) = rh,θ and (cid:107) (cid:107) ≤ −Ω (cid:107) (cid:107) (4.14) rh,θ L2(Wn;C2) Ce (S0+η0)/(2h) ϕh,θ L2(Wn;C2) and (cid:90) | (cid:88) < rh,θ ϕh,θ > W C = L2( n; 2) − − − eiθ(ρ ω) ([P h(x, hD); χ]ϕh,Ω)(x ω).(χϕh,Ω)(x ρ)dx ∈ Wn ω,ρ Γ0 { ± ± } (cid:88) with Γ = 0, β , . . . , β and 0 1 n − n − − [P h(x, hD); χ] = 2h2i ∂ χ(D I A ) h2∆χI. x x k k k (cid:12) k=1 (cid:12) (cid:12) (cid:12) So (cid:12) (cid:12) (cid:12) (cid:12) (cid:12) (cid:12) 1 | ≤ − (cid:107) (cid:107) < rh,θ ϕh,θ > W C Ce S0/h. (4.15) ϕh,θ 2 W C L2( n; 2) L2( n; 2) The proof comes easily from (4.12) and (4.13) as in [Ou] or in [He]. Using the same argument of [He-Sj-1] as in the proof of (4.10), we get that | − − | ≤ − Eh,θ Eh τh,θ Ce (S0+η0)/h) , (4.16) Ω 1 | with τh,θ = (cid:107) (cid:107) < rh,θ ϕh,θ > W C . ϕh,θ 2 W C L2( n; 2) L2( n; 2) (cid:3) Theorem 4.2 follows from (4.15) and (4.16) 11 ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",46.70180635350016,1149,False,False,1.325088339222615,0.8058252427184466,0.5309734513274337,0.1941747572815534,0.2843601895734597,309,113,
+nontext,White_Burnt__2p0pct__102.tar_1705.05011.gz_trasform2012.05.24_19_ori,/kaggle/working/oprb_test/nontext/img/White_Burnt__2p0pct__102.tar_1705.05011.gz_trasform2012.05.24_19_ori.jpg,/kaggle/working/oprb_test/nontext/gt/White_Burnt__2p0pct__102.tar_1705.05011.gz_trasform2012.05.24_19_ori.txt,105899,White_Burnt,2p0pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"Figure 6: C5−+−
+
+Figure 7: C5−++ (left) and C5+−+ (right)
+
+[1/2(9−√5+√6−2√5)](2), [1/2(9−√5−√6−2√5)](2), 0,
+
+(p2) C5−++ is a 4-regular graph (Fig. 6) and by Theorem 4.4,
+Sp(C5−++) = {[1/2(9−√5+√6−2√5)](2), [1/2(13+√5−√6−2√5)](2),
+[1/2(13−√5+√6+2√5)](2), [1/2(13−√5−√6+2√5)](2), 4, 0},
+
+(p3) C5+−+ and C5+−+ are isomorphic 4-regular graphs (see Fig. 7) and by Theorem 4.2 or 4.3,
+Sp(C5+−+) = Sp(C5+−+) = {[1/2(9+√11+2√5)](2), √3+√11−2√5)](2),
+4, [1/2(9+√11−2√5)](2), [1/2(9−√11+√5)](2), 0}.","1 e a 5 2 d b c 4 3 −− Figure 6: C + 5 c 1 4 3 e a d b 5 2 5 2 d b 1 c e a 4 3 − − (cid:112) Figure 7: C ++ (left)(cid:112)and C+ + (right) 5 5 √ √ √ √ (cid:104) − − (cid:105) (cid:104) − − − (cid:105) } [1 9 5 + 6 2 5 ](2), [1 9 5 6 2 5 ](2), 0 , 2 2 (cid:112) (cid:112) −− (p2) C + is a 4-regular graph (see Fig. 6) and by Theorem 4.4, 5 √ √ √ √ (cid:112) (cid:112) −− { (cid:104) − (cid:105) (cid:104) − − (cid:105) Sp(C +) = [1 13 + 5 + 6 2 5 ](2), [1 13 + 5 6 2 5 ](2), 5 √ 2 √ √ 2 √ (cid:104) − (cid:105) (cid:104) − − (cid:105) } [1 13 5 + 6 + 2 5 ](2), [1 13 5 6 + 2 5 ](2), 4, 0 , 2 2 − − (p3) C ++ and C+ + are isomorphic 4-regular graphs (see Fig. 7) and by Theorem 4.2 5 5 (cid:112) (cid:112) or 4.3, √ √ (cid:112) (cid:112) − − { (cid:104) (cid:105) (cid:104) − (cid:105) Sp(C ++) = Sp(C+ +) = [1 9 + 11 + 2 5 ](2), [1 9 + 11 2 5 ](2), 5 √5 2 √ 2 (cid:104) − (cid:105) (cid:104) − (cid:105) } 4, [1 9 + 11 2 5 ](2), [1 9 11 + 5 ](2), 0 . 2 2 20 ##LTFigure## ##LTFigure## ##LTFigure## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",46.70180635350016,327,False,False,0.7653668208856577,0.887459807073955,0.5833333333333334,0.11254019292604502,0.18867924528301888,311,60,
