@@ -1,0 +1,22 @@
+{
+  "environment": "Kaggle",
+  "num_gpus_per_worker": 2,
+  "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "precision": "Native FP16 (torch.float16)",
+  "batch_size_per_gpu": 2,
+  "max_image_pixels": 1003520,
+  "max_new_tokens": 2048,
+  "latest_part_range": "0-1800",
+  "metrics": {
+    "mean_cer": 0.4396222139746074,
+    "mean_wer": 0.5013131065308475,
+    "mean_token_precision": 0.8162336512953765,
+    "mean_token_recall": 0.6171512424351284,
+    "mean_token_f1": 0.6835302717217916,
+    "mean_latency_sec": 43.85329653758774,
+    "n_success": 1800,
+    "n_errors": 0,
+    "n_possibly_truncated": 36,
+    "n_stopped_by_antiloop": 63
+  }
+}
