@@ -17894,3 +17894,782 @@ FIG. 3. Results of the exhaustive searches for 2 by 2 to 7 by 7 matrices. a) The
 a)
 b)
 FIG. 4. Results of the exhaustive searches for diagonally-symmetric 8 by 8 and 9 by 9 matrices.","4 2x2 3x3 5x5 a) b) 200 18 h 20 8 wit 150 es d1 atric um 4x4 100 mm 10 of axi er m 1 50 mb s (p) u min N 0 s l o w e r ,I (p) min 0 0 s l o w e r ,I I (p) 0 5 10 15 20 25 min Number of ones (p) p 6x6 7x7 c) d) 10 23 1500 32 30 h 40 h 9 wit 13 8 wit es d1 es d1 20 1000 atric um 6 atric um mm mm of axi 20 4 of axi 10 500 ber m ber m m m u 2 u N N 00 10 20 30 0 00 10 20 30 40 0 Number of ones (p) Number of ones (p) FIG. 3. Results of the exhaustive searches for 2 by 2 to 7 by 7 matrices. a) The optimal matrices from 2 by 2 to 4 by 4 are shown. b), c) and d) smin(p) is plotted in red. The solid grey line is slmowiner,I(p) while the dotted grey line is slmowiner,II(p). The number of the matrices having the maximum d are plotted in blue. The circle speciﬁes the location of the optimal matrix. The optimal matrices are presented as insets below 1 their autocorrelations, which are labeled with their p and s values. Symmetric 8x8 Symmetric 9x9 a) 4 b) 80 x 104 60 39 50 5 h h 40 15 2 matrices wit mumd1 6400 21 43 matrices wit mumd1 20 mber of maxi 2 mber of maxi Nu ss lm o wi n e( rp ,I )(p) 20 1 Nu min 00 20 40 60 0 sp lm o wi n e r ,I I (p) 00 20 40 60 800 Number of ones (p) Number of ones (p) FIG. 4. Results of the exhaustive searches for diagonally-symmetric 8 by 8 and 9 by 9 matrices. ##LTFigure## ##LTFigure## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",29.70360683600029,171,False,False,0.7898653437278526,0.7592190889370932,0.9572649572649573,0.24295010845986983,0.3875432525951557,461,117,
+text,White_Whitener__2p0pct__105.tar_1507.02135.gz_OpenSystemTomo01-12_8_ori,/kaggle/working/oprb_test/text/img/White_Whitener__2p0pct__105.tar_1507.02135.gz_OpenSystemTomo01-12_8_ori.jpg,/kaggle/working/oprb_test/text/gt/White_Whitener__2p0pct__105.tar_1507.02135.gz_OpenSystemTomo01-12_8_ori.txt,166593,White_Whitener,2p0pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"where the analytic form of all the elements of the density matrix is given in Appendix 1.
+
+The tomogram can be thought of as a tomographic-probability vector $\omega = [\omega_1, \omega_2, \omega_3, \omega_4]^T$ (here $T$ corresponds to transpose of the vector), where each component can be expressed analytically as
+
+\begin{equation}
+\omega_1(t) = \frac{1}{4} \left[ 4 \rho_{ee} \cos^2 \frac{\widetilde{\beta}_1}{2} \cos^2 \frac{\widetilde{\beta}_2}{2} + 4 \rho_{gg} \sin^2 \frac{\widetilde{\beta}_1}{2} \sin^2 \frac{\widetilde{\beta}_2}{2} + (\rho_{aa} + \rho_{ss}) \left( 1 - \cos \widetilde{\beta}_1 \cos \widetilde{\beta}_2 \right) \right.
+\begin{aligned}
+&- (\rho_{aa} - \rho_{ss}) \sin \widetilde{\beta}_1 \sin \widetilde{\beta}_2 \cos \left( \widetilde{\gamma}_1 - \widetilde{\gamma}_2 \right) + \left\{ \rho_{aa} \left( \cos \widetilde{\beta}_1 - \cos \widetilde{\beta}_2 - i \sin \widetilde{\beta}_1 \sin \widetilde{\beta}_2 \sin \left( \widetilde{\gamma}_1 - \widetilde{\gamma}_2 \right) \right) \right. \\
+&+ \sqrt{\frac{2}{\pi}} \left[ \left( -(\rho_{ea} + \rho_{ea}) \cos^2 \frac{\widetilde{\beta}_1}{2} + (\rho_{ag} + \rho_{sg}) \sin^2 \frac{\widetilde{\beta}_1}{2} \right) \sin \widetilde{\beta}_1 \exp \left( \widetilde{\tau}_1 \right) + (\rho_{eg} + \rho_{eg}) \sin \widetilde{\beta}_2 \exp \left( \widetilde{\tau}_2 \right) \right. \\
+&\left. \left. + \left( (\rho_{ea} + \rho_{ea}) \cos^2 \frac{\widetilde{\beta}_1}{2} - (\rho_{ag} - \rho_{sg}) \sin^2 \frac{\widetilde{\beta}_1}{2} \right) \right] + \exp \left( \widetilde{\tau}_1 + \widetilde{\tau}_2 \right) \rho_{eg} \sin \widetilde{\beta}_1 \sin \widetilde{\beta}_2 + \text{c.c.} \right] \Bigg],
+\end{aligned}
+\tag{25}
+
+\begin{equation}
+\omega_2(t) = \frac{1}{4} \left[ 4 \rho_{ee} \cos^2 \frac{\widetilde{\beta}_1}{2} \sin^2 \frac{\widetilde{\beta}_1}{2} + 4 \rho_{gg} \sin^2 \frac{\widetilde{\beta}_1}{2} \cos^2 \frac{\widetilde{\beta}_2}{2} + (\rho_{aa} + \rho_{ss}) \left( 1 + \cos \widetilde{\beta}_1 \cos \widetilde{\beta}_2 \right) \right.
+\begin{aligned}
+&- (\rho_{ee} - \rho_{ss}) \sin \widetilde{\beta}_1 \sin \widetilde{\beta}_2 \cos \left( \widetilde{\gamma}_1 - \widetilde{\gamma}_2 \right) + \left\{ \rho_{sa} \left( \cos \widetilde{\beta}_1 + \cos \widetilde{\beta}_2 + i \sin \widetilde{\beta}_1 \sin \widetilde{\beta}_2 \sin \left( \widetilde{\gamma}_1 - \widetilde{\gamma}_2 \right) \right) \right. \\
+&+ \sqrt{\frac{2}{\pi}} \left[ \left( -(\rho_{ag} + \rho_{sg}) \cos^2 \frac{\widetilde{\beta}_1}{2} - (\rho_{ea} - \rho_{ea}) \sin^2 \frac{\widetilde{\beta}_1}{2} \right) \sin \widetilde{\beta}_1 \exp \left( \widetilde{\tau}_1 \right) \right. \\
+&\left. \left. + \exp \left( \widetilde{\tau}_2 \right) \left( -(\rho_{ea} + \rho_{ea}) \cos^2 \frac{\widetilde{\beta}_1}{2} + (\rho_{ag} - \rho_{sg}) \sin^2 \frac{\widetilde{\beta}_1}{2} \right) \right] - \exp \left( \widetilde}right) \frac{\wid{\widetilde{\beta}_1}{2} + (\rho_{ag} - \rho_{sg}) \sin^2 \frac{\widetilde{\beta}_1}{2} \right) \right. \exp \left( \widetilde{\tau}_1 + \widetilde{\tau}_2 \right) \rho_{eg} \sin \widetilde{\beta}_1 \sin \widetilde{\beta}_2 + \text{c.c.} \right] \Bigg],
+\end{aligned}
+\tag{26}
+
+and
+
+\begin{equation}
+\omega_3(t) = \frac{1}{4} \left[ 4 \rho_{ee} \sin^2 \frac{\widetilde{\beta}_1}{2} \cos^2 \frac{\widetilde{\beta}_2}{2} + 4 \rho_{gg} \cos^2 \frac{\widetilde{\beta}_1}{2} \sin^2 \frac{\widetilde{\beta}_2}{2} + (\rho_{aa} + \rho_{ss}) \left( 1 + \cos \widetilde{\beta}_1 \cos \widetilde{\beta}_2 \right) \right.
+\begin{aligned}
+&- (\rho_{aa} - \rho_{ss}) \sin \widetilde{\beta}_1 \sin \widetilde{\beta}_2 \cos \left( \widetilde{\gamma}_1 - \widetilde{\gamma}_2 \right) + \left\{ \rho_{sa} \left( \cos \widetilde{\beta}_1 - \cos \widetilde{\beta}_2 - i \sin \widetilde{\beta}_1 \sin \widetilde{\beta}_2 \sin \left( \widetilde{\gamma}_1 - \widetilde{\gamma}_2 \right) \right) \right. \\
+&+ \sqrt{\frac{2}{\pi}} \left[ \left( -(\rho_{ag} + \rho_{sg}) \cos^2 \frac{\widetilde{\beta}_1}{2} + (\rho_{ea} - \rho_{ea}) \sin^2 \frac{\widetilde{\beta}_1}{2} \right) \sin \widetilde{\beta}_1 \exp \left( \widetilde{\tau}_1 \right) \right. \\
+&\left. \left. + \sin \widetilde{\beta}_2 \exp \left( \widetilde{\tau}_2 \right) \left( -(\rho_{ea} + \rho_{ea}) \cos^2 \frac{\widetilde{\beta}_1}{2} - (\rho_{ag} - \rho_{sg}) \sin^2 \frac{\widetilde{\beta}_1}{2} \right) \right] - \exp \left( \widetilde{\tau}_1 + \widetilde{\tau}_2 \right) \rho_{eg} \sin \widetilde{\beta}_1 \sin \widetilde{\beta}_2 + \text{c.c.} \right] \Bigg].
+\end{aligned}
+\tag{27}
+
+Here, $\rho_{ij}$ are the elements of the matrix in Eq. (24) and the tomograms for single spin-$\frac{1}{2}$ states the tomogram obtained here satisfies the condition $\sum_i \omega_i = \rho_{ee} + \rho_{gg} + \rho_{aa} + \rho_{ss}$, which is the trace of the density matrix given in Eq. (24), and hence equal to one.
+
+For the case of identical qubits considered here, we take the wave-vector and mean frequency to be $\widetilde{k}_0 = \widetilde{\omega}_0 = 1$,","9       ρ (t) ρ (t) ρ (t) ρ (t) e∗e es ea eg ρ (t) ρ (t) ρ (t) ρ (t) ρ (t) = ∗es ∗ss sa sg , (24) ρ (t) ρ (t) ρ (t) ρ (t) e∗a s∗a a∗a ag ρ (t) ρ (t) ρ (t) ρ (t) eg sg ag gg where the analytic form of all the elements of the density matrix is given in Appendix 1. The tomogram can be thought of as a tomographic-probability vector ω = [ω , ω , ω , ω ]T (here T corresponds to transpose 1 2 3 4 of the vector), where ea(cid:104)ch component can be expressed analytically as (cid:16) (cid:17) (cid:101) (cid:101) (cid:101) (cid:101) (cid:101) (cid:101) (cid:110) (cid:16) (cid:17) (cid:101) (cid:101) (cid:101) (cid:101) (cid:101) (cid:101) − (cid:101) (cid:101) (cid:101) (cid:101) ω1 (t) = 14 4(cid:104)ρ(cid:16)ee cos2 β21 cos2 β22 + 4ρgg sin2 β21 sin2 β22 + ((cid:17)ρaa + ρss) 1 cos β1 cos β2 − − − −(cid:101) −(cid:101) (cid:101) (cid:101) − (√(cid:16)ρaa ρss) sin β1 sin β2 c(cid:101)os (γ1 γ2) + ρ(cid:17)sa(cid:105) (cid:101)cos β1 cos β2 i sin β1 sin β2 sin (γ1 (cid:111)(cid:105)γ2) − (cid:101) (cid:101) (cid:101) (cid:101) (25) + 2 ( ρ + ρ )(cid:101)cos2 β2 + (ρ + ρ (cid:101)) sin2 β2 sin β exp (iγ ) + sin β exp (iγ ) ea es 2 ag sg 2 1 1 2 2 × − − (ρ + ρ ) cos2 β1 (ρ ρ ) sin2 β1 + exp (iγ + iγ ) ρ sin β sin β + c.c. , ea es 2 ag sg 2 1 2 eg 1 2 (cid:104) (cid:16) (cid:17) (cid:101) (cid:101) (cid:101) (cid:101) (cid:101) (cid:101) (cid:110) (cid:16) (cid:17) (cid:101) (cid:101) (cid:101) (cid:101) (cid:101) (cid:101) (cid:101) (cid:101) (cid:101) (cid:101) ω2 (t) = 14 4(cid:104)ρ(cid:16)ee cos2 β21 sin2 β22 + 4ρgg sin2 β21 cos2 β22 +(cid:17)(ρaa + ρss) 1 + cos β1 cos β2 − − (cid:101) (cid:101) − + (√ρaa ρss) sin β(cid:16)1 sin β2(cid:101)cos (γ1 γ2) + ρsa(cid:101) cos β1 + cos β(cid:17)2(cid:105)+ i sin β1 sin β2 sin (γ1 γ2) (cid:111)(cid:105) (cid:101) (cid:101) − − (cid:101) (cid:101) (cid:101) (cid:101) + 2 (ρ + ρ ) cos2 β2 (ρ ρ(cid:101) ) sin2 β2 sin β exp(cid:101)(iγ ) ag sg 2 ea es 2 1 1 − − − + sin β exp (iγ ) (ρ + ρ ) cos2 β1 + (ρ ρ ) sin2 β1 exp (iγ + iγ ) ρ sin β sin β + c.c. , 2 2 ea es 2 ag sg 2 1 2 eg 1 2 (26) (cid:104) (cid:16) (cid:17) (cid:101) (cid:101) (cid:101) (cid:101) (cid:101) (cid:101) (cid:110) (cid:16) (cid:17) (cid:101) (cid:101) (cid:101) (cid:101) (cid:101) (cid:101) (cid:101) (cid:101) (cid:101) (cid:101) ω3 (t) = 14 4(cid:104)ρ(cid:16)ee sin2 β21 cos2 β22 + 4ρgg cos2 β21 sin2 β22 + ((cid:17)ρaa + ρss) 1 + cos β1 cos β2 − − − (cid:101) (cid:101)− − + (√ρaa ρss) sin β(cid:16)1 sin β2 c(cid:101)os (γ1 γ2) + ρsa(cid:101) cos β1 + c(cid:17)o(cid:105)s β2 i sin β1 sin β2 sin (γ1 γ2) (cid:111)(cid:105) (cid:101) − (cid:101) − (cid:101) (cid:101) (cid:101) (cid:101) + 2 (ρ + ρ ) sin2 β2 + (ρ (cid:101) ρ ) cos2 β2 sin β(cid:101)exp (iγ ) ag sg 2 ea es 2 1 1 − − − + sin β exp (iγ ) (ρ + ρ ) sin2 β1 (ρ ρ ) cos2 β1 exp (iγ + iγ ) ρ sin β sin β + c.c. , 2 2 ea es 2 ag sg 2 1 2 eg 1 2 (27) and (cid:104) (cid:16) (cid:17) (cid:101) (cid:101) (cid:101) (cid:101) (cid:101) (cid:101) (cid:110) (cid:16) (cid:17) (cid:101) (cid:101) (cid:101) (cid:101) (cid:101) (cid:101) − (cid:101) (cid:101) (cid:101) (cid:101) ω4 (t) = 14 4(cid:104)ρ(cid:16)ee sin2 β21 sin2 β22 + 4ρgg cos2 β21 cos2 β22 + ((cid:17)ρaa + ρss) 1 cos β1 cos β2 − − − − (cid:101)− (cid:101) − (√ρaa ρss) sin β(cid:16)1 sin β2 co(cid:101)s (γ1 γ2) + ρsa(cid:101) cos β1 cos(cid:17)β(cid:105)2 + i sin β1 sin β2 sin (γ1 γ2) (cid:111)(cid:105) (cid:101) − (cid:101) − (cid:101) (cid:101) (cid:101) (cid:101) + 2 (ρ + ρ ) cos2 β2 + (ρ (cid:101) ρ ) sin2 β2 sin β ex(cid:101)p (iγ ) ag sg 2 ea es 2 1 1 − − − + sin β exp (iγ ) (ρ + ρ ) sin2 β1 + (ρ ρ ) cos2 β1 exp (iγ + iγ ) ρ sin β sin β + c.c. . 2 2 ea es 2 ag sg 2 1 2 eg 1 2 (28) Here, ρ are the elements o(cid:101)f the matrix in Eq. (24) and are given in Appendix 1. For simplicity of notations the time ij dependence in the arguments of matrix elements is omitted. Similar to the tomograms for single spin-1 states the tomogram (cid:80) 2 obtained here is also free from α. As in the cases of single qubit tomograms, we can again verify that the tomogram obtained here satisﬁes the condition ω = ρ + ρ + ρ + ρ , which is the trace of the density matrix given in Eq. (24), and hence equal to one. i ee gg aa ss For the case of identical qubits considered here, we take the wave-vector and mean frequency to be k = ω = 1, the · 0 0 spontaneous emission rate Γ = 0.05 and µˆ rˆ = 0. Here, µˆ is the unit vector along the atomic transition dipole moment and j ij rˆ is the inter-atomic distance. Further, the initial state of the system is taken to be ρ (0) = ρ (0) = ρ (0) = ρ (0) = ij ee gg es ea ρ (0) = ρ (0) = ρ (0) = 0, and ρ (0) = ρ (0) = ρ (0) = 0.5. eg sg ag ss aa sa ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",91.62829145100022,2048,True,False,0.8504892367906066,0.8647581441263573,0.285451197053407,0.15301085883514315,0.19922879177377895,1013,543,
+nontext,White_Whitener__1p0pct__104.tar_1705.05769.gz_IEEE_Fuzzy_R2_35_ori,/kaggle/working/oprb_test/nontext/img/White_Whitener__1p0pct__104.tar_1705.05769.gz_IEEE_Fuzzy_R2_35_ori.jpg,/kaggle/working/oprb_test/nontext/gt/White_Whitener__1p0pct__104.tar_1705.05769.gz_IEEE_Fuzzy_R2_35_ori.txt,166633,White_Whitener,1p0pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"JOURNAL OF ΙΕΗEX CLASS FILES, VOL. XX, NO. XX, MONTH YYYY
+36
+(a) T1HFT$: Eₙ = 0.0115 (b) T1HFTM: Eₙ = 0.0115 (c) T2HFT$: Eₙ = 0.0108 (d) T2HFTM: Eₙ = 0.0032
+Fig. 8. Example-2 Clean set; designe shaded nodes are T2FIS.
+Figure 9. Example-2 Clean set: target versus predicted test values. The test outputs belong to algorithm T2HFTM that has the test RMSE Eₙ = 0.0058.
+Table V describes the comparisons between the results of the algorithms, where the results of SONFIN and SVR-FM were collected from [86], DENFIS and EFuNN from [85], SEIT2FNN, T2FLS-G, IT2FNN-SVR(N), IT2FNN-SVR(F) from [86], and eT2FIS from [22]. It is evident from the comparison of the results that the proposed algorithms performed efficiently over the noisy datasets and the obtained models were less complex than the other models listed in Table V. Particularly when T1FISs were compared. Moreover, for each noisy data (STD 0.1, STD 0.2, and STD 0.3), the proposed algorithms had a smaller parameter count and had a lower or competitive training E Eₙ compared to other listed algorithms. In T1FIS comparisons, the SONFIN had a slightly better RMSE, but the number of parameters counts was larger than the proposed algorithms T1HFT$ and T1HFTM. Similarly, in T2FIS comparison, the algorithm eT2FIS had slightly better RMSE than the other listed algorithms, but the models obtained using","JOURNAL OF LATEX CLASS FILES, VOL. XX, NO. XX, MONTH YYYY 36 x2 x3 x3 x1 x1 x1 x1 x1 x3 x 3 x3 x2 x1 x x4 4 x3 x3 (a) T1HFITS: E = 0.0115 (b) T1HFITM: E = 0.0115 (c) T2HFITS: E = 0.0108 (d) T2HFITM: E = 0.0032 n n n n Fig. 8. Example–2 Clean set: designed HFIT. The shaded nodes are T2FIS. 1.4 Target 1.3 Predicted 1.2 1.1 1 s 0.9 ut p ut 0.8 o 0.7 0.6 0.5 0.4 0 50 100 150 200 250 300 350 400 450 500 time steps (samples) Fig. 9. Example–2 Clean set: target versus predicted test values. The test outputs belong to algorithm T2HFITM that has the test RMSE E = 0.0058. t Table V describes the comparisons between the results of the algorithms, where the results of SONFIN and SVR-FM were collected from [86], DENFIS and EFuNN from [85], SEIT2FNN, T2FLS-G, IT2FNN-SVR(N), IT2FNN-SVR(F) from [86], and eT2FIS from [22]. It is evident from the comparison of the results that the proposed algorithms performed efﬁciently over the noisy datasets and the obtained models were less complex than the other models listed in Table V. Particularly when T1FISs were compared. Moreover, for each noisy data (STD 0.1, STD 0.2, and STD 0.3), the proposed algorithms had a smaller parameter count and had a lower or competitive training RMSE E compared to other listed algorithms. In T1FIS comparisons, the n SONFIN had a slightly better RMSE, but the number of parameters counts was larger than the proposed algorithms T1HFITS and T1HFITM. Similarly, in T2FIS comparison, the algorithm eT2FIS had slightly better RMSE than the other listed algorithms, but the models obtained using ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",91.62829145100022,424,False,False,0.5279943302622254,0.48346055979643765,0.9147982062780269,0.5190839694656488,0.6623376623376623,393,223,
+text,Through_Dust__1p0pct__107.tar_1408.5289.gz_CyclesPaper_0_ori,/kaggle/working/oprb_test/text/img/Through_Dust__1p0pct__107.tar_1408.5289.gz_CyclesPaper_0_ori.jpg,/kaggle/working/oprb_test/text/gt/Through_Dust__1p0pct__107.tar_1408.5289.gz_CyclesPaper_0_ori.txt,166893,Through_Dust,1p0pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"Graphs without proper subgraphs of minimum degree 3 and short cycles
+
+Lothar Narins*, Alexey Pokrovskiy†, Tibor Szabó ‡
+
+Department of Mathematics,
+
+Freie Universität,
+
+Berlin, Germany.
+
+May 26, 2020
+
+Abstract
+
+We study graphs on n vertices which have 2n - 2 edges and no proper induced subgraphs of minimum degree 3. Erdős, Faudree, Gyárfás, and Schelp conjectured that such graphs always have cycles of lengths 3, 4, 5, . . . , C(n) for some function C(n) tending to infinity. We disprove this conjecture, resolve a related problem about leaf-to-leaf path lengths in trees, and characterize graphs with n vertices and 2n - 2 edges, containing no proper subgraph of minimum degree 3.
+
+1 Introduction
+
+A simple exercise in graph theory is to show that every graph G with n vertices and at least 2n - 2 edges must have an induced subgraph with minimum degree 3. Moreover, this statement is best possible: there are several constructions with 2n - 3 edges which do not have this property. So every graph with n vertices and 2n - 2 edges must contain an induced subgraph with minimum degree 3, however this subgraph might be the whole graph. A subgraph H of G is called proper if H ≠ G. See Figure II for two examples of graphs with 2|G| - 2 edges but no proper induced subgraphs of minimum degree 3. The first of these has an even stronger property—it has no proper induced or non-induced","Graphs without proper subgraphs of minimum degree 3 and short cycles ∗ † ‡ Lothar Narins, Alexey Pokrovskiy, Tibor Szabo´ Department of Mathematics, Freie Universit¨at, Berlin, Germany. May 26, 2020 Abstract − We study graphs on n vertices which have 2n 2 edges and no proper induced subgraphs of minimum degree 3. Erd˝os, Faudree, Gy´arf´as, and Schelp conjectured that such graphs always have cycles of lengths 3, 4, 5, . . . , C(n) for some function C(n) tending to inﬁnity. We disprove this conjecture, resolve a related problem about leaf-to-leaf path lengths in trees, and characterize graphs with n vertices and − 2n 2 edges, containing no proper subgraph of minimum degree 3. 1 Introduction A simple exercise in graph theory is to show that every graph G with n vertices and − at least 2n 2 edges must have an induced subgraph with minimum degree 3. Moreover, − this statement is best possible: there are several constructions with 2n 3 edges which − do not have this property. So every graph with n vertices and 2n 2 edges must contain an induced subgraph with minimum degree 3, however this subgraph might be the whole (cid:54) graph. A subgraph H of G is called proper if H = G. See Figure 1 for two examples of | | − graphs with 2 G 2 edges but no proper induced subgraphs of minimum degree 3. The ﬁrst of these, has an even stronger property—it has no proper induced or non-induced ∗ Research supported by the Research Training Group Methods for Discrete Structures and the Berlin Mathematical School. † Research supported by the Research Training Group Methods for Discrete Structures. ‡ Research partially supported by DFG within the Research Training Group Methods for Discrete Struc- tures. 1 ##LTLine##",40.2325894024998,353,False,False,0.2264041690793283,0.26490066225165565,0.9344262295081968,0.7549668874172185,0.8351648351648352,302,244,
+text,Black_Ink__0p5pct__1.tar_1601.00081.gz_paper_LocS2_11_ori,/kaggle/working/oprb_test/text/img/Black_Ink__0p5pct__1.tar_1601.00081.gz_paper_LocS2_11_ori.jpg,/kaggle/working/oprb_test/text/gt/Black_Ink__0p5pct__1.tar_1601.00081.gz_paper_LocS2_11_ori.txt,166948,Black_Ink,0p5pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"The Laplace-Beltrami operator is diagonal in the spherical harmonics basis, so we can expand
+\begin{equation}
+\Phi(x^{\mu},\theta,\phi)=\sum_{lm}\frac{\Phi_{lm}(x^{\mu})}{R}Y_{lm}(\theta,\phi)\,,
+\tag{3.8}
+\end{equation}
+which allows to write the 4D-reduced Lagrangian
+\begin{equation}
+\mathcal{L}_{\Phi4D}=R^{2}\int d\Omega\mathcal{L}_{\Phi}
+\end{equation}
+\begin{equation}
+=\sum_{lm}\Phi_{lm}^{\dagger}\partial_{\mu}\partial^{\mu}\Phi_{lm}-\left(m_{\Phi}^{2}+l(l+1)\right)\Phi_{lm}^{\dagger}\Phi_{lm}\,.
+\tag{3.9}
+\end{equation}
+
+\subsection{Gauge bosons on a sphere}
+
+The description of the properties of spin-1 gauge bosons can be obtained in a way which is very similar to the derivation for the scalars. At the same time some differences are crucial in terms of applications to phenomenology and model building, as discussed in the following.
+
+\subsubsection{Degrees of freedom}
+
+As usual for gauge bosons in extra-dimensional theories, the gauge field $A_{M}$ breaks into two parts: a 4D vector spanning the 4 components pointing into ordinary space-time directions, and 4D scalar fields pointing along the extra space. In the KK expansion, the scalar fields contain both Goldstone bosons for the massive vectors, the Kaluza-Klein expansion, and physical scalars. The connection between the components $A_{\theta,\phi}$ and the physical degrees of freedom, however, requires a non-trivial redefinition of the fields, unlike in the flat case. We use the following redefinitions [31]:
+\begin{align}
+\tilde{A}_{\theta}&=\frac{A_{\theta}}{R}\,, & \tilde{A}_{\phi}&=\frac{A_{\phi}}{R\sin\theta}\,, \\
+\tilde{A}_{\pm}&=\frac{1}{\sqrt{2}}(\tilde{A}_{\theta}\pm i\tilde{A}_{\phi})\,, & \tilde{A}_{\theta}&=\frac{1}{\sqrt{2}}(A_{+}+A_{-})\,, & \tilde{A}_{\phi}&=\frac{1}{\sqrt{2i}}(A_{+}-A_{-})\,, \\
+A_{+}&=A^{\dagger}\,, & A_{+}&=-i\overline{\xi}\Xi^{\dagger}\,, & \Xi&=\frac{1}{\sqrt{2}}(\Phi+i\Theta)\,.
+\tag{3.10}
+\end{align}
+As we shall see from the Lagrangian, $\Phi$ is the physical scalar that will remain in the spectrum, while $\Theta$ is a Goldstone boson, whose KK levels will be eaten by the corresponding levels of the vector to give them mass.
+
+\subsubsection{Gauge fixing}
+
+As in standard gauge theories, we need a gauge fixing part for the Lagrangian. The usual Feynman-t'Hooft part is present to fix the gauge of the 4D massless vector, while the rest is determined to eliminate the mixing between the vector and scalar parts in the quadratic Lagrangian [12, 31]:
+\begin{equation}
+\mathcal{L}_{gf}=\frac{1}{\xi}\mathrm{Tr}(f^{2})
+\tag{3.11}
+\end{equation}
+where
+\begin{equation}
+f=\eta^{\mu\nu}\partial_{\mu}A^{\nu}+\frac{\xi}{R^{2}\sin\theta}\partial_{\theta}\sin\theta A_{\theta}+\frac{\xi}{R^{2}\sin^{2}\theta}\partial_{\phi}A_{\phi}\,.
+\tag{3.12}
+\end{equation}","(cid:88) The Laplace–Beltrami operator is diagonal in the spherical harmonics basis, so we can expand Φ (xµ) Φ(xµ, θ, φ) = lm Y (θ, φ) , (3.8) lm R (cid:82) lm which allows to write the 4D(cid:88)-reduced Lagrangia(cid:0)n (cid:1) L = R2 dΩL Φ4D Φ = Φ† ∂ ∂µΦ − m2 + l(l + 1) Φ† Φ . (3.9) lm µ lm Φ lm lm lm 3.2 Gauge bosons on a sphere The description of the properties of spin-1 gauge bosons can be obtained in a way, which is very similar to the derivation for the scalars. At the same time some diﬀerences are crucial in terms of applications to phenomenology and model building, as discussed in the following. 3.2.1 Degrees of freedom As usual for gauge bosons in extra-dimensional theories, the gauge ﬁeld A breaks into two M parts: a 4D vector spanning the 4 components pointing into ordinary space-time directions, and 4D scalar ﬁelds pointing along the extra space. In the KK expansion, the scalar ﬁelds contain both Goldstone bosons for the massive vectors in the Kaluza-Klein expansion, and physical scalars. The connection between the components A and the physical degrees of θ,φ freedom, however, requires a non-trivial redeﬁnition of the ﬁelds, unlike in the ﬂat case. We use the following redeﬁnitions [31]: A A A˜ = θ , A˜ = φ , θ φ R R sin θ 1 1 1 A = √ (A˜ ± iA˜ ) , A˜ = √ (A + A ) , A˜ = √ (A − A ) , ± θ φ θ + − φ + − 2 2 2i ð 1 A = A† , A = −i Ξ† , Ξ = √ (Φ + iΘ) . (3.10) + − + 2 As we shall see from the Lagrangian, Φ is the physical scalar that will remain in the spectrum, while Θ is a Goldstone boson, whose KK levels will be eaten by the corresponding levels of the vector to give them mass. 3.2.2 Gauge ﬁxing As in standard gauge theories, we need a gauge ﬁxing part for the Lagrangian. The usual Feynman-t’Hooft part is present to ﬁx the gauge of the 4D massless vector, while the rest is determined to eliminate the mixing between the vector and scalar parts in the quadratic Lagrangian [12, 31]: 1 L = tr(f2) (3.11) gf ξ where ξ ξ f = ηµν∂ Aν + ∂ sin θA + ∂ A . (3.12) µ R2 sin θ θ θ R2 sin2 θ φ φ – 11 – ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",40.2325894024998,922,False,False,0.4986400725294651,0.4527027027027027,0.8127090301003345,0.5472972972972973,0.6541049798115747,444,299,
+text,Black_Ink__1p0pct__10.tar_1501.05453.gz_flowarx_27_ori,/kaggle/working/oprb_test/text/img/Black_Ink__1p0pct__10.tar_1501.05453.gz_flowarx_27_ori.jpg,/kaggle/working/oprb_test/text/gt/Black_Ink__1p0pct__10.tar_1501.05453.gz_flowarx_27_ori.txt,167288,Black_Ink,1p0pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"Theorem 9.1: Let m ∈ N with m > p0/2 be given. There exists a constant C > 0 such that
+
+H-Indλm(D+) = λm · Cm+1/2 · ∞∑l=01/(l + 1)! · Tr(d/dr(A+ · (λ + (D2 + r · A+)2)−m−1/2 − A− · (λ + (D2 + r · A−)2)−m−1/2))|r=0)
+
+where the sum converges absolutely for all λ ≥ C and the constant is given by
+
+Cm+1/2 := m/π · ∫−∞(1 + η2)−m−1 dη.
+
+The starting point for proving Theorem 9.1 is the main Theorem 8.1 which we proved in Section . This latter theorem provides a power series expansion of the homological index where each entry in the sum has the form
+
+1/l! · Tr(F(ε) · h′l · d/dr(Δ + β + λ)−m−1)|r=0)
+
+for l ∈ N0 and ε ∈ (0, 1]. Note that we have replaced the complex parameter z by a real parameter r. It is therefore now our main interest to compute the operator trace appearing in the above expression. This computation will rely on the factorization of the operator trace associated to a tensor product of Hilbert spaces. This factorization result is described in Appendix . For the convenience of the reader we recall that
+
+F(ε) = 2 · dhε/dt · A : L2(R, H2) → L2(R, S) for all ε ∈ (0, 1]
+
+and that β(r) is defined as the closure of
+
+r · (D2A + AD2) + r2 · A2 : L2(R, H2)∞ → L2(R, H2)
+
+for all r ∈ R. Remark that β(r) is a selfadjoint unbounded operator and furthermore that
+
+β(r) + Δ = Δ1 + (D2 + rA)2 : D(Δ) → L2(R, H2)
+
+is a positive unbounded operator for all r ∈ R. Recall here that Δ1 : D(Δ1) → L2(R, H2) is defined as the closure of the Laplacian
+
+−d2/dt2 ⊗ 1 : Cc∞(R) ⊗ H2 → L2(R, H2)
+
+Let us also introduce the unbounded selfadjoint operators β+(r) and β−(r) defined as the closures of
+
+r · (D2A+ + A+D2) + r2A2 : H2∞ → H2 and
+
+r · (D2A− + A−D2) + r2A2 : H2∞ → H2
+
+respectively, for all r ∈ R, where we recall that A+ = h+ and A− = h−A.
+
+Notice that the dense subspaces H2∞ ⊆ H2 and L2(R, H2)∞ ⊆ L2(R, H2) are defined by
+
+H2∞ := ∩∞k=0D(Δk/2) and L2(R, H2)∞ := ∩∞k=0D(Δk/2)
+
+respectively.
+
+We will in this Section only consider a fixed m ∈ N with m > p0/2.","28 ALAN CAREY, HARALD GROSSE, AND JENS KAAD ∈ N Theorem 9.1. Let m wi(cid:88)th m > p0/2 be(cid:16)give(cid:16)n. Th(cid:0)ere exists a constan(cid:1)t C > 0 such that ∞ · · 1 · dl · (cid:17)(cid:12) (cid:17) · − − H-Indm(D ) = λm C (cid:0) Tr (cid:1)A λ +(cid:12) (D + r A )2 m 1/2 λ + m+1/2 (l + 1)! dr + (cid:12) 2 + l=0 − · · − − (cid:82) A− λ + (D + r A−)2 m 1/2 2 r=0 ≥ where the sum converges absolutely for all λ C and the constant is given by · ∞ − − C := m −∞(1 + η2) m 1 dη. m+1/2 π The starting point for proving Theorem 9.1 is the main Theorem 8.1 which we proved in Section . This (cid:16)latter theorem provides a power se(cid:17)ries expansion of the (cid:12) (cid:12) homological index where each entry in the sum has the form 1 · · · dl − − Tr F (ε) hl (∆/ + β + λ) m 1 l! ε dr r=0 ∈ N ∈ for l and ε (0, 1]. Note that we have replaced the complex parameter 0 z by a real parameter r. It is therefore now our main interest to compute the operator trace appearing in the above expression. This computation will rely on the factorization of the operator trace associated to a tensor product of Hilbert spaces. This factorization result is described in Appendix . For the convenience of the reader we recall that · dh · R → R ∈ F (ε) = 2 ε A : L2( , H ) L2( , H ) for all ε (0, 1] 2 2 dt and that β(r) is deﬁned as the closure of · · R ∞ → R r (D A + AD ) + r2 A2 : L2( , H ) L2( , H ) 2 2 2 2 ∈ R for all r . We remark that β(r) is a selfadjoint unbounded operator and further- more that → R β(r) + ∆/ = ∆ + (D + rA)2 : D(∆/ ) L2( , H ) 1 2 2 ∈ R → is a positive unbounded operator for all r . Recall here that ∆ : D(∆ ) R 1 1 L2( , H ) is deﬁned as the closure of the Laplacian 2 −d2 ⊗ ∞ R ⊗ → R 1 : C ( ) H L2( , H ) dt c 2 2 Let us also introduce the unbounded selfadjoint operators β (r) and β−(r) deﬁned + as the closures of · ∞ → r (D A + A D ) + r2A2 : H H and 2 + + 2 + 2 2 · ∞ → r (D A− + A−D ) + r2A2− : H H 2 2 2 2 ∈ R respectively, for all r , where we recall that A = h A and A− = h−A. ∞ ⊆ + + R ∞ ⊆ R Notice that the dense subspaces H H and L2( , H ) L2( , H ) are 2 2 2 2 deﬁned by H∞ := ∩∞ D(∆k/2) and L2(R, H )∞ := ∩∞ D(∆/ k/2) 2 k=0 2 2 k=0 respectively. ∈ N We will in this Section only consider a ﬁxed m with m > p /2. 0 ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",31.528872441499516,748,False,False,0.2939666238767651,0.5244755244755245,0.7990196078431373,0.5699300699300699,0.6653061224489796,572,408,
+text,Sim__11.tar_1801.04406.gz_top_7_ori,/kaggle/working/oprb_test/text/img/Sim__11.tar_1801.04406.gz_top_7_ori.jpg,/kaggle/working/oprb_test/text/gt/Sim__11.tar_1801.04406.gz_top_7_ori.txt,167328,Sim,N/A,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"vergence on our example problem.
+
+Interestingly, we find that both instance noise and gradient penalties make the GAN converge, while WGAN and WGAN-GP regularization with a fixed number of discriminator updates at a fixed learning rate do in general not converge to the Nash-equilibrium. The convergence properties of WGANs were also considered in [11] where it is shown that even for absolutely continuous densities and infinitesimal learning rates, the Nash equilibrium in WGANs is generally not exponentially stable.
+
+Interestingly, we also found that the nonsaturating loss proposed in the original GAN paper [3] leads to convergence of the continuous system, albeit with an extremely slow convergence rate.
+
+3.1 Nonsaturating GAN
+
+Especially in the beginning of training, the discriminator can reject samples produced by the generator with high confidence [3]. When this happens, the loss for the generator often saturate so that the generator receives almost no gradient information anymore.
+
+To circumvent this problem Goodfellow et al. [3] introduced a nonsaturating objective for the generator. In nonsaturating GANs, the generator objective is replaced with:
+
+maxθEpg(x)f(−Dψ(x)).
+
+In our example, this is
+
+maxθf(−ψθ).
+
+While the nonsaturating generator objective was originally motivated by global stability considerations, we investigate its effect on local convergence. A linear analysis similar to normal GANs yields
+
+Lemma 5. The unique Nash-equilibrium for the nonsaturating GAN on the example problem is given by θ = ψ = 0. The eigenvalues of the Jacobian of the gradient vector field at the equilibrium are given by ±f′(0)i which are both on the imaginary axis.
+
+Lemma 5 implies that simultaneous gradient descent is not locally convergent for a nonsaturating GAN and any learning rate h > 0, because the eigenvalues of the Jacobian of the corresponding update operator Fh all have absolute value larger than 1. While Lemma 5 also rules out linear convergence towards the Nash-equilibrium in the continuous case (θ̄ψ̄; for h → 0), the continuous training dynamics could in principle still converge with a sublinear convergence rate. Indeed, we found this to be the case for our example problem. We have
+
+Lemma 6. For every integral curve of the gradient vector field of the nonsaturating GAN we have
+
+dtd(θ(t)2 + ψ(t)2) = 2[f′(θψ) − f′(−θψ)]θψ.
+
+In [3], the authors consider the standard objective f(t) = −log(1 + exp(−t)).","3 Regularization strategies 8 vergence on our example problem. Interestingly, we ﬁnd that both instance noise and gradient penalties make the GAN converge, whereas WGAN and WGAN-GP-regularization with a ﬁxed number of discriminator updates and a ﬁxed learning rate do in general not converge to the Nash-equilibrium. The convergence properties of WGANs were also considered in [11] where it is shown that even for absolutely continuous densities and inﬁnitesimal learning rates, the Nash equilibrium in WGANs is generally not exponentially stable. Interestingly, we also found that the nonsaturating loss proposed in the orig- inal GAN paper [3] leads to convergence of the continuous system, albeit with an extremely slow convergence rate. 3.1 Nonsaturating GAN Especially in the beginning of training, the discriminator can reject samples produced by the generator with high conﬁdence [3]. When this happens, the loss for the generator may saturate so that the generator receives almost no gradient information anymore. To circumvent this problem Goodfellow et al. [3] introduced a nonsaturating objective for the generator. In nonsaturating GANs, the generator objective is replaced with3 − max E f( D (x)). (9) θ pθ(x) ψ In our example, this is − max f( ψθ). (10) θ While the nonsaturating generator objective was originally motivated by global stability considerations, we investigate its eﬀect on local convergence. A linear analysis similar to normal GANs yields Lemma 5. The unique Nash-equilibrium for the nonsaturating GAN on the example problem is given by θ = ψ = 0. The eigenvalues of the Jacobian of the ± (cid:48) gradient vector ﬁeld at the equilibrium are given by f (0)i which are both on the imaginary axis. Lemma 5 implies that simultaneous gradient descent is not locally convergent for a nonsaturating GAN and any learning rate h > 0, because the eigenvalues of the Jacobian of the corresponding update operator F all have absolute value h larger than 1. While Lemma 5 also rules out linear convergence towards the → Nash-equilibrium in the continuous case (i.e. for h 0), the continuous training dynamics could in principle still converge with a sublinear convergence rate. Indeed, we found this to be the case for our example problem. We have Lemma 6. For every integral curve of the gradient vector ﬁeld of the nonsatu- rating GAN we have d (cid:48) − (cid:48) − (θ(t)2 + ψ(t)2) = 2 [f (θψ) f ( θψ)] θψ. (11) dt − − 3 In [3], the authors consider the standard objective f(t) = log(1 + exp( t)). ##LTLine## ##LTLine## ##LTLine##",31.528872441499516,556,False,False,0.07109375,0.14797136038186157,0.955026455026455,0.8615751789976134,0.9058971141781682,419,378,
+text,Black_Ink__1p0pct__1.tar_1801.00375.gz_RLD_20_ori,/kaggle/working/oprb_test/text/img/Black_Ink__1p0pct__1.tar_1801.00375.gz_RLD_20_ori.jpg,/kaggle/working/oprb_test/text/gt/Black_Ink__1p0pct__1.tar_1801.00375.gz_RLD_20_ori.txt,167384,Black_Ink,1p0pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"The first projection Ωμ1 → U has fiber cut out by μ1 equations on W, which we wish to be independent. Setting A(t) = a0 + a1t + … and B(t) = b0 + b1t + … for t the uniformizer at p, the differential of the multiplicity condition is given by
+
+\[
+\left(\begin{array}{ccccccccc}
+3a_0^2 & 4a_1 & 0 & 0 & \cdots & 2b_0 & 0 & \cdots & 0 \\
+6a_0a_1 & 3a_0^2 & 0 & 0 & \cdots & 2b_1 & 2b_0 & 0 & \cdots & 0 \\
+6a_0a_2 + 3a_1^2 & 6a_0a_1 & 3a_0^2 & 0 & \cdots & 2b_2 & 2b_1 & 2b_0 & \cdots & 0 \\
+\cdots & & & & & & & & & \\
+\end{array}\right)
+\]
+
+The rows are independent unless a0 = a1 = a2. In this case, it is easy to check that A(t), resp. B(t), is actually divisible by t(μ1/2), resp. t|μ1/2|, when μ1 ≤ 6. There is an entire irreducible component
+
+Ωμ1,I = {(L,p,A,B): p ∈ L, multp(A) ≥ [μ1/3], multp(B) ≥ [μ1/2]} ⊂ Ω
+
+whose fiber over a pair (L,p) is a linear subspace of W. For μ1 < 6, Ωμ1 is equidimensional with two irreducible components:
+
+Ω = Ωμ1,I ∪ Ωμ1,I.
+
+Now consider the second projection Ωμ1,I → W. It is dominant by a dimension count, so the general fiber must have codimension μ1 - 1. The case of a general partition is similar; gather only the multiplicities μj greater than μ1. Consider
+
+Ωμ = {(L,p1,…,pj,A,B): pj ∈ L, (A2 + B3)|L = ∑μj pj}
+
+⊂ (U ×G⋯×G U) × W(Πm+1,O(k)) =: Υ × W.
+
+Consider the fiber at (L,p1,…,pj) ∈ Υ for distinct points pj ∈ L. If A and B do not simultaneously vanish at any of the points, then the matrix of differentials can be row reduced to a matrix with blocks of the form
+
+\[
+\frac{1}{n!}\partial_x^n(1,x,x^2,\ldots,x^{μ_j})|_{x=p_j}; \quad (0 ≤ n ≤ μ_j).
+\]
+
+This is a generalized Vandermonde matrix which has independent rows since the points are distinct. If A and B vanish simultaneously at some pj, then in fact they vanish maximally, which is a linear condition on W of the expected codimension. Hence, the general fiber of Ωμ → Υ has 2l irreducible components, which collapse over the big diagonal. Since the monodromy is trivial, we conclude that Ωμ itself has 2l components. We are only interested in one of them, Ωμ,I, which gives the desired codimension for Tμ(Δ).
+
+Next, we observe that Type II lines L ∈ F(Y) are always limits of Type I lines (for k ≤ 4), so we can effectively ignore them. Trailing 1's in the partitions are suppressed for convenience.
+
+Lemma 42. Let Tα,β(A,B) ⊂ G(1,m+1) be the locus lines L meeting (A), resp. (B), with multiplicity α, resp. β, at a common point p ∈ (A)∩(B). Then we have
+
+T1,2(A,B) ⊂ T2(Δ);
+
+T2,2(A,B) ⊂ T3(Δ).
+
+These are the only Type II lines which show up after intersecting with F(Y).","MODULAR FORMS FROM NOETHER-LEFSCHETZ THEORY 21 → The ﬁrst projection Ω U has ﬁber cut out by µ equations on W, which we µ1 1 wish to beindependent. Setting A(t) = a + a t + . . . and B(t) = b + b t + . . . 0 1 0 1 for t the uniformizer at p, the diﬀerential of the multiplicity condition is given by      3a2 0 0 0 . . . 2b 0 0 . . . 0 0 0 6a a 3a2 0 0 . . . 2b 2b 0 . . . 0 0 1 0 1 0 6a a + 3a2 6a a 3a2 0 . . . 2b 2b 2b . . . 0 0 2 1 0 1 0 2 1 0 . . . The rows are independent unless a = b = 0. In this case, it is easy to check that 0 0 (cid:100) (cid:101) (cid:100) (cid:101) ≤ A(t), resp. B(t), is actually divisible by t µ1/3 , resp. t µ1/2 , when µ1 6. There is an entire irreducible component { ∈ ≥ (cid:100) (cid:101) ≥ (cid:100) (cid:101)} ⊂ Ω = (L, p, A, B) : p L, mult (A) µ /3 , mult (B) µ /2 Ω µ1,II p 1 p 1 whose ﬁber over a pair (L, p) is a linear subspace of W. For µ < 6, Ω is 1 µ1 equidimensional with two irreducible components: ∪ Ω = Ω Ω . µ1,I µ1,II → Now consider the second projection Ω W. It is dominant by a dimension µ1,I − count, so the general ﬁber must have codimension µ 1. Th(cid:88)e case of a general 1 partition is similar; gather only the multiplicities µ greater than 1, and consider j { ∈ | } Ω = (L, p , . . . , p , A, B) : p L, (A2 + B3) = µ p µ 1 l j L j j ⊂ × · · · × × P O × (U G G U) W( m+1, (k)) =: U W. ∈ ∈ Consider the ﬁber at (L, p , . . . , p ) U for distinct points p L. If A and B do 1 l j not simultaneously vanish at any of the points, then the matrix of diﬀerentials can be row reduced to a matrix with blocks of the form 1 | ≤ ≤ ∂n(1, x, x2, x3, . . . ) ; (0 n µ ). n! x x=pj j This is a generalized Vandermonde matrix which has independent rows since the points are distinct. If A and B vanish simultaneously at some p , then in fact they j vanish maximally, which is a linear condition on W of the expected codimension. → Hence, the general ﬁber of Ω U has 2l irreducible components, which collapse µ over the big diagonal. Since the monodromy is trivial, we conclude that Ω itself µ has 2l components. We are only interested in one of them, Ω , which gives the µ,I (cid:3) desired codimension for T (∆). µ ∈ Next, we observe that Type II lines L F(Y ) are always limits of Type I lines ≤ (for k 4), so we can eﬀectively ignore them. Trailing 1’s in the partitions are suppressed for convenience. ⊂ G Lemma 42. Let T (A, B) (1, m + 1) be the locus lines L meeting (A), resp. α,β ∈ ∩ (B), with multiplicity α, resp. β, at a common point p (A) (B). Then we have ⊂ T (A, B) T (∆); 1,2 2 ⊂ T (A, B) T (∆). 2,2 3 These are the only Type II lines which show up after intersecting with F(Y ). ##LTLine##",40.02090615149973,917,False,False,0.27228464419475656,0.4818897637795276,0.7449799196787149,0.584251968503937,0.6548984995586938,635,498,
+nontext,Through_Stamp__111.tar_1409.0075.gz_L-space_surg_on_links_LIU__7_ori,/kaggle/working/oprb_test/nontext/img/Through_Stamp__111.tar_1409.0075.gz_L-space_surg_on_links_LIU__7_ori.jpg,/kaggle/working/oprb_test/nontext/gt/Through_Stamp__111.tar_1409.0075.gz_L-space_surg_on_links_LIU__7_ori.txt,167689,Through_Stamp,N/A,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"I-SPACE SURGERIES ON LINKS
+
+In this subsection, we study how to characterize L-space links, by exploiting surgery exact triangles.
+
+Lemma 2.5 (L-space surgery induction). Let L = L1 ∪ ... ∪ Ln be a link with n components, and L' = L - L1. Let Λ be the framing matrix of L for the surgery S3(p1,...,pn)(L), and denote by Λ' the restriction of Λ on L'. Suppose S3(p1,...,pn)(L) and S3(p2,...,pn)(L') are both L-spaces. Then,
+
+Case I: if det(Λ) · det(Λ') > 0, then for all k > 0, S3(p1+k,p2,...,pn)(L) is an L-space;
+
+Case II: if det(Λ) · det(Λ') < 0, then for all k > 0, S3(p1-k,p2,...,pn)(L) is an L-space.
+
+Proof. Let Λk be the framing matrix of the surgery S3(p1+k,p2,...,pn)(L). Notice that det(Λk) = det(Λ) + k det(Λ').
+
+For the case det(Λ) · det(Λ') > 0, consider the following exact triangle of surgeries:
+
+Thus, from that det(Λ1) = det(Λ) + det(Λ'), it follows that S3(p1+1,p2,...,pn)(L) is also an L-space. Iterating this argument for all k ≥ 0, we can obtain that S3(p1+k,p2,...,pn)(L) is an L-space for all k ≥ 0. The case where det(Λ) · det(Λ') < 0 is similar.
+
+Lemma 2.6 (Positive L-space surgery criterion). An l-component link L is an L-space link if and only if there exists a surgery framing Λ(p1,...,pl), such that for all sublink L' ⊆ L, det(Λ(p1,...,pl)|L') > 0 and S3Λ(L') is an L-space.
+
+In particular, if the surgery framing Λ(p1,...,pl) satisfies the above condition, then for any surgery framing Λ'(n1,...,ni) with ni ≥ pi for all i, the surgery S3Λ'(L) is an L-space.
+
+Proof. If L is an L-space link, then every sublink L' is an L-space link, by Lemma 1.10. Thus, there is a large (p1,...,pl)-surgery on L such that for all L' ⊆ L, det(Λ(p1,...,pl)) > 0 and S3Λ(L') is an L-space.","-SPACE SURGERIES ON LINKS 8 L L n 1 L +1 2 Figure 2.1. An example of weak -space link. L In this subsection, we study how to characterize -space links, by exploiting surgery exact L triangles. ∪ ∪ Lemma 2.5 ( -space surgery induction). Let = be a link with components, and L L L1 ... L n 0 = − . Let Λ be the framing matrix of for the surgeryn 3 ( ), and denote by Λ0 the L L L1 L S L restriction of Λ on 0. Suppose 3 ( ) and 3 ( 0) are bopt1h,...,pn-spaces. Then, L S L S L L Case I: if det(Λ) · det(Λ0) p10,.,..,tphnen for all p2,...,0pn, 3 ( ) is an -space; > k > S + L L Case II: if det(Λ) · det(Λ0) 0, then for all 0, p13 k,p2,...,pn ( ) is an -space. < k > S − L L p1 k,p2,...,pn Proof. Let Λ be the framing matrix of the surgery 3 ( ). Notice that det(Λ ) = det(Λ)+ det(Λ0). k Sp1+k,p2,...,pn L k k For the caseddet(Λ) · det(Λ0) 0, consider the following exactdtriangle of surgeries: > ( 3 ( )) (cid:47)(cid:47) ( 3 ( )) HF S L HF S +1 L p1,p2,...,pn (cid:105)(cid:105) p1 ,p2,...,pn d (cid:117)(cid:117) ( 3 ( 0)) HF S L . p2,...,pn Thus, from that det(Λ ) = det(Λ) + det(Λ0), it follows that 3 ( ) is also an -space. 1 S +1 L L Iterating this argument for all 0, we can obtain that 3 p1 ,p2,...,p(n ) is an -space for all k > S + L L ≥ 0. The case where det(Λ) · det(Λ0) 0 is similar. p1 k,p2,...,pn (cid:3) k < Lemma 2.6 (Positive -space surgery criterion). An -component link is an -space link if and L l L L only if there exists a surgery framing Λ( ), such that for all sublink 0 ⊆ , det(Λ( )| ) p1, ..., p L L p1, ..., p 0 > 0 and 3 ( 0) is an -space. l l L SΛ| 0 L L In partiLcular, if the surgery framing Λ( ) satisﬁes the above condition, then for any surgery p1, ..., p framing Λ0 = Λ( ) with ≥ for all ,lthe surgery 3 ( ) is an -space. n1, ..., nl ni pi i SΛ0 L L Proof. If is an -space link, then every sublink 0 is an -space link, by Lemma 1.10. Thus, L L L L there is a large ( )-surgery on such that for all 0 ⊆ , det(Λ( )) 0 and 3 ( 0) p1, ..., pl L L L p1, ..., pl > SΛ| 0 L is an -space. L L ##LTFigure## ##LTLine## ##LTLine## ##LTLine##",40.02090615149973,598,False,False,0.3997093023255814,0.6017130620985011,0.7781456953642384,0.5032119914346895,0.611183355006502,467,302,
+text,White_Burnt__0p5pct__101.tar_1605.09586.gz_Tensor-Perturbation_10_ori,/kaggle/working/oprb_test/text/img/White_Burnt__0p5pct__101.tar_1605.09586.gz_Tensor-Perturbation_10_ori.jpg,/kaggle/working/oprb_test/text/gt/White_Burnt__0p5pct__101.tar_1605.09586.gz_Tensor-Perturbation_10_ori.txt,167873,White_Burnt,0p5pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"It is convenient for us to write the perturbation equation with respect to the physical time
+
+\[
+\frac{d^{2}h_{k}}{dt^{2}}+3H(t)\frac{dh_{k}}{dt}+\frac{k^{2}}{a^{2}(t)}h_{k}=0,
+\]
+
+and considering \( u_{k}=\frac{ah_{k}}{2} \), we have
+
+\[
+\frac{d^{2}u_{k}}{dt^{2}}+H(t)\frac{du_{k}}{dt}+\left[\frac{k^{2}}{a^{2}(t)}u_{k}-H^{2}(t)-\frac{\ddot{a}}{a}\right]u_{k}=0.
+\]
+
+Initially we have
+
+\[
+u_{k}=\frac{1}{\sqrt{2k}}e^{-ikf\frac{dt}{a}},\quad\dot{u}_{k}=-i\sqrt{\frac{k}{2a}}e^{-ikf\frac{dt}{a}},
+\]
+
+which suggest
+
+\[
+h_{k}=\frac{2}{\sqrt{2ka}}e^{-ikf\frac{dt}{a}},\quad\dot{h}_{k}=-2\sqrt{\frac{2}{k}}\left(\frac{H(t)}{a}+\frac{ik}{a^{2}}\right)e^{-ikf\frac{dt}{a}}.
+\]
+
+We numerically plot \( P_{T} \) in Fig.7 and Fig.11, which is completely consistent with our analytical result (15). Fig.11 tells us that the bounce phase must be short, otherwise the numerical curve will not overlap with the analytical one. However, our (15) is actually universal, which is independent of whether the bounce is short or not.
+
+In addition, it should be mentioned that after the bounce, a period with \( \dot{\phi}^{2} \) dominated will appear, see Fig.5. This brief period has been often used to argue the suppression of power spectrum, e.g., [13]. However, in bounce inflation scenario, such a period is actually only relevant with the oscillating of spectrum, while the contraction before the bounce results in the suppression of spectrum at large scale, as seen in Eqs.(17) and (19).
+
+V. DISCUSSION
+
+The bounce inflation is successful in solving the initial singularity problem of inflation and is also competitive for explaining the power deficit in CMB at large scale. This might provide us chance to comprehend the origin of inflation thoroughly. There are also other designs to explain the power deficit, such as [33],[34],[35],[36], but not involve the initial singularity problem. The primordial GWs strictly encodes the evolution property of spacetime, thus it is interesting to have a detailed study for it.
+
+We analytically calculated the bounce inflationary GWs. The resulting spectrum is written with the recursive Bogoliubov coefficients including the physics of the bounce phase. The spectrum acquires a large-scale cutoff due to the contraction, while the oscillation around","It is convenient for us to write the perturbation equation with respect to the physical time d2h dh k2 k k + 3H(t) + h = 0, (26) dt2 dt a2(t) k (cid:20) (cid:21) and considering u = ahk , we have k 2 d2u du k2 − − a¨ k + H(t) k + u H2(t) u = 0. (27) dt2 dt a2(t) k (cid:114) a k (cid:82) (cid:82) Initially we have √1 − − k 1 − u = e ik dt , u˙ = i e ik dt , (28) k a k a 2k 2 a (cid:114) (cid:18) (cid:19) which suggest (cid:82) (cid:82) √2 − − 2 H(t) ik − h = e ik dt , h˙ = 2 + e ik dt . (29) k 2ka a k k a a2 a We numerically plot P in Fig.7 and Fig.11, which is completely consistent with our T analytical result (15). Fig.11 tells us that the bounce phase must be short, otherwise the numerical curve will not overlap with the analytical one. However, our (15) is actually universal, which is independent of whether the bounce is short or not. In addition, it should be mentioned that after the bounce, a period with φ˙2 dominated will appear, see Fig.5. This brief period has been often used to argue the suppression of power spectrum, e.g.[13]. However, in bounce inﬂation scenario, such a period is actually only relevant with the oscillating of spectrum, while the contraction before the bounce results in the suppression of spectrum at large scale, as seen in Eqs.(17) and (19). V. DISCUSSION The bounce inﬂation is successful in solving the initial singularity problem of inﬂation and is also competitive for explaining the power deﬁcit in CMB at large scale. This might provide us chance to comprehend the origin of inﬂation thoroughly. There are also other designs to explain the power deﬁcit, such as [33],[34],[35],[36], but not involve the initial singularity problem. The primordial GWs straightly encodes the evolution property of spacetime, thus it is interesting to have a detailed study for it. We analytically calculated the bounce inﬂationary GWs. The resulting spectrum is writ- ten with the recursive Bogoliubov coeﬃcients including the physics of the bounce phase. The spectrum acquires a large-scale cutoﬀ due to the contraction, while the oscillation around 11 ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",33.29254724400016,674,False,False,0.3140916808149406,0.3647342995169082,0.9143835616438356,0.644927536231884,0.7563739376770539,414,292,
+nontext,White_Whitener__1p0pct__104.tar_1804.05874.gz_draft_5_ori,/kaggle/working/oprb_test/nontext/img/White_Whitener__1p0pct__104.tar_1804.05874.gz_draft_5_ori.jpg,/kaggle/working/oprb_test/nontext/gt/White_Whitener__1p0pct__104.tar_1804.05874.gz_draft_5_ori.txt,167897,White_Whitener,1p0pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"In this section, we briefly review the reconstruction method that we adopt. Our algorithm is entirely based on mass minimization. Thus, it is more flexible for new physics analyses and robust for our spin-correlation study\footnote{See Refs. [49-52] for $M_{T2}$ and its various extensions and Refs. [53-57] for four dimensional variables. We refer to Refs. [53, 58] for reviews on various kinematic variables.}. The event topology considered in this paper is shown in Fig. 2, together with three possible subsystems. The blue dotted, the green dot-dashed, and the black solid boxes indicate the subsystems $(b)$, $(\ell)$, and $(bl)$, respectively. We consider that the Higgs (denoted as $h$) is fully reconstructed, in which case the only source of the missing transverse momentum is two neutrinos from the top decays.
+
+In the presence of two missing particles at the end of a cascade decay, $M_{T2}$ provides a good estimate of mass information in the involved decay [49, 51, 53, 58]. Following notations and conventions of Ref. [46], we define $M_{T2}$ as follows:
+
+\begin{equation}
+M_{T2}(\tilde{m})\equiv\min_{\vec{q}_{iT},\vec{q}_{IT}}\left\{\max[M_{TP_1}(\vec{q}_{iT},\tilde{m}),\ M_{TP_2}(\vec{q}_{IT},\tilde{m})]\right\}\ ,
+\tag{3.1}
+\end{equation}
+
+where $M_{TP_i}$ ($i=1,2$) is the transverse mass of the decaying particle in the $i$-th side and $\tilde{m}$ is a test mass, which we set to zero in our study. $\vec{q}_{iT}$ is the unknown transverse momentum of the $i$-th missing particle, which is a neutrino in this case. Individual values ($\vec{q}_{iT}$ and $\vec{q}_{IT}$) are unknown and only their sum ($\vec{q}_{iT}+\vec{q}_{IT}$) is constrained by the total missing transverse momentum, $\vec{P}_T$.
+
+Another mass-constraining variable is the $M_N$ [46, 53, 59], which is the (3+1)-dimensional version of Eq. (3.1):
+
+\begin{equation}
+M_{2}(\tilde{m})\equiv\min_{\vec{q}_{1},\vec{q}_{2}}\left\{\max[M_{P_1}(\vec{q}_{1},\tilde{m}),\ M_{P_2}(\vec{q}_{2},\tilde{m})]\right\}\ , \tag{3.2}
+\end{equation}
+
+\begin{equation}
+\vec{q}_{1T}+\vec{q}_{2T}\ =\ \vec{P}_{T}\ .
+\end{equation}
+
+The figure shows the event topology considered in this paper, along with the three possible subsystems. The blue dotted, the green dot-dashed, and the black solid boxes indicate the subsystems $(b)$, $(\ell)$, and $(bl)$, respectively.","(b) b l+ (l) (bl) t W+ v t W- v h b l- Figure 2: The event topology considered in this paper, together with the three possible subsystems. The blue dotted, the green dot-dashed, and the black solid boxes indicate the subsystems (b), ((cid:96)), and (b(cid:96)), respectively. In this section, we brieﬂy review the reconstruction method that we adopt. Our algorithm is entirely based on mass minimization. Thus, it is more ﬂexible for new physics analyses and robust for our spin-correlation study 1. The event topology considered in this paper is shown in Fig. 2, together with three possible subsystems. The blue dotted, the green dot-dashed, and the black solid boxes indicate the subsystems (b), ((cid:96)), and (b(cid:96)), respectively. We consider that the Higgs (denoted as h) is fully reconstructed, in which case the only source of the missing transverse momentum is two neutrinos from the top decays. In the presence of two missing particles at the end of a cascade decay, M provides a T2 good estimate of mass information in the involved decay [49, 51, 53, 58]. Following notations and conventions of Ref. [46], we deﬁne M as follows: T2 M (m˜ ) ≡ min {max [M ((cid:126)q , m˜ ), M ((cid:126)q , m˜ )]} , (3.1) T2 TP1 1T TP2 2T q(cid:126)1T,q(cid:126)2T (cid:126)q + (cid:126)q = P(cid:126)/ , 1T 2T T where M (i = 1, 2) is the transverse mass of the decaying particle in the i-th side and m˜ TPi is a test mass, which we set to zero in our study. (cid:126)q is the unknown transverse momentum iT of the i-th missing particle, which is a neutrino in this case. Individual values ((cid:126)q and (cid:126)q ) 1T 2T are unknown and only their sum ((cid:126)q + (cid:126)q ) is constrained by the total missing transverse 1T 2T momentum, P(cid:126)/ . T Another mass-constraining variable is the M [46, 53, 59], which is the (3+1)-dimensional N version of Eq. (3.1): M (m˜ ) ≡ min {max [M ((cid:126)q , m˜ ), M ((cid:126)q , m˜ )]} , (3.2) 2 P1 1 P2 2 q(cid:126)1,q(cid:126)2 (cid:126)q + (cid:126)q = P(cid:126)/ , 1T 2T T 1See Refs. [49–52] for MT2 and its various extensions and Refs. [53–57] for four dimensional variables. We refer to Refs. [53, 58] for reviews on various kinematic variables. – 5 – ##LTFigure## ##LTFigure## ##LTFigure## ##LTLine##",33.29254724400016,750,False,False,0.4933978873239437,0.5373134328358209,0.8599348534201955,0.6567164179104478,0.7447108603667137,402,307,
+text,Sim__110.tar_1408.6889.gz_ver-11_2_ori,/kaggle/working/oprb_test/text/img/Sim__110.tar_1408.6889.gz_ver-11_2_ori.jpg,/kaggle/working/oprb_test/text/gt/Sim__110.tar_1408.6889.gz_ver-11_2_ori.txt,167740,Sim,N/A,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"G_i(z) = V_i(z)T_i(z)^{-1}U_i(z)
+(6)
+
+is strictly proper. Following Fuhrmann [12], any strictly proper system of higher order difference equations has an associated state-space realization (A, B, C), the so-called shift realization, such that the polynomial matrices
+
+\begin{equation}
+\begin{pmatrix}
+zI - A & -B \\
+C & 0
+\end{pmatrix},
+\quad
+\begin{pmatrix}
+T(z) & -U(z) \\
+V(z) & 0
+\end{pmatrix}
+\tag{7}
+\end{equation}
+
+are strict system equivalent [12]. If the first order representation (1) is strict system equivalent to the higher order system (5) then of course the associated transfer functions coincide, i.e. we have
+
+\begin{equation}
+C_i(zI - A_i)^{-1}B_i = V_i(z)T_i(z)^{-1}U_i(z).
+\tag{8}
+\end{equation}
+
+Throughout this paper we assume that the first order and higher order representations i.e., the systems (1) and (5), are chosen to be of minimal order, respectively. This is equivalent to the controllability and observability of the shift realizations (1) associated with these representations (5). It is also equivalent to the simultaneous left coprimeness of T_i(z), U_i(z) and the right coprimeness of T_i(z), V_i(z). Proceeding as above, define polynomial matrices
+
+\begin{equation}
+T(z) = \text{diag}(T_1(z), \ldots, T_N(z)) \in \mathbb{R}[z]^{\overline{p} \times F}
+\tag{9}
+\end{equation}
+
+and similarly for V(z) and U(z). Here \(\bar{r} = \sum_{i=1}^{N} r_i\). Using this notation, we write all N systems of (5) in the matrix form as
+
+\begin{equation}
+\begin{pmatrix}
+0 \\
+I
+\end{pmatrix} w(t) = 
+\begin{pmatrix}
+T(\sigma) & -U(\sigma) \\
+V(\sigma) & 0
+\end{pmatrix}
+\begin{pmatrix}
+\xi(t) \\
+v(t)
+\end{pmatrix},
+\tag{10}
+\end{equation}
+
+where \(w(t) = \left(w_1(t)^\top, w_2(t)^\top, \ldots, w_N(t)^\top\right)^\top\) and similarly for \(\xi(t)\) and \(v(t)\). Then we have the left- and right coprime factorizations of the \(\overline{p} \times \overline{m}\) node transfer function as
+
+\begin{equation}
+G(z) = C(zI - A)^{-1}B = V(z)T(z)^{-1}U(z).
+\end{equation}
+
+The interconnections are given, as before, by
+
+\begin{equation}
+v(t) = Lw(t) + Ru(t)
+\end{equation}
+
+\begin{equation}
+y(t) = Sw(t) + Du(t).
+\end{equation}
+
+The resulting network representation then becomes
+
+\begin{equation}
+\begin{pmatrix}
+0 \\
+I
+\end{pmatrix} y(t) = 
+\begin{pmatrix}
+T(\sigma) - U(\sigma)LV(\sigma) - U(\sigma)R \\
+SV(\sigma) & D
+\end{pmatrix}
+\begin{pmatrix}
+\xi(t) \\
+w(t)
+\end{pmatrix}
+\tag{11}
+\end{equation}
+
+with the p x m transfer function defined as
+
+\begin{equation}
+\begin{aligned}
+\Gamma(z) &= \mathbf{C}(zI - \mathbf{A})^{-1}\mathbf{B} + D \\
+&= SV(z)(T(z) - U(z)LV(z))^{-1}U(z)R + D.
+\end{aligned}
+\tag{12}
+\end{equation}
+
+The connection between the state-space and the polynomial matrix representations (3) and (11), respectively, is clarified by the following result. This theorem implies that important system-theoretic properties such as reachability and observability, as well as the poles and zeros of the networked system (3) can all be characterized by the polynomial system matrix (11).
+
+Theorem 1 [13] The interconnected systems (3) and (11) are strict system equivalent. In particular, for each q ≥ max(\(\overline{n}\), \(\overline{r}\)) there exist unimodular polynomial matrices E(z), F(z) such that
+
+\begin{equation}
+E(z) \begin{pmatrix}
+I_{q-\overline{n}} & 0 & 0 \\
+0 & zI - \mathbf{A} - \mathbf{B} \\
+0 & \mathbf{C} & D
+\end{pmatrix} F(z) =
+\begin{pmatrix}
+I_{q-r} & 0 & 0 \\
+0 & T(z) - U(z)LV(z) - U(z)R \\
+0 & SV(z) & D
+\end{pmatrix}.
+\end{equation}
+
+As a consequence of Theorem 1 we derive a complete characterization for the zeros of the system (3). We first present an extension of the classical definition of the zeros [17] to the higher order system (5). Note that the normal rank grk G(z) of a rational matrix function G(z) is defined as
+
+\begin{equation}
+\text{grk } G(z) = \max \{\text{rank}_\mathbb{C} G(z) \mid z \in \mathbb{C}, G(z) \neq \infty\}.
+\end{equation}","The interconnections are given, as before, by − Gi(z) = Vi(z)Ti(z) 1Ui(z) (6) v(t) = Lw(t) + Ru(t) y(t) = Sw(t) + Du(t). is strictly proper. Following Fuhrmann [12], any strictly proper system of higher order diﬀerence equations has The resulting network representation then becomes an associated state-space realization (A, B, C), the so- (cid:32) (cid:33) (cid:32) (cid:33) (cid:32) (cid:33) called shift realization, such that the polynomial ma- trices (cid:32) (cid:33) (cid:32) (cid:33) − − 0 T(σ) U(σ)LV (σ) U(σ)R ξ(t) y(t) = − − − I SV (σ) D u(t) zI A B T(z) U(z) , (7) (11) C 0 V (z) 0 × with the p m network transfer function deﬁned as are strict system equivalent [12]. If the ﬁrst order rep- resentation (1) is strict system equivalent to the higher order system (5) then of course the associated transfer − − functions coincide, i.e. we have Γ(z) = C(zI A) 1B + D − − (12) = SV (z)(T(z) U(z)LV (z)) 1U(z)R + D. − − − C (zI A ) 1B = V (z)T (z) 1U (z). (8) i i i i i i The connection between the state-space and the polyno- mial matrix representations (3) and (11), respectively, is clariﬁed by the following result. This theorem im- Throughout this paper we assume that the ﬁrst order plies that important system-theoretic properties such and higher order representations i.e. the systems (1) and as reachability and observability, as well as the poles (5), are chosen to be of minimal order, respectively. This and zeros of the networked system (3) can all be char- is equivalent to the controllability and observability of acterized by the polynomial system matrix (11). the shift realizations (1) associated with these represen- tations (5). It is also equivalent to the simultaneous left coprimeness of T (z), U (z) and the right coprimeness of Theorem 1 ([13]) The interconnected systems (3) and i i Ti(z), Vi(z). Proceeding as above, deﬁne polynomial ma- (1≥1) are strict system equivalent. In particular, for each trices q max(n, r)there exist unimodular polynomial matri- ces E(z), F(z) such that   ∈ R ×   T(z) = diag (T1(z), . . . , TN(z)) [(cid:80)z]r r (9) Iq−n 0 0  − − E(z) 0 zI A B F(z) =  and similarly for V (z) and U(z). Here r = Ni=1 ri. Us-  0 C D  ing this notation, we write all N systems of (5) in the   matri(cid:32)x for(cid:33)m as (cid:32) (cid:33) (cid:32) (cid:33) Iq−r 0 0  − − 0 T(z) U(z)LV (z) U(z)R . − 0 T(σ) U(σ) ξ(t) 0 SV (z) D w(t) = , (10) I (cid:16) V (σ) 0 v(t)(cid:17) As a consequence of Theorem 1 we derive a complete (cid:62) (cid:62) (cid:62) (cid:62) characterization for the zeros of the system (3). We ﬁrst where w(t) = w1(t) w2(t) . . . wN(t) and sim- present an extension of the classical deﬁnition of the ilarly for ξ(t) and v(t). Then we have the left- and right zeros [17] to the higher order system (5). Note that the × coprime factorizations of the p m node transfer func- normal rank grk G(z) of a rational matrix function tion as G(z) is deﬁned as − − − { | ∈ C (cid:54) ∞} G(z) = C(zI A) 1B = V (z)T(z) 1U(z). grk G(z) = max rank G(z) z , G(z) = . 3 ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",79.39166471250064,1316,False,False,0.8994271164863145,0.9023972602739726,0.6690777576853526,0.6335616438356164,0.6508355321020228,584,553,
+text,Black_Ink__2p0pct__10.tar_1701.04468.gz_DualityVertexArxivSubmissionDraft4_13_ori,/kaggle/working/oprb_test/text/img/Black_Ink__2p0pct__10.tar_1701.04468.gz_DualityVertexArxivSubmissionDraft4_13_ori.jpg,/kaggle/working/oprb_test/text/gt/Black_Ink__2p0pct__10.tar_1701.04468.gz_DualityVertexArxivSubmissionDraft4_13_ori.txt,167765,Black_Ink,2p0pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"where $|\Omega^{\otimes L}|$ denotes the vacuum vector $|\Omega|$ on $L$ sites. This transformation was previously used in [Kuan16], using the framework of [CGRS15]. By Proposition 4.2 of [Kuan16],
+
+\begin{equation}
+\mathrm{Gr}[\eta]=\mathrm{const}\cdot\prod_{i=1}^{n+1}\prod_{x=1}^{L}\frac{ 1}{\eta_{i}^{q}}\times\prod_{i=1}^{n}\prod_{1\leq y\leq x\leq L}q^{-\eta _{y+1}^{q}\eta_{[1,i]}^{q}},
+\tag{12}
+\end{equation}
+
+where for $\eta=(\eta_{1},\ldots,\eta_{n+1})\in\mathbb{Z}^{n+1}$ and $1\leq i\leq j\leq n+1$, set
+
+\begin{equation}
+\eta_{[a,b]}=\eta_{a}+\ldots+\eta_{b}.
+\end{equation}
+
+Here, and below, we say that a function $(\xi,\eta)$ is constant under particle conservation if it only depends on the values of $\eta^{1}+\ldots+\eta^{L+1}$ and $\xi^{1}+\ldots+\xi^{L+1}$ for $1\leq i\leq n+1$. The notation const will denote a constant under particle conservation. By Remark [3] if $D(\eta,\xi)$ is a duality function then so is $c(\eta,\xi)D(\eta,\xi)$, as long as particle conservation is satisfied.
+
+For $u\in\mathcal{U}_{d}(A_{n}^{(1)})$, define the operator on $V_{m_{1}}\otimes\cdots\otimes V_{m_{k}}$:
+
+\begin{equation}
+D(u)=\Pi^{\otimes L}\circ\mathrm{Gr}^{-1}\circ\Delta^{\left(L\right)}(u)\circ \mathrm{Gr}^{-1}\circ\left(B^{-1}\right)^{\otimes L}.
+\end{equation}
+
+Note that the $B$ in this paper is denoted by $B^{-2}$ in [Kuan16]. Then by Proposition 5.1 of [Kuan16], the operator $D(u_{0})$ has an explicit formula, which is that $(\xi|D(u_{0})|\eta)$ is equal to
+
+\begin{equation}
+\mathrm{const}\prod_{x=1}^{L}[m_{x}-\eta_{[1,n]}^{q}]_{q}\prod_{i=1}^{n} 1_{\{m_{x}-\eta_{[1,n+1-i]}^{q}\geq\xi_{[1,i]}^{q}\}}\frac{[m_{x}-\eta _{[1,n-1-i]}^{q}-\xi_{[1,i]}^{q}]_{q}}{[m_{x}-\eta_{[1,n+1-i]}^{q}-\xi _{[1,i]}^{q}]_{q}}q^{-\xi_{[1]}^{q}\left(\sum_{y>x}2\eta_{[1,n+1-y]}^{q} +\eta_{[1,n+1-i]}^{q}\right)}.
+\tag{13}
+\end{equation}
+
+It is not hard to see that an equivalent expression is
+
+\begin{equation}
+(\xi|D(u_{0})|\eta)=\mathrm{const}\cdot\prod_{x=1}^{L}[\eta_{[1]}^{q}]_{q} \cdots[\eta_{[n+1]}^{q}]_{q}\prod_{i=1}^{n}\left[\begin{array}{c} m_{x}-\eta_{[1,n-i]}^{q}-\xi_{[1,i]}^{q}\\ \eta_{n+1-i}^{q}\end{array}\right]_{q}q^{-\xi_{[1]}^{q}\left(\sum_{y>x}2\eta_{[1,n+1-i]}^{q}+\eta_{[1,n+1-i]}^{q}\right)}.
+\tag{14}
+\end{equation}
+
+To see this, note that the indicator term $1_{\{m_{x}-\eta_{[1,n+1-i]}^{q}\geq\xi_{[1,i]}^{q}\}}$ can be removed, because if its condition does not hold, then the $q-$ binomial term is zero anyway. The other necessary identity is
+
+\begin{equation}
+[\eta_{1}^{q}]_{q}\cdots[\eta_{n+1}^{q}]_{q}\prod_{i=1}^{n}\left[\begin{array}{c} m_{x}-\eta_{[1,n-i]}^{q}-\xi_{[1,i]}^{q}\\ \eta_{n+1-i}^{q}\end{array}\right]_{q}=[\eta_{1}^{q}]_{q}\cdots[\eta_{n+1}^{q}]_{q}\prod_{i=1}^{n}\frac{[m_{x}-\eta_{[1,n-i]}^{q}]_{q}}{[m_{x}-\eta_{[1,n+1-i]}^{q}]_{q}}q^{-\xi_{[1]}^{q}\left(\eta_{[1,n+1-i]}^{q}\right)}.
+\end{equation}
+
+Note that the expression for $D(u_{0})$ is still well-defined even when $m_{x}\notin\mathbb{N}$. Letting $\mu_{x}=q^{-m_{x}}$, the operator will sometimes be denoted $D_{\mu}(u_{0})$ to emphasize the dependence on $\mu$. Additionally (see the proof of Proposition 5.2(b) of [Kuan16]),
+
+\begin{equation}
+\lim_{n\rightarrow\infty}[\eta_{1}^{q}]_{q}\cdots[\eta_{n+1}^{q}]_{q}\prod_{i=1} ^{n}\left[\begin{array}{c} m_{x}-\eta_{[1,n-i]}^{q}-\xi_{[1,i]}^{q}\\ \eta_{n+1-i}^{q}\end{array}\right]_{q}=\prod_{i=1}^{n}q^{\xi_{[1]}^{q}\eta_{[1,n+i-1]}^{q}}
+\tag{15}
+\end{equation}
+
+so that if one takes all $m_{x}$ finite and assumes $q>1$, then the limit is
+
+\begin{equation}
+(\xi|D_{0}|\eta)=\prod_{x=1}^{L}\prod_{i=1}^{n}q^{\xi_{[1]}^{q}\eta_{[1,n+i-1]}^{q}}.
+\tag{16}
+\end{equation}
+
+Since $u_{0}\in\mathcal{U}_{d}(A_{n})$ and does not involve $f_{0}$, the operator $D(u_{0})$ does not involve the spectral parameter.
+
+The paper [Kuan16] constructs a multi--species version of a process called ASEP($q,j$). The single--species case was introduced in [CGRS15], and it is itself a generalization of the operator $D(u_{0})$ does not involve the spectral parameter.
+
+The paper [Kuan16] constructs a multi--species version of a process called ASEP($q,j$). The single--species case was introduced in [CGRS15], and is itself a generalizationization of the usual ASEP, in which up to 2 particles can occupy a lattice site. In the homogeneous case when all $m_{x}=2j$, [Kuan16] shows that the multi--species ASEP($q,j$) has a duality property with respect to the function $D_{\mu}(u_{0})$.","| ⊗ (cid:105) | (cid:105) where Ω L denotes the vacuum vector Ω on L sites. This transformation was previously used in [Kuan16], using the framework of [CGRS1(cid:89)5]. (cid:89)By Proposit(cid:89)ion 4.(cid:89)2 of [Kuan16], (cid:104)η|Gr|η(cid:105) = const · n+1 L 1 × n q−ηiy+1η[x1,i], (12) i=1 x=1 [ηix]!q i=1 1≤y<x≤L ∈ Z ≤ ≤ ≤ where for η = (η , . . . , η ) n+1 and 1 i j n + 1, set 1 n+1 η = η + . . . + η . [a,b] a b Here, and below, we say that a function c(η, ξ) is constant under particle conservation if it only depends ≤ ≤ on the values of η1 + . . . + ηL+1 and ξ1 + . . . + ξL+1 for 1 i n + 1. The notation const will i i i i denote a constant under particle conservation. By Remark 2.3, if D(η, ξ) is a duality function then so is c(η, ξ)D(η, ξ), as long as particle conservation is satisﬁed. ∈ U ⊗ · · · ⊗ (cid:0) (cid:1) For u (A(1)), deﬁne the operator on V V : q n m1 mL D(u) = Π⊗L ◦ Gr−1 ◦ ∆(L)(u) ◦ Gr−1 ◦ B−1 ⊗L . − Note that the B in this paper is denoted B 2 in [Kuan16]. Then by Proposition 5.1 of [Kuan16], the (cid:104) | | (cid:105) operator D(u ) has an explicit formula, which is that ξ D(u ) η is equal to 0 0 (cid:89) (cid:89) (cid:80) − − const·x=L1[mx − η[x1,n]]!q i=n1 1{mx−η[x1,n+1−i]≥ξ[x1,i]} [m[mxx− η[ηx1[x,1n,+n−1−i]i] −ξ[xξ1[x,1i,]i]]!q]!q q−ξix( y>x 2η[y1,n+1−i]+η[x1,n+1−i]). (13) It is not hard to see that an equivalent ex(cid:20)pression is (cid:21) (cid:89) (cid:89) (cid:80) − − (cid:104)ξ|D(u0)|η(cid:105) = const · L [η1x]!q · · · [ηnx+1]!q n mx ηη[x1x,n−−i] ξ[x1,i] q−ξix( y>x 2η[y1,n+1−i]+η[x1,n+1−i]). x=1 i=1 n+1 i q (14) To see this, note t(cid:89)hat(cid:20)the indicator term 1{mx(cid:21)−η[x1,n+1−i]≥ξ[x1,i]} can(cid:89)be removed, because if its condition does not hold, then the q–binomial term is zero anyway. The other necessary identity is − − − [ηx]! · · · [ηx ]! n mx η[x1,n−i] ξ[x1,i] = [ηx]! · · · [ηx ]! n −[mx η[x1,n−i]]!q . 1 q n+1 q i=1 ηnx+1−i q 1 q n+1 q i=1 [mx η[x1,n+1−i]]!q[ηnx+1−i]!q ∈ N − Note that the expression for D(u ) is still well–deﬁned even when m / . Letting µ = q mx, the 0 x x operator will sometimes be denoted D (u ) to emphasize the dependence on µ. Additionally (see the µ 0(cid:20) (cid:21) proof of Proposition 5.2(b) of [Kuan16])(cid:89), (cid:89) − − mlxi→m∞[η1x]!q · · · [ηnx+1]!q i=n1 mx ηη[x1nx,+n−1−i]i ξ[x1,i] q = i=n1 qξixη[x1,n+!−i] (15) → ∞ so that if one takes all m and assu(cid:89)me(cid:89)s q > 1, then the limit is x (cid:16)(cid:80) (cid:17) (cid:104)ξ|D0|η(cid:105) = L n qξix y≤x 2η[y1,n+1−i] . (16) x=1 i=1 ∈ U Since u (A ) and does not involve f , the operator D(u ) does not involve the spectral param- 0 q n 0 0 eter. The paper [Kuan16] constructs a multi–species version of a process called ASEP(q, j). The single– species case was introduced in [CGRS15], and is itself a generalization of the usual ASEP, in which up to 2j particles can occupy a lattice site. In the homogeneous case when all m = 2j, [Kuan16] shows x that this multi–species ASEP(q, j) has a duality property with respect to the function D (u ). µ 0 14 ##LTLine## ##LTLine## ##LTLine##",79.39166471250064,1832,False,False,0.8293237971391417,0.6192109777015438,0.6335877862595419,0.42710120068610635,0.5102459016393444,583,393,
+text,Through_Dust__1p0pct__107.tar_1408.5060.gz_WTDE_dependence_rev_round3_v2_Arxiv_8_ori,/kaggle/working/oprb_test/text/img/Through_Dust__1p0pct__107.tar_1408.5060.gz_WTDE_dependence_rev_round3_v2_Arxiv_8_ori.jpg,/kaggle/working/oprb_test/text/gt/Through_Dust__1p0pct__107.tar_1408.5060.gz_WTDE_dependence_rev_round3_v2_Arxiv_8_ori.txt,167967,Through_Dust,1p0pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"The joint survivor function can likewise be expressed as
+
+\[
+\mathbb{P}(A > x, B > y) = \mathbb{E}\left[\left(1 + \lambda \max(x/V_1, y/V_2)\right)_+^{-1/\lambda}\right].
+\]
+
+Below we present $\chi$, $\eta$ and $\kappa(\beta,\gamma)$ for the different ranges of $\lambda$, and types of norm under consideration. For all cases we assume:
+
+Assumption 1. The distribution function $F_V:[0,1]\to[0,1]$, is continuous and strictly increasing.
+
+Equivalently the measure associated to $F_V$ has no point masses and its support is the entire unit interval. With $T$ as defined above, define $v':=\inf\{v\in[0,1]:T(v)=1\}$ and $v'':=\sup\{v\in[0,1]:T(v)=1\}$.
+
+Case 1 ($\lambda>0$). Define the positive quantity
+
+\[
+\chi_\lambda = \mathbb{E}\left[\min\left\{V_1^{1/\lambda}/\mathbb{E}(V_1^{1/\lambda}), V_2^{1/\lambda}/\mathbb{E}(V_2^{1/\lambda})\right\}\right].
+\]
+
+Proposition 1. If $\beta,\gamma>0$, then
+
+\[
+\mathbb{P}\big(A>q_\lambda(t^\beta),B>q_B(t^\gamma)\big)=t^{-\max(\beta,\gamma)}\theta_{\beta,\gamma}(t),\quad t\geq 1,
+\]
+
+where $\theta_{\beta,\gamma}$ is slowly varying at infinity. Furthermore, $\theta_{\beta,\gamma}(t)\to\chi_\lambda$ as $t\to\infty$ if $\beta=\gamma$, and $\theta_{\beta,\gamma}(t)\to 1$ otherwise.
+
+It is an immediate corollary that $\eta=1$, and $\chi=\chi_\lambda>0$. However, for any fixed $F_V$, as $\lambda\to 0$ the dependence weakens to asymptotic independence, by the following:
+
+Proposition 2. Given a fixed $F_V$, $\chi_\lambda\to 0$ as $\lambda\to 0^+$.
+
+Remark 1. The ray dependence function (2.2) for $\lambda>0$ is
+
+\[
+d(q)=\frac{1}{\chi_\lambda}\mathbb{E}\left[\min\left\{\frac{V_1^{1/\lambda}}{\mathbb{E}(V_1^{1/\lambda})}\left(\frac{1-q}{q}\right)^{1/2},\frac{V_2^{1/\lambda}}{\mathbb{E}(V_2^{1/\lambda})}\left(\frac{q}{1-q}\right)^{1/2}\right\}\right],\quad q\in[0,1].
+\]
+
+If $F_V$ has a Lebesgue density $f_V$, the associated spectral density $h(w)=\mathrm{d}H(w)/\mathrm{d}w$ is given by
+
+\[
+h(w;\lambda,f_V)=\frac{\lambda^{1-1/\lambda}\lambda^{\lambda-1}(1-w)^{\lambda-1}\mu_1^4\mu_2^4}{2\|(w\mu_1)^\lambda,((1-w)\mu_2)^\lambda\|_m^4\{(w\mu_1)^\lambda+((1-w)\mu_2)^\lambda\}^2}\times f_V\left\{\frac{(\mu_1 w)^\lambda}{(w\mu_1)^\lambda+((1-w)\mu_2)^\lambda}\right\},
+\]
+
+with $\mu_1=\mathbb{E}(V_1^{1/\lambda})/\lambda^{1/\lambda}$, $\mu_2=\mathbb{E}(V_2^{1/\lambda})/\lambda^{1/\lambda}$. This satisfies $\int_0^1 w h(w;\lambda,f_V)\mathrm{d}w=\frac{1}{2},n$ necessary moment constraint on $H$, even if $\int_0^1 v f_V(v)\mathrm{d}v\neq 1/2$. Justification for these forms is given in Appendix .
+
+Case 2 ($\lambda=0$).
+
+Proposition 3. Let $\beta,\gamma>0$, and define $\omega:=\beta/(\beta+\gamma)$. Then
+
+\[
+\mathbb{P}\big(A>q_\lambda(t^\beta),B>q_B(t^\gamma)\big)=t^{-\kappa(\beta,\gamma)}\theta_{\beta,\gamma}(t),\quad t\geq 1,
+\]
+
+where $\theta_{\beta,\gamma}$ is slowly varying at infinity, and
+
+\[
+\kappa(\beta,\gamma)=\begin{cases}
+\|\langle\beta,\gamma\rangle\|_m,&\omega\in[1-v',v']\\
+\|\langle\beta,\gamma\rangle\|_\infty,&\text{otherwise}.
+\end{cases}
+\]
+
+It is an immediate corollary that $\eta=\|(1,1)\|_m^{-1}$. When $\eta<1$ then $\chi=0$, i.e., we have asymptotic independence. When $\eta=1$, then $\chi=\lim_{t\to\infty}\theta_{\beta,\gamma}(t)$ when $\beta=\gamma$. Proposition 8 in Appendix states that this limit is still zero, i.e., we still have asymptotic independence.","The joint survivor function can likewise be ex(cid:104)pressed as (cid:105) { }− P(A > x, B > y) = E 1 + λ max(x/V , y/V ) 1/λ . (4.4) 1 2 + Below we present χ, η and κ(β, γ) for the diﬀerent ranges of λ, and types of norm under consideration. For all cases we assume: → Assumption 1. The distribution function of V , F : [0, 1] [0, 1], is continuous and strictly increasing. V Equivalently the measure associated to F has no point masses and its support is the entire unit interval. (cid:48) { ∈V } (cid:48)(cid:48) { ∈ } With T as deﬁned above, deﬁne v := inf v [0, 1] : T(v) = 1 and v := sup v [0, 1] : T(v) = 1 . Case 1 (λ > 0). Deﬁne the positive q(cid:104)uanti(cid:110)ty (cid:111)(cid:105) χ = E min V 1/λ/E(V 1/λ), V 1/λ/E(V 1/λ) . (4.5) λ 1 1 2 2 (cid:8) (cid:9) Proposition 1. If β, γ > 0, then − ≥ P A > q (tβ), B > q (tγ) = t max(β,γ)θ (t), t 1, A B β,γ → → ∞ → where θ is slowly varying at inﬁnity. Furthermore, θ (t) χ as t if β = γ, and θ (t) 1 β,γ β,γ λ β,γ otherwise. → It is an immediate corollary that η = 1, and χ = χ > 0. However, for any ﬁxed F , as λ 0 the λ V dependence weakens to asymptotic independence, by the following: → → Proposition 2. Given a ﬁxed F , χ 0 as λ 0+. V λ (cid:34) (cid:40) (cid:18) (cid:19) (cid:18) (cid:19) (cid:41)(cid:35) Remark 1. The ray dependence function (2.2) for λ > 0 is − 1 V 1/λ 1 q 1/2 V 1/λ q 1/2 ∈ d(q) = E min 1 , 2 − , q [0, 1]. χλ E(V 1/λ) q E(V 1/λ) 1 q 1 2 (cid:26) (cid:27) If F has a Lebesgue density f , the associated spectral density h(w) = dH(w)/ dw is given by V V − − − − 1 λ1 1/λwλ 1(1 w)λ 1µλµλ × (µ w)λ h(w; λ, fV ) = 2 (cid:107)(wµ1(cid:82))λ, ((1 − w)µ2)λ(cid:107)1m/λ{(wµ1)λ +1((21 −(cid:82)w)µ2)λ}2 fV (wµ1)λ + (1(1 − w)µ2)λ , with µ = E(V 1/λ)/λ1/λ, µ = E(V 1/λ)/λ1/λ. This satisﬁes 1 wh(w; λ, f )dw = 1/2, a necessary moment 1 1 2 2 (cid:54) 0 V 1 constraint on H, even if vf (v) dv = 1/2. Justiﬁcation for these forms is given in Appendix . 0 V Case 2 (λ = 0). (cid:8) (cid:9) Proposition 3. Let β, γ > 0, and deﬁne ω := β/(β + γ). Then − ≥ P A > q (tβ), B > q (tγ) = t κ(β,γ)θ (t), t 1, A B β,γ (cid:26) where θ is slowly varying at inﬁnity, and β,γ (cid:107) (cid:107) ∈ − (cid:48) (cid:48) (β, γ) , ω [1 v , v ] κ(β, γ) = (cid:107) (cid:107)m (β, γ) ∞, otherwise. (cid:107) (cid:107)− It is an immediate corollary that η = (1, 1) 1. When η < 1 then χ = 0, i.e., we have asymptotic m independence. When η = 1, then χ = lim →∞ θ (t) when β = γ. Proposition 8 in Appendix states that t β,γ this limit is still zero, i.e., we still have asymptotic independence. 9 ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",55.06035541550045,1265,False,False,0.7365043412608532,0.6440972222222222,0.7030716723549488,0.3576388888888889,0.47410817031070196,576,293,
+text,White_Burnt__0p5pct__101.tar_1408.2120.gz_grushin_5_ori,/kaggle/working/oprb_test/text/img/White_Burnt__0p5pct__101.tar_1408.2120.gz_grushin_5_ori.jpg,/kaggle/working/oprb_test/text/gt/White_Burnt__0p5pct__101.tar_1408.2120.gz_grushin_5_ori.txt,168050,White_Burnt,0p5pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"The same computation for the lower part of the cut locus gives
+
+$(x_{cut}, y_{cut}) = \rho_0^2(-\frac{4}{3}a, -\frac{\pi}{2}) + O(\rho_0^3).$
+
+The two formulae for the upper and lower parts are stable in the sense that the terms that could be added by further developments would be of order at least 3 in $\rho_0$ and hence would not change the tangent at 0. We can now conclude that the cut locus has a corner at 0 when $a \neq 0$ and none when $a = 0$. Theorem 2 is proved.
+
+Singularities of the exponential map from a point q close enough to a given Grushin point q0. Applications to the heat kernel at q
+
+Study in the Grushin plane ($\partial_x, x\partial_y$).
+
+In this section I describe the cut and conjugate loci at the point (-1,0) in the Grushin plane. In the case of the Grushin plane, whose orthonormal frame is given by ($\partial_x, x\partial_y$), one can compute explicitly the geodesics. It was done in [17], and the geodesics from (-1,0) are given by
+
+$x(\theta,t) = -\frac{\sin(\theta-t\sin(\theta))}{\sin(\theta)},$
+
+$y(\theta,t) = \frac{2t\sin(\theta)-2\cos(\theta)\sin(\theta)+\sin(2\theta-2t\sin(\theta))}{4\sin^2(\theta)}.$
+
+if $\theta \neq 0[\pi]$ or
+
+$x(\theta,t) = -1+(-1)^{\theta/\pi}t,$
+
+$y(\theta,t) = 0,$
+
+if $\theta = 0[\pi]$. We denote $\gamma(\theta,t) = (x(\theta,t), y(\theta,t))$. The geodesics parameterized by arclength are the $t \mapsto \gamma(\theta,t)$.
+
+The cut locus.
+
+For $\theta \neq 0[\pi]:$
+
+$\gamma\left(\theta, \frac{\pi}{|\sin(\theta)|}\right) = \gamma\left(\pi-\theta, \frac{\pi}{|\sin(\theta)|}\right) = \left(1, \frac{\pi}{2\sin(\theta)|\sin(\theta)|}\right).$
+
+These geodesics being normal geodesics, it implies that their cut time is less or equal to $\frac{\pi}{|\sin(\theta)|}$. Moreover, it is very easy to prove that any geodesic corresponding to $\theta = 0[\pi]$ is optimal until any time t. Let us prove that the cut time is in fact $\frac{\pi}{\arcsin(\theta)}$ if $\theta \neq 0[\pi]$.
+
+The sphere at time $t > \pi$ is contained in $\{\gamma(\theta,t) | \theta \in \Theta_t\}$ where
+
+$\Theta_t = [-\arcsin(\frac{\pi}{t}), \arcsin(\frac{\pi}{t})] \cup [\pi - \arcsin(\frac{\pi}{t}), \pi + \arcsin(\frac{\pi}{t})]$
+
+since a geodesic with $t \geq \frac{\pi}{|\sin(\theta)|}$ is no more optimal. We are going to prove that $\theta \mapsto x(\theta,t)$ is strictly decreasing on $[0, \arcsin(\frac{\pi}{t})]$ and on $[\pi - \arcsin(\frac{\pi}{t}), \pi]$, which correspond to initial conditions constructing the upper part of the synthesis. If one add the fact that $\gamma(\arcsin(\frac{\pi}{t}), t) = \gamma(\pi - \arcsin(\frac{\pi}{t}), t)$","The same computation for the lower part of the cut locus gives − − −4 −π (x , y ) = ρ2( a, ) + O(ρ3). cut cut 0 3 2 0 The two formulae for the upper and lower parts are stable in the sense that the terms that could be added by further developments would be of order at least 3 in ρ and hence would not change 0 (cid:54) the tangent at 0. We can now conclude that the cut locus has a corner at 0 when a = 0 and none when a = 0. Theorem 2 is proved. 3 Singularities of the exponential map from a point close enough q to a given Grushin point . Applications to the heat kernel at q q 0 3.1 Study in the Grushin plane (∂ , x∂ ). x y − In this section I discribe the cut and conjugate loci at the point ( 1, 0) in the Grushin plane. In the case of the Grushin plane, whose orthonormal frame is given by (∂ , x∂ ), one can compute − x y explicitely the geodesics. It was done in [17], and the geodesics from ( 1, 0) are given by − −sin(θ t sin(θ)) x(θ, t) = , sin(θ) − − 2t sin(θ) 2 cos(θ) sin(θ) + sin(2θ 2t sin(θ)) y(θ, t) = . 4 sin2(θ) (cid:54) if θ = 0[π] or − − x(θ, t) = 1 + ( 1)θ/πt, y(θ, t) = 0, if θ = 0[π]. We denote γ(θ, t) = (x(θ, t), y(θ, t)). The geodesics parameterized by arclength are the (cid:55)→ t γ(θ, t). The cut locus. (cid:54) (cid:18) (cid:19) (cid:18) (cid:19) (cid:18) (cid:19) For θ = 0[π] : π − π | π γ θ, | | = γ π θ, | = 1, | | . sin(θ) sin(θ) 2 sin(θ) sin(θ) These geodesics being normal geodesics, it implies that their cut time is less or equal to | π |. sin(θ) Moreover, it is very easy to prove that any geodesic corresponding to θ = 0[π] is optimal until any (cid:54) time t. Let us prove that the cut time is in fact π if θ = 0[π]. { sin(θ)| ∈ } The sphere at time t > π is contained in γ(θ, t) θ Θ where t − π π ∪ − π π Θ = [ arcsin( ), arcsin( )] [π arcsin( ), π + arcsin( )] t t t t t ≥ (cid:55)→ since a geodesic with t | π | is no more optimal. We are going to prove that θ x(θ, t) is strictly sin(θ) − decreasing on [0, arcsin(π)] and on [π arcsin(π), π], which correspond to initial conditions con- t t − structing the upper part of the synthesis. If one add the fact the γ(arcsin(π), t) = γ(π arcsin(π), t) t t 6 ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",55.06035541550045,872,False,False,0.4795744680851064,0.468,0.7527777777777778,0.542,0.6302325581395349,500,360,
+text,White_Burnt__2p0pct__103.tar_1408.3427.gz_Flows9_31_ori,/kaggle/working/oprb_test/text/img/White_Burnt__2p0pct__103.tar_1408.3427.gz_Flows9_31_ori.jpg,/kaggle/working/oprb_test/text/gt/White_Burnt__2p0pct__103.tar_1408.3427.gz_Flows9_31_ori.txt,168068,White_Burnt,2p0pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"32 YURI LIMA AND OMRI M. SARIG
+
+$v_{0}=\Psi_{x_{0}}^{R_{0}}\tilde{v}_{0}^{\prime}$ s.t. $Z(v_{0})\supset R_{0}$, then $C\subset\overline{R_{0}}\subset\overline{Z(v_{0})}\subset\Psi_{x_{0}}[(-Q_{\epsilon}(x_{0}),Q_{\epsilon}(x_{0}))^{2}]\subset\Lambda\setminus\mathfrak{S}$. So $f$ is continuous on $C$.
+
+(2) is because of the inequality $\operatorname{diam}(-n[R_{-n},\ldots,R_{n}])\leq C\theta^{n}$ mentioned above.
+
+(3) is because for every $x\in\mathrm{NUH}_{\mathscr{A}}^{\#}(f)$, $x=\widehat{\pi}(R)$ where $R_{i}:=\text{unique element of }\mathscr{R}$ which contains $x$. Clearly $R\in\Sigma^{\#}(\widehat{\mathscr{G}})$. To see that $\underline{R}\in\Sigma^{\#}(\widehat{\mathscr{G}})$, we use Proposition 4.4 to construct a regular gpo $\underline{v}\in\Sigma^{\#}(\mathscr{G})$ s.t. $x=\pi(v)$. Necessarily, $R_{i}\subset Z(v_{i})$. Every $Z(v)$ contains at most finitely many elements of $\mathscr{R}$ (Proposition 5.2). Therefore, the regularity of $\underline{v}$ implies the regularity of $\underline{R}$.
+
+(4) follows from (5) and the $f$-invariance of $x\mapsto\#\{\underline{R}\in\Sigma^{\#}(\widehat{\mathscr{G}}):\widehat{\pi}(\underline{R})=x\}$.
+
+(5) is proved using Bowen's method [Bow78, pp. 13–14], see also [PP90, p. 229]. The proof is the same as in [Sar13], but since the presentation there has an error, we decided to include the complete details in the appendix.
+$\square$
+
+Let $\widehat{\pi}:\Sigma(\widehat{\mathscr{G}})\to\Lambda$ denote the symbolic coding of $f:\Lambda\to\Lambda$ given by Theorem 5.6.
+
+Recall that $R:\Lambda\to(0,\infty)$ denotes the roof function of $\Lambda$. By the choice of $\Lambda$, $R$ is bounded away from zero and infinity, and there is a global constant $\mathfrak{C}$ s.t. $\sup_{x\in\Lambda\setminus\mathfrak{S}}\|dR_{x}\|<\mathfrak{C}$, see Lemma 2.5. Let
+
+$r:\Sigma(\widehat{\mathscr{G}})\to(0,\infty),\ r:=R\circ\widehat{\pi}$,
+
+where $r$ is also bounded away from zero and infinity, and since $\widehat{\pi}:\Sigma(\widehat{\mathscr{G}})\to\Lambda$ is H\""older continuous, $r$ is H\""older continuous.
+
+Let $\sigma_{r}:\widehat{\Sigma}_{r}\to\widehat{\Sigma}_{r}$ denote the topological Markov flow with roof function $r$ and base map $\sigma:\Sigma(\widehat{\mathscr{G}})\to\Sigma(\widehat{\mathscr{G}})$ (see page 2 for definition). Recall that the regular part of $\widehat{\Sigma}_{r}$ is $\widehat{\Sigma}_{r}^{\#}:=\{(x,t):x\in\Sigma^{\#}(\widehat{\mathscr{G}}),\ 0\leq t<r(x)\}$. This is a flow invariant set, which contains all the periodic orbits of $\sigma_{r}$. By Poincar\'e's recurrence theorem, $\widehat{\Sigma}_{r}^{\#}$ has full measure with respect to every flow invariant probability measure. Let
+
+$\widehat{\pi}_{r}:\widehat{\Sigma}_{r}\to M,\ \widehat{\pi}_{r}(x,t):=\varphi^{t}[\widehat{\pi}(x)]$.
+
+The following claims follow directly from Theorem 5.6:
+
+(1) $\widehat{\pi}_{r}\circ\sigma_{r}^{\#}=\varphi^{t}\circ\widehat{\pi}_{r}$ for all $t\in\mathbb{R}$.
+
+(2) $\widehat{\pi}_{r}(\widehat{\Sigma}_{r}^{\#})$ has full measure with respect to $\mu$.
+
+(3) Every $p\in\widehat{\pi}_{r}(\widehat{\Sigma}_{r}^{\#})$ has finitely many pre-images in $\widehat{\Sigma}_{r}^{\#}$. In case $\mu$ is ergodic, $\widehat{\pi}_{r}^{-1}(p)\cap\widehat{\Sigma}_{r}^{\#}$ is $\varphi$-invariant, whence constant almost everywhere.
+
+(4) For any $x$, there exists $N:\mathscr{R}\times\mathscr{R}\to\mathbb{N}$ s.t. if $p=\widehat{\pi}_{r}(x,t)$ where $x_{i}=R$ for infinitely many $i<0$ and $x_{i}=S$ for infinitely many $i>0$, then $\#(\{y,s\}\in\widehat{\Sigma}_{r}^{\#}:\widehat{\pi}_{r}(y,s)=p)\leq N(R,S)$.
+
+This proves all parts of Theorem 1.3, except for the H\""older continuity of $\widehat{\pi}_{r}$.","32 YURI LIMA AND OMRI M. SARIG v0\= Ψpxu00,ps0 s.t. Z(v0) ⊃ R0, then C ⊂ R0 ⊂ Z(v0) ⊂ Ψx0[(−Qε(x0), Qε(x0))2] ⊂ Λ S. So f is continuous on C. ≤ (2) is because of the inequality diam(− [R− ,(cid:98). . . , R ]) Cθn mentioned above. n n n (cid:98) (cid:98) ∈ (3) is because for every x NUH#(f), x = π(R) where R := unique element χ ∈ i ∈ of R which contains fi(x). Clearly R Σ(G ). To see that R Σ#(G ), we use ∈ Proposition 4.4 to construct a regular gpo v Σ#(G ) s.t. x = π(v). Necessarily, ⊂ R Z(v ). Every Z(v) contains at most ﬁnitely many elements of R (Proposition i i 5.2). Therefore, the regularity of v implies the regularity of R. (cid:98) (cid:98) (cid:55)→ { ∈ } (4) follows from (5) and the f–invariance of x # R Σ#(G ) : π(R) = x . (5) is proved using Bowen’s method [Bow78, pp. 13–14], see also [PP90, p. 229]. The proof is the same as in [Sar13], but since the presentation there has an error, (cid:3) we decided to include the complete details in the appendix. (cid:98) (cid:98) → → Let π : Σ(G ) Λ denote the symbolic coding of f : Λ Λ given by Theorem 5.6. → ∞ Recall that R : Λ (0, ) denotes the roof function of Λ. By the choice of Λ, R is bounded away from zero and inﬁnity, and there is a global constant C s.t. (cid:107) (cid:107) supx∈Λ\S dRx < C, see Lemma(cid:98) 2.5. Let (cid:98) → ∞ ◦ r : Σ(G ) (0, ), r := R π. (cid:98) (cid:98) → This functio(cid:98)n is al(cid:98)so bounded away from zero and inﬁnity, and since π : Σ(G ) Λ \ is H¨older and Pes(cid:98)in charts(cid:98)are connected subsets of Λ S, r is H¨older continuous. → L(cid:98)et σ (cid:98): Σ Σ denote the to(cid:98)pological Markov ﬂow with roof function r and r r →r base map σ : Σ(G ) Σ(G ) (see page 2 for deﬁnition). Recall that the regular p(cid:98)art { ∈ ≤ } of Σ is Σ# := (x, t) : x Σ#(G ), 0 t < r(x) . This is a ﬂow invariant set, r r which contains all the periodic orbits of σ . By Poincar´e’s recurrence theorem, Σ# r r has full measure with re(cid:98)spec(cid:98)t to every ﬂ(cid:98)ow invariant (cid:98)probability measure. Let → π : Σ M , π (x, t) := ϕt[π(x)]. r r r (cid:98) (cid:98) The following claims follow directly from Theorem 5.6: (cid:98) ◦(cid:98) ◦ ∈ R (1) πr σrt = ϕt(cid:98) π(cid:98)r for all t . (cid:98) (2) πr[Σ#r ] (cid:98)h∈as full m(cid:98)easure with respect to µ. (3) Ev(cid:55)→ery p − πr[Σ∩#r ] has ﬁnitely many pre-images in Σ(cid:98)#r . In case µ is ergodic, p #(π 1(p) Σ#) is ϕ–invariant, whence constant almost everywhere. r r × → N (4) M(cid:98) oreo(cid:98)ver, there exists N : R R s.t. if p = πr(x, t) where xi{= R fo∈r inﬁnitely many i < 0 and x = S for inﬁnitely many i > 0, then # (y, s) i } ≤ (cid:98) Σ# : π (y, s) = p N(R, S). r r This proves all parts of Theorem 1.3, except for the H¨older continuity of π . r ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",59.30108801000006,1356,False,False,0.6962789138451223,0.5546075085324232,0.7422096317280453,0.447098976109215,0.5580404685835996,586,353,
+nontext,Through_Stamp__111.tar_1507.04815.gz_LCA_cicp_final_4_ori,/kaggle/working/oprb_test/nontext/img/Through_Stamp__111.tar_1507.04815.gz_LCA_cicp_final_4_ori.jpg,/kaggle/working/oprb_test/nontext/gt/Through_Stamp__111.tar_1507.04815.gz_LCA_cicp_final_4_ori.txt,168191,Through_Stamp,N/A,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"5
+
+Figure 1: A schematic description of electrolytes between two likely charged planes of separation D. Ions are of finite sizes and are inaccessible to a zone of thickness Δi from the surfaces. If the dielectric constant outside the electrolyte is much smaller than that of the solvent, a repulsive self energy will be acted on each mobile ion.
+
+So far, we have described a continuum model for inhomogeneous electrolytes through a set of self-consistent field (SCF) Eq. (2.4)-(2.9). This set of equations include the long-range correlation by the solution of the generalized Debye-Hückel equation. However, the model may make imprecise prediction for dense electrolytes or strongly-correlated systems, because the hard-core correlation is neglected. In spite of this, it was reported that the SCF model can capture correlation phenomena well for electrolyte systems up to the coupling parameter Ξ ~ 50 [41], which is certainly in the regime of strong coupling.
+
+3 Method
+
+3.1 Physical setup
+
+We compute the interaction forces between two charged surfaces in a system schematically shown in Fig. 1. The two parallel planes are with surface charge densities σ1 and σ2, respectively. The planes are orthogonal to the x axis, locating at x = ±D/2. An electrolyte is in between the two planes, and its relative dielectric permittivity is εW. The outside space is filled with dielectric media characterized by the relative dielectric constant εB. We assume negative surface charges on two planes, and study electrolytes with two species of ions (counterions are positive ions). Since mobile ions have finite sizes, there is a zone, i.e. the Stern layer, of the ion-radius thickness inaccessible by mobile ions near each charged plane.
+
+Due to the planar geometries, the ionic density is invariant along the y-z plane parallel to the surfaces. The modified PP equation (2.9) is one-dimensional, and can be iteratively solved by a finite-difference method, giving the self energy. In the calculation,","5 D eff - - - - - + + - - - - εB σ1 εw - a- σ2 εB - - - - +a+ + - - - - - D 2L Figure 1: A schematic description of electrolytes between two likely charged planes of separation D. Ions are of ﬁnite sizes and are inaccessible to a zone of thickness a+ from the surfaces. If the dielectric constant outside the electrolyte is much smaller than that of the solvent, a repulsive self energy will be acted on each mobile ion. So far, we have described a continuum model for inhomogeneous electrolytes through a set of self-consistent ﬁeld (SCF) Eq. (2.4)-(2.9). This set of equations include the long- range correlation by the solution of the generalized Debye-Hu¨ckel equation. However, the model may make imprecise prediction for dense electrolytes or strongly-correlated systems, because the hard-core correlation is neglected. In spite of this, it was reported that the SCF model can capture correlation phenomena well for electrolyte systems up to ∼ Ξ the coupling parameter 50 [41], which is certainly in the regime of strong coupling. 3 Method 3.1 Physical setup We compute the interaction forces between two charged surfaces in a system schemat- ically shown in Fig. 1. The two parallel planes are with surface charge ±densities σ1 and σ2, respectively. The planes are orthogonal to the x axis, locating at x = D/2. An elec- trolyte is in between the two planes, and its relative dielectric permittivity is εW. The outside space is ﬁlled with dielectric media characterized by the relative dielectric con- stant εB. We assume negative surface charges on two planes, and study electrolytes with two species of ions (counterions are positive ions). Since mobile ions have ﬁnite sizes, there is a zone, i.e. the Stern layer, of the ion-radius thickness inaccessible by mobile ions near each charged plane. − Due to the planar geometries, the ionic density is invariant along the y z plane par- allel to the surfaces. The modiﬁed PB equation (2.9) is one-dimensional, and can be it- eratively solved by a ﬁnite-difference method, giving the self energy. In the calculation, ##LTFigure## ##LTLine## ##LTLine##",59.30108801000006,430,False,False,0.06717123935666983,0.16897506925207756,0.9588607594936709,0.8393351800554016,0.8951255539143279,361,316,
+text,Through_Dust__0p5pct__106.tar_1408.4536.gz_jko_1_ori,/kaggle/working/oprb_test/text/img/Through_Dust__0p5pct__106.tar_1408.4536.gz_jko_1_ori.jpg,/kaggle/working/oprb_test/text/gt/Through_Dust__0p5pct__106.tar_1408.4536.gz_jko_1_ori.txt,168221,Through_Dust,0p5pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"2 J.-D. BENAMOU, G. CARLIER, Q. MERIGOT, AND E. OUDET
+
+mu, the composition of F with the parameterization given in Eq. (1.3), φ ∈ K → F(∇φ#μ), is convex. Generalized displacement convexity allows one to turn a non-convex optimization problem over the space of probability measures into a convex optimization problem on the space of convex functions.
+
+Our goal is to simulate numerically non-linear evolution PDEs which can be formulated as gradient flows in the Wasserstein space. The first formulation of this type has been introduced in the seminal article of Jordan, Kinderlehrer and Otto [16]. The authors considered the linear Fokker-Planck equation
+
+where ρ(t,.) is a time-varying probability density on R^d and V is a potential energy. The main result of the article is that (1.4) can be reinterpreted as the gradient flow in the Wasserstein space of the energy functional
+
+F(ρ) = ∫R^d(log ρ(x) + V(x))ρ(x) dx.
+
+Jordan, Kinderlehrer and Otto showed how to construct such a gradient flow through a time-discretization, using a generalization of the backward Euler scheme. Given a timestep τ, one defines recursively a sequence of probability densities (ρk)k≥0 :
+
+ρk+1 = arg minρ∈P−(R^d) 1/2τ W22(ρk,ρ) + F(ρ).
+
+The main theorem of [16] is that the discrete gradient flow constructed by (1.6) converges to the solution of the Fokker-Planck equation (1.4) in a suitable weak sense as τ tends to zero. Similar formulations have been proposed for other non-linear partial differential equations: the porous medium equation [25] and more general degenerate parabolic PDEs [3], the sub-critical Keller-Segel equation [6], macroscopic models of crowds [19], to name but a few. The construction and properties of gradient flows in the Wasserstein space have been studied systematically in [5]. Finally, even solving for a single step of the JKO scheme leads to nontrivial non-local PDEs of Monge-Ampère type which appear for instance in the Cournot-Nash problem in game theory [7].
+
+Despite the potential applications, there exists very few numerical simulations that use the Jordan-Kinderlehrer-Otto scheme and its generalizations. The main reason is that the first term of the functional that one needs to minimize at each time step, e.g. Eq. (1.6), is the Wasserstein distance. Computing the Wasserstein distance and its gradient is notably difficult in dimension two or more. In dimension one however, the optimal transport problem is much simpler because of its relation to monotone rearrangement. This remark has been used to implement discrete gradient flows for the quadratic cost [17, 6, 7] or for more general convex costs [4]. In 2D, the Lagrangian method proposed in [12, 9] is inspired by the JKO formulation but the convexity of the potential is not enforced.","2 J.-D. BENAMOU, G. CARLIER, Q. MÉRIGOT, AND É. OUDET F ∈ K (cid:55)→ , the composition of with the parameterization given in Eq. (1.3), µ ϕ F ∇ ( ϕ ), is convex. Generalized displacement convexity allows one to turn a non- #µ convex optimization problem over the space of probability measures into a convex optimization problem on the space of convex functions. Our goal is to simulate numerically non-linear evolution PDEs which can be formulated as gradient ﬂows in the Wasserstein space. The ﬁrst formulation of this type has been introduced in the seminal article of Jordan, Kinderlehrer and Otto  [16]. The authors consideredthe linear Fokker-Planck equation ∂ρ ∇ = ∆ρ + div(ρ V ) (1.4) ∂t , ρ(0, .) = ρ 0 where ρ(t, .) is a time-varying probability density on Rd and V is a potential energy. The main result of the article is that (1.4) can be reinterpreted as the (cid:90) gradient ﬂow in the Wasserstein space of the energy functional F (ρ) = (log ρ(x) + V (x))ρ(x) d x. (1.5) R d Jordan, Kinderlehrer and Otto showed how to construct such a gradient ﬂow through a time-discretization, using a generalization of the backward Euler scheme. Given a timestep , one deﬁnes recursively a sequence of probability densities τ (ρ ) (cid:62) : k k 0 1 F ρ = arg min W2(ρ , ρ) + (ρ). (1.6) k+1 ρ∈Pac(Rd) 2τ 2 k The main theorem of [16] is that the discrete gradient ﬂow constructed by (1.6) converges to the solution of the Fokker-Planck equation (1.4) in a suitable weak sense as tends to zero. Similar formulations have been proposed for other non- τ linear partial diﬀerential equations : the porous medium equation [25] and more general degenerate parabolic PDEs [3], the sub-critical Keller-Segel equation [6], macroscopic models of crowds [19], to name but a few. The construction and prop- erties of gradient ﬂows in the Wasserstein space have been studied systematically in [5]. Finally, even solving for a single step of the JKO scheme leads to nontrivial non- local PDEs of Monge-Ampère type which appear for instance in the Cournot-Nash problem in game theory [7]. Despite the potential applications, there exists very few numerical simulations that use the Jordan-Kinderlehrer-Otto scheme and its generalizations. The main reason is that the ﬁrst term of the functional that one needs to minimize at each time step, e.g. Eq. (1.6), is the Wasserstein distance. Computing the Wasserstein distance and its gradient is notably diﬃcult in dimension two or more. In dimension one however, the optimal transport problem is much simpler because of its relation to monotone rearrangement. This remark has been used to implement discrete gradient ﬂows for the quadratic cost [17, 6, 7] or for more general convex costs [4]. In 2D, the Lagragian method proposed in [12, 9] is inspired by the JKO formulation but the convexity of the potential is not enforced. ##LTLine## ##LTLine##",37.19760510349988,683,False,False,0.06972730410769762,0.17311608961303462,0.9407744874715261,0.8411405295315683,0.8881720430107527,491,439,
+text,Sim__110.tar_1408.7081.gz_mattos_etal_4_ori,/kaggle/working/oprb_test/text/img/Sim__110.tar_1408.7081.gz_mattos_etal_4_ori.jpg,/kaggle/working/oprb_test/text/gt/Sim__110.tar_1408.7081.gz_mattos_etal_4_ori.txt,168341,Sim,N/A,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"We are interested in the scaling form $F_{(a_1,a_2,a_3)}^{(1,x)}(L_{12},L_{13},L_{23},R_1,R_2,R_3,t)$ acting on colloid (1) in the presence of the colloids (2) and (3) along the x-direction. It takes the scaling form
+
+$F_{(a_1,a_2,a_3)}^{(1,x)}(L_{12},L_{13},L_{23},R_1,R_2,R_3,t)=k_BT\frac{R_1}{L_{12}^d}K_{(a_1,a_2,a_3)}^{(1,x)}(\Theta_{12},\Theta_{13},\Theta_{23},\Lambda_{12},\Lambda_{13},\Lambda_{23})$
+
+where $\Lambda_{ij}=L_{ij}/\min(R_i,R_j)$ and $\Theta_{ij}=\text{sign}(t)L_{ij}/\xi_\pm$. Equation (2) describes the contribution to the CCF along the x-axis that emerges upon approaching $T_c$. $F^{(1,x)}$ is the force divided by the product of the lengths of the hypercylinder in its $d-2$ translationally invariant directions (see Fig. 1). We analyze the scaling functions $K_{(a_1,a_2,a_3)}^{(1,x)}$ within MFT as given by Eq. (1) for hypercylinders in $d=4$, which captures the correct scaling functions in $d$ up to logarithmic corrections occurring in the upper critical dimension $d_c$ [54, 59], with $d_c=4$ here.
+
+As a reference system we consider two parallel cylindrical colloids of the same size ($R_1=R_2=R$) with BCs ($a_1$) and ($a_2$) separated by a surface-to-surface distance $L$; their axes are parallel to the y-axis and their centers lie on the x-axis (see Fig. 1 in the absence of colloid (3)). Colloid (1) experiences a CCF, divided by the product of the lengths of the hypercylinders in their $d-2$ translationally invariant directions,
+
+$\Gamma_{(a_1,a_2)}^{(+x)}(L,R,t)=k_BT\frac{R}{L^d}K_{(a_1,a_2)}^{(+x)}(\Theta=\text{sign}(t)\frac{L}{\xi_\pm},\Lambda=\frac{L}{R})$
+
+In the following we normalize the scaling functions $K_{(a_1,a_2,a_3)}^{(+x)}$ by the quantity $K_{(+,+)}^{(+x)}(\Theta=0,\Lambda=1)$, which corresponds to the amplitude of the CCF acting at $T_c$ on one of the two colloids with $(+,-)$ BCs at a surface-to-surface distance $L=R$. Therefore we consider the normalized scaling functions
+
+$\overline{K}_{(a_1,a_2,a_3)}^{(1,x)}(\Theta_{12},\Theta_{13},\Theta_{23},\Lambda_{12},\Lambda_{13},\Lambda_{23})=\frac{K_{(a_1,a_2,a_3)}^{(1,x)}(\Theta_{12},\Theta_{13},\Theta_{23},\Lambda_{12},\Lambda_{13},\Lambda_{23})}{K_{(+,+)}^{(+x)}(\Theta=0,\Lambda=1)}$
+
+We note parenthetically that the standard normalization scheme uses the more easily accessible normalization amplitude $\Delta_{(+,+)}$ of the CCF at $T_c$ between two parallel plates with $(+,-)$ BCs, which is given by MFT by (see Ref. [47] and references therein)","We are interested in the CCF F (1,x) (L , L , L , R , R , R , t) acting on colloid (1) (a1,a2,a3) 12 13 23 1 2 3 in the presence of the colloids (2) and (3) along the x-direction. It takes the scaling form R F (1,x) (L , L , L , R , R , R , t) = k T 1 K(1,x) (Θ , Θ , Θ , Λ , Λ , Λ ) , (2) (a1,a2,a3) 12 13 23 1 2 3 B Ld (a1,a2,a3) 12 13 23 12 13 23 12 where Λ = L /min(R , R ) and Θ = sign(t)L /ξ±. Equation (2) describes the contri- ij ij i j ij ij bution to the CCF along the x-axis that emerges upon approaching T . F (1,x) is the force c − divided by the product of the lengths of the hypercylinder in its d 2 translationally in- variant directions (see Fig. 1). We analyze the scaling functions K(1,x) within MFT as (a1,a2,a3) given by Eq. (1) for hypercylinders in d = 4, which captures the correct scaling functions in d = 4 up to logarithmic corrections occurring in the upper critical dimension d [54, 59], c with d = 4 here. c As a reference system we consider two parallel cylindrical colloids of the same size (R = 1 R = R) with BCs (a ) and (a ) separated by a surface-to-surface distance L; their axes 2 1 2 are parallel to the y-axis and their centers lie on the x-axis (see Fig. 1 in the absence of colloid (3)). Colloid (1) experiences a CCF, divided by the product of the lengths of the − hypercylinders in their d 2 translationally invariant directions, ∗ R ∗ L L F ( ,x) (L, R, t) = k T K( ,x) (Θ = sign(t) , Λ = ) . (3) (a1,a2) B Ld (a1,a2) ξ± R ∗ In the following we normalize the scaling functions K(1,x) by the quantity K( ,x) (Θ = (a1,a2,a3) (+,+) 0, Λ = 1), which corresponds to the amplitude of the CCF acting at T on one of the two c colloids with (+, +) BCs at a surface-to-surface distance L = R. Therefore we consider the normalized scaling functions K(1,x) (Θ , Θ , Θ , Λ , Λ , Λ ) K((1a,1x,a)2,a3)(Θ12, Θ13, Θ23, Λ12, Λ13, Λ23) = (a1,a2,a3K) (∗,x12) (Θ13= 02,3Λ =121) 13 23 . (4) (+,+) We note parenthetically that the standard normalization scheme uses the more easily accessible normalization amplitude ∆ for the CCF at T between two parallel plates (+,+) c with (+, +) BCs, which is given within MFT by (see Ref. [47] and references therein) 5 ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",37.19760510349988,883,False,False,0.40516473731077474,0.49145299145299143,0.8782287822878229,0.5085470085470085,0.6441136671177266,468,271,
+text,Through_Dust__0p5pct__106.tar_1606.01797.gz_Paper_Final_Rev_16_ori,/kaggle/working/oprb_test/text/img/Through_Dust__0p5pct__106.tar_1606.01797.gz_Paper_Final_Rev_16_ori.jpg,/kaggle/working/oprb_test/text/gt/Through_Dust__0p5pct__106.tar_1606.01797.gz_Paper_Final_Rev_16_ori.txt,168371,Through_Dust,0p5pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"where $F=1-\widetilde{F}$, for all $i=1,2$ and denote the covariance matrix of $\mathbf{X}$ by,
+\begin{equation}
+\Sigma=\begin{pmatrix}\sigma_{1}^{2}&\sigma_{1}\sigma_{2}\rho\\\sigma_{1}\sigma_{2}\rho&\sigma_{2}^{2}\end{pmatrix}.
+\end{equation}
+It is well known that the Gaussian copula is closed under orthogonal transformations. Then, for any direction $\mathbf{u}$, $R_{\mathbf{u}}\mathbf{X}$ also holds a Gaussian survival copula $\tilde{C}^{\mathbf{u}}$ with Pearson's correlation coefficient given by
+\begin{equation}
+\rho^{\mathbf{u}}=\left[R_{\mathbf{u}}\Sigma R_{\mathbf{u}}^{\prime}\right]_{12},
+\tag{5.6}
+\end{equation}
+and Gaussian survival marginals $\tilde{F}_{1}^{\mathbf{u}},\tilde{F}_{2}^{\mathbf{u}}$ with parameters
+\begin{equation}
+\mu_{1}^{\mathbf{u}}=\left[R_{\mathbf{u}}\begin{pmatrix}\mu_{1}\\\mu_{2}\end{pmatrix}\right]_{11},\sigma_{1}^{2}\mathbf{u}=\left[R_{\mathbf{u}}\Sigma R_{\mathbf{u}}^{\prime}\right]_{11}\quad\text{and}\quad\mu_{2}^{\mathbf{u}}=\left[R_{\mathbf{u}}\begin{pmatrix}\mu_{1}\\\mu_{2}\end{pmatrix}\right]_{21},\sigma_{2}^{2}\mathbf{u}=\left[R_{\mathbf{u}}\Sigma R_{\mathbf{u}}^{\prime}\right]_{22},
+\tag{5.7}
+\end{equation}
+where $[\cdot]_{ij}$ is the $i,j$ position in a matrix.
+
+Now, we fix the parameters $\mu_{1}=5$, $\sigma_{1}^{2}=25$, $\mu_{2}=10$, $\sigma_{2}^{2}=1$ and $\rho=0.2$ to illustrate the extreme detection through copulas. Figure 9 summarizes the results. The three top plots describe the procedure in the classical direction $\mathbf{e}$ for $\alpha=1\%$ and the three bottom plots describe the results in the first PCA direction for the same $\alpha$. Figure 9(A) shows the simulated data from the Gaussian model previously described, Figure 9(B) plots the copula space of the data (Gaussian copula) and the theoretical $\alpha-$quantile (red), the lower (blue) and upper (black) level sets following the equations (5.2), (5.3) and (5.4). Finally, Figure 9(C) shows the corresponding results once the original space of the data is recovered through the inverse of the marginal survivals (all the colors have the same meaning as in Figure 9(B)).
+
+In a similar way, but for the first PCA direction, Figure 9(D) shows the pre-rotated data, Figure 9(E) plots the copula space of the rotated data and the extreme detection in the copula space, and Figure 9(F) displays the extremes in the rotated space after applying the inverse of the rotated survival marginals. In order to compare the results in both directions, Figure 10(A) shows the extremes considering the direction $\mathbf{e}$ and Figure 10(B) shows extremes in the first PCA direction undoing the rotation $R_{\mathbf{u}}$. Graphically, the differences in the two directions are obvious and the extremes detected using the first PCA direction look more realistic since they are more congruent with the shape of the data.
+
+The Gaussian copula is a toy example where the directional approach can be theoretically extended to the classical copula procedure. However, the usual fact is","− (cid:18) (cid:19) where F = 1 F¯, for all i = 1, 2 and denote the covariance matrix of X by, σ2 σ σ ρ Σ = 1 1 2 . σ σ ρ σ2 1 2 2 It is well known that the Gaussian copula is closed under orthogonal transforma- tions. Then, for any direction u, R X also holds a Gaussian survival copula C¯u u(cid:2) (cid:3) with Pearson’s correlation coefﬁcient given by (cid:48) ρu = R ΣR , (5.6) u u 12 and Ga(cid:20)ussia(cid:18)n su(cid:19)rv(cid:21)ival marginals F¯u, F¯u with parameters(cid:20) (cid:18) (cid:19)(cid:21) (cid:2) 1 2(cid:3) (cid:2) (cid:3) µ (cid:48) µ (cid:48) µu = R 1 , σ2u = R ΣR and µu = R 1 , σ2u = R ΣR , 1 u µ 1 u u 11 2 u µ 2 u u 22 2 11 2 21 (5.7) · where [ ] is the i, j position in a matrix. ij Now, we ﬁx the parameters µ = 5, σ2 = 25, µ = 10, σ2 = 1 and ρ = 0.2 to 1 1 2 2 illustrate the extreme detection through copulas. Figure 9 summarizes the results. The three top plots describe the procedure in the classical direction e for α = 1% and the three bottom plots describe the results in the ﬁrst PCA direction for the same α. Figure 9(A) shows the simulated data from the Gaussian model previously described, Figure 9(B) plots the copula space of the data (Gaussian copula) and the − theoretical α quantile (red), the lower (blue) and upper (black) level sets following the equations (5.2), (5.3) and (5.4). Finally, Figure 9(C) shows the corresponding results once the original space of the data is recovered through the inverse of the marginal survivals (all the colors have the same meaning as in Figure 9(B)). In a similar way, but for the ﬁrst PCA direction, Figure 9(D) shows the pre-rotated data, Figure 9(E) plots the copula space of the rotated data and the extreme detec- tion in the copula space, and Figure 9(F) displays the extremes in the rotated space after applying the inverse of the rotated survival marginals. In order to compare the results in both directions, Figure 10(A) shows the extremes considering the di- rection e and Figure 10(B) shows extremes in the ﬁrst PCA direction undoing the rotation R . Graphically, the differences in the two directions are obvious and the u extremes detected using the ﬁrst PCA direction look more realistic since they are more congruent with the shape of the data. The Gaussian copula is a toy example where the directional approach can be the- oretically extended to the classical copula procedure. However, the usual fact is 17",39.74763827049992,917,False,False,0.40486999587288486,0.3304157549234136,0.8793103448275862,0.6695842450765864,0.7602484472049689,457,348,
+text,Sim__110.tar_1606.03561.gz_substorydetection_journal_26_ori,/kaggle/working/oprb_test/text/img/Sim__110.tar_1606.03561.gz_substorydetection_journal_26_ori.jpg,/kaggle/working/oprb_test/text/gt/Sim__110.tar_1606.03561.gz_substorydetection_journal_26_ori.txt,168528,Sim,N/A,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"[Polykarpos et al., 2015] Polykarpos, M., Giannis, N., Francois, R., Yannis, S., and Michalis, V. (2015). Degeneracy-based real-time sub-event detection in twitter stream. In International AAAI Conference on Weblogs and Social Media.
+
+[Preotiuc-Pietro et al., 2013] Preotiuc-Pietro, D., Samangooei, S., Lampos, V., Cohn, T., Gibbins, N., and Niranjan, M. (2013). Clustering models for discovery of regional and demographic variation. Technical report, Public Deliverable for Trendminer Project.
+
+[Preotiuc-Pietro et al., 2016] Preotiuc-Pietro, D., Srijith, P. K., Hepple, M., and Cohn, T. (2016). Studying the temporal dynamics of word co-occurrences: An application to event detection. Language Resources and Evaluation Conference.
+
+[Procter et al., 2013] Procter, R., Crump, J., Karstedt, S., Voss, A., and Cantijoch, M. (2013). Reading the riots: What were the police doing on twitter? Policing and society, 23(4):413–436.
+
+[Rajaraman and Ullman, 2011] Rajaraman, A. and Ullman, J. D. (2011). Mining of Massive Datasets. Cambridge University Press, New York, NY, USA.
+
+[Sakaki et al., 2010] Sakaki, T., Okazaki, M., and Matsuo, Y. (2010). Earthquake shakes twitter users: Real-time event detection by social sensors. In Proceedings of the Nineteenth International WWW Conference (WWW2010). ACM.
+
+[Sethuraman, 1994] Sethuraman, J. (1994). A constructive definition of dirichlet priors. Statistica Sinica, 4:639–650.
+
+[Shi and Malik, 2000] Shi, J. and Malik, J. (2000). Normalized cuts and image segmentation. Pattern Anal. Mach. Intell., 22:888–905.
+
+[Smyth and White, 2005] Smyth, S. and White, S. (2005). In proceedings of the 5th siam international conference on data mining. Pattern Anal. Mach. Intell., pages 76–84.
+
+[Teh et al., 2006] Teh, Y. W., Jordan, M. I., Beal, M. J., and Blei, D. M. (2006). Hierarchical dirichlet processes. Journal of the American Statistical Association, 101:1566–1581.
+
+[Vinh et al., 2009] Vinh, N. X., Epps, J., and Bailey, J. (2009). Information theoretic measures for clusterings comparison: Is a correction for chance necessary? In Proceedings of the 26th Annual International Conference on Machine Learning, pages 1073–1080.
+
+[Wang et al., 2013] Wang, X., Zhu, F., Jiang, J., and Li, S. (2013). Real time event detection in twitter. In Wang, J., Xiong, H., Ishikawa, Y., Xu, J., and Zhou, J., editors, Web-Age Information Management, pages 502–513.","[Polykarpos et al., 2015] Polykarpos, M., Giannis, N., Francois, R., Yannis, S., and Michalis, V. (2015). Degeneracy-based real-time sub-event detection in twitter stream. In International AAAI Conference on Weblogs and Social Media. [Preotiuc-Pietro et al., 2013] Preotiuc-Pietro, D., Samangooei, S., Lampos, V., Cohn, T., Gibbins, N., and Niranjan, M. (2013). Clustering models for discov- ery of regional and demographic variation. Technical report, Public Deliverable for Trendminer Project. [Preotiuc-Pietro et al., 2016] Preotiuc-Pietro, D., Srijith, P. K., Hepple, M., and Cohn, T. (2016). Studying the temporal dynamics of word co-occurrences: An application to event detection. Language Resources and Evaluation Conference. [Procter et al., 2013] Procter, R., Crump, J., Karstedt, S., Voss, A., and Cantijoch, M. (2013). Reading the riots: What were the police doing on twitter? Policing and society, 23(4):413–436. [Rajaraman and Ullman, 2011] Rajaraman, A. and Ullman, J. D. (2011). Mining of Massive Datasets. Cambridge University Press, New York, NY, USA. [Sakaki et al., 2010] Sakaki, T., Okazaki, M., and Matsuo, Y. (2010). Earthquake shakes twitter users: Real-time event detection by social sensors. In In Proceed- ings of the Nineteenth International WWW Conference (WWW2010). ACM. [Sethuraman, 1994] Sethuraman, J. (1994). A constructive deﬁnition of dirichlet priors. Statistica Sinica, 4:639–650. [Shi and Malik, 2000] Shi, J. and Malik, J. (2000). Normalized cuts and image segmentation. Pattern Anal. Mach. Intell., 22:888–905. [Smyth and White, 2005] Smyth, S. and White, S. (2005). In proceedings of the 5th siam international conference on data mining. Pattern Anal. Mach. Intell., pages 76–84. [Teh et al., 2006] Teh, Y. W., Jordan, M. I., Beal, M. J., and Blei, D. M. (2006). Hierarchical dirichlet processes. Journal of the American Statistical Associa- tion, 101:1566–1581. [Vinh et al., 2009] Vinh, N. X., Epps, J., and Bailey, J. (2009). Information theo- retic measures for clusterings comparison: Is a correction for chance necessary? In Proceedings of the 26th Annual International Conference on Machine Learn- ing, pages 1073–1080. [Wang et al., 2013] Wang, X., Zhu, F., Jiang, J., and Li, S. (2013). Real time event detection in twitter. In Wang, J., Xiong, H., Ishikawa, Y., Xu, J., and Zhou, J., editors, Web-Age Information Management, pages 502–513. 27",39.74763827049992,822,False,False,0.006683375104427736,0.03389830508474576,0.9855907780979827,0.9661016949152542,0.9757489300998573,354,347,
+text,Through_Stamp__111.tar_1409.0506.gz_GoF_arXiv_v3_35_ori,/kaggle/working/oprb_test/text/img/Through_Stamp__111.tar_1409.0506.gz_GoF_arXiv_v3_35_ori.jpg,/kaggle/working/oprb_test/text/gt/Through_Stamp__111.tar_1409.0506.gz_GoF_arXiv_v3_35_ori.txt,168535,Through_Stamp,N/A,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"I2 = O(n^2) ∫Ωq∫Ωq E[L(1−x^T X)L(1−y^T X)] L(1−x^T X) L(1−y^T X) h2 g(X) w(x)w(y) f(x)f(y) ωq(dx)ωq(dy)
+= O(n2h3q), I3 = O(n2) ∫Ωq∫Ωq E[L2(1−x^T X)L(1−y^T X)g(X)] E[L(1−y^T X)g(X)]
+× w(x)w(y) f(x)f(y) ωq(dx)ωq(dy)
+= O(n2h3q), I4 = O(n3) ∫Ωq∫Ωq E[L(1−x^T X)L(1−y^T X)] E[L(1−y^T X)g(X)]2
+× w(x)w(y) f(x)f(y) ωq(dx)ωq(dy)
+= O(n3h4q).
+Because O((n3h2q)−1 + n−2 + (n2hq)−1 + n−1) = O((n2hq)−1) by A4, we have that
+∫Ωq∑n1=1nLh∗(x,Xi)Lh∗(x,Xj)σ(Xi)ε1g(Xj)f(X)w(x)ωq(dx) = O(E((nh2)−1)).
+Proof of iv. Let us denote I = ∑n1=1n(Lh∗(x,Xi)σ(Xi))2f(x)w(x)ωq(dx). By the unit conditional variance of ε and the boundedness of E[ε2|X], we get
+E[I] = ∑n1=1n E[(Lh∗(x,Xi)σ(Xi))2E[ε2|Xj]]f(x)w(x)ωq(dx)
+= 1nh2qλq(L)2 ∫Ωq∫Ωq L2(1−x^T y) σ2(y)w(y) f(y)ωq(dy)ωq(dx)
+= 1nh2qλq(L)2 ∫Ωq cεh,β(L2) σ2(x)w(x)ωq(dx)(1+o(1))
+= λq(L2)λq(L)−2 nhq ∫Ωq σ2(x)w(x)ωq(dx)(1+o(1)),
+E[I2] = ∑n1=1n ∫Ωq∫Ωq E[(Lh∗(x,Xi)σ(Xi)Lh∗(y,Xj)σ(Xj))2E[ε2εj|Xi,Xj]]
+× f(x)f(y)w(x)w(y)ωq(dx)ωq(dy)
+= 1n3h4qλq(L)4 ∫Ωq∫Ωq E[L2(1−x^T X)L2(1−y^T X)σ4(X)E[ε4|X]]
+× w(x)w(y) f(x)f(y)ωq(dx)ωq(dy)
++ 1−n−1 n2h4qλq(L)4 ∫Ωq∫Ωq L2(1−x^T y) σ2(y)w(x) f(y)ωq(dx)ωq(dy)2
+= O((n3h2q)−1) ∫Ωq σ4(x)w(x)2 f(x)ωq(dx) + (1−O(n−1))E[I]2
+= O((n3h2q)−1) + (1−O(n−1))E[I]2.","(cid:90) (cid:90) (cid:20) (cid:18) (cid:19) (cid:18) (cid:19)(cid:21) (cid:0) (cid:1) − − O (cid:20) (cid:18) E (cid:19) 1(cid:18) xT X (cid:19) 1 (cid:21)yT X I = n2 L L 2 h2 h2 Ωq −Ωq − × (cid:0)E (cid:1)1 xT X 1 yT X w(x)w(y) L L g(X) ω (dx) ω (dy) (cid:90) (cid:90)h2 (cid:20) (cid:18) h2 (cid:19) (cid:18) f(x)(cid:19)f(y) (cid:21)q (cid:20) (cid:18)q (cid:19) (cid:21) O (cid:0) (cid:1) = n2h4q , − − − O E 1 xT X 1 yT X E 1 yT X I = n2 L2 L g(X) L g(X) 3 h2 h2 h2 Ωq Ωq × (cid:0)w(x)w(cid:1)(y) ω (dx) ω (dy) q q f(x)(cid:90)f(y(cid:90)) (cid:20) (cid:18) (cid:19) (cid:18) (cid:19)(cid:21) (cid:20) (cid:18) (cid:19) (cid:21) O (cid:0) (cid:1) = n2h3q , − − − O E 1 xT X 1 yT X E 1 yT X 2 I = n3 L L L g(X) 4 h2 h2 h2 Ωq Ωq × (cid:0)w(x)w(cid:1)(y) ω (dx) ω (dy) q q f(x)f(y) (cid:0)O (cid:1) (cid:0) (cid:1) = n3h4q . Because O(cid:90) (n(cid:88)3h2(cid:88)q)−1 + n−2 + (n2hq)−1 + n−1 = O (n2hq)−1 by A4, we ha(cid:16)v(cid:0)e tha(cid:1)t (cid:17) n n ∗ ∗ O − q 1 Lh (x, Xi) L(cid:82)h (x(cid:80), Xj) σ(Xi)εig(Xj)f(x)w(x) ωq(dx) = P nh2 . Ωq i=1 j=1 (cid:2) (cid:3) ∗ Proof of iv. Let us denote I = n (L (x, X ) σ(X )ε )2 f(x)w(x) ω (dx). By the unit condi- tional variance of (cid:88)ε an(cid:90)d the(cid:104)bounΩdqednie=s1s ofhE ε4|(cid:2)Xi , (cid:3)i(cid:105) i q n E[I] = E (L(cid:90)∗ (x(cid:90), X ) σ(cid:18)(X ))2 E (cid:19)ε2|X f(x)w(x) ω (dx) h i i i i q i=1 Ωq − 1 (cid:90) 1 xT y σ2(y)w(x) = L2 f(y) ω (dy) ω (dx) nh2qλ (L)2 h2 f(x) q q q Ωq Ωq 1 (cid:90) 1 = σ2(x)w(x) ω (dx)(1 + o (1)) nh2qλ (L)2 c (L2) q q −Ωq h,q (cid:2) (cid:3) = λ(cid:88)q(L(cid:88)2)λ(cid:90)q(L)(cid:90) 2 (cid:104) σ2(x)w(x) ω (dx)(1 + o (1)), (cid:2) (cid:3)(cid:105) nhq q Ωq n n E E ∗ ∗ E | I2 = (L (x, X ) σ(X )L (y, X ) σ(X ))2 ε2ε2 X , X h i i h j j i j i j i=1 j=1 Ωq Ω(cid:90)q (cid:90) (cid:20) (cid:18) (cid:19) (cid:18) (cid:19) (cid:21) × (cid:2) (cid:3) f(x)f(y)w(x)w(y) ω (dx) ω (dy) q q − − 1 E 1 xT X 1 yT X E | = L2 L2 σ4(X) ε4 X n3h4qλ (L)4 h2 h2 q Ωq Ωq × w(x)w(y) (cid:32) (cid:90) (cid:90) (cid:18) (cid:19) (cid:33) ω (dx) ω (dy) q q f(x)f(y) − − − 2 1 n 1 (cid:90) 1 xT y σ2(y)w(x) + (cid:0) (cid:1) L2 (cid:0) (cid:0) f(cid:1)((cid:1)y) ω (dx) ω (dy) n2h4qλ (L)4 h2 f(x) q q q Ωq Ωq O (cid:0) − (cid:1) (cid:0) σ4(x)(cid:0)w(x)(cid:1)2(cid:1) − O − E = (n3h2q) 1 ω (dx) + 1 n 1 [I]2 q f(x) Ωq O − − O − E = (n3h2q) 1 + 1 n 1 [I]2 . 36 ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",35.07831453499966,837,False,False,0.7131086142322097,0.9042145593869731,0.3793103448275862,0.1053639846743295,0.16491754122938532,522,145,
+text,White_Burnt__2p0pct__102.tar_1705.05016.gz_paper_1_ori,/kaggle/working/oprb_test/text/img/White_Burnt__2p0pct__102.tar_1705.05016.gz_paper_1_ori.jpg,/kaggle/working/oprb_test/text/gt/White_Burnt__2p0pct__102.tar_1705.05016.gz_paper_1_ori.txt,168719,White_Burnt,2p0pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"graph. They take a large set of existing 3D models into their method. The set of rendered images are taken out to the set of 3D models. They collect the rendered images that similar to the target image from the set. The correspondence patch among the collection of the rendered images and the target image are found and optimized to reconstruct the 3D object in the target image.
+In the second paper, the researcher present an algorithm to create a 3D object from a single photograph again. They also have a collection of 3D models to help the 3D reconstruction. They analyze the collection and find the model that resembles the object in the photo. The controller serving as a unit is applied to create the 3D object in the photo under the guidance of the silhouette generated from input analysis.
+Related Works
+
+It is simple for people to acquire images. The study on transferring 2D images to 3D models is a popular topic in computer fields. It requires different fields of knowledge, computer programming, photography, applied mathematics, statics, and data analysis etc.
+
+Converting a drawing into 3D model is not something new today. It enable the public to create 3D model. Shen et al.3 create a system Teddy that can construct 3D models based on shading. In 2004, by et al.4 present an approach on 3D construction by combining a contour drawing with 3D template. Multi-view of 2D silhouettes is developed to construct 3D model5.
+
+There are much works using data driven. In 2004, Fukunhofer et al.6 construct a 3D object by composing different parts of other objects from a large database. A data-driven method is proposed for building a virtually full human body7. In 2010, Chaudhuri and Koltun8 present an approach to","graph. They take a large set of existing 3D models into their method. The set of rendered images are taken out to the set of 3D models. They collect the rendered images that similar to the target image from the set. The correspondence patch among the collection of the rendered images and the target image are found and optimized to reconstruct the 3D object in the target image. In the second paper, the researcher present an algorithm to create a 3D object from a single photo- graph again. They also have a collection of 3D models to help the 3D reconstruction. They analyze the collection and ﬁnd the model that resembles the object in the photo. The controller serving as a unit is applied to create the 3D object in the photo under the guidance of the silhouette generated from input analysis. Related Works It is simple for people to acquire images. The study on transferring 2D images to 3D models is a popular topic in computer ﬁelds. It requires different ﬁelds of knowledge, computer program- ming, photography, applied mathematics, statics, and data analysis etc. Converting a drawing into 3D model is not something new today . It enable the public to create 3D model. Shen et al.3 create a system Teddy that can construct 3D models based on a sketching. In 2009, Kraevoy et al.4 present an approach on 3D construction by combining a contour drawing with 3D template. Multi-view of 2D silhouettes is developed to construct 3D model 5. There are much works using data driven. In 2004, Fuknhouser et al.6 construct a 3D object by com- posing different parts of other objects from a large database. A data-driven method is proposed for building a virtually full human body 7. In 2010, Chaudhuri and Koltun8 present an approach to 2",35.07831453499966,393,False,False,0.01606425702811245,0.059602649006622516,0.9659863945578231,0.9403973509933775,0.9530201342281879,302,294,
+nontext,White_Whitener__1p0pct__104.tar_1705.05865.gz_g2_16_ori,/kaggle/working/oprb_test/nontext/img/White_Whitener__1p0pct__104.tar_1705.05865.gz_g2_16_ori.jpg,/kaggle/working/oprb_test/nontext/gt/White_Whitener__1p0pct__104.tar_1705.05865.gz_g2_16_ori.txt,168727,White_Whitener,1p0pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"c < 6.79787. A slightly more intricate analysis of limh1→0 Wc(2) shows that it is positive for c < 9.31751. Consequently, for this range of the central charge c, the domain Dh(2) (and thereby Dh) meets the h1 = 0 plane along a segment of the line h2 = h3 only. This is demonstrated in Figure [5].
+
+For c > 1, we observe that Wc(h1, h2, h3) is minimized in the limit h1 = h2 = h3 → 0, where it approaches a negative value −rc (note that in the simultaneous h1 → 0 limit Wc depends on the ratios of the hi's). For a1,0 and a0,1 both positive, the domain D bounded by the critical surface S then lies strictly within the domain
+
+Wc(h1, h2, h3) < a0,1rC, Wc(h̃1, h̃2, h̃3) < a1,0rC.
+
+Let us choose a0,1 = a1,0, and define D̃ as the domain Wc(h1, h2, h3) < rc in R3≥0. Now the compact domain DΔ = D̃ + D̃ (the set of sums of vectors from each set) in R3≥0 may be viewed as a critical domain in the triple of scaling dimensions (Δ1, Δ2, Δ3), with Δi = hi + h̃i, in the sense that structure constants of triples of primaries of dimensions (Δ1, Δ2, Δ3) outside DΔ are bounded by those that lie within DΔ. Some examples of DΔ are shown in Figure [6].
+
+Note that if D̃ is convex, then DΔ is simply D̃ rescaled by a factor of 2, but in fact D̃ is generally not convex in the region where one of the weights is small.","= = c 8 c 10 h3 h3 0.7 = = - - = = h1=10-4 0.8 h1=10-4 0.6 h1=10-5 h1=10-5 10-6 10-6 h1 h1 10 7 10 7 h1 h1 0.5 0.6 0.4 0.4 0.3 0.2 0.2 0.1 0.1 0.2 0.3 0.4 0.5 0.6 0.7 h2 0.2 0.4 0.6 0.8 h2 Figure 5: Slices of the critical domain D(3) for c = 8 and c = 10 at small values of h . h 1 For c = 8, the critical domain D intersects the h = 0 plane only along a segment of the h 1 diagonal line h = h . This is not the case for c = 10. 2 3 c < 6.79787. A slightly more intricate analysis of lim → W (2) shows that it is positive h1 0 c for c < 9.31751. Consequently, for this range of the central charge c, the domain D(2) (and h thereby D ) meets the h = 0 plane along a segment of the line h = h only. This is h 1 2 3 demonstrated in Figure 5. → For c > 1, we observe that W (h , h , h ) is minimized in the limit h = h = h 0, c 1 −2 3 1 →2 3 where it approaches a negative value r (note that in the simultaneous h 0 limit W c i c depends on the ratios of the h ’s). For a and a both positive, the domain D bounded i 1,0 0,1 by the critical surface S then lies strictly within the domain a a 0,1 ˜ ˜ ˜ 1,0 Wc(h1, h2, h3) < (cid:101) rc, Wc(h1, h2, h3) < rc. (3.9) a a 1,0 0,1 (cid:101) (cid:101) R Let us choose a = a , and deﬁne D as the domain W (h , h , h ) < r in 3≥ . Now the 0,1 1,0 c 1 2 3 c 0 R compact domain D = D+D (the set of sums of vectors from each set) in 3≥ may be viewed ∆ 0 ˜ as a critical domain in the triple of scaling dimensions (∆ , ∆ , ∆ ), with ∆ = h + h , in 1 2 3 i i i the sense that structure constants of triples of primaries of dimensions (∆ , ∆ , ∆ ) outside 1 2 3 D are bounde(cid:101)d by those that lie within D(cid:101) .4 Some examples of D are show(cid:101) n in Figure 6. ∆ ∆ ∆ 4Note that if D is convex, then D is simply D rescaled by a factor of 2, but in fact D is generally not ∆ convex in the region where one of the weights is small. 16 ##LTFigure## ##LTFigure## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",37.06643710800017,435,False,False,0.6355374490755249,0.6557659208261618,0.8181818181818182,0.3717728055077453,0.5112426035502959,581,264,
+nontext,White_Burnt__2p0pct__102.tar_1606.00295.gz_main_4_ori,/kaggle/working/oprb_test/nontext/img/White_Burnt__2p0pct__102.tar_1606.00295.gz_main_4_ori.jpg,/kaggle/working/oprb_test/nontext/gt/White_Burnt__2p0pct__102.tar_1606.00295.gz_main_4_ori.txt,168872,White_Burnt,2p0pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"Fig. 8: SSB average execution time (With indices applied)
+
+It will likely perform poorly in the context of column-oriented systems since CPU cost is often the dominant factor.
+
+Our experiment has successfully shown that SSB is a far better benchmark; it offers a much simpler schema and query execution set. SSB adheres to the Ralph Kimball definition of a data warehouse. TPC-H penalizes systems who are unable to optimize for correlated sub-queries, limited indexing, and partitioning. SSB helps to level the playing field so that IT decision makers and software architects can make informed choices when deciding which DBMS solution(s) to use.
+
+References
+
+[1] R. Nambiar and M. Poess, Performance Evaluation and Benchmarking: Transaction Processing Performance Council Technology Conference, TPCTC 2009, Lyon, France, August 24-28, 2009, Revised Selected Papers., Springer Science & Business Media, vol. 5.
+
+[2] P. O’Neil, J. Morris, and P. Rob, Database Systems: Design, Implementation, and Management., Cengage Learning, 2009.
+
+[3] C. Date, Relational Theory for Computer Professionals., ""O'Reilly Media, Inc."", 2013.
+
+[4] R. O. Nambiar and M. Poess, ""The making of tpc-ds,"" pp. 1049–1058, 2009.
+
+[5] P. O’Neil, E. O’Neil, X. Chen, and S. Revilak, Performance Evaluation and Benchmarking., see Lecture Notes in Computer Science, R. Nambiar and M. Poess., Eds., Springer Berlin Heidelberg, 10 2009, vol. 5892.
+
+[6] A. M. C. S. R. L. P. Rocha and J. Correia, New Contributions in Information Systems and Technologies., Volume 6., Springer, 2015.
+
+[7] Big Data Benchmarks, Performance Optimization, and Emerging Handbooks., 5th Workshop, BPOE 2014, Salt Lake City, USA, March 1, 2014 and Hangzhou, China, September 5, 2014, Revised Selected Papers., Springer, 2014, pp. 10.
+
+[8] S. Aghvai, ""Database compress techniques for performance optimization,"" in ICCET 2010 - 2010 International Conference on Computer Engineering and Technology., Proceedings., vol. 6., IEEE, 2010, pp. 6-714.
+
+[9] D. Abadi, S. Madden, and M. Ferreira, ""Integrating compression and execution in column-oriented database systems,"" in Proceedings of the 2006 ACM SIGMOD international conference on Management of data., SIGMOD '06., ACM Press, 6 2006, p. 1.
+
+[10] R. O’Neil and M. Ross, ""The data warehouse toolkit: The definitive guide to data warehouse modeling,"" 7 2013.
+
+[11] T. P. Council, ""tpc-h benchmark specification,"" Published at http://www.tpc.org/tpc/hp/tpch/, pp. 1–124, 2011.
+
+[12] P. E. Brown, ""set query benchmark,"" in The Benchmark Handbook, 1993.
+
+[13] T. Ra, H.-A. Jacobsen, P. O’Neil, and E. O’Neil, ""Variations of the tpc-ha benchmark to test the effects of data skew on query performance,"" in Proceedings of the ACM/SPEC international conference on International conference on performance engineering - ICPE '13., ACM Press, 4 2013, p. 361.","conference on International conference on performance engineering - ICPE ’13. ACM Press, 4 2013, p. 361. Fig. 8: SSB average execution time (With indices applied) costs will likely perform poorly in the context of column- oriented systems since CPU cost is often the dominant factor. Our experiment has successfully shown that SSB is a far better benchmark, it offers a much simpler schema and query execution set. SSB adheres to the Ralph Kimball deﬁnition of a data warehouse. TPC-H penalizes systems who are unable to optimize for correlated sub-queries, limited indexing, and partitioning. SSB helps to level the playing ﬁeld so that IT decision makers and software architects can make informed choices when deciding which DBMS solution(s) to use. REFERENCES [1] R. Nambiar and M. Poess, Performance Evaluation and Benchmarking: Transaction Processing Performance Council Technology Conference, TPCTC 2009, Lyon, France, August 24-28, 2009, Revised Selected Papers. Springer Science & Business Media, 2009, vol. 5. [2] C. Coronel, S. Morris, and P. Rob, Database Systems: Design, Imple- mentation, and Management. Cengage Learning, 2009. [3] C. Date, Relational Theory for Computer Professionals. ”O’Reilly Media, Inc.”, 2013. [4] R. O. Nambiar and M. Poess, “The making of tpc-ds,” pp. 1049–1058, 9 2006. [5] P. O’Neil, E. O’Neil, X. Chen, and S. Revilak, Performance Evaluation and Benchmarking, ser. Lecture Notes in Computer Science, R. Nambiar and M. Poess, Eds. Springer Berlin Heidelberg, 10 2009, vol. 5895. [6] A. M. C. S. R. L. P. Rocha, Alvaro; Correia, New Contributions in Information Systems and Technologies, Volume 1. Springer, 2015. [7] Big Data Benchmarks, Performance Optimization, and Emerging Hard- ware: 4th and 5th Workshops, BPOE 2014, Salt Lake City, USA, March 1, 2014 and Hangzhou, China, September 5, 2014, Revised Selected Papers. Springer, 2014, vol. 10. [8] S. Aghav, “Database compression techniques for performance optimiza- tion,” in ICCET 2010 - 2010 International Conference on Computer Engineering and Technology, Proceedings, vol. 6. IEEE, 2010, pp. 6–714. [9] D. Abadi, S. Madden, and M. Ferreira, “Integrating compression and execution in column-oriented database systems,” in Proceedings of the 2006 ACM SIGMOD international conference on Management of data - SIGMOD ’06. ACM Press, 6 2006, p. 671. [10] R. Kimball and M. Ross, “The data warehouse toolkit: The deﬁnitive guide to dimensional modeling,” 7 2013. [11] T. P. P. Council, “Tpc-h benchmark speciﬁcation,” Published at http://www. tcp. org/hspec. html, pp. 1–134, 2011. [12] P. E. O’Neil, “The set query benchmark.” in The Benchmark Handbook, 1991, pp. 209–245. [13] T. Rabl, M. Poess, H.-A. Jacobsen, P. O’Neil, and E. O’Neil, “Variations of the star schema benchmark to test the effects of data skew on query performance,” in Proceedings of the ACM/SPEC international ##LTFigure##",37.06643710800017,847,False,False,0.13248011068834314,0.248868778280543,0.8726415094339622,0.8371040723981901,0.8545034642032332,442,424,
+nontext,Sim__110.tar_1705.08189.gz_stefani_12_ori,/kaggle/working/oprb_test/nontext/img/Sim__110.tar_1705.08189.gz_stefani_12_ori.jpg,/kaggle/working/oprb_test/nontext/gt/Sim__110.tar_1705.08189.gz_stefani_12_ori.txt,168883,Sim,N/A,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"Figure 9. Azimuthal MRI for flows with positive shear (Super-AMRI): (a) Stability maps in the Hartmann-Reynolds plane for resting inner cylinder with r_in/r_out = 0.75 and two magnetic Prandtl numbers 10^-5 (red) and 10^-2 (blue), without (AMRI) and with (TI) current in the fluid. (b) The same for r_in/r_out = 0.9. (c) Simulated axial velocity component for r_in/r_out = 0.75.
+
+modal growth factor of the underlying purely hydrodynamical problem, which sheds new light on the physical essence of
+
+Non-modal (or transient) growth is typical for the time evolution of dynamical systems governed by non-normal operators. Due to the non-orthogonality of their eigenfunctions, an appropriately chosen initial state can experience a transient growth of its amplitude even if the (two or more) individual eigenfunctions of which it is composed have negative modal growth rates. Non-modal instabilities are known to play a role in explaining the onset of turbulence in pipe flows [80].
+
+As shown by Alshory et al. [81], the non-modal growth factor for axisymmetric perturbations of purely hydrodynamic rotating flows can be expressed by the surprisingly simple equation G = (1 + Ha)^2/(Ro^2) which is illustrated by the red curve in Figure 10. Comparing this with the equation for the modal growth rate γ (green curve in Figure 10) of HMRI [67], we find the following link [79]:
+
+γ = Ha^2 / Re [(Ro + 2)^2 / 8(Ro + 1) - 1] = Ha^2 / Re [(G + 1)^2 / 8G - 1]
+
+For large |Ro| this leads to a simple linear relation of γ and G: γ ≈ Ha^2 / Re(G/8 - 3/4).","Figure 9. Azimuthal MRI for ﬂows with positive shear (Super-AMRI): (a) Stability maps in the Hartmann-Reynolds plane for resting inner cylinder with r /r = 0.75 and two magnetic − − in out Prandtl numbers 10 5 (red) and 10 2 (blue), without (AMRI) and with (TI) current in the ﬂuid. (b) The same for r /r = 0.9. (c) Simulated axial velocity component for r /r = 0.75. in out in out modal growth factor of the underlying purely hydrodynamical problem, which sheds some new light on the physical essence of both. Non-modal (or transient) growth is typical for the time evolution of dynamical systems governed by non-normal operators. Due to the non-orthogonality of their eigenfunctions, an appropriately chosen initial state can experience a transient growth of its amplitude even if the (two or more) individual eigenfunctions of which it is composed have negative modal growth rates. Non-modal instabilities are known to play a key role in explaining the onset of turbulence in pipe ﬂows [80]. As shown by Afshordy et al. [81], the non-modal growth factor for axisymmetric perturbations of purely hydrodynamic rotating ﬂows can be expressed by the surprisingly simple equation G = (1 + Ro)sgn(Ro) which is illustrated by the red curve in Figure 10. Comparing this with the equation for the modal growth rate γ (green curve in Figure 10) of HMRI [67], we ﬁnd the following link [79]: (cid:34) (cid:35) (cid:34) (cid:35) Ha2 (Ro + 2)2 − Ha2 (G + 1)2 − γ = 1 = 1 . (2) Re 8(Ro + 1) Re 8G | | ≈ − For large Ro this leads to a simple linear relation of γ and G: γ Ha2/Re(G/8 3/4). ##LTFigure## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",17.968308106000222,423,False,False,0.1288156288156288,0.1951219512195122,0.9015151515151515,0.8292682926829268,0.8638838475499092,287,264,
+nontext,Through_Dust__2p0pct__107.tar_1606.02368.gz_test_37_ori,/kaggle/working/oprb_test/nontext/img/Through_Dust__2p0pct__107.tar_1606.02368.gz_test_37_ori.jpg,/kaggle/working/oprb_test/nontext/gt/Through_Dust__2p0pct__107.tar_1606.02368.gz_test_37_ori.txt,168911,Through_Dust,2p0pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"to the run of the special sequence. While the continuum intensity appears fairly robust, the line width is especially sensitive to the change in the number of wavelengths. With six wavelengths, the computed Fe I line width decreases as we move from quiet Sun toward the sunspot umbra. This is the reverse of what is expected in the presence of a magnetic field, and of what the 10-wavelength sequence returns.
+
+Figure 22. LoS observables returned by the MDI-like algorithm based on observations at six and ten wavelengths in different columns. Results are derived from a ten-wavelength sequence taken on 24 October 2014 for NOAA AR #12192. The color bars for each quantity in the left and right columns are the same.
+
+The panels showing the individual LCP and RCP velocities highlight the differences. The LCP velocities derived with six wavelengths show saturation inside the sunspot umbra, due to the wavelength shift produced by the Zeeman effect (the LCP profile is partly outside the dynamic","Couvidat, Schou, Hoeksema, et al. to the run of the special sequence. While the continuum intensity appears fairly robust, the line width is especially sensitive to the change in the number of wavelengths. With six wavelengths, the computed Fe i line width decreases as we move from quiet Sun toward the sunspot umbra. This is the reverse of what is expected in the presence of a magnetic ﬁeld, and of what the 10-wavelength sequence returns. Figure 22. LoS observables returned by the MDI-like algorithm based on observations at six and ten wavelengths in diﬀerent columns. Results are derived from a ten-wavelength sequence taken on 24 October 2014 for NOAA AR #12192. The color bars for each quantity in the left and right columns are the same. The panels showing the individual LCP and RCP velocities highlight the diﬀerences. The LCP velocities derived with six wavelengths show saturation inside the sunspot umbra, due to the wavelength shift produced by the Zeeman eﬀect (the LCP proﬁle is partly outside the dynamic SOLA: test.tex; 28 May 2020; 11:34; p. 38 ##LTFigure## ##LTFigure## ##LTLine##",17.968308106000222,210,False,False,0.1020776874435411,0.08888888888888889,1.0,0.9111111111111111,0.9534883720930233,180,164,
