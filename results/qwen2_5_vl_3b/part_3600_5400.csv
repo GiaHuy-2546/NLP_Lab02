@@ -1119,3 +1119,690 @@ E - V(g) = (g_1 - g)(g - g_0)A(g)
 \end{equation}
 
 where","and S (a, b) > S (a, c) > 0, n > 0 (3.39) n n ∂ S (a, b) > ∂ S (a, c) > 0, n > 1 (3.40) a n a n ∂ S (c, a) > ∂ S (c, b) > 0, n > 1 (3.41) c n c n ∂2S (a, b) > ∂2S (a, c) > 0, n > 2 (3.42) a n a n ≥ for a > b > c 0. Third, S (a, b) has the limits n − | − − S (a, a) = nan 1, ∂ S (a, b) = 1n(n 1)an 2 (3.43) n a n b=a 2 for a > 0. To obtain a periodic nonlinear wave solution g(ξ) > 0, we must have ≥ C 0 : 0 > E > V (gc) 1 1 ∗ (3.44) 0 > C > C : V (gc) > E > V (gc) 1 1 1 2 E = V (g ) = V (g ), 0 < g < g (3.45) 0 1 0 1 (cid:48) (cid:48) V (g ) < 0, V (g ) > 0 (3.46) 0 1 ≤ ≤ ≤ V (g) V (g ) for g g g (3.47) 0 0 1 (cid:48) (cid:48) where V (gc) = V (gc) = 0. 1 2 − − The second condition (3.45) yields E = gk+1 g (g + C ) = gk+1 g (g + C ). These 0 0 0 1 1 1 1 1 two equations determine (cid:0) (cid:1) − C = S (g , g ) (g + g ) (3.48) 1 k+1 1 0 1 0 − E = g g 1 S (g , g ) (3.49) 1 0 k 1 0 (cid:0) (cid:1) in terms of g and g . Then we have 0 1 − − V (g) = g gk g + g + g S (g , g ) (3.50) 1 0 k+1 1 0 which gives − − − E V (g) = (g g)(g g )A(g) (3.51) 1 0 where 22 ##LTLine##",32.90608291750004,826,False,False,0.9013953488372093,0.7220630372492837,0.4297872340425532,0.28939828080229224,0.3458904109589041,349,235,
+text,White_Whitener__1p0pct__104.tar_1408.3867.gz_Acoustic-EffectiveMedium-Manuscript2arxiv_10_ori,/kaggle/working/oprb_test/text/img/White_Whitener__1p0pct__104.tar_1408.3867.gz_Acoustic-EffectiveMedium-Manuscript2arxiv_10_ori.jpg,/kaggle/working/oprb_test/text/gt/White_Whitener__1p0pct__104.tar_1408.3867.gz_Acoustic-EffectiveMedium-Manuscript2arxiv_10_ori.txt,87479,White_Whitener,1p0pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"The equivalent medium for acoustic scattering by many small obstacles
+
+Write $c_{1}:=C\|U^{i}\|_{H^{2}(\tilde{\Omega})}$, then we rewrite the estimates given in (2.12) as below
+
+$\|Y\|_{L^{\infty}(\Omega)}\leq c_{1}\quad\text{and}\quad\|\nabla Y\|_{L^{\infty}(\Omega)}\leq c_{5}c_{1}.$
+
+Observe that, for $m=1,\ldots,M$, equation (2.9) can be rewritten as
+
+$Y(z_{m})+\sum_{j=1\atop j\neq m}^{M}\Phi_{\kappa}(z_{m},z_{j})\bar{C}_{j}Y(z_{j})a=-U^{i}(z_{m},\theta)$
+
+$+\sum_{j=1\atop j\neq m}^{M}\bar{\Phi}_{\kappa}(z_{m},z_{j})\bar{C}_{j}Y(z_{j})a-\sum_{j=1\atop j\neq m}^{[a^{-1}]}\Phi_{\kappa}(z_{m},z_{j})K^{M}(z_{j})\bar{C}_{j}Y(z_{j})Vol(\Omega_{j})$
+
+$+\sum_{j=1\atop j\neq m}^{[a^{-1}]}\Phi_{\kappa}(z_{m},z_{j})K^{M}(z_{j})\bar{C}_{j}Y(z_{j})Vol(\Omega_{j})-\int_{\Omega}\Phi_{\kappa}(z_{m},y)K^{M}(y)C^{M}(y)Y(y)dy.$
+
+We set
+
+$A:=\sum_{j=1\atop j\neq m}^{[a^{-1}]}\Phi_{\kappa}(z_{m},z_{j})K^{M}(z_{j})\bar{C}_{j}Y(z_{j})Vol(\Omega_{j})-\int_{\Omega}\Phi_{\kappa}(z_{m},y)K^{M}(y)C^{M}(y)Y(y)dy$
+
+and
+
+$B:=\sum_{j=1\atop j\neq m}^{M}\bar{\Phi}_{\kappa}(z_{m},z_{j})\bar{C}_{j}Y(z_{j})a-\sum_{j=1\atop j\neq m}^{[a^{-1}]}\Phi_{\kappa}(z_{m},z_{j})K^{M}(z_{j})(z_{j})Vol(\Omega_{j}).$
+
+2.2.1 Estimate of A
+
+In order to evaluate this, first observe that
+
+$\int_{\Omega}\Phi_{\kappa}(z_{m},y)K^{M}(y)C^{M}(y)Y(y)dy=\sum_{l=1}^{[a^{-1}]}\int_{\Omega_{l}}\Phi_{\kappa}(z_{m},y)K^{M}(y)C^{M}(y)Y(y)dy.$
+
+For $l\neq m$, we have
+
+$\begin{aligned}\int_{\Omega_{l}}\Phi_{\kappa}(z_{m},y)K^{M}(y)C^{M}(y)Y(y)dy-\Phi_{\kappa}(z_{m},z_{l})K^{M}(z_{l})\bar{C}_{l}Y(z_{l})Vol(\Omega_{l})\\ =K^{M}(z_{l})\end{aligned}$","The equivalent medium for acoustic scattering by many small obstacles 11 (cid:107) (cid:107) Write c := C Ui , then we rewrite the estimates given in (2.12) as below 1 H2(Ω˜) (cid:107) (cid:107) ≤ (cid:107)∇ (cid:107) ≤ Y ∞ c and Y ∞ c c . (2.20) L (Ω) 1 L (Ω) 5 1 Observe that, for m = 1, . . . , M, equation (2.9) can be rewritten as (cid:88) M − Y (z ) + Φ (z , z )C¯ Y (z )a = Ui(z , θ) (2.21) m κ m j j j m j(cid:54) =1 (cid:88) (cid:88) j=m − M − [a 1] + Φ (z , z )C¯ Y (z )a Φ (z , z )KM(z )C¯ Y (z )V ol(Ω ) κ m j j j κ m j j j j j (cid:90) j(cid:88)(cid:54) =1 j(cid:54) =1 j=m j=m − [a 1] − + Φ (z , z )KM(z )C¯ Y (z )V ol(Ω ) Φ (z , y)KM(y)CM(y)Y (y)dy. κ m j j j j j κ m j(cid:54) =1 Ω j=m (cid:90) We set (cid:88) − [a 1] − A := Φ (z , z )KM(z )C¯ Y (z )V ol(Ω ) Φ (z , y)KM(y)CM(y)Y (y)dy κ m j j j j j κ m j(cid:54) =1 Ω j=m (cid:88) (cid:88) and − M − [a 1] B := Φ (z , z )C¯ Y (z )a Φ (z , z )KM(z )C¯ Y (z )V ol(Ω ). κ m j j j κ m j j j j j j(cid:54) =1 j(cid:54) =1 j=m j=m 2.2.1 Estimate of A (cid:90) (cid:90) In order to evaluate this, ﬁrst observe that (cid:88) • − [a 1] Φ (z , y)KM(y)CM(y)Y (y)dy = Φ (z , y)KM(y)CM(y)Y (y)dy. (2.22) κ m κ m Ω l=1 Ωl • (cid:54) F(cid:90)or l = m, we have − (cid:82) Φ (z , y)KM(y)CM(y)Y (y)dy Φ (z , z )KM(z )C¯ Y (z )V ol(Ω ) (2.23) κ m κ m l l l l l Ωl − = KM(z )C¯ [Φ (z , y)Y (y) Φ (z , z )Y (z )] dy. l l Ωl κ m κ m l l",36.561153891000004,837,False,False,0.8357245337159254,0.8756613756613757,0.6025641025641025,0.12433862433862433,0.20614035087719296,378,78,
+nontext,White_Burnt__0p5pct__101.tar_1506.08924.gz_dynamo_30_ori,/kaggle/working/oprb_test/nontext/img/White_Burnt__0p5pct__101.tar_1506.08924.gz_dynamo_30_ori.jpg,/kaggle/working/oprb_test/nontext/gt/White_Burnt__0p5pct__101.tar_1506.08924.gz_dynamo_30_ori.txt,88104,White_Burnt,0p5pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"-31-
+a)
+b)
+
+Fig. 9. Turbulent spectra of the kinetic energy density. Panel a: time-evolution of the kinetic energy spectra at the photosphere. Each curve corresponds to different moment of time: 2, 4, 6, and 8 hours after magnetic field initialization. The kinetic energy spectra are multiplied by a factor k^5/3. Panel b: turbulent spectra of the kinetic energy density at the saturation state for different depths. Each spectrum is averaged over 30 min.","– 31 – a) b) P(E )k5/3 P(E ) k-5/3 kin kin 109 8 10 108 k-6/5 107 6 10 7 10 105 k-5/3 4 10 3 10 106 102 1 10 100 1 10 100 -1 -1 k , Mm k , Mm h h Fig. 9.— Turbulent spectra of the kinetic energy density. Panel a: time-evolution of the kinetic energy spectra at the photosphere. Each curve corresponds to diﬀerent moment of time: 2, 4, 6, and 8 hours after magnetic ﬁeld initialization. The kinetic energy spectra are multiplied by a factor k5/3. Panel b: turbulent spectra of the kinetic energy density at the saturation state for diﬀerent depths. Each spectrum is averaged over 30 min. ##LTFigure## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",36.561153891000004,109,False,False,0.806784027479605,0.7418181818181818,0.9594594594594594,0.2581818181818182,0.4068767908309456,275,74,
+text,White_Whitener__0p5pct__103.tar_1705.05607.gz_MMR_24_ori,/kaggle/working/oprb_test/text/img/White_Whitener__0p5pct__103.tar_1705.05607.gz_MMR_24_ori.jpg,/kaggle/working/oprb_test/text/gt/White_Whitener__0p5pct__103.tar_1705.05607.gz_MMR_24_ori.txt,89948,White_Whitener,0p5pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"1/4 ∫₀^x t v₀(√2tv₀) L*η dt = 1/288 (60√2Li₂(-e^-√2x) - 9x³sech⁴(x/√2)) + 5 (√2(π² - 6x²) + 6√2(x² - 1) tanh(x/√2)) - 24x log(e^-√2x + 1) + 15x (√2x tanh(x/√2) + 2) sech²(x/√2).
+
+For the third integral, one has that
+
+1/(3√2) ∫₀^x v₀'(L*η dt = (-6√2x + 4 sinh(√2x) + sinh(2√2x)) sech⁴(x/√2)/288√2.
+
+Taking the sum, we get
+
+∫ₓ E₅(s,t)v₀′(t)dt = 9/8 d* k⁵(s) - 9k(k')²(s)d* = d* g.
+
+To conclude the proof we observe that, thanks to Propositions 9 and 10,
+
+G₆^(ψ)(s) := ε⁻¹ ∫ₓ T(U_φ,V_r,φ,U)(ε⁻¹ s,t)v₀′(t)dt
+
+satisfies (36). Therefore, if we set
+
+G₁(ψ) := ε⁻² (∂k/ds - L₀)(h* - h + ψ - ψ) + G₁^(ψ) + G₂^(ψ) + G₃^(ψ) + G₄^(ψ),
+
+the Lemma is then proved.
+Proof: We recall that we look for a solution of the form φ = ε(h + ψ) and, by Lemma 11, the bifurcation equation can be written in the form
+
+L₀(h + ψ) = g + ε G₆^(ψ),
+
+where G₆^(ψ) is given by (68). In order to solve it, first we set h := d* / c* , in such a way that
+
+L₀h = d* / c* g.","(cid:90) (cid:18) (cid:16) (cid:17) (cid:18) (cid:19) √ √ √ 1 x (cid:48) 1(cid:18) − − − (cid:18)√x (cid:19) tv (1 + 2tv )L η dt = 6(cid:0)0 2Li (cid:1)e 2x (cid:0) 9x3s(cid:1)ech4 4 0 0 (cid:63) 288 2 2 0 √ √ (cid:16) − (cid:17)(cid:17) − √x + 5 2 π2 6x2 + 6 2 x2 1 tanh 2 (cid:18) √ (cid:18) (cid:19) (cid:19) (cid:18) (cid:19)(cid:19) − − 24x log e 2x + 1 (66) √ √x √x + 15x 2x tanh + 2 sech2 . 2 2 (cid:0) (cid:0) (cid:1) (cid:0) (cid:1)(cid:1) (cid:16) (cid:17) For the third in(cid:90)tegral, one has that √ √ √ − √1 x (cid:48) 6 2x + 4 sinh 2x +√sinh 2 2x sech4 √x 2 v v L η dt = . 0 0 (cid:63) 3 2 288 2 0 Taking the sum, we(cid:90)get (cid:48) 9 − (cid:48) E (s, t)v (t)dt = d k5(s) 9k(k )2(s)d = d g. (67) R 5 0 8 (cid:63) (cid:63) (cid:63) (cid:90) To conclude the proof we observe that, thanks to Propositions 9 and 10, − − (cid:48) G5(ψ)(s) := ε 6 T(U , V , φ)(ε 1s, t)v (t)dt ε R φ ε,φ,U 0 satisﬁes (36). Therefore, if we set G − d4 − − − (ψ) := ε 2( L˜ )(h h + ψ ψ) + G1(ψ) + G2(ψ) + G3(ψ) + G4(ψ) + G5(ψ), (68) ε ds4 0 (cid:63) (cid:63) ε ε ε ε ε the Lemma is then proved. Proposition 12. For ε > 0 small enough, the bifurcation equation (61) admits a solution φ ∈ C4,α(R), T¯ such that d φ = ε (cid:63) φ + ε ψ, c (cid:63) ∈ || || ≤ with ψ C4,α fulﬁlling ψ R c ε for some constant c > 0 and where c , d are given by T¯ C4,α( ) (cid:63) (cid:63) (37) and (46). Proof. We recall that we look for a solution of the form φ = ε(h+ψ) and, by Lemma 11, the bifurcation equation can be written in the form G L˜ (h + ψ) = g + ε (ψ), 0 ε G where ε is given by (68). In order to solve it, ﬁrst we set h := dc(cid:63)(cid:63) φ, in such a way that d L˜ h = (cid:63) g, 0 c (cid:63) 25 ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",21.085030879999977,482,False,False,0.6827328029948526,0.7540603248259861,0.6363636363636364,0.27610208816705334,0.38511326860841416,431,187,
+nontext,White_Whitener__0p5pct__103.tar_1507.01107.gz_DBM_for_RTI_22_ori,/kaggle/working/oprb_test/nontext/img/White_Whitener__0p5pct__103.tar_1507.01107.gz_DBM_for_RTI_22_ori.jpg,/kaggle/working/oprb_test/nontext/gt/White_Whitener__0p5pct__103.tar_1507.01107.gz_DBM_for_RTI_22_ori.txt,90136,White_Whitener,0p5pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"36pt32pt530pt380pt
+
+FIG. 6: (Color online) The growth of the perturbation amplitude by the DBM. The good linear fit is consistent with the linear theory on the RTI. The result shows that the linear theory for incompressible flows works also for a period in the compressible flows. The DBM and the linear theory validate each other.
+
+47pt32pt530pt383pt
+
+FIG. 7: (Color online) The growth of the dimensionless amplitude A* with different values of compressibility H1. In the initial stage, the compressibility tends to inhibit the RTI, while in the latter stage it tends to strengthen the RTI and the strengthening effect approaches saturation with increasing compressibility.","36pt32pt530pt380pt FIG. 6: (Color online) The growth of the perturbation amplitude by the DBM. The good linear ﬁt is consistent with the linear theory on the RTI. The result shows that the linear theory for incompressible ﬂows works also for a period in the compressible ﬂows. The DBM and the linear theory validate each other. 47pt32pt530pt383pt ∗ FIG. 7: (Color online) The growth of the dimensionless amplitude A with diﬀerent values of compressibility H . In the initial stage, the compressibility tends to inhibit the RTI, while in the 1 later stage it tends to strengthen the RTI and the strengthening eﬀect approaches saturation with increasing compressibility. 23 ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure##",21.085030879999977,165,False,False,0.11671087533156499,0.11403508771929824,0.9711538461538461,0.8859649122807017,0.926605504587156,114,104,
+text,White_Burnt__0p5pct__100.tar_1705.04194.gz_RKCCA_52_ori,/kaggle/working/oprb_test/text/img/White_Burnt__0p5pct__100.tar_1705.04194.gz_RKCCA_52_ori.jpg,/kaggle/working/oprb_test/text/gt/White_Burnt__0p5pct__100.tar_1705.04194.gz_RKCCA_52_ori.txt,89343,White_Burnt,0p5pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"Table 6: List of symbols.
+Symbol Explanation Symbol Explanation
+R The set of real numbers Ω A sample space
+A Set of events P A function from events to probabilities
+Φ(·) Feature map Φ(·) Centered feature map
+RKHS of X data HX RKHS of Y data
+H Hilbert space BH n-fold of Borel sets
+kXY(Xi,Xj) PDK of X data kY(Yi,Yj) PDK of Y data
+kXY(Xi,Xj) Centered PDK of X data k̂Y(Yi,Yj) Centered PDK of Y data
+kXY(·,X) Ξ-X-valued random variable k̂Y(·,Y) Ξ-Y-valued random variable
+FX Probability distribution of X FY Probability distribution of Y
+FXY Joint probability distribution of (X,Y)
+EX Expectation of X Ey Expectation of Y
+MX Kernel mean element of X M̂Y Kernel mean element of Y
+M̂X Estimated kernel mean element of X M̂ER Robust kernel mean element
+ζ(·) Robust loss function z(t) C2 Weight function
+K̂X Gram matrix of X data K̂Y Gram matrix of Y data
+ĜX Centered Gram matrix of X data ĜY Centered Gram matrix of Y data
+ρ Robust kernel canonical correlation p̂ Estimate robust kernel canonical correlation
+âX Canonical direction of X data âY Canonical direction of Y data
+ĜXX Robust centered Gram matrix of X data ĜYY Robust centered Gram matrix of Y data
+b̂X Robust canonical direction of X data b̂Y Robust canonical direction of Y data
+ρ̂kxx Kernel canonical correlation ρ̂kxy Estimate kernel canonical correlation
+Σ̂XX Kernel CO Σ̂XY Kernel CO
+Σ̂XX Robust kernel CO Σ̂XY Robust kernel CO
+Σ̂XX Estimate of the kernel CO Σ̂XY Estimate of the kernel CO
+Σ̂XXX Estimate of the robust kernel CO Σ̂EXY Estimate of the robust kernel CO
+f̂y Canonical projection along eigen-function of X data f̂y Canonical projection along eigen-function of Y data
+ĝx Robust canonical projection along eigen-function of X data ĝCO Canonical projection along eigen-function of X data CO
+Σ̂XX Estimate of the robust kernel CO
+γ̂y Robust canonical direction of X data γ
+γ̂y Rob canonical projection of Y data
+γ̂CO Performance measure on the kernel CO
+γ of Y data
+γ̂y Robust canonical projection along eigenfunction of Y data
+σ̂CO Robust performance measure of the kernel CO
+σ̂CV Performance measure of the kernel CV","Table 6: List of symbols. Symbol Explanation Symbol Explanation R The set of real numbers Ω A sample space A A set of events P A function from events to probabilities · · Φ( ) Feature map Φ˜( ) Centered feature map H H X RKHS of X data X RKHS of Y data H B Hilbert space H σ-ﬁled of Borel sets kX(Xi,Xj) PDK of X data kY(Yi,Yj) PDK of Y data k˜X(Xi,Xj) Centered PDK of X data k˜Y(Yi,Yj) Centered PDK of Y data · H · H kX( ,X) X-valued random variable kY( ,Y) Y-valued random variable FX Probability distribution of X FY Probability distribution of Y FXY Joint probability distribution of (X,Y) FnXY Empirical joint probability distribution. EX Expectation of X EY Expectation of Y M(cid:99) M(cid:99) X Kernel mean element of X Y Kernel mean element of Y M M X Estimated kernel mean element of X R Robust kernel mean element · (cid:48) ζ( ) Robust loss function ϕ(t) ζ (t), Weight function t KX Gram matrix of X data KY Gram matrix of Y data GX Centered Gram matrix of X data GY Centered Gram matrix of Y data ρ Robust kernel canonical correlation ρˆ Estimate robust kernel canonical correlation aX Canonical direction of X data aY Canonical direction of Y data GRX Robust centered Gram matrix of X data GRY Robust centered Gram matrix of Y data bX Robust canonical direction of X data bY Robust canonical direction of Y data ρrkcc Kernel canonical correlation ρˆrkcc Estimate kernel canonical correlation ΣXX Kernel CO ΣXY Kernel CCO (cid:98) (cid:98) ΣRXX Robust kernel CO ΣRXY Robust kernel CCO (cid:98) (cid:98) ΣXX Estimate of the kernel CO ΣXY Estimate of the kernel CCO ΣRXX Estimate of the robust kernel CO ΣRXY Estimate of the robust kernel CCO fX Canonical projection along eigen-function of X data fY Canonical projection along eigen-function of Y data gX Robust canonical projection along eigen-function of X data gY Robust canonical projection along eigen-function of Y data ηKCO Performance measure on the kernel CO ηRKCO Robust performance measure of the kernel CO ηρ Performance measure on the kernel CC ηf Performance measure of the kernel CV 53 ##LTLine## ##LTLine## ##LTLine## ##LTLine##",50.523816171500016,611,False,False,0.2080568720379147,0.3467741935483871,0.7743732590529248,0.7473118279569892,0.7606019151846785,372,359,
+text,Black_Ink__0p5pct__1.tar_1601.00325.gz_wea-sta-egs_6_ori,/kaggle/working/oprb_test/text/img/Black_Ink__0p5pct__1.tar_1601.00325.gz_wea-sta-egs_6_ori.jpg,/kaggle/working/oprb_test/text/gt/Black_Ink__0p5pct__1.tar_1601.00325.gz_wea-sta-egs_6_ori.txt,89487,Black_Ink,0p5pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"-2\operatorname{Rm}(g_0)_{ijkl}h_{kl}-g^{kl}g_{ip}\operatorname{Rm}(g_0)_{jklp}-g^{kl}g_{jp}\operatorname{Rm}(g_0)_{iklp}
++g_{ik}\operatorname{Ric}(g_0)_{kj}+g_{jk}\operatorname{Ric}(g_0)_{ki}
+= -2\operatorname{Rm}(g_0)_{ijkl}h_{kl}-g^{kl}h_{ip}\operatorname{Rm}(g_0)_{jklp}-g^{kl}h_{jp}\operatorname{Rm}(g_0)_{iklp}
+-g^{kl}\operatorname{Rm}(g_0)_{jkl}+\operatorname{Rm}(g_0)_{niklj}
++g_{ik}\operatorname{Ric}(g_0)_{kj}+g_{jk}\operatorname{Ric}(g_0)_{ki}
+= -2\operatorname{Rm}(g_0)_{ijkl}h_{kl}-h_{ip}\operatorname{Ric}(g_0)_{jp}-h_{jp}\operatorname{Ric}(g_0)_{ip}
+-h^{kl}h_{ip}\operatorname{Rm}(g_0)_{jklp}-h^{kl}h_{jp}\operatorname{Rm}(g_0)_{iklp}
+-2\operatorname{Ric}(g_0)_{ij}-\operatorname{Rm}(g_0)_{jkl}h^{kl}-\operatorname{Rm}(g_0)_{iklj}h^{kl}
++2\operatorname{Ric}(g_0)_{ij}+h_{ik}\operatorname{Ric}(g_0)_{kj}+h_{jk}\operatorname{Ric}(g_0)_{ki}
+= -2\operatorname{Rm}(g_0)_{ijkl}(h_{kl}+h^{kl})
+-h^{kl}h_{ip}\operatorname{Rm}(g_0)_{jklp}-h^{kl}h_{jp}\operatorname{Rm}(g_0)_{iklp}
+(g_0)}g_0)_{ij}(h_{kl}+h^{kl})
+-h^{kl}h_{ip}\operatorname{Rm}(g_0)_{jlip}-h^{kl}h_{jpp}\operatorname{Rm}(g_0)_{ikl}
+=(g^{-1}\star h\star h\star \operatorname{Rm}(g_0))_{ij},
+
+since, if $g_{kl}=(1+\lambda_k)\delta_{kl}$ is diagonalized in an orthonormal basis of $g_0$ at some point, where $\lambda_k\in\mathbb{R}$, for $k=1,...,n$,
+
+\begin{equation}
+h_{kl}+h^{kl}= (\lambda_k+(1+\lambda_k)^{-1}-1)\delta_{kl}
+=(1+\lambda_k)^{-1}\lambda_k^2\delta_{kl}
+=(g^{-1}\star h\star h)_{kl}.
+\end{equation}
+
+Therefore, $R_0[\bar{h}]=g^{-1}\star h\star h\star \operatorname{Rm}(g_0)+g^{-1}\star g^{-1}\star\nabla^{g_0}\bar{h}\star\nabla^{g_0}\bar{h}$.
+
+Now, we introduce the last flow equivalent to (3) that we will study in the next sections :
+
+\begin{equation}
+(\partial_t-L_t)\bar{h}=R_0[\bar{h}]+\nabla^{g_0(t)}R_1[\bar{h}],
+\tag{4}
+\end{equation}
+
+with
+
+\begin{align}
+R_0[\bar{h}]&:=\bar{h}^{-1}\star\bar{h}\star\operatorname{Rm}(g_0(t))
++g(t)^{-1}\star g(t)^{-1}\star\nabla^{g_0(t)}\bar{h}\star\nabla^{g_0(t)}\bar{h}\\
+\nabla^{g_0(t)}R_1[\bar{h}]_{ij}&:=\nabla^{g_0(t)}_a\left((g_0(t)+\bar{h})^{ab}-g_0(t)^{ab}\right)\nabla^{g_0(t)}_b\bar{h}_{ij},
+\end{align}
+
+where,","WEAK STABILITY OF RICCI EXPANDERS WITH POSITIVE CURVATURE OPERATOR 7 − − − 2 Rm(g ) h gklg Rm(g ) gklg Rm(g ) 0 iklj kl ip 0 jklp jp 0 iklp +g Ric(g ) + g Ric(g ) ik 0 kj jk 0 ki − − − = 2 Rm(g ) h gklh Rm(g ) gklh Rm(g ) 0 iklj kl ip 0 jklp jp 0 iklp − − gkl Rm(g ) gkl Rm(g ) 0 jkli 0 iklj +g Ric(g ) + g Ric(g ) ik 0 kj jk 0 ki − − − = 2 Rm(g ) h h Ric(g ) h Ric(g ) 0 iklj kl ip 0 jp jp 0 ip − − hklh Rm(g ) hklh Rm(g ) ip 0 jklp jp 0 iklp − − − 2 Ric(g ) Rm(g ) hkl Rm(g ) hkl 0 ij 0 jkli 0 iklj +2 Ric(g ) + h Ric(g ) + h Ric(g ) 0 ij ik 0 kj jk 0 ki − = 2 Rm(g ) (h + hkl) 0 iklj kl − − hklh Rm(g ) hklh Rm(g ) ip 0 jklp jp 0 iklp − ∗ ∗ ∗ = (g 1 h h Rm(g )) , 0 ij since, if g = (1 + λ )δ is diagonalized in a orthonormal basis of g at some point, where ∈ R kl k kl 0 λ , for k = 1, ..., n, k (cid:0) (cid:1) − − h + hkl = λ + (1 + λ ) 1 1 δ kl k k kl − = (1 + λ ) 1λ2δ k k kl − ∗ ∗ = (g 1 h h) . kl − ∗ ∗ ∗ − ∗ − ∗ ∇ ∗ ∇ Therefore, R0[h] = g 1 h h Rm(g0) + g 1 g 1 g0h g0h. Now, we introduce the last ﬂow equivalent to (3) that we will study in the next sections : − ∇ (∂ L ) h¯ = R [h¯] + g0(t)R [h¯], (4) t t 0 1 with − ∗ ∗ R0[h¯] := h¯ 1 h¯(cid:16)(cid:16)(cid:0)Rm(g0(t))(cid:1) (cid:17) (cid:17) − ∗ − ∗ ∇ ∗ ∇ +g(t) 1 g(t) 1 g0(t)h¯ g0(t)h¯ ∇ ∇ − ∇ g0(t)R [h¯] := g0(t) g (t) + h¯ ab g (t)ab g0(t)h¯ , 1 ij a 0 0 b ij where,",50.523816171500016,1048,False,False,1.1556708673091178,0.9081885856079405,0.45121951219512196,0.09181141439205956,0.15257731958762888,403,82,
+nontext,White_Burnt__0p5pct__100.tar_1804.04437.gz_adndt_30_ori,/kaggle/working/oprb_test/nontext/img/White_Burnt__0p5pct__100.tar_1804.04437.gz_adndt_30_ori.jpg,/kaggle/working/oprb_test/nontext/gt/White_Burnt__0p5pct__100.tar_1804.04437.gz_adndt_30_ori.txt,91047,White_Burnt,0p5pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"55 57 58 59 60 61 64 66 68
+N
+47
+45
+43
+42
+B(M1)/B(E2) [μ_N^2 e^2 b^2]
+Z
+Spin I [ℏ]
+12
+6 12 18 24
+1 6 12 18 24
+0.1
+1
+0.5
+1
+6 12 18 24
+1 6 12 18 24
+1
+6 12 18 24
+1
+6 12 18 24
+1
+6 12 18 24
+1
+6 12 18 24
+1
+6 12 18 24
+1
+6",N 5 5 5 7 5 8 5 9 6 0 6 1 6 4 6 6 6 8 4 0 4 7 1 0 4 A g 1 0 5 A g 1 0 6 A g 1 0 7 A g y r a s t b a n d 2 0 s i d e b a n d 1 0 0 4 5 1 0 2 R h 6 12 1 0 318R h 264 12 1 0 418R h 264 12 1 0 518R h 24 1 0 6 R h 1 1 1 R h 100 1 1 3 R h 1 0 10 1 1 Z 6 1 2 1 8 6 1 2 1 8 6 1 2 1 8 6 1 2 1 8 2 4 4 4 9 0 . 5 1 1 0 R u 11 1 1 2 R u 6 0.5 1 2 3 0 . 1 6 1 2 1 8 6 1 2 1 8 2 4 T c T c 4 3 9 8 12 0 1 0 0 6 6 0 1 6 1 2 1 8 6 1 2 1 8 2 4 4 2 M o 0 0 . 5 4 11 4 0 6 24 S p i n I [ ] 0 . 1 6 1 2 1 8 2 4 (cid:1) ∼ Fig. 28: (Color online) B(M1)/B(E2) ratios versus spin for chiral doublet bands in the A 100 mass region. 31 ] b e / [ ) 2 E ( B / ) 1 M ( B 2 2 2 m N ##LTFigure## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##,9.413254258500046,200,False,True,0.9754959159859977,0.9725536992840096,0.4444444444444444,0.03818615751789976,0.07032967032967033,838,72,
+nontext,White_Whitener__2p0pct__105.tar_1606.01221.gz_error_17_ori,/kaggle/working/oprb_test/nontext/img/White_Whitener__2p0pct__105.tar_1606.01221.gz_error_17_ori.jpg,/kaggle/working/oprb_test/nontext/gt/White_Whitener__2p0pct__105.tar_1606.01221.gz_error_17_ori.txt,91115,White_Whitener,2p0pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"18
+Q. CHEN
+edge points
+dual cell centers
+primary cell centers
+l e
+Ae
+Ae
+Ae
+Ae
+Ae
+Ae
+Ae
+Ae
+Ae
+Ae
+Ae
+Ae
+Ae
+Ae
+Ae
+Ae
+Ae
+Ae
+Ae
+Ae
+Ae
+Ae
+Ae
+Ae
+Ae
+Ae
+Ae
+Ae
+Ae
+Ae
+Ae
+Ae
+Ae
+Ae
+Ae","18 Q. CHEN edge points dual cell centers primary cell centers n e l e A ν te Ae d e A i Figure 3. Notations Table 1. Sets of elements deﬁning the connectivity of a un- structured dual grid. Set Deﬁnition EC(i) Set of edges deﬁning the boundary of primary cell A i VC(i) Set of dual cells that form the vertices primary cell A i CE(e) Set of primary cells boarding edge e VE(e) Set of dual cells boarding edge e CV(ν) Set of primary cells that form vertices of dual cell D ν EV(ν) Set of edges that deﬁne the boundary of dual cell D ν In order to construct function spaces on this type of meshes, some no- tations are in order, for which we follow the conventions made in [23, 6]. ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",9.413254258500046,128,False,True,0.8395560040363269,0.9135802469135802,0.2916666666666667,0.08641975308641975,0.13333333333333333,162,48,
+text,White_Burnt__1p0pct__101.tar_1705.04823.gz_HMRF-CG_3_ori,/kaggle/working/oprb_test/text/img/White_Burnt__1p0pct__101.tar_1705.04823.gz_HMRF-CG_3_ori.jpg,/kaggle/working/oprb_test/text/gt/White_Burnt__1p0pct__101.tar_1705.04823.gz_HMRF-CG_3_ori.txt,90166,White_Burnt,1p0pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"By the assumption that $P[Y_{i}=y_{i}\mid X_{i}=x_{i}]$ follows a normal distribution with mean $\mu_{x_{i}}$ and standard deviation $\sigma_{x_{i}}$, we will have:
+
+\begin{equation}
+P\left[Y_{i}=y_{i}\mid X_{i}=x_{i}\right]=\frac{1}{\sqrt{2\pi\sigma_{x_{i}}^{2}}}\exp\left(-\frac{\left(y_{i}-\mu_{x_{i}}\right)^{2}}{2\sigma_{x_{i}}^{2}}\right)
+\tag{7}
+\end{equation}
+
+According to equation 6 and get:
+
+\begin{equation}
+P\left[Y=y\mid X=x\right]=\prod_{s\in S}\frac{1}{\sqrt{2\pi\sigma_{x_{i}}^{2}}}\exp\left(-\frac{\left(y_{i}-\mu_{x_{i}}\right)^{2}}{2\sigma_{x_{i}}^{2}}\right)
+\tag{8}
+\end{equation}
+
+$\Leftrightarrow P\left[Y=y\mid X=x\right]=(2\pi)^{-\frac{M}{2}}\exp\left(-\left(\sum_{v\in V}\ln\left(\sigma_{x_{i}}\right)+\frac{\left(y_{i}-\mu_{x_{i}}\right)^{2}}{2\sigma_{x_{i}}^{2}}\right)\right)$
+
+where $M$ is the image pixel number.
+
+According to Hammersley-Cord theorem [18] which establishes the equivalence between Markov field and Gibbs measure, we get:
+
+\begin{equation}
+P[X=x]=\frac{\exp\left(-\frac{U(x)}{T}\right)}{\sum_{\xi\in\Omega_{T}}\exp\left(-\frac{U(\xi)}{T}\right)}
+\tag{10}
+\end{equation}
+
+where $T$ is a control parameter called temperature.
+
+The energy $U(x)$ is defined by Potts model [38] as follows:
+
+\begin{equation}
+U(x)=\beta\sum_{c_{2}\in\{x\}}\left(1-2\delta(x_{c_{1}},x_{c_{2}})\right)
+\tag{11}
+\end{equation}
+
+where $\beta$ is a constant and $\delta$ is the Kronecker's delta:
+
+\begin{equation}
+\delta(a,b)=\begin{cases} 1 & \text{if } a=b \\ 0 & \text{if } a\neq b \end{cases}
+\tag{12}
+\end{equation}
+
+$P\left[Y=y\right]$ is a constant, so pose:
+
+\begin{equation}
+P[Y=y]=\mathrm{C}
+\tag{13}
+\end{equation}
+
+By replacing the equations (9), (10) and (13) in the equation (5), we will have:
+
+\begin{equation}
+\begin{cases}
+P[X=x|Y=y]=A\exp\left(-\Psi(x,y)\right) \\
+\Psi(x,y)=\sum_{i\in S}\left[\ln\left(\sigma_{x_{i}}\right)+\frac{\left(y_{i}-\mu_{x_{i\sum_{c_{2}\left[\ln\left(\sigma_{i_{i}}}\right)+\frac{\left(x_{i}-\mu_{x_{i}}\right)^{2}}}{2\sigma_{x_{i}}^{2}}\right]\right]+\frac{\beta}{T}\sum_{c_{2}\in\{x,y\}}\left(1-2\delta(x_{c_{1}},x_{c_{2}})\right)
+\end{cases}
+\tag{14}
+\end{equation}
+
+A is a positive constant","| By the assumption that P[Ys = ys Xs = xs] follow(cid:32)s a normal dist(cid:33)ribution with mean µ and standard deviation σ , we will have: xs xs (cid:113) − − P[Ys = ys | Xs = xs] = 1 exp (y2s σ2µxs)2 (7) 2πσ2xs xs (cid:32) (cid:33) According to equation 6 and 7 we get: (cid:113) − − P[Y = y | X = x] = ∏ 1 exp (ys µxs)2 (8) s∈S 2πσ2xs 2σ2xs (cid:32) (cid:32) (cid:20) (cid:21)(cid:33)(cid:33) − ⇔ P[Y = y | X = x] = (2π)−2M exp − s∑∈S ln(σxs)+ (ys2σµ2xsxs)2 (9) where M is the image pixel number. According to Hammersley-Clifford theorem [18] which establishes the equivalence (cid:16) (cid:17) between Markov ﬁeld and Gibbs, we get: (cid:16) (cid:17) − exp U(x) T P[X = x] = − (10) ∑ ∈ exp U(ξ) ξ Ωx T where T is a control parameter called temperature. The energy U(x) is deﬁned by Potts model [38] as follows: U(x) = β ∑ (1−2δ(xs,xt)) (11) { } c2= s,t (cid:26) where β is a constant and δ is the Kronecker’s delta: 1 if a = b δ(a,b) = (cid:54) (12) 0 if a=b P[Y = y] is a constant, so pose: P[Y = y] = C (13)  By replacing the equatio(cid:104)ns (9), (10) and (13(cid:105)) in the equation (5), we will have: | − P[X = x Y = y] = Aexp( Ψ(x,y)) Ψ(x,y) = ∑s∈S ln(σxs)+ (ys2−σµ2xxss)2 + Tβ ∑c2={s,t} (1−2δ(xs,xt)) (14) A is a positive constant ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",44.91672010549996,894,False,False,1.0250357653791131,0.6806083650190115,0.5849056603773585,0.35361216730038025,0.44075829383886256,263,159,
+text,White_Burnt__0p5pct__100.tar_1804.04231.gz_bfa_version_archive_42_ori,/kaggle/working/oprb_test/text/img/White_Burnt__0p5pct__100.tar_1804.04231.gz_bfa_version_archive_42_ori.jpg,/kaggle/working/oprb_test/text/gt/White_Burnt__0p5pct__100.tar_1804.04231.gz_bfa_version_archive_42_ori.txt,90278,White_Burnt,0p5pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"(b2) If the simple counting rules are not fulfilled for A^(Q), then Theorem 3, part (b) implies that the factor loading matrix β does not satisfy AR and the procedure is terminated.
+
+(b3) If the simple counting rules are fulfilled for A^(Q) and r_Q ≤ 4, then Theorem 3, part (a) implies that the factor loading matrix β satisfies AR and the procedure is terminated.
+
+(b4) If the simple counting rules are fulfilled for A^(Q) and r_Q > 4, then two options exist:
+
+(b4-A) The search procedure is continued by increasing q by 1 and searching for a suitable submatrix A^(q+1) in Step (a) (or (a*)).
+
+(b4-B) The remaining counting rules of CR are verified for A^(Q) and the procedure is terminated. Depending on the outcome, Theorem 3 implies that the factor loading matrix β either satisfies AR or not.
+
+(c) If no suitable submatrix A^(q) has been identified in Step (a) (or (a*)), then we apply Theorem 3 with Q = q, A^(Q) = B^(q), and r_Q = k_q and proceed as in step (b1)-(b4) above, with step (b4-B) being the only option in step (b4).","(b2) If the simple counting rules are not fulﬁlled for A(Q), then Theorem 3, part (b) implies that the factor loading matrix β does not satisfy AR and the procedure is terminated. ≤ (b3) If the simple counting rules are fulﬁlled for A(Q) and r 4, then Theorem 3, part (a) Q implies that the factor loading matrix β satisﬁes AR and the procedure is terminated. (b4) If the simple counting rules are fulﬁlled for A(Q) and r > 4, then two options exist: Q (b4-A) The search procedure is continued by increasing q by 1 and searching for a suitable submatrix A(q+1) in Step (a) (or (a*)). (b4-B) The remaining counting rules of CR are veriﬁed for A(Q) and the procedure is termi- nated. Depending on the outcome, Theorem 3 implies that the factor loading matrix β either satisﬁes AR or not. (c) If no suitable submatrix A(q) has been identiﬁed in Step (a) (or (a*)), then we apply Theorem 3 with Q = q, A(Q) = B(q), and r = k and proceed as in step (b1)-(b4) above, with step (b4-B) Q q being the only option in step (b4). 8",44.91672010549996,285,False,False,0.031189083820662766,0.10880829015544041,0.93048128342246,0.9015544041450777,0.9157894736842106,193,187,
+nontext,Through_Dust__0p5pct__106.tar_1606.01742.gz_ADiT3_11_ori,/kaggle/working/oprb_test/nontext/img/Through_Dust__0p5pct__106.tar_1606.01742.gz_ADiT3_11_ori.jpg,/kaggle/working/oprb_test/nontext/gt/Through_Dust__0p5pct__106.tar_1606.01742.gz_ADiT3_11_ori.txt,91911,Through_Dust,0p5pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"12 Adaptive Distributed Top-k Query Processing
+
+Fig. 4: Ratio for system effort between enhanced heuristics, approximated optimum, ARTO and five different approaches to determine the fetch size k'p in a peer to peer system with 49 peers and varying search amount K and 12 restrictions on census data.
+
+Fig. 5: Ratio for query response time between enhanced heuristics, approximated optimum, ARTO and five different approaches to determine the fetch size k'p in a peer to peer system with 49 peers and varying search amount K and 12 restrictions on census data.","12 Adaptive Distributed Top-k Query Processing Fig. 4: Ratio for system eﬀort between enhanced heuristics, ap- proximated optimum, ARTO and ﬁve diﬀerent approaches to de- (cid:48) termine the fetch size k in a peer to peer system with 49 peers p and varying search amount K and 12 restrictions on census data. Fig. 5: Ratio for query response time between enhanced heuristics, approximated optimum, ARTO and ﬁve diﬀerent approaches to (cid:48) determine the fetch size k in a peer to peer system with 49 peers p and varying search amount K and 12 restrictions on census data. ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure##",10.620269425500055,126,False,False,0.12974683544303797,0.13861386138613863,0.9560439560439561,0.8613861386138614,0.90625,101,91,
+nontext,Through_Stamp__110.tar_1804.08070.gz_Li_Taguchi_2018_stable_15_ori,/kaggle/working/oprb_test/nontext/img/Through_Stamp__110.tar_1804.08070.gz_Li_Taguchi_2018_stable_15_ori.jpg,/kaggle/working/oprb_test/nontext/gt/Through_Stamp__110.tar_1804.08070.gz_Li_Taguchi_2018_stable_15_ori.txt,92018,Through_Stamp,N/A,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"Numerical experiments - Graphs on the rate of convergence
+
+The effect of increasing σ2
+
+Fig. 3.2 log-log plots illustrating the convergence of the implicit scheme to the ""true"" solution. The red line is a reference line with slope 1/2. The parameters are α1 = 0.5, σ2 = 0.05 + 0.05 × j for j = 1, 2, ..., 6, α = 1.05, n = 2, k = 5, ξ0 = 0.03. The graphs are to be read from left to right and top to bottom in increasing order of k. That is, the top left graph has j = 0 and the bottom right graph has j = 6.
+
+Remark 3.1. In the above, we investigate the effect of increases in σ2. We observe that an increase in σ2 increases the magnitude of the log-error. The numerical experiments suggest that the strong rate is 1/2, however the rate of convergence is lower when σ2 is small.","16 L. Li and D. Taguchi Numerical experiments - Graphs on the rate of convergence The effect of increasing σ 2 Fig. 3.2 log-log plots illustrating the convergence of the implicit scheme to the “true” solution. The red { “ “ ` ˆ “ lin“e is a refere“nce lin“e with slo“p 1 2. The parameters are σ1 0.5, σ2 0.05 0.05 j, for j 1,2,...6, α 1.05, a 2, k 3, x0 0.03. The graphs are“to be read from left to right and top“to bottom in increasing order of k. That is, the top left graph has j 0 and the bottom right graph has j 6. Remark 3.1. In the above, we investigate the effect of increases in σ . We observe 2 that a increase in σ increases the magnitude of the log-error. The numerical exper- 2 { iments suggests that the strong rate is 1 2, however the rate of convergence is lower when σ is small. 2 ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTLine##",10.620269425500055,230,False,False,0.20631341600901917,0.39285714285714285,0.7628205128205128,0.7083333333333334,0.7345679012345678,168,156,
+nontext,Sim__110.tar_1507.04528.gz_epsNormCRM_ArXiv_21_ori,/kaggle/working/oprb_test/nontext/img/Sim__110.tar_1507.04528.gz_epsNormCRM_ArXiv_21_ori.jpg,/kaggle/working/oprb_test/nontext/gt/Sim__110.tar_1507.04528.gz_epsNormCRM_ArXiv_21_ori.txt,92594,Sim,N/A,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"22
+
+ε-NormCRM mixtures
+
+Figure 2: Density estimate for case A5: posterior mean (line), 90% pointwise credibility intervals (shadowed area), true density (dashed) and the histogram of simulated data.
+
+(a)
+
+(b)
+
+Figure 3: Prior (a) and posterior (b) distributions of the number K_n of groups for test A1 (gray) and A5 (blue).
+
+number of unique values among (θ₁, ..., θₙ) in () under two sets of hyperparameters, representing an approximation of model, and A5, where the parameter ω is","ytisneD 8.0 6.0 4.0 2.0 0.0 ytisneD 6.0 4.0 2.0 0.0 ε-NormCRM mixtures 22 Figure 2: Density estimate for case A5: posterior mean (line), 90% pointwise credibility intervals (shadowed area), true density (dashed) and the histogram of simulated data. 11 22 33 44 55 6 7 4 5 6 7 8 Kn Kn (a) (b) Figure 3: Prior (a) and posterior (b) distributions of the number K of groups for test A1 n (gray) and A5 (blue). number of unique values among (θ , . . . , θ ) in () under two sets of hyperparameters, A1, 1 n representing an approximation of the DPM model, and A5, where the parameter ω is nearly ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",7.519496439500017,130,False,False,0.6160130718954249,0.5755813953488372,0.9487179487179487,0.43023255813953487,0.592,172,78,
+nontext,Through_Dust__0p5pct__105.tar_1804.06436.gz_batteryParticleModel_41_ori,/kaggle/working/oprb_test/nontext/img/Through_Dust__0p5pct__105.tar_1804.06436.gz_batteryParticleModel_41_ori.jpg,/kaggle/working/oprb_test/nontext/gt/Through_Dust__0p5pct__105.tar_1804.06436.gz_batteryParticleModel_41_ori.txt,92612,Through_Dust,0p5pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"Figure 31: Solid line: volume averaged lithium ion concentration in the homogenized model; ""•"": volume averaged lithium ion concentration in the RVEs of the particle scale model.
+
+Figure 32: Solid line: Porosity change in the homogenized model; ""•"": porosity changes in the RVEs of the particle scale model.",10-3 0sec 1.8 80sec 170sec 1.6 260sec 1.4 1.2 1 0.8 0.6 0.4 0 20 40 60 80 100 120 140 Negative electrode Separator Positive electrode thickness / m Figure 31: Solid line: volume averaged lithium ion concentration in the homogenized model; “(cid:63)”: volume averaged lithium ion concentration in the RVEs of the particle scale model. 0sec 0.025 80sec 170sec 260sec 0.02 0.015 0.01 0.005 0 -0.005 0 10 20 30 40 50 60 thickness / m Figure 32: Solid line: Porosity change in the homogenized model; ”(cid:63)”: porosity changes in the RVEs of the particle scale model. 42 0E E 3 ) m /lomp( C +iL ##LTFigure## ##LTFigure## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##,7.519496439500017,74,False,False,0.6462264150943396,0.6461538461538462,0.9583333333333334,0.35384615384615387,0.5168539325842697,130,48,
+text,White_Burnt__0p5pct__101.tar_1408.2086.gz_capillary-spherical_11_ori,/kaggle/working/oprb_test/text/img/White_Burnt__0p5pct__101.tar_1408.2086.gz_capillary-spherical_11_ori.jpg,/kaggle/working/oprb_test/text/gt/White_Burnt__0p5pct__101.tar_1408.2086.gz_capillary-spherical_11_ori.txt,91286,White_Burnt,0p5pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"12
+HAIZHONG LI AND CHANGWEI XIONG
+
+Q(ξ₁, ξ₂) = -2n ∫ₘ (ξ₁, N + Hx) · (ξ₂, (1 + |x|²)N - 2⟨x, N⟩x) da,
+
+for ∀ξ₁, ξ₂ ∈ Sⁿ. Denote by {∂A} the standard coordinate vectors in Rⁿ⁺¹. Then we have the following lemma.
+
+Lemma 9. Q has the following properties.
+(1) Q is symmetric.
+(2) trQ = ∑ₐ=₁ⁿ⁺¹ Q(∂A, ∂A) ≤ 0 with equality if and only if |x| = const on M.
+
+Proof. (1) First we prove Q is symmetric. Note that in fact Q is defined as
+
+Q(ξ₁, ξ₂) = -∫ₘ L(φ[ξ₁]) · φ[ξ₂] da.
+
+Then Green's formula implies
+
+Q(ξ₁, ξ₂) = -∫ₘ φ[ξ₁] · L(φ[ξ₂]) da + ∫∂M (φ[ξ₁](φ[ξ₂])ν - (φ[ξ₁])νφ[ξ₂]) ds.
+
+But Lemma 6 yields (φ[ξ₁])ν = qφ[ξ₁], i = 1, 2. So the boundary term vanishes and then
+
+Q(ξ₁, ξ₂) = Q(ξ₂, ξ₁).
+
+(2) Next we calculate trQ.
+
+trQ = ∑ₐ=₁ⁿ⁺¹ Q(∂A, ∂A)
+
+= -2n ∫ₘ ∑ₐ=₁ⁿ⁺¹ ⟨∂A, N + Hx⟩ · (∂A, (1 + |x|²)N - 2⟨x, N⟩x) da
+
+= -2n ∫ₘ ⟨N + Hx, (1 + |x|²)N - 2⟨x, N⟩x⟩ da
+
+= -2n ∫ₘ (H⟨x, N⟩(1 - |x|²) + 1 + |x|² - 2⟨x, N⟩²) da
+
+≤ -2n ∫ₘ (H⟨x, N⟩ + 1)(1 - |x|²) da.","12 HAIZHONG LI AND CHANGWEI XIONG (cid:90) − (cid:104) (cid:105) · (cid:104) | | − (cid:104) (cid:105) (cid:105) Q(ξ , ξ ) = 2n ξ , N + Hx ξ , (1 + x 2)N 2 x, N x da, (20) 1 2 1 2 M ∀ ∈ S { } for ξ , ξ n. Denote by ∂ n+1 the standard coordinate vectors in R 1 2 A A=1 n+1. Then we have the following lemma. Lemma 9. Q has the following properties. (cid:80) (1) Q is symmetric. n+1 ≤ | | (2) trQ = Q(∂ , ∂ ) 0 with equality if and only if x = const on A A A=1 M. (cid:90) Proof. (1) First we prove Q is symmetric. Note that in fact Q is deﬁned as − · Q(ξ , ξ ) = L(φ[ξ ]) φ[ξ ]da. 1 2 1 2 M (cid:90) (cid:90) Then Green’s formula implies − · − Q(ξ , ξ ) = φ[ξ ] L(φ[ξ ])da + (φ[ξ ](φ[ξ ]) (φ[ξ ]) φ[ξ ]) ds. 1 2 1 2 1 2 ν 1 ν 2 M ∂M But Lemma 6 yields (φ[ξ ]) = qφ[ξ ], i = 1, 2. So the boundary term i ν i vanishes and then Q(ξ , ξ ) = Q(ξ , ξ ). 1 2 2 1 (2) Next w(cid:88)e calculate trQ. n+1 trQ = Q(cid:90)(∂A(cid:88), ∂A) A=1 n+1 − (cid:90) (cid:104) (cid:105) · (cid:104) | | − (cid:104) (cid:105) (cid:105) = 2n ∂ , N + Hx ∂ , (1 + x 2)N 2 x, N x da A A M A=1 (cid:90) − (cid:104)(cid:0) | | − (cid:104) (cid:105) (cid:105) (cid:1) = 2n N + Hx, (1 + x 2)N 2 x, N x da M (cid:90) − (cid:104) (cid:105) − | | | | − (cid:104) (cid:105) = 2n H x, N (1 x 2) + 1 + x 2 2 x, N 2 da M ≤ − (cid:104) (cid:105) − | | 2n (H x, N + 1)(1 x 2)da. M",25.619190387000003,522,False,False,0.4772557792692021,0.6656891495601173,0.6078431372549019,0.36363636363636365,0.455045871559633,341,204,
+nontext,Black_Ink__0p5pct__1.tar_1601.00143.gz_final_16_ori,/kaggle/working/oprb_test/nontext/img/Black_Ink__0p5pct__1.tar_1601.00143.gz_final_16_ori.jpg,/kaggle/working/oprb_test/nontext/gt/Black_Ink__0p5pct__1.tar_1601.00143.gz_final_16_ori.txt,91408,Black_Ink,0p5pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"One-Mode Wigner Function for ECS
+
+Figure 8: (Color online) Wigner function of reduced density matrix of |Φ(3)⟩ as a function of x for β = 7.
+
+In Figure (9b). In order to study the noise effect on entanglement between modes 1 and 2, we should trace out the environment mode E by partial trace, i.e., ρ(2)12 = TrE(|Ψ′(2)⟩⟨Ψ′(2)|).
+
+By assumption |α⟩ and |β⟩ are linearly independent the reduced density matrix in orthogonal basis |0⟩ and |1⟩ reads
+
+ρ(2)12 = 1/2 + 2p²
+
+where
+
+a11 = 1 + 2p² + p^4η,
+
+a12 = p⁻η√(1 - p^2η)(p² + p^4η),
+
+a14 = p² - 2η + p²η - p²,
+
+a22 = p²η - p^4η,
+
+a24 = pη(1 - p²η)³/2,
+
+a44 = (1 - p²η)².","One-Mode Wigner Function for ECS 17 | (cid:105) Figure 8: (Color online) Wigner function of reduced density matrix of Φ(3) as a function of x for β = 7. in ﬁgure (9b). In order to study the noise eﬀect on entanglement between modes 1 and 2, | (cid:48) (cid:105)(cid:104) (cid:48) | we should trace out the environment mode E by partial trace, i.e. ρ(2) = T r ( Ψ (2) Ψ (2) ). 12 E | (cid:105) | (cid:105) By assumption α and β are linearly independent the reduced density matrix in orthogonal   | (cid:105) | (cid:105) basis 0 and 1 reads        a a a a   11 12 12 14    ρ(2) = 1  a12 a22 a22 a24  , (4.39) 12 2 + 2p2 a a a a 12 22 22 24 a a a a 14 24 24 44 where (cid:112) a = 1 + 2p2 + p4η, 11 − − a = p η 1 p2η(p2 + p4η), 12 − − − a = p2 2η + p2η p4η p2, 14 (4.40) − a = p2η p4η, 22 − a = pη(1 p2η)3/2, 24 − a = (1 p2η)2, 44 ##LTFigure## ##LTLine## ##LTLine##",25.619190387000003,256,False,False,0.409297052154195,0.5666666666666667,0.7933884297520661,0.45714285714285713,0.5800604229607251,210,121,
+text,Through_Dust__0p5pct__106.tar_1408.4891.gz_Poincare_IJBC_2010_17_ori,/kaggle/working/oprb_test/text/img/Through_Dust__0p5pct__106.tar_1408.4891.gz_Poincare_IJBC_2010_17_ori.jpg,/kaggle/working/oprb_test/text/gt/Through_Dust__0p5pct__106.tar_1408.4891.gz_Poincare_IJBC_2010_17_ori.txt,93109,Through_Dust,0p5pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"which started in 1914, most of those students may have been killed and the memory of this work may have disappeared in the trenches.
+
+For now, many questions are unresolved. For example: why Poincaré did not use the terminology limit cycle while he gives a very accurate definition of the closed curve towards which any non-closed curve tends? Is it why the audience was supposed to be engineers without basic notions of qualitative theory of differential equations? The problem is that we ignore who was precisely that day in the audience, and have no idea who may have read the texts, who may get inspired with it (without citing it).
+
+In any case, it remains clear that this work of 1908 represents the first application of Poincaré research (on what is called today dynamical system) in a technological problem, anticipating thus the development of the theory of nonlinear oscillations in the twentieth century.","which started in 1914, most of those students may have been killed and the memory of this work may have disappeared in the trenches. For now, many questions are unresolved. For example: why Poincar´e did not use the terminology limit cycle while he gives a very accurate deﬁnition of the closed curve towards which any non-closed curve tends? Is it why the audience was supposed to be engineers without basic notions of qualitative theory of diﬀerential equations? The problem is that we ignore who was precisely that day in the audience, and have no idea who may have read the texts, who may get inspired with it (without citing it). In any case, it remains clear that this work of 1908 represents the ﬁrst application of Poincar´e research (on what is called today dynamical system) in a technological problem, anticipating thus the development of the theory of nonlinear oscillations in the twentieth century. 18",32.05936330250006,187,False,False,0.009782608695652175,0.03205128205128205,0.9869281045751634,0.967948717948718,0.9773462783171522,156,153,
+text,White_Burnt__0p5pct__100.tar_1804.04350.gz_singleshockdec_65_ori,/kaggle/working/oprb_test/text/img/White_Burnt__0p5pct__100.tar_1804.04350.gz_singleshockdec_65_ori.jpg,/kaggle/working/oprb_test/text/gt/White_Burnt__0p5pct__100.tar_1804.04350.gz_singleshockdec_65_ori.txt,93125,White_Burnt,0p5pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"Riemann problem: Let $x_0, a, b \in \mathbb{R}$ and
+
+\[
+f(x) = \left\{
+\begin{array}{ll}
+a & \text{if } x < x_0, \\
+b & \text{if } x > x_0,
+\end{array}
+\right.
+\]
+
+Let $u$ be the solution of (1.1), (1.2) with flux $g$ and initial data $u_0$ and $v$ be the corresponding value function defined in (2.5). Then $u$ is given by
+
+Case (i): Let $a, b \in [a_i, a_{i+1}]$. Define
+
+\[
+L(t, g) = R(t, g) = x_0 + m_i t,
+\]
+
+then
+
+\[
+u(x, t) = \left\{
+\begin{array}{ll}
+a & \text{if } x < L(t, g), \\
+b & \text{if } x > L(t, g),
+\end{array}
+\right.
+\]
+
+\[
+ch(x, t, g) = \{x - m_i t\},
+\]
+
+\[
+y_-(x_0 + m_i t, t) = y_+(x_0 + m_i t, t) = x_0.
+\]
+
+Case (ii): Let $a_j \leq b < a_{j+1} < a_i \leq a \leq a_{i+1}$. Define
+
+\[
+m = \frac{f(a) - f(b)}{a - b}, L(t, g) = R(t, g) = x_0 + m t
+\]
+
+Then
+
+\[
+u(x, t) = \left\{
+\begin{array}{ll}
+a & \text{if } x < L(t, g), \\
+b & \text{if } x > R(t, g),
+\end{array}
+\right.
+\]
+
+\[
+ch(x, t, g) = \left\{
+\begin{array}{ll}
+x - m_i t & \text{if } x < L(t, g), \\
+x - m_j t & \text{if } x > R(t, g),
+\end{array}
+\right.
+\]
+
+\[
+y_-(x_0 + m_i t, t) = x_0 + (m - m_i) t < x_0,
+\]
+
+\[
+y_+(x_0 + m_i t, t) = x_0 + (m - m_j) t > x_0.
+\]
+
+Case (iii): Let $a_i \leq a < a_{i+1} < a_j \leq b \leq a_{j+1}$. Define
+
+\[
+L(t, g) = x_0 + m_i t, R(t, g) = x_0 + m_j t
+\]
+
+\[
+l_k(t) = x_0 + m_k t \text{ for } i \leq k \leq j.
+\]
+
+Then
+
+\[
+u(x, t) = \left\{
+\begin{array}{ll}
+a & \text{if } x < L(t, g), \\
+a_k & \text{if } l_{k-1}(t) < x < l_{k+1}(t), \\
+b & \text{if } x > R(t, g),
+\end{array}
+\right.
+\]
+
+\[
+y_-(x_0 + m_i t, t) = y_+(x_0 + m_j t, t) = x_0.
+\]
+
+All the above properties follows easily from the direct calculation.","(cid:26) ∈ Riemann problem: Let x , a, b, IR and 0 a if x < x , u0(x)(cid:26)= b if x > x0. (4.25) 0 − ax ax if x < x , v (x) = − 0 0 (4.26) 0 bx bx if x > x . 0 0 Let u be the solution of (1.1), (1.2) with ﬂux g and initial data u and v be the corresponding 0 value function deﬁned in (2.5). Then u is given by ∈ Case (i): Let a, b [a , a ]. Deﬁne i i+1 L(t, g) = R(t, g) = x + m t, (cid:26) 0 i then a if x < L(t, g), u(x, t) = (4.27) b if x > L(t, g). { − } ch(x, t, g) = x m t (4.28) i y−(x + m t, t) = y (x + m t, t) = x . (4.29) 0 i + 0 i 0 ≤ ≤ ≤ Case (ii): Let a b < a < a a a . Deﬁne j j+1 i i+1 − f(a) f(b) m = − , L(t, g) = R(t, g) = x + mt (4.30) 0 a b (cid:26) Then a if x < L(t, g), u(x, t) =(cid:26) (4.31) b if x > R(t, g). − x m t if x < L(t, g), ch(x, t, g) = − i (4.32) x m t if x > R(t, g). j − y−(x + mt, t) = x + (m m )t < x . (4.33) 0 0 i 0 − y (x + mt, t) = x + (m m )t > x . (4.34) + 0 0 j 0 ≤ ≤ ≤ Case (iii): Let a a < a < a b a . Deﬁne i i+1 j j+1 L(t, g) = x + m t, R(t, g) = x + m t (4.35) 0 i 0 j ≤ ≤ l (t) = x + m t for i k j. (4.36) k  0 k  Then  a if x < L(t, g), u(x, t) = a if l − (t) < x < l (t), (4.37) k k 1 k+1 b if x > R(t, g). y−(x + m t, t) = y (x + m t, t) = x . (4.38) 0 i + 0 j 0 All the above properties follows easily from the direct calculation. 66 ##LTLine##",32.05936330250006,808,False,False,0.6385083713850838,0.7068965517241379,0.5243243243243243,0.47783251231527096,0.5,406,370,
+text,Through_Stamp__111.tar_1409.0391.gz_estimaing_the_mixed_effects_state_space_model_6_ori,/kaggle/working/oprb_test/text/img/Through_Stamp__111.tar_1409.0391.gz_estimaing_the_mixed_effects_state_space_model_6_ori.jpg,/kaggle/working/oprb_test/text/gt/Through_Stamp__111.tar_1409.0391.gz_estimaing_the_mixed_effects_state_space_model_6_ori.txt,93250,Through_Stamp,N/A,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"\begin{equation}
+\log f(\boldsymbol{\theta},x_{1:T},y_{1:T}|\Delta)=-\frac{m}{2}\log|D(\delta)|-\frac{T}{2}\log|\tilde{R}(\delta)|-\frac{T}{2}\log|\tilde{Q}(\delta)|
+\end{equation}
+\begin{equation}
+-\frac{1}{2}\sum_{i=1}^{m}\mathbf{u}\left[D(\delta)^{-1}(\boldsymbol{\theta}_{i}-\Psi_{i}\boldsymbol{a})(\boldsymbol{\theta}_{i}-\Psi_{i}\boldsymbol{a})^{T}\right]-\frac{1}{2}\sum_{i=1}^{T}\mathbf{u}[\tilde{R}(\delta)^{-1}\{y_{i}-\tilde{Z}(\boldsymbol{\theta})x_{i}\}]
+\end{equation}
+\begin{equation}
+\times\{y_{i}-\tilde{Z}(\boldsymbol{\theta})x_{i}\}^{T]}-\frac{1}{2}\sum_{i=1}^{T}\mathbf{u}[\tilde{Q}(\delta)^{-1}\{x_{i}-\tilde{T}(\boldsymbol{\theta})x_{i-1}\}\{x_{i}-\tilde{T}(\boldsymbol{\theta})x_{i-1}\}^{T}]
+\end{equation}
+
+where for $t=1$, $\tilde{Q}(\delta)^{-1}\{x_{i}-\tilde{T}(\boldsymbol{\theta})x_{i-1}\}\{x_{i}-\tilde{T}(\boldsymbol{\theta})x_{i-1}\}^{T}$ is explained as $P_{i}^{-1}(x_{i}-a_{1})(x_{i}-a_{1})^{T}$. Let $\Delta^{*}=(a^{*},\tilde{Q}^{*})^{T}$ denote the value of $\Delta$ in the $j$th step of EM algorithm, then $Q(\Delta,\Delta^{*})$, the intermediate quantity of EM algorithm, is defined as the expectation of $\log f(\boldsymbol{\theta},x_{1:T},y_{1:T})$ conditional on $\Delta^{*}$ and the observations $y_{1:T}$. Let $\tilde{E}(\cdot)$ denote this conditional expectation and then with (7) and the normal assumption in hand, we have
+
+\begin{equation}
+Q(\Delta,\Delta^{*})\triangleq\tilde{E}[\log f(\boldsymbol{\theta},x_{1:T},y_{1:T}|\Delta)]
+\end{equation}
+
+\begin{equation}
+=\quad-\frac{m}{2}\log|D(\delta)|-\frac{T}{2}\log|\tilde{R}(\delta)|-\frac{T}{2}\log|\tilde{Q}(\delta)|
+\end{equation}
+\begin{equation}
+-\frac{1}{2}\sum_{i=1}^{m}\text{tr}\left[D(\delta)^{-1}\left\{\left(\Psi_{i}(a^{*}-a)+b_{i|T}\right)(\Psi_{i}(a^{*}-a)+b_{i|T})^{T}\right.\right.
+\end{equation}
+\begin{equation}
++\text{Var}(b_{i}|y_{1:T},\Delta^{*})\biggr)\biggr] -\frac{1}{2}\sum_{i=1}^{T}\text{tr}\left[\tilde{R}(\delta)^{-1}\left\{w_{i|T}w_{i|T}^{T}+\text{Var}(w_{i}|y_{1:T},\Delta^{*})\right\}\right]
+\end{equation}
+\begin{equation}
+-\frac{1}{2}\sum_{i=1}^{T}\text{tr}\left[\tilde{Q}(\delta)^{-1}\left\{v_{i|T}v_{i|T}^{T}+\text{Var}(v_{i}|y_{1:T},\Delta^{*})\right\}\right],
+\end{equation}
+
+where $b_{i|T}=\tilde{E}(b_{i}), w_{i|T}=\tilde{E}(w_{i}), v_{i|T}=\tilde{E}(v_{i})$. In order to find the maximizer of $Q(\Delta,\Delta^{*})$ with respect to $\Delta$, we have to compute these conditional expectations and variances firstly. Note that
+
+\begin{equation}
+b_{i|T}=\tilde{E}(b_{i|T}(\boldsymbol{\theta})),\quad w_{i|T}=\tilde{E}(w_{i|T}(\boldsymbol{\theta})),\quad v_{i|T}=\tilde{E}(v_{i|T}(\boldsymbol{\theta}))
+\end{equation}","| −m | |− T | |− T | | log f(θ,x(cid:2)1:T,y1:T ∆) = 2 log D(δ) (cid:3) 2 log R˜(δ) 2 log Q˜(δ) (7) −12 ∑m tr D(δ)−1(θi −Ψia)(θi −Ψia)T − 12 ∑T tr[R˜(δ)−1{yt −Z˜(θ)xt} i=1 t=1 ×{yt −Z˜(θ)xt}T]− 12 ∑T tr[Q˜(δ)−1{xt −T˜(θ)xt−1}{xt −T˜(θ)xt−1}T] t=1 where for t = 1, Q˜(δ)−1{xt −T˜(θ)xt−1}{xt −T˜(θ)xt−1}T is explained as P1−1(x1 −a1)(x1 − a1)T. Let ∆(cid:63) = (a(cid:63),δ(cid:63))T denote the value of ∆ in the jth step of EM algorithm, then Q(∆,∆(cid:63)), the intermediate quantity of EM algorithm, is deﬁned as the expectation of log f(θ,x1:T,y1:T) · conditional on ∆(cid:63) and the observations y1:T. Let E˜( ) denote this conditional expectation and then with (7) and the normal assumption in hand, we have Q(∆,∆(cid:63)) (cid:44) E˜[log f(θ,x1:T,y1:T|∆)] (8) = −m log|D(cid:2) (δ)|− T(cid:8) log|R˜(δ)|− T log|Q˜(δ)| 2 2 2 −12 ∑m tr D(δ)−1 (Ψi(a(cid:63) −a(cid:104))+bi|T)(cid:110)(Ψi(a(cid:63) −a)+bi|T)T (cid:111)(cid:105) i=1 +Var(bi|(cid:104)y1:t,∆(cid:63))}(cid:110)]− 12 ∑T tr R˜(δ)−1 wt|Tw(cid:111)tT|T(cid:105)+Var(wt|y1:T,∆(cid:63)) t=1 −12 ∑T tr Q˜(δ)−1 vt|TvtT|T +Var(vt|y1:T,∆(cid:63)) , t=1 where bi|T = E˜(bi),wt|T = E˜(wt),vt|T = E˜(vt). In order to ﬁnd the maximizer of Q(∆,∆(cid:63)) with respect to ∆, we have to compute these conditional expectations and variances ﬁrstly. Note that bi|T = E˜(bi|T(θ)), wt|T = E˜(wt|T(θ)), vt|T = E˜(vt|T(θ)), (9) 7 ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",49.38383863199999,1152,False,False,1.1808093994778068,0.6890756302521008,0.6016260162601627,0.31092436974789917,0.4099722991689751,238,123,
+text,Sim__11.tar_1801.04402.gz_A_comparison_of_two_mathematical_models_of_the_cerebrospinal_fluid_dynamics_30_ori,/kaggle/working/oprb_test/text/img/Sim__11.tar_1801.04402.gz_A_comparison_of_two_mathematical_models_of_the_cerebrospinal_fluid_dynamics_30_ori.jpg,/kaggle/working/oprb_test/text/gt/Sim__11.tar_1801.04402.gz_A_comparison_of_two_mathematical_models_of_the_cerebrospinal_fluid_dynamics_30_ori.txt,93703,Sim,N/A,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"where λ = z for t = 0.
+
+Therefore, the focus of the attention shifts to the study of a Riccati nonhomogeneous equation for which we need to find a particular solution, w̅(t). This problem has been already treated in [5] and we know that the existence of w̅(t) is guaranteed if and only if
+
+∥Pzz(t,z)∥L2z≤∞.
+
+Moreover, since we are dealing with physiological models, we are interested in a real particular solution which can be obtained if and only if
+
+supt,z|Pzz|≤β4ρ,
+
+(for more details see [5], Section 7.2).
+
+By taking into account the previous points we proceed in two steps, as follows.
+
+STEP 1.
+
+First of all we recall that the solution of the equation
+
+R∂tP(t,z)−KP(t,z)2−KP(t,z)(RQp+P)=0,
+
+with initial condition P(0,z)=b(z)∈Hs, is the following
+
+P(t,z)=b(z)eCtz1+KRCb(z)(1−eCtz).
+
+Therefore, we deduce higher regularity for the pressure than the one achieved in [2]. In particular, if b(z)>0, this is true provided t∈[0,T), where T<T0<T̅0 and T̅0=1Cln(Kb(z)+1) is the blow up time (see Remark [1.1]). By the previous assumption, in this case we are sure that","   (cid:48) β β ω + ω2 + ω + P = 0, ρ ρ zz (4.6) (cid:48) ω(0) = f (λ), where λ = z for t = 0. Therefore, the focus of the attention shifts to the study of a Riccati non- homogeneous equation for which we need to ﬁnd a particular solution, ω(t). This problem has been already treated in [5] and we know that the existence of ω(t) is guaranteed if and only if (cid:107) (cid:107) ≤ ∞ P (t, z) . (4.7) zz L2 t,z Moreover, since we are dealing with physiological models, we are inter- ested in a real particular solution which can be obtained if and only if | | ≤ β sup P , (4.8) zz 4ρ t,z (for more details see [5], Section 7.2). By taking into account the previous points we proceed in two steps, as follows. STEP 1. (cid:16) (cid:17) First of all we recall that the solution of the equation(cid:101) − − R∂ P (t, z) KP (t, z)2 KP (t, z) RQ + P = 0, (4.9) t p ∈ H with initial condition P (0, z) = b(z) s, is the following (cid:0) (cid:1) C b(z)e t P (t, z) = . (4.10) K − C 1 + C b(z) 1 e t R (cid:18) (cid:19) Therefore, we deduce higher regularity for the pressure than the one (cid:101) (cid:101) ∈ achieved in [5]. In particular, if b(z) > 0, this is true provided t [0, T ), C 1 R where T < T < T and T = C ln + 1 is the blow up time (see 0 0 0 Kb(z) Remark 1.1). By the previous assumption, in this case we are sure that 31 ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",49.38383863199999,326,False,False,0.3149441340782123,0.4900662251655629,0.9058823529411765,0.5099337748344371,0.652542372881356,302,170,
+text,Through_Stamp__111.tar_1409.0103.gz_doc6_20_ori,/kaggle/working/oprb_test/text/img/Through_Stamp__111.tar_1409.0103.gz_doc6_20_ori.jpg,/kaggle/working/oprb_test/text/gt/Through_Stamp__111.tar_1409.0103.gz_doc6_20_ori.txt,94021,Through_Stamp,N/A,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"(i) U^v_\alpha(x)+\frac{1}{2}Q_\alpha(x)=C \text{ on } [a,b].
+
+(ii) U^{v^\sigma}_\alpha(x)+\frac{1}{2}Q_\alpha(x)\geq C \text{ on } [\sigma,a]\cup[b,+\infty].
+
+It follows from the proposition that the equilibrium measure which minimize the energy is v^v_\alpha, and the equilibrium energy is given by
+
+E^{v^*}_{\alpha,\sigma}=C+\frac{1}{2}\int_a^b Q_\alpha(x)v^v_\alpha(dx).
+
+Proof---We saw that
+
+G_{v^v_\alpha}(z)=z-\frac{\alpha}{z}-g_{\alpha,a}(z).
+
+(1): \sigma=0, \alpha>0, the minimum value of a such that v^v_\alpha is positive is a=a_\epsilon and to obtain a probability measure, b must be b=b_\epsilon. It follows that:
+
+for 0<x\leq a_\epsilon,
+
+\operatorname{Re}G_{v^v_\alpha}(x)=x-\frac{\alpha}{x}+h_{\alpha,a}(x),
+
+for a_\epsilon\leq x\leq b_\epsilon,
+
+\operatorname{Re}G_{v^v_\alpha}(x)=x-\frac{\alpha}{x},
+
+for x\geq b_\epsilon,
+
+\operatorname{Re}G_{v^v_\alpha}(x)=x-\frac{\alpha}{x}-h_{\alpha,a}(x).
+
+where
+
+h_{\alpha,a}(x)=\sqrt{(b_\epsilon-x)(a_\epsilon-x)}\left(1+\frac{\alpha}{\sqrt{a_\epsilon b_\epsilon}}\frac{1}{x}\right).
+
+Since
+
+\frac{d}{dx}U^p(x)=-\operatorname{Re}G_{v^v_\alpha}(x),
+
+it follows that
+
+U^{v^v_\alpha}(x)=-\left(\frac{1}{2}x^2+\alpha\log\frac{1}{x}\right)+C+\int_x^{x_c}h_{\alpha,a}(t)\,dt \quad \text{if } 0<x\leq a_\epsilon,
+
+U^{v^v_\alpha}(x)=-\left(\frac{1}{2}x^2+\alpha\log\frac{1}{x}\right)+C \quad \text{if } a_\epsilon\leq x\leq b_\epsilon,
+
+U^{v^v_\alpha}(x)=-\left(\frac{1}{2}x^2+\alpha\log\frac{1}{x}\right)+C+\int_{b_\epsilon}^xg_{\alpha,a}(t)\,dt \quad \text{if } x\geq b_\epsilon.
+
+Hence
+
+U^{v^v_\alpha}(x)+\frac{1}{2}Q_\alpha(x)\begin{cases}
+=C & \text{on } [a_\epsilon,b_\epsilon] \\
+\geq C & \text{on } [\sigma,a_\epsilon]\cup[b_\epsilon,+\infty]
+\end{cases}
+
+21","(i) Uναa (x) + 12Qα(x) = C on ]a,b]. ≥ ∪ ∞ (ii) Uναa (x) + 12Qα(x) C on [σ,a] [b,+ [. It follows from the proposition that, the equilibrium measure which min- (cid:90) imize the energy is νa, and the equilibrium energy is given by α ∗ 1 b E = C + Q (x)νa(dx). α,σ 2 α α a Proof—.We saw that − − α G (z) = z g (z). νa α,a α z (1): σ = 0, α > 0, the minimum value of a such that νa is positive is a = a α c and to obtain a probability measure, b must be b = b It follows that: ≤ c for 0 < x a , c − α ReG (x) = x + h (x), νa α,a ≤ ≤ α x for a x b , c c − α ReG (x) = x , νa ≥ α x for x b , c − − α (cid:32) (cid:33) ReG(cid:112)νa (x) = x hα,a(x). α x where − − √ α 1 h (x) = (b x)(a x) 1 + . α,a c c a b x c c Since − d Uµ(x) = ReG (x), (cid:18) dx (cid:19) (cid:90) ναa it follows that −(cid:18)1 1(cid:19) ac ≤ Uναa (x) = x2 + α log + C + h (t)dt if 0 < x a , 2 x α,a c −(cid:18) (cid:19) (cid:90)x ≤ ≤ 1 1 Uναa (x) = x2 + α log + C if a x b , 2 x c c − 1 1 x ≥ Uναa (x) = 2x2 + α log x + C + gα,a(t)dt if x bc.  bc  Hence  1 = C on [a ,b ] Uναa (x) + Q (x) ≥ c c∪ ∞ 2 α C on ]σ,a ] [b ,+ [ c c 21 ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",28.262036636500056,706,False,False,0.9041095890410958,0.8238805970149253,0.48,0.1791044776119403,0.2608695652173913,335,125,
+text,Black_Ink__1p0pct__1.tar_1801.00208.gz_KP_Le_2107_12_29_bis_50_ori,/kaggle/working/oprb_test/text/img/Black_Ink__1p0pct__1.tar_1801.00208.gz_KP_Le_2107_12_29_bis_50_ori.jpg,/kaggle/working/oprb_test/text/gt/Black_Ink__1p0pct__1.tar_1801.00208.gz_KP_Le_2107_12_29_bis_50_ori.txt,94097,Black_Ink,1p0pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"KP Theory, Total Non-Negativity and $\mathfrak{K}$-Curves
+
+where $0_{i\times j}$ is the $(i\times j)$ null matrix. The third line coefficient vector is
+
+$\tilde{c}^{3}=(0,0,0,1,w_{45},w_{45}w_{46},0,w_{45}w_{46}w_{48},w_{45}w_{46}w_{48}w_{49})$
+
+and $A[3]=\tilde{c}^{3}\tilde{E}^{(3)}$. The transition matrix from the third to the second line, the new basis vectors and the coefficient vector of the second line respectively are
+
+$C^{[2,3]}=\left(\begin{array}{cccccc}Id_{3\times 3}&-1&-w_{45}&-w_{45}w_{46}&0&-w_{45}w_{46}w_{48}\\0&-1&-w_{46}&0&-w_{46}w_{48}&-w_{46}w_{48}w_{49}\\0_{6\times 3}&0&0&-1&0&-w_{48}\\0&0&0&0&-1&0\\0&0&0&0&-1&-w_{49}\\0&0&0&0&0&-1\end{array}\right),$
+
+$E^{(2)}=C^{[2,3]}\tilde{E}^{(3)}=\left(\begin{array}{cccccc}Id_{3\times 3}&0_{3\times 6}\\-1&-w_{45}&-w_{45}w_{46}&0&w_{45}w_{46}w_{48}\\0&-1&-w_{46}&0&w_{46}w_{48}\\0_{6\times 3}&0&0&-1&0&w_{48}\\0&0&0&0&1&w_{78}\\0&0&0&0&0&1\\0&0&0&0&0&1\end{array}\right),$
+
+$\tilde{c}^{2}=(0,1,w_{23},0,w_{23}w_{25},0,0,0,0)$
+
+and $A[2]=\tilde{c}^{2}\tilde{E}^{(2)}$. Finally, the transition matrix from the second to the first line, the new basis vectors and the coefficient vector of the first line, respectively, are
+
+$C^{[1,2]}=\left(\begin{array}{cccccc}1&0&0&0&0\\0&-1&-w_{23}&0&-w_{23}w_{25}\\0&0&-1&0&-w_{25}\\0&0&0&-1&0\\0&0&0&0&-1\\0_{5\times 1}&-L_{5\times 1}\end{array}\right),$","KP THEORY, TOTAL NON–NEGATIVITY AND M–CURVES 51 × where 0 × is the (i j) null matrix. The third line coeﬃcient vector is i j cˆ3 = (0, 0, 0, 1, w , w w , 0, w w w , w w w w ) 45 45 46 45 46 48 45 46 48 49 and A[3] = cˆ3Eˆ(3). The transition matrix from the third to the second line, the new basis vectors and the coeﬃcient vector of the second line respectively are   Id × 0 ×  3 3 3 6   − − − − −   1 w w w 0 w w w w w w w   45 45 46 45 46 48 45 46 48 49   − − − −   0 1 w 0 w w w w w   46 46 48 46 48 49   − − −  C[2,3] =  0 0 1 0 w w w  ,  06×3 − 48 48 49   0 0 0 1 0 0     − −   0 0 0 0 1 w   49  − 0 0 0 0 0 1   Id × 0 ×  3 3 3 6   − − −   1 w w w 0 w w w w w w w   45 45 46 45 46 48 45 46 48 49   − −   0 1 w 0 w w w w w   46 46 48 46 48 49  Eˆ(2) = C[2,3]Eˆ(3) =  0 0 −1 0 w w w  ,  0 × 48 48 49   6 3   0 0 0 1 w 0   78     0 0 0 0 1 w   49  0 0 0 0 0 1 cˆ2 = (0, 1, w , 0, w w , 0, 0, 0, 0) 23 23 25 and A[2] = cˆ2Eˆ(2). Finally, the transition matrix from the second to the ﬁrst line, the new basis vectors and the coeﬃcient vector of the ﬁrst line, respectively, are   1 0 0 0 0    − − −   0 1 w 0 w w   23 23 25   − −  C[1,2] =  0 0 1 −0 w25 05×4  ,  0 0 0 1 0     −   0 0 0 0 1    − 0 × Id × 5 1 4 4",28.262036636500056,723,False,False,0.6557750759878419,0.8530066815144766,0.7674418604651163,0.14699331848552338,0.2467289719626168,449,86,
+text,Black_Ink__2p0pct__100.tar_1408.1285.gz_RG_pot_PRD_v2_11_ori,/kaggle/working/oprb_test/text/img/Black_Ink__2p0pct__100.tar_1408.1285.gz_RG_pot_PRD_v2_11_ori.jpg,/kaggle/working/oprb_test/text/gt/Black_Ink__2p0pct__100.tar_1408.1285.gz_RG_pot_PRD_v2_11_ori.txt,94438,Black_Ink,2p0pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"Another possibility is to keep the gauge arbitrary; then we cannot demand that $\tilde{\gamma}$ vanishes. We get in this case
+
+\begin{equation}
+W = a\kappa_1 g^2 f^4(\vartheta)\phi^4 - b\xi(\vartheta)f^2(\vartheta)\phi^2 R
+\tag{28}
+\end{equation}
+
+and $\tilde{\gamma} = C_1g^2$, $C_1$ being some constant which depends on the gauge parameter and on the features of the theory, $f(\vartheta) = \exp(-C_1g^2\vartheta)$, and $\xi(\vartheta)$ is given by (24).
+
+From
+
+\begin{equation}
+V = a\kappa_1 g^2 f^4(\vartheta)\phi^4, \qquad U = b\xi(\vartheta)f^2(\vartheta)\phi^2,
+\tag{29}
+\end{equation}
+
+where
+
+\begin{equation}
+f(\vartheta) = \left(\frac{\phi}{\mu}\right)^{-C_1g^2}, \qquad \xi(\vartheta) = \frac{1}{6} + \left(\xi_0 - \frac{1}{6}\right)\left(\frac{\phi}{\mu}\right)^{Cg^2},
+\end{equation}
+
+we get
+
+\begin{equation}
+V = a\kappa_1 g^2 \left(\frac{\phi}{\mu}\right)^{-4C_1g^2}\phi^4, \qquad U = b\left(\frac{1}{6} + \left(\xi_0 - \frac{1}{6}\right)\left(\frac{\phi}{\mu}\right)^{Cg^2}\right)\left(\phi\right)^{-2C_1g^2}\phi^2,
+\tag{30}
+\end{equation}
+
+and
+
+\begin{equation}
+\frac{U'}{U} = \frac{2(1-C_1g^2)}{\phi} + \frac{(6\xi_0-1)Cg^2\left(\frac{\phi^2}{\mu^2}\right)^{Cg^2/2}}{\left[1+(6\xi_0-1)\left(\frac{\phi^2}{\mu^2}\right)^{Cg^2/2}\right]}\phi, \qquad \frac{V'}{V} = \frac{4(1-C_1g^2)}{\phi}.
+\tag{31}
+\end{equation}
+
+Now, we use the de Sitter condition (9) and conclude that this equation has as only solution $C=0$.
+
+Summing up, in both cases there is no de Sitter solution for a nonconstant $\xi$. In the case of a constant $\xi$, we get a model with a power-law potential $V$ and power-law coupling function $U$ which satisfies the condition (19). Thus, if the signs of the constants are such that","12 Another possibility is to keep the gauge arbitrary; then we cannot demand that γ¯ vanishes. We get in this case − W = aκ g2f4(ϑ)φ4 bξ(ϑ)f2(ϑ)φ2R (28) 1 and γ¯ = C g2, C being some constant which depends on the gauge parameter and on the 1 1 − features of the theory, f(ϑ) = exp( C g2ϑ), and ξ(ϑ) is given by (24). 1 From V = aκ g2f4(ϑ)φ4, U = bξ(ϑ)f2(ϑ)φ2, (29) 1 (cid:18) (cid:19) (cid:18) (cid:19) (cid:18) (cid:19) where − φ C1g2 1 − 1 φ Cg2 f(ϑ) = , ξ(ϑ) = + ξ , 0 µ 6 6 µ we get (cid:32) (cid:33) (cid:18) (cid:19) (cid:18) (cid:19) (cid:18) (cid:19) (cid:18) (cid:19) − − φ 4C1g2 1 − 1 φ Cg2 φ 2C1g2 V = ak g2 φ4, U = b + ξ φ2, (30) 1 0 µ 6 6 µ µ and (cid:16) (cid:17) (cid:20) (cid:21) (cid:16) (cid:17) U(cid:48) 2(1 − C1g2) (6ξ0 − 1)Cg2 µφ22 Cg2/2 V (cid:48) 4(1 − C1g2) = + , = . (31) U φ − Cg2/2 V φ φ2 1 + (6ξ 1) φ 0 µ2 Now, we use the de Sitter condition (9) and conclude that this equation has as only solution C = 0. Summing up, in both cases there is no de Sitter solution for a nonconstant ξ. In the case of a constant ξ, we get a model with a power-law potential V and power-law coupling function U which satisﬁes the condition (19). Thus, if the signs of the constants are such that ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",35.55057770999997,691,False,False,0.7881417208966016,0.5688405797101449,0.6861702127659575,0.4673913043478261,0.5560344827586207,276,188,
+text,Through_Stamp__111.tar_1507.05337.gz_GrilliEtAl-GeomCoexistence_34_ori,/kaggle/working/oprb_test/text/img/Through_Stamp__111.tar_1507.05337.gz_GrilliEtAl-GeomCoexistence_34_ori.jpg,/kaggle/working/oprb_test/text/gt/Through_Stamp__111.tar_1507.05337.gz_GrilliEtAl-GeomCoexistence_34_ori.txt,94469,Through_Stamp,N/A,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"Equation S66 can be written as
+
+\[
+\Xi = \sqrt{\det(\mathbf{G})} \left( \frac{2}{\sqrt{\pi}} \right)^S Z_h \Big\langle \exp \left( -\frac{\beta}{S} (\sum_i z_i)^2 + h \sum_i z_i \right) \Big\rangle_h,
+\]
+
+where
+
+\begin{equation}
+Z_h := \int_{\mathbb{R}^S} \mathrm{d}^S \mathbf{z} \left( \prod_{i=1}^S \Theta(z_i) \right) \exp \left( -\sum_i z_i^2 - h \sum_i z_i \right) = \\
+= \left( \int_0^\infty \mathrm{d}z \ e^{-z^2 - h z} \right)^S = \left( \frac{\sqrt{\pi}}{2} e^{h^2/4} \operatorname{erfc}(h/2) \right)^S,
+\end{equation}
+
+where $\operatorname{erfc}(\cdot)$ is the complementary error function, defined as
+
+\begin{equation}
+\operatorname{erfc}(x) = \frac{2}{\sqrt{\pi}} \int_x^\infty \mathrm{d}t \ e^{-t^2}.
+\end{equation}
+
+The average $\langle \cdot \rangle_h$ is defined as
+
+\begin{equation}
+\Big\langle f(\mathbf{z}) \Big\rangle_h := \frac{1}{Z_h} \int_{\mathbb{R}^S} \mathrm{d}^S \mathbf{z} \left( \prod_{i=1}^S \Theta(z_i) \right) \exp \left( -\sum_i z_i^2 - h \sum_i z_i \right) f(\mathbf{z}).
+\end{equation}
+
+Using Jensen's inequality in equation S70 we have that
+
+\begin{equation}
+\Xi = \sqrt{\det(\mathbf{G})} \left( \frac{2}{\sqrt{\pi}} \right)^S Z_h \Big\langle \exp \left( -\frac{\beta}{S} (\sum_i z_i)^2 + h \sum_i z_i \right) \Big\rangle_h \geq \\
+\geq \sqrt{\det(\mathbf{G})} \left( \frac{2}{\sqrt{\pi}} \right)^S Z_h \exp \left( \Big\langle -\frac{\beta}{S} (\sum_i z_i)^2 + h \sum_i z_i \Big\rangle_h \right).
+\end{equation}
+
+In the following we will approximate the first expression with the second one. It is possible to prove that, in the large $S$ limit, the second expression converges to the first one.
+
+Applying the mean-field approximation we neglect fluctuations of the variables, i.e. we have
+
+\begin{equation}
+\Big\langle -\frac{\beta}{S} (\sum_i z_i)^2 + h \sum_i z_i \Big\rangle_h = -\frac{\beta}{S} \Big\langle \left( \sum_i z_i \right)^2 \Big\rangle_{h} + h \sum_i \langle z_i \rangle_h \approx S \left( -\beta m^2 + hm \right),
+\end{equation}
+
+where
+
+\begin{equation}
+m := \langle z_i \rangle_h = -\frac{1}{S} \frac{\partial}{\partial h} \log(Z_h).
+\end{equation}","35 Equation S66 can be written as (cid:112) (cid:18) (cid:19) (cid:68) (cid:32) (cid:88) (cid:88) (cid:33)(cid:69) √2 S −β Ξ = det(G) Z exp ( z )2 + h z , (S67) π h S i i h i i where (cid:32) (cid:33) (cid:32) (cid:33) (cid:90) (cid:89) (cid:88) (cid:88) S − − Z :=(cid:18)(cid:90) dSz Θ((cid:19)z ) e(cid:18)xp z2 h (cid:19)z = h R i i i S i=1 √ i i (S68) ∞ − − S π S = dz e z2 hz = eh2/4 erfc(h/2) , 2 0 · where erfc( ) is the complementary error function, deﬁned as (cid:90) ∞ √2 − erfc(x) = dt e t2 . (S69) π x (cid:104)·(cid:105) The average is deﬁned as h (cid:32) (cid:33) (cid:32) (cid:33) (cid:68) (cid:69) (cid:90) (cid:89) (cid:88) (cid:88) 1 S − − f(z) := dSz Θ(z ) exp z2 h z f(z) . (S70) h Zh RS i i i i=1 i i Using Jensen’s inequality in equation S70 we have that (cid:112) (cid:18) (cid:19) (cid:68) (cid:32) (cid:88) (cid:88) (cid:33)(cid:69) Ξ = d(cid:112)et(G) √2(cid:18)π S(cid:19)Zh exp −(cid:32)(cid:68)Sβ ( (cid:88)zi)2 + h (cid:88)zi h(cid:69)≥(cid:33) i i (S71) ≥ √2 S −β det(G) Z exp ( z )2 + h z . π h S i i h i i In the following we will approximate the ﬁrst expression with the second one. It is possible to prove that, in the large S limit, the second expression converges to the ﬁrst one. Applying the mean-ﬁeld approximation we neglect ﬂuctuations of the variables, i.e. we have (cid:68) (cid:88) (cid:88) (cid:69) (cid:68) (cid:88) (cid:69) (cid:88) (cid:0) (cid:1) −β −β (cid:104) (cid:105) ≈ − ( z )2 + h z = ( z )2 + h z S βm2 + hm , (S72) S i i h S i h i h i i i i where (cid:104) (cid:105) − 1 ∂ m := z = log(Z ) . (S73) i h S ∂h h ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",35.55057770999997,822,False,False,0.8150609080841639,0.7521865889212828,0.38910505836575876,0.2915451895043732,0.33333333333333337,343,257,
