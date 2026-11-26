@@ -10178,3 +10178,651 @@ D11 = [−2j22(k0ℓ + kc0 + k0ℓ + kcℓ + k0ℓ) + j1(2kc0kh − 2kcℓkh) + 
 + k0ℓkh + kc0kh + kcℓkh],
 
 + k0ℓkhkhkhkhkhkhkhkhkhkhkhkhkhkhkhkhkhkhkhkhkhkhkhkhkhkhkhkhkhkhkhkhkhkhkhkhkhkhkhkhkhkhkhkhkhkhkhkhkhkhkhkhkhkhkhkhkhkhkhkhkhkhkh","7 SUPPLEMENTAL MATERIAL: UNIVERSAL TRADE-OFF BETWEEN POWER, EFFICIENCY AND CONSTANCY IN STEADY-STATE HEAT ENGINES I. QUANTUM DOT SOLAR CELL The joint ﬂuctuations of the counting variables X and X give rise to the scaled cumulant generating function (cid:10) 1 2(cid:11) ≡ 1 λ(z1, z2) tl→im∞ t ln ez1X1+z2X2 O = j z + j z + D z2 + D z2 + 2D z z + (z3) (S.1) 1 1 2 2 11 1 22 2 12 1 2 (cid:104) (cid:105) with the mean currents j = X /t and the symmetric diﬀusion matrix D. Technically, this function follows as 1,2 1,2 the maximal eigenvalue of the matrix (cid:88) L − (z , z ) = kh edjiz1 + kc edjiz2 δ (kc + kh ) (S.2) ij 1 2 ji ji ij i(cid:96) i(cid:96) (cid:96) ∈ { } − with i, j 0, l, r , d = d = 1 and d = 0 otherwise. The cumulants in the expansion (S.1) can then be lr rl ij calculated using the standard methods explained in Refs. [52, 53] as − − − N j = [ kc kc kh + kc (kc kh + kc kh kc kh ) + kc kc kh kc kc kh ]/ , (S.3) 1 l0 0r rl 0l r0 lr rl lr lr rl rl 0r lr 0r lr rl − − N j = [ kc kc kc + kc kc kc + (kc + kc )(kc kh kc kh )]/ , (S.4) 2 l0 rl 0r r0 0l lr 0l 0r lr rl rl lr − − D =[ 2j2(kc + kc + kc + kc + kc + kc + kh + kh ) + j (2kc kh 2kc kh ) + kc kc kh + kc kc kh 11 1 l0 r0 0l rl 0r lr rl lr 1 rl lr lr rl l0 0r rl r0 0l lr N + kc kc kh + kc kc kh + kc kc kh + kc kc kh ]/(2 ), (S.5) 0l rl lr 0l lr rl rl 0r lr 0r lr rl 102 5 10 101 3.5 5 2.5 3.5 2 2.5 100 1.8 2 1.6 1.8 10-1 10-2 10-1 100 101 102 / h 0 FIG. 3. Colormap showing which of the three bounds on the output power is the tightest as a function of the transition frequencies Γ and Γ , with an arbitrary frequency of reference Γ . In the white area in the top left corner the device does not c h 0 operate as a heat engine. The colored areas from left to right refer to the bounds (12) (ﬂuctuations of dissipated heat, blue), (11) (ﬂuctuations of heat from the hot bath, red), and (1) (ﬂuctuations of work, green). The contour lines show the ratio of the respective bounds to the actual power. Parameters: x = 0, x = 3.8, x = 0.1, x = 7, Γ = Γ , Γ = 10Γ . l r h c l 0 r 0 / 0 c ##LTFigure## ##LTFigure## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",25.330896118500277,544,False,True,0.6323654995730145,0.7757009345794392,0.6435643564356436,0.24299065420560748,0.35278154681139756,535,202,
+nontext,Through_Stamp__111.tar_1409.0075.gz_L-space_surg_on_links_LIU__15_ori,/kaggle/working/oprb_test/nontext/img/Through_Stamp__111.tar_1409.0075.gz_L-space_surg_on_links_LIU__15_ori.jpg,/kaggle/working/oprb_test/nontext/gt/Through_Stamp__111.tar_1409.0075.gz_L-space_surg_on_links_LIU__15_ori.txt,137258,Through_Stamp,N/A,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"L-SPACE SURGERIES ON LINKS
+
+16
+
+Figure 3.8. The (n+2,n+2)-surgery on the two-bridge link b(6n+2,-3). Consider the (n+1,n+1,-1)-surgery on the left 3-component link L. After blowing down the (-1)-framed component L3, we get the (n+2,n+2)-surgery on the two-bridge link b(6n+2,-3).
+
+Figure 3.9. The (n+1+k,n+1+k)-surgery on the two-bridge link b(rq-1,-q) with r=2n+1,q=2k+1. Consider the (n+1,n+1,-1/2)-surgery on the left 3-component link L. After doing the Rolfson twists on the (-1)-framed component L3, we get the (n+1+k,n+1+k)-surgery on the two-bridge link b(rq-1,-q).
+
+is an L-space by Corollary 3.6. While the (n+1,n+1)-surgery on the T(2,2n) torus link L1 ∪ L2, S3(n+1,n+1)(L1 ∪ L2), is also an L-space. In addition, since
+
+det
+
+\[
+\left(\begin{array}{ccc}
+n+1 & n & 1 \\
+n & n+1 & -1 \\
+1 & -1 & 1
+\end{array}\right) = -1-2n,
+\]
+
+det
+
+\[
+\left(\begin{array}{cc}
+n+1 & n \\
+n & n+1
+\end{array}\right) = 2n+1,
+\]","-SPACE SURGERIES ON LINKS 16 L L:= b(6n+2,−3):= L L 1 2 ⋮ n full twists ⋮ n+1 n+1 n+2 n+2 blow down L 3 −1 Figure 3.8. The ( + 2 + 2)-surgery on the two-bridge link (6 + 2 −3). n , n b n , − Consider the ( +1 +1 1)-surgery on the left 3-component link . After blowing n , n , L − down the ( 1)-framed component , we get the ( + 2 + 2)-surgery on the two- L3 n , n − bridge link (6 + 2 3). b n , L:= b(rq−1,−q)= L L 1 2 ⋮ n full twists ⋮ n+1 n+1 n+1+k n+1+k Rolfsen Twists L 3 1 k full twists ⋮ − k Figure 3.9. The ( + 1 + + 1 + )-surgery on the two-bridge link ( − n k, n k b rq 1 − ) with = 2 +1 = 2 +1. Consider the ( +1 +1 −1)-surgery on the left , q r n , q k n , n , 3-component link . After doing the Rolfsen twists on the (−1k)-framed component L − − , we get the ( + 1 + + 1 + )-surgery on the two-bridge link ( 1 ). L3 n k, n k b rq , q ∪ is an -space by Corollary 3.6. While the ( + 1 + 1)-surgery on the (2 2 ) torus link , L n , n T , n L1 L2 3 ( ∪ ), is also an -space. In addition, since S +1 +1 L1 L2 L n ,n   + 1 1 n n − − − det + 1 1 = 1 2 n(cid:18) n (cid:19) n, − 1 1 1 + 1 det n n = 2 + 1 + 1 n , n n ##LTFigure## ##LTFigure## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",25.039712898500056,395,False,False,0.5119478638667632,0.7492537313432835,0.6433566433566433,0.2746268656716418,0.3849372384937239,335,143,
+text,White_Burnt__2p0pct__102.tar_1606.00026.gz_Enceladus_as_submitted_to_PNAS_v6bis_for_arxiv_40_ori,/kaggle/working/oprb_test/text/img/White_Burnt__2p0pct__102.tar_1606.00026.gz_Enceladus_as_submitted_to_PNAS_v6bis_for_arxiv_40_ori.jpg,/kaggle/working/oprb_test/text/gt/White_Burnt__2p0pct__102.tar_1606.00026.gz_Enceladus_as_submitted_to_PNAS_v6bis_for_arxiv_40_ori.txt,137319,White_Burnt,2p0pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"KITE AND RUBIN: SUSTAINING ENCELADUS ERUPTIONS
+
+X - 41
+
+Roth, L., et al. (2014), Orbital apocenter is not a sufficient condition for HST/STIS detection of Europa's water vapor aurora, Proceedings of the National Academy of Science, 111, E5123-E5132.
+
+Röthlisberger, H. (1972), Water pressure in intra- and subglacial channels, Journal of Glaciology, 11, 177-203.
+
+Rubin, A.M., & Pollard, D.P. (1988), Dike-induced faulting in rift zones of Iceland and Afar, Geology, 16, 413-
+
+Schmidt, J.; Brinkman, N.; Spahn, F.; Kempf, S. (2008), Slow dust in Enceladus' plume from condensation and collisions in tiger stripe fractures, Nature, 451, 685-688.
+
+Schmidt, P., Schmidt, J., & White, O. (2011), The snows of Enceladus, EPSC-DPS Joint Meeting, Nantes, France, 451, 685-688.
+
+Schneider, N.M., et al. (2009), No sodium in the vapour plumes of Enceladus, Nature, 459, 1102-1104.
+
+Sergienko, O.V. (2010), Elastic response of floating glacier ice to impact of long-period ocean waves, J. Geophys. Res. 115, F04028, doi:10.1029/2010JF001721, 2010
+
+Smith-Konter, B.; Pappalardo, R. T. (2008), Tidally driven stress accumulation and shear failure of Enceladus' tiger stripes, Icarus, 198, 435-451.
+
+Soderlund, K.M., Schmidt, B.E., Wicht, J., & Blankenship, D.D. (2014), Ocean-driven heating of Europa's icy shell at low latitudes, Nature Geoscience, 7, 16-19.
+
+Spitale, J.N.; Hurford, T.A.; Rhoden, A.R.; Berkson, E.E.; Platts, S.S., Curtain eruptions from Enceladus' South-Polar Terrain, Nature, 521, 57-60.","KITE AND RUBIN: SUSTAINING ENCELADUS’ ERUPTIONS X - 41 Roth, L., et al., (2014), Orbital apocenter is not a suﬃcient condition for HST/STIS detection of Europa’s water vapor aurora, Proceedings of the National Academy of Sci- ences, 111, E5123-E5132. Ro¨thlisberger, H. (1972), Water pressure in intra- and subglacial channels, Journal of Glaciology, 11, 177-203. Rubin, A.M., & Pollard, D.P. (1988), Dike-induced faulting in rift zones of Iceland and Afar, Geology, 16, 413-. Schmidt, J.; Brilliantov, N.; Spahn, F.; Kempf, S. (2008), Slow dust in Enceladus’ plume from condensation and wall collisions in tiger stripe fractures, Nature, 451, 685-688. Schmidt, P., Schmidt, J., & White, O. (2011), The snows of Enceladus, EPSC-DPS Joint Meeting, Nantes, France, 451, 685-688. Schneider, N.M., et al. (2009), No sodium in the vapour plumes of Enceladus, Nature, 459, 1102-1104. Sergienko, O.V. (2010), Elastic response of ﬂoating glacier ice to impact of long-period ocean waves, J. Geophys. Res. 115, F04028,doi:10.1029/2010JF001721, 2010 Smith-Konter, B.; Pappalardo, R. T. (2008), Tidally driven stress accumulation and shear failure of Enceladus’s tiger stripes, Icarus, 198, 435-451. Soderlund, K.M., Schmidt, B.E., Wicht, J., & Blankenship, D.D. (2014), Ocean-driven heating of Europa’s icy shell at low latitudes, Nature Geoscience, 7, 16-19. Spitale, J. N.; Hurford, T. A.; Rhoden, A. R.; Berkson, E. E.; Platts, S. S., Curtain eruptions from Enceladus’ South-Polar Terrain, Nature, 521, 57-60.",25.039712898500056,595,False,False,0.021248339973439574,0.11711711711711711,0.9162790697674419,0.8873873873873874,0.9016018306636155,222,215,
+text,Black_Ink__0p5pct__1.tar_1401.0542.gz_MarrPostAnnals8_15_ori,/kaggle/working/oprb_test/text/img/Black_Ink__0p5pct__1.tar_1401.0542.gz_MarrPostAnnals8_15_ori.jpg,/kaggle/working/oprb_test/text/gt/Black_Ink__0p5pct__1.tar_1401.0542.gz_MarrPostAnnals8_15_ori.txt,137361,Black_Ink,0p5pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"Fix λ ∈ R satisfying Im ω < λ < γ. For sufficiently small ε, the integrand in (14) is absolutely bounded over all x ∈ Rd by
+
+|xf(x)|eλ|x|,
+
+which is integrable since f ∈ P′γ ∩ L1(Rd). By dominated convergence, the limit and integral in (14) can be interchanged, yielding
+
+∂f(ω) ∂ωj = ∫Rd (−ixj)f(x)e−iω⋅x dx.
+
+This shows that all complex first partials of f(ω) exist; thus f is analytic at ω.
+
+Using dominated convergence to iteratively evaluate derivatives of f(ω) as in (14), we obtain the Taylor expansion
+
+f(ω) = ∑α≥0 μα (−iω)α α!.
+
+By analytic continuation, the moments {μα}α≥0 uniquely determine f on Rd. Since the Fourier transform is one-to-one on L1(Rd), f is uniquely determined by its moments. This completes the proof.
+□
+
+This theorem can be described as the strongest of its kind in two senses. First (Section 1), the theorem is false if the exponential decay required by the condition f ∈ Pγ is relaxed to algebraic decay.
+
+Second, if the above genericity condition ?? is relaxed even mildly, the theorem becomes false. Indeed, if we relax the condition to require that the regular (instead of all) zeroes of any fixed order derivative ψ(n) never contain the regular zeroes of any other fixed order derivative ψ(m), the theorem is false.
+
+The simplest example of this involves on R1 a wavelet based on the Gaussian, for which a one term and a two term Dirac delta initial condition have the same zeroes.","(cid:90) (cid:0) (cid:1) ∂fˆ 1 − · − − · (ω) = lim f(x) e i(ω x+(cid:15)xj) e iω x dx. (14) → ∂ωj (cid:15)∈C0 Rd (cid:15) (cid:15) ∈ R Fix λ satisfying Im ω < λ < γ. For suﬃciently small (cid:15), the integrand ∈ R in (14) is absolutely bounded over all x d by | | | | xf(x) eλ x , ∈ P(cid:48) ∩ R which is integrable since f L1( d). By dominated convergence, the (cid:90)γ limit and integral in (14) can be interchanged, yielding ∂fˆ − − · (ω) = ( ix )f(x)e iω x dx. j ∂ω R j d ˆ ˆ This shows that all complex ﬁrst partials of f(ω) exist; thus f is analytic at ω. ˆ Using dominated convergence to iteratively evaluate derivatives of f(ω) (cid:88) as in (14), we obtain the Taylor expansion − ( iω)α ˆ f(ω) = µ . α α! | |≥ | α 0 { } R By analytic continuation, the moments µ | ≥ uniquely determine fˆ on d. α α 0R Since the Fourier transform is one-to-one on L1( d), f is uniquely determined by its moments. This completes the proof. This theorem can be described as the strongest of its kind in two senses. First (Section ), the theorem is false if the exponential decay required by the ∈ P condition f is relaxed to algebraic decay. γ Second, if the above genericity condition ?? is relaxed even mildly, the theorem becomes false. Indeed, if we relax the condition to require that the regular (instead of all) zeroes of any ﬁxed order derivative ψ(n) never contain the regular zeroes of any other ﬁxed order derivative ψ(n), the theorem is false. R The simplest example of this involves on 1 a wavelet based on the Gaus- sian, for which a one term and a two term Dirac delta initial condition have the same zeroes. 16 ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",43.12629290900031,372,False,False,0.22780373831775702,0.35454545454545455,0.9149797570850202,0.6848484848484848,0.7833622183708838,330,247,
+text,Through_Dust__2p0pct__108.tar_1507.03322.gz_Forgetting-V1_10_ori,/kaggle/working/oprb_test/text/img/Through_Dust__2p0pct__108.tar_1507.03322.gz_Forgetting-V1_10_ori.jpg,/kaggle/working/oprb_test/text/gt/Through_Dust__2p0pct__108.tar_1507.03322.gz_Forgetting-V1_10_ori.txt,137759,Through_Dust,2p0pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"We build the remainder of the proof in steps.
+
+Step 1. Take a time instant $t_m$ and without loss of generality let $t_m > T_\epsilon$. In this step, we bound $\|Y_{i_0}(t)\|^2$ during the time interval $[t_m, t_m + 1]$. Similar to the derivation of (11), we have
+
+\begin{align}
+\frac{d}{dt}\|Y_{i_0}(t)\|^2 &= 2 \left< Y_{i_0}(t), \sum_{j: (i_0, j) \in E} (Y_j(t) - Y_{i_0}(t)) \right> \\
+&\leq \sum_{j: (i_0, j) \in E} \left( \|Y_j(t)\|^2 - \|Y_{i_0}(t)\|^2 \right) \\
+&\leq (n-1) \left( f_* + \epsilon - \|Y_{i_0}(t)\|^2 \right)
+\end{align}
+
+for all $t \geq T_\epsilon$. Invoking the Grönwall's inequality, we further conclude
+
+\begin{equation}
+\|Y_{i_0}(t)\|^2 \leq e^{-(n-1)(t-t_m)} \|Y_{i_0}(t_m)\|^2 + \left( 1 - e^{-(n-1)(t-t_m)} \right) (f_* + \epsilon), \quad t \geq t_m.
+\end{equation}
+
+Plugging in (12), (15) leads to
+
+\begin{equation}
+\|Y_{i_0}(t)\|^2 \leq \zeta g_* + (1-\zeta) (f_* + \epsilon), \quad t \in [t_{i_0}, t_m + 1],
+\end{equation}
+
+where $\zeta = e^{-(n-1)/2}$.
+
+Step 2. Now that the graph G is connected, there must be a node $i_1 \neq i_0$ such that $\{i_0, i_1\} \in E$. In this step, we bound $\|Y_{i_1}(t_m+1)\|^2$. For $\|Y_{i_1}(t)\|^2$, we have
+
+\begin{align}
+\frac{d}{dt}\|Y_{i_1}(t)\|^2 &\leq \left( \|Y_{i_0}(t)\|^2 - \|Y_{i_1}(t)\|^2 \right) + \sum_{j \neq i_0: (i_1, j) \in E} \left( \|Y_j(t)\|^2 - \|Y_{i_1}(t)\|^2 \right) \\
+&\leq \zeta g_* + (1-\zeta) \left( f_* + \epsilon \right) - \|Y_{i_1}(t)\|^2 + (n-2) \left( f_* + \epsilon - \|Y_{i_1}(t)\|^2 \right)
+\end{align}
+
+for all $t \in [t_m, t_m + 1]$, where in the second inequality we have used (18). Again, invoking the Grönwall's inequality, we conclude
+
+\begin{align}
+\|Y_{i_1}(t_m + \mathbf{\hat{u}})\|^2 &\leq e^{-(n-1)} \|Y_{\mathbf{\hat{H}}}(t_m)\|^2 + \left( 1 - e^{-(n-1)} \right) \left( \zeta g_* + (1-\zeta) (f_* + \epsilon) + (n-2) (f_* + \epsilon) \right) / (n-1) \\
+&\leq e^{-(n-1)} (\zeta f_* + \epsilon) + \left( 1 - \frac{\zeta}{n} \right) e^{-(n-1)} \left( \zeta g_* + (1-\zeta) (f_* + \epsilon) + (n-2) (f_* + \epsilon) \right) / (n-1) \\
+&\leq (\phi \zeta) g_* + \left( 1 - (\phi \zeta) \right) (f_* + \epsilon).
+\end{align}","(cid:13) (cid:13) We build the remainder of the proof in steps. (cid:13) (cid:13) 2 Step 1. Take a time instant t and without loss of generality let t > T . In this step, we bound Y (t) m m (cid:15) i0 (cid:13) (cid:13) (cid:68) (cid:88) (cid:0) (cid:1)(cid:69) during the time interval [t , t (cid:13)+ 1]. S(cid:13)imilar to the derivation of (11), we have m m d − Y (t) 2=2 Y(cid:88)(t), (cid:16)(cid:13) (cid:13) Y ((cid:13)t) Y (cid:13)(t(cid:17)) dt i0 i0 {(cid:13) }∈ (cid:13) j (cid:13) i0(cid:13) j: i0,j E ≤ − (cid:16) Y (t) (cid:13)2 Y(cid:13) ((cid:17)t) 2 j (cid:13) (cid:13)i0 { }∈ j: i0,j E ≤ − − (n 1) f∗ + (cid:15) Y (t) 2 (14) i0 ≥ for all t T . Invoking the Gr¨onwall’s inequality, we further conclude (cid:15) (cid:13) (cid:13) (cid:13) (cid:13) (cid:16) (cid:17)(cid:0) (cid:1) (cid:13) (cid:13) (cid:13) (cid:13) ≤ − − − − − − − ≥ Y (t) 2 e (n 1)(t tm) Y (t ) 2 + 1 e (n 1)(t tm) f∗ + (cid:15) , t t . (15) i0 i0 m m Plugging in (12), (15) leads to (cid:13) (cid:13) (cid:0) (cid:1)(cid:0) (cid:1) (cid:13) (cid:13) ≤ − ∈ Y (t) 2 ζg∗ + 1 ζ f∗ + (cid:15) , t [t , t + 1], (16) i0 m m − − where ζ = e (n 1)/2. (cid:13) (cid:13) (cid:13) (cid:13) (cid:13) (cid:13) (cid:13) (cid:13) (cid:54) { } ∈ Step 2. Now that the graph G is connected, there must be a node i = i such that i , i E. In this 1 0 0 1 2 2 step, we bound Y (t + 1) . For Y (t) , we have i1 m i1 (cid:13) (cid:13) (cid:16)(cid:13) (cid:13) (cid:13) (cid:13) (cid:17) (cid:88) (cid:16)(cid:13) (cid:13) (cid:13) (cid:13) (cid:17) (cid:13) (cid:13) (cid:13) (cid:13) (cid:13) (cid:13) (cid:13) (cid:13) (cid:13) (cid:13) d ≤ − − Y (t) 2 Y ((cid:0)t) 2 (cid:1)(cid:0)Y (t)(cid:1)2 (cid:13)+ (cid:13) Y ((cid:16)t) 2 Y(cid:13) (t) 2(cid:13) (cid:17) dt i1 i0 i1 (cid:13) (cid:54) {(cid:13) }∈ j (cid:13)i1 (cid:13) j=i0: i1,j E ≤ − − − − ζg∗ + 1 ζ f∗ + (cid:15) Y (t) 2 + (n 2) f∗ + (cid:15) Y (t) 2 (17) i1 i1 ∈ for all t [t , t +1], where in the second inequality we have used (18). Again, invoking the Gr¨onwall’s m m inequality, we conclude (cid:13) (cid:13) (cid:13) (cid:13) (cid:0) (cid:1)(cid:16) (cid:0) (cid:1)(cid:0) (cid:1) (cid:17) (cid:13) (cid:13) (cid:13) (cid:13) (cid:16) (cid:17) ≤ − − (cid:0) − − (cid:1)− (cid:0) −(cid:1)(cid:0) (cid:1) − − Y (t + 1) 2 e (n 1) Y (t ) 2 + 1 e (n 1) ζg∗ + 1 ζ f∗ + (cid:15) + (n 2)(f∗ + (cid:15)) /(n 1) i1 m i1 m (cid:16) (cid:17) ≤ − − − − − − − − e (n 1)(f∗ + (cid:15)) + 1 e (n 1) ζg∗ + 1 ζ f∗ + (cid:15) + (n 2)(f∗ + (cid:15)) /(n 1) ≤ − (φζ)g∗ + 1 (φζ) (f∗ + (cid:15)), (18) 11 ##LTLine## ##LTLine##",43.12629290900031,993,False,False,0.680047225501771,0.7738791423001949,0.4,0.24951267056530213,0.30732292917166865,513,320,
+text,Sim__110.tar_1507.04803.gz_BellPartitions10a_11_ori,/kaggle/working/oprb_test/text/img/Sim__110.tar_1507.04803.gz_BellPartitions10a_11_ori.jpg,/kaggle/working/oprb_test/text/gt/Sim__110.tar_1507.04803.gz_BellPartitions10a_11_ori.txt,137794,Sim,N/A,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"Definition. Let $t$, $n \in \mathbf{N}_0$. Let $M_t^I(n)$ be the number of sequences of $t$ double-moves that start at $(\langle n\rangle,\varnothing)$ and finish at either $(\langle n\rangle,\varnothing)$ or $(\varnothing,\langle n\rangle)$. Define $M_t^{II}(n)$ analogously, considering only non-exceptional double-moves.
+
+As in the case of Type B, the sequences of shuffles counted by $S_t^I(n)$ and $S_t^{II}(n)$ are in bijection with certain marked set partitions of $\{1,\ldots,t\}$ into at most $n$ parts, but it now seems impossible to give a more direct description of these partitions. Our strongest analogue of Theorem 1.1 is as follows.
+
+Theorem 5.1. For all $t \in \mathbf{N}_0$ and $n \in \mathbf{N}$ such that $n \geq 2$ we have $S_t^I(n)=M_t^I(n)^2$ and $S_t^{II}(n)=M_t^{II}(n)$.
+
+We remark that since $\mathbb{D}^{\mathbf{DSym}_n}_{\mathbf{DSym}_n}$ is the trivial group we have $S_t^I(1)=1$ whereas $M_t^I(1)=2^t$ for all $t \in \mathbf{N}_0$. Similarly $S_0^{II}(1)=1$ and $S_t^{II}(1)=0$ for all $t \in \mathbf{N}$, whereas $M_t^{II}(1)=1$ for all $t \in \mathbf{N}_0$.
+
+We begin with the character theoretic part of the proof. Let $\pi^\dagger\downarrow_{\mathbf{DSym}_n}$ and let $\vartheta^\dagger=\pi^\dagger-1_{\mathbf{DSym}_n}$.
+
+Lemma 5.2. Let $t \in \mathbf{N}_0$ and let $n \in \mathbf{N}$. Then $M_t^I(n)=\langle\pi^{\dagger t},1_{\mathbf{DSym}_n}\rangle$ and $M_t^{II}(n)=\langle\vartheta^{\dagger t},1_{\mathbf{DSym}_n}\rangle$.
+
+Proof. Since $1_{\mathbf{DSym}_n}\uparrow^{\mathbf{BSym}_n}=\mathbb{X}^{\mathbf{B}(j),(\varepsilon)}_{\mathbf{DSym}_n}+\chi^{(\varepsilon,\langle n\rangle)}$, it follows from Frobenius reciprocity that
+
+$\langle\pi^{\dagger t},1_{\mathbf{DSym}_n}\rangle=\langle\pi^{\dagger t}\downarrow_{\mathbf{DSym}_n},1_{\mathbf{DSym}_n}\rangle=\langle\pi^{\dagger t},\mathbb{X}^{\mathbf{B}(j),(\varepsilon)}_{\mathbf{DSym}_n}+\chi^{(\varepsilon,\langle n\rangle)}\rangle.$
+
+The first part of the lemma now follows from Lemma 4.2. The second part is proved analogously. $\square$
+
+A root system for $\mathbf{DSym}_n$, constructed inside the span of the root system for $\mathbf{BSym}_n$ already defined, has positive roots $\Psi^+=\{\epsilon_i-\epsilon_j:1\leq j\leq n\}\cup\{\epsilon_i+\epsilon_j:1\leq j\leq n\}$, and simple roots $\alpha_1,\ldots,\alpha_{n-1}$ and $\gamma$, where $\gamma=\epsilon_{n-1}+\epsilon_n$. Let $\mathrm{Des}(\mathbf{DSym}_n)$ be the descent subalgebra of the rational group algebra $\mathbf{QDSym}_n$, as defined in [14, Theorem 1], for this choice of simple roots. Let $\Xi_I^\dagger$ for $I\subseteq\{\alpha_1,\ldots,\alpha_{n-1},\gamma\}$ be the canonical basis elements, defined in the same way as for Type B.
+
+Let $\Xi^\dagger=\sum_{m=1}^n(\rho_m^{-1}+(-n,n)\bar{\rho}_m^{-1})$ and let $\Delta^\dagger=\Xi^\dagger-\mathrm{id}_{\mathbf{DSym}_n}$. The following lemma is the analogue of Lemma 4.4 for Type D.","12 JOHN R. BRITNELL AND MARK WILDON ∈ ‡ Deﬁnition. Let t, n N . Let M (n) be the number of sequences of t 0 t ∅ ∅ ∅ double-moves that start at ((n), ) and ﬁnish at either ((n), ) or ( , (n)). ‡(cid:48) Deﬁne M (n) analogously, considering only non-exceptional double-moves. t ‡ As in the case of Type B, the sequences of shuﬄes counted by S (n) and ‡(cid:48) { t} S (n) are in bijection with certain marked set partitions of 1, . . . , t into at t most n parts, but it now seems impossible to give a more direct description of these partitions. Our strongest analogue of Theorem 1.1 is as follows. ∈ ∈ ≥ ‡ Theorem 5.1. For all t N and n N such that n 2 we have S (n) = ‡ ‡(cid:48) ‡(cid:48) 0 t M (n) and S (n) = M (n). t t t ‡ We remark that since DSym is the trivial group we have S (1) = 1 ‡ ∈ 1 ‡(cid:48) ‡(cid:48) t whereas M (1) = 2t for all t N . Similarly S (1) = 1 and S (1) = 0 for ∈ t ‡(cid:48) 0 ∈ 0 t all t N, whereas M (1) = 1 for all t N . t 0 ‡ We begin with the character theoretic part of the proof. Let π = † ↓ ‡ ‡ − π and let ϑ = π 1 . DSym DSym n n ∈ ∈ ‡ (cid:104) ‡ (cid:105) Lemma 5.2. Let t N and let n N. Then M (n) = π t, 1 and ‡(cid:48) (cid:104) ‡ (cid:105) 0 t DSymn M (n) = ϑ t, 1 . t DSymn ↑ ∅ ∅ Proof. Since 1DSym BSymn= χ((n), ) + χ( ,(n)), it follows from Frobenius n (cid:121) reciprocity that (cid:104) ‡ (cid:105) (cid:104) † (cid:105) (cid:104) † ∅ ∅ (cid:105) π t, 1 = π t , 1 = π t, χ((n), ) + χ( ,(n)) . DSymn DSymn DSymn The ﬁrst part of the lemma now follows from Lemma 4.2. The second part (cid:3) is proved analogously. A root system for DSym , constructed inside the span of the root system n { − ≤ ≤ for BSym already deﬁned, has positive roots Ψ+ = e e : 1 j } ∪ { n ≤ ≤ } i j n e + e : 1 j n , and simple roots α , . . . , α − and γ, where γ = i j 1 n 1 e − + e . Let Des(DSym ) be the descent subalgebra of the rational group n 1 n n algebra QDSym , as deﬁned in [14, Theorem 1], for this choice of simple ‡ n ⊆ { } roots. Let Ξ(cid:80)for I α , . . . , α − , γ be the canonical basis elements, I 1 n 1 deﬁned in the same way as for Type B. ‡ − − − ‡ ‡ − Let Ξ = n (ρ 1 + ( n, n)ρ¯ 1) and let ∆ = Ξ id . The m=1 m m DSymn following lemma is the analogue of Lemma 4.4 for Type D.",44.651715051500105,1066,False,False,0.6711349419124218,0.604735883424408,0.7368421052631579,0.4080145719489982,0.5252051582649473,549,304,
+text,White_Whitener__2p0pct__105.tar_1705.06352.gz_wmneg_15_ori,/kaggle/working/oprb_test/text/img/White_Whitener__2p0pct__105.tar_1705.06352.gz_wmneg_15_ori.jpg,/kaggle/working/oprb_test/text/gt/White_Whitener__2p0pct__105.tar_1705.06352.gz_wmneg_15_ori.txt,137833,White_Whitener,2p0pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"Roland Donninger and Irfan Golic
+
+δn(λ) = r_n(λ) / λ̅ - 1
+
+and from Eq. (3.39) we get the recurrence:
+
+δn+1 = εn - Cn * δn / (1 + δn)
+
+for δn, where
+
+εn = An * r_n / (tn * r_{n+1}) - 1   and   Cn = Bn / (r_n * r_{n+1}).
+
+Now, for all λ ∈ ℑ̅ and n ≥ 7 we have the bounds
+
+|δn(λ)| ≤ 1/3,   |εn(λ)| ≤ 1/12,   |Cn(λ)| ≤ 1/2.
+
+The last two inequalities above are proved in the same way as the corresponding ones in Lemma 4.4 in [9]. However, the proof of the first one needs to be slightly adjusted and we provide it in the appendix, see Proposition B.1. Next, by a simple inductive argument we conclude from (3.43) and (3.45) that
+
+|δn(λ)| ≤ 1/3   for all n > 6,   λ ∈ ℑ̅.
+
+Since for any fixed λ ∈ ℑ̅, limn→∞ tn → ∞, (3.46) and (3.42) exclude the case (3.41). Hence, (3.40) holds throughout ℑ̅ and we conclude that there are no unstable eigenvalues of the supersymmetric problem (3.33), thus arriving at a contradiction and thereby completing the proof of the proposition.
+□
+
+Remark 3.8. Apart from λ = 1 the point spectrum of the operator L is completely contained in the open left half plane. It is natural to try to locate the eigenvalues that are closest to the imaginary axis as their location is typically related to the rate of convergence to the blowup solution uT. Our numerical calculations indicate that −0.98 ± 3.76i is the approximate location of the pair of (complex conjugate) stable eigenvalues with the largest real parts. It is interesting to contrast this with the analogous spectral problems for equivariant wave maps into the sphere and Yang-Mills fields, where all eigenvalues appear to be real, see [2].
+
+Corollary 3.9. We have
+
+σ(L) ⊆ {λ ∈ ℂ : Reλ < 0} ∪ {1}.","16 ROLAND DONNINGER AND IRFAN GLOGIC´ r (λ) − n δ (λ) = 1 (3.42) n r˜ (λ) n and from Eq. (3.39) we get the recurrence relation − δ n δ = ε C (3.43) n+1 n n 1 + δ n for δ , where n A r˜ + B − B n n n n ε = 1 and C = . (3.44) n n r˜ r˜ r˜ r˜ n n+1 n n+1 ∈ H ≥ Now, for all λ and n 7 we have the bounds | | ≤ 1 | | ≤ 1 | | ≤ 1 δ (λ) , ε (λ) , C (λ) . (3.45) 7 n n 3 12 2 The last two inequalities above are proved in the same way as the corresponding ones in Lemma 4.4 in [9]. However, the proof of the ﬁrst one needs to be slightly adjusted and we provide it in the appendix, see Proposition B.1. Next, by a simple inductive argument we conclude from (3.43) and (3.45) that | | ≤ 1 ≥ ∈ H δ (λ) for all n 7 and λ . (3.46) n 3 ∈ H Since for any ﬁxed λ , lim →∞ r˜ (λ) = 1, (3.46) and (3.42) exclude the case (3.41). n n H Hence, (3.40) holds throughout and we conclude that there are no unstable eigenvalues of the supersymmetric problem (3.33), thus arriving at a contradiction and thereby completing (cid:3) the proof of the proposition. Remark 3.8. Apart from λ = 1 the point spectrum of the operator L is completely contained in the open left half plane. It is natural to try to locate the eigenvalues that are closest to the imaginary axis as their location is typically related to the rate of convergence to the blowup − ± solution uT . Our numerical calculations indicate that 0.98 3.76 i is the approximate location of the pair of (complex conjugate) stable eigenvalues with the largest real parts. It is interesting to contrast this with the analogous spectral problems for equivariant wave maps into the sphere and Yang-Mills ﬁelds, where all eigenvalues appear to be real, see [2]. Corollary 3.9. We have ⊆ { ∈ C } ∪ { } σ(L) λ : Reλ < 0 1 . ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",44.651715051500105,543,False,False,0.21258593336858805,0.38403990024937656,0.8207547169811321,0.6508728179551122,0.7260083449235049,401,318,
+text,White_Whitener__1p0pct__104.tar_1705.05929.gz_integer_cuboids_7_ori,/kaggle/working/oprb_test/text/img/White_Whitener__1p0pct__104.tar_1705.05929.gz_integer_cuboids_7_ori.jpg,/kaggle/working/oprb_test/text/gt/White_Whitener__1p0pct__104.tar_1705.05929.gz_integer_cuboids_7_ori.txt,138015,White_Whitener,1p0pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"The Integer Cuboid Table is believed complete for this range, and 154,571 cuboids were found: 56,402 were Euler(body) cuboids, 15,397 were edge cuboids with a complex number edge length, 29,962 were edge cuboids, and 52,860 were face cuboids. The approximate ratio of occurrence was 5797:4662:5433 for body:edge:face cuboids.
+
+All discovered Euler (body) cuboids have an irrational body diagonal.
+
+A perfect integer cuboid would have a rational body diagonal and three rational face diagonals. None was found in the arch.
+
+The Integer Cuboid Table was completed as of Monday March 20, 22:08:10 PDT 2017.
+
+References
+
+[1] J. Peacock, J. Hancock, N. A. Phillips, Mahatma's problem No. 78, Journal Assist. Masters Assoc. London, vol 44 (1949) p118, p225
+
+[2] Bromhead, T. B., 2918. On square sums of squares, Mathematical Notes 2918, Mathematical Gazette, 1960, Vol. 44, Num 349, Oct. pp 219-220
+
+[3] Euler, Leonard, Vollständige Anleitung zur Algebra, Kayserliche Akademie der Wissenschaften, St. Petersburg, 1771
+
+[4] Euler, Leonard, Vollständige Anleitung zur Algebra, 2, Part II, §236, English translation; Euler, Elements of Algebra, Springer-Verlag 1984
+
+[5] Kraitchik, Maurice, Théorie des Nombres, Tome I, Analyse Diophantine et application aux cuboïdes rationnels, Gauthier-Villars, Paris, 1947
+
+[6] Kraitchik, Maurice, On certain rational cuboids, Sém. Jta Mathematica, Vol. 11, 1945, pp 317-326
+
+[7] Kraitchik, Mauric, Sur les cuboïdes rationelles, Proceedings, International Congress Mathematics, 1954, Vol. 2 Amsterdam, pp 33-34
+
+[8] Rathburn, Randall, The Rational Cuboid Table of Maurice Kraitchik (extended to odd side less than 2^32), arXiv.math/0111229 [math.HO]
+
+[9] Lecch, John, The rational cuboid revisited, American Mathematical Monthly, 1977, Vol. 84, pp 518-553, Erratum, Amer. Math. Monthly, 1978, Vol. 85, p. 472","8 RANDALL L. RATHBUN The Integer Cuboid Table is believed complete for this range, and 154,571 cuboids were found: 56,402 were Euler(body) cuboids, 15,397 were edge cuboids with a com- plex number edge length, 29,962 were edge cuboids, and 52,860 were face cuboids. The approximate ratio of occurrence was 5797:4662:5433 for body:edge:face cuboids. All discovered Euler (body) cuboids have an irrational body diagonal. A perfect integer cuboid would have a rational body diagonal and three rational face diagonals. None was found in this search. The Integer Cuboid Table was completed as of Monday March 20, 22:08:10 PDT 2017. References [1] J. Peacock, J. Hancock, N. A. Phillips, Mahatma’s problem No. 78, Journal Assist. Masters Assoc. London, vol 44 (1949) p118, p225 [2] Bromhead, T. B., 2918. On square sums of squares, Mathematical Notes 2918, Mathematical Gazette, 1960, Vol. 44, Num 349, Oct. pp 219-220 [3] Euler, Leonard, Vollst¨andige Anleitung zur Algebra, Kayserliche Akademie der Wissenschaften, St. Petersburg, 1771 § [4] Euler, Leonard, Vollst¨andige Anleitung zur Algebra, 2, Part II, 236, English translation: Euler, Elements of Algebra, Springer-Verlag 1984 [5] Kraitchik, Maurice, Th`eorie des Nombres, Tome 3, Analyse Diophantine et application aux cuboides rationelles, Gauthier-Villars, Paris, 1947 [6] Kraitchik, Maurice, On certain rational cuboids, Scripta Mathematica, Vol. 11, 1945, pp 317-326 [7] Kraitchik, Maurice, Sur les cuboides rationelles, Proceedings, International Congress Mathematics, 1954, Vol. 2 Amsterdam, pp 33-34 [8] Rathbun, Randall, The Rational Cuboid Table of Maurice Kraitchik (extended to odd side less than 232), arXiv:math/0111229 [math.HO] [9] Leech, John, The rational cuboid revisited, American Mathematical Monthly, 1977, Vol. 84, pp 518-553, Erratum, Amer. Math. Monthly, 1978, Vol. 85, p. 472 Typeset - 11:59:43 PDT Friday 29th May, 2020 Email address: randallrathbun@gmail.com ##LTLine##",27.75956416149984,642,False,False,0.07794871794871795,0.14084507042253522,0.9245283018867925,0.8626760563380281,0.8925318761384335,284,265,
+text,Black_Ink__0p5pct__1.tar_1501.00378.gz_Proofs_of_two_conjectures_on_generalized_Fibonacci_cubes_0_ori,/kaggle/working/oprb_test/text/img/Black_Ink__0p5pct__1.tar_1501.00378.gz_Proofs_of_two_conjectures_on_generalized_Fibonacci_cubes_0_ori.jpg,/kaggle/working/oprb_test/text/gt/Black_Ink__0p5pct__1.tar_1501.00378.gz_Proofs_of_two_conjectures_on_generalized_Fibonacci_cubes_0_ori.txt,138064,Black_Ink,0p5pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"Proofs of two conjectures on generalized Fibonacci cubes*
+
+Jianxin Wei^a,b, Heping Zhang ^a,†
+
+*School of Mathematics and Statistics, Lanzhou University, Lanzhou, Gansu 730000, P. R. China
+
+^bSchool of Mathematics and Statistics Science, Ludong University, Yantai, Shandong 264025, P. R. China
+
+E-mail addresses: wjx0426@163.com, zhanghp@lzu.edu.cn
+
+Abstract
+
+A binary string f is a factor of string u if f appears as a sequence of |f| consecutive bits of u, where |f| denotes the length of f. Generalized Fibonacci cube Qd(f) is the graph obtained from the d-cube Qd by removing all vertices that contain a given binary string f as a factor. A binary string f is called good if Qd(f) is an isometric subgraph of Qd for all d ≥ 1, it is called bad otherwise. The index of a binary string f, denoted by B(f), is the smallest integer d such that Qd(f) is not an isometric subgraph of Qd. Ilić, Klavžar and Rho conjectured that B(f) < 2|f| for any bad string f. They also conjectured that if Qd(f) is an isometric subgraph of Qd, then Qd(f)f is an isometric subgraph of Qd. We confirm the two conjectures by obtaining a basic result: if there exist p equal words for QB(f)(f), then p=2 or p=3.
+
+Key words: Fibonacci cube, Generalized Fibonacci cube, Isometric subgraph, Isometric embedding, Good string
+
+1 Introduction
+
+Fibonacci cube Γd was introduced by Hsu [3] as a model for interconnection networks, which has beneficial properties similar to those of the hypercube. It can be seen as","Proofs of two conjectures on generalized ∗ Fibonacci cubes † Jianxin Weia,b, Heping Zhang a, a School of Mathematics and Statistics, Lanzhou University, Lanzhou, Gansu 730000, P. R. China bSchool of Mathematics and Statistics Science, Ludong University, Yantai, Shandong 264025, P. R. China E-mail addresses: wjx0426@163.com, zhanghp@lzu.edu.cn Abstract | | A binary string f is a factor of string u if f appears as a sequence of f consecu- | | tive bits of u, where f denotes the length of f. Generalized Fibonacci cube Q (f) d is the graph obtained from the d-cube Q by removing all vertices that contain a d given binary string f as a factor. A binary string f is called good if Q (f) is an d ≥ isometric subgraph of Q for all d 1, it is called bad otherwise. The index of a d binary string f, denoted by B(f), is the smallest integer d such that Q (f) is not d | | an isometric subgraph of Q . Ili´c, Klavˇzar and Rho conjectured that B(f) < 2 f d for any bad string f. They also conjectured that if Q (f) is an isometric subgraph d of Q , then Q (ff) is an isometric subgraph of Q . We conﬁrm the two conjectures d d d by obtaining a basic result: if there exist p-critical words for Q (f), then p=2 or B(f) p = 3. Key words: Fibonacci cube, Generalized Fibonacci cube, Isometric subgraph, Isometric embedding, Good string 1 Introduction Fibonacci cube Γ was introduced by Hsu [?] as a model for interconnection networks, d which has beneﬁcial properties similar to those of the hypercube. It can be seen as ∗ This work is supported by NSFC (Grant no. 61073046). † Corresponding author. 1 ##LTLine##",27.75956416149984,424,False,False,0.11449906658369632,0.26421404682274247,0.896,0.7491638795986622,0.8160291438979963,299,250,
+nontext,Through_Stamp__110.tar_1804.08096.gz_Nunzia_2018_arxiv_20_ori,/kaggle/working/oprb_test/nontext/img/Through_Stamp__110.tar_1804.08096.gz_Nunzia_2018_arxiv_20_ori.jpg,/kaggle/working/oprb_test/nontext/gt/Through_Stamp__110.tar_1804.08096.gz_Nunzia_2018_arxiv_20_ori.txt,138551,Through_Stamp,N/A,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"Figure 16: Evaluation of the influence of the dimension of the area in terms of total Time Steps.
+
+Figure 17: Comparison between ATRC-ERP and ATRC-EPS in a grid area 30x30 evaluating the total time steps.
+
+Figure 18: Evaluation of the influence of the number of mines on the performance of ATRC in 30x30 grid area in terms of number of sent packets.",800 30x30 700 50x50 60x60 600 500 400 300 200 100 0 10 15 20 25 30 35 Number of Robots Figure 16: Evaluation of the inﬂuence of the dimension of the area in terms of total Time Steps. 220 ATRC-ERP 200 ATRC-ERS 180 160 140 120 100 80 60 10 15 20 25 30 35 40 Number of Robots Figure 17: Comparison between ATRC-ERP and ATRC-ERS in a grid area 30x30 evaluating the total time steps. 800 1 Mine 3 Mines 6 Mines 700 600 500 400 300 200 100 5 10 15 20 25 30 35 Number of Robots Figure 18: Evaluation of the inﬂuence of the number of mines on the performance of ATRC in 30x30 grid area in terms of number of sent packets. 21 spetS emiT latoT spetS emiT latoT TNAB dna TNAF fo remuN ##LTFigure## ##LTFigure## ##LTFigure## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##,12.547929561999808,94,False,False,0.8222907036466358,0.7607843137254902,0.9838709677419355,0.23921568627450981,0.38485804416403785,255,62,
+nontext,Sim__110.tar_1507.04538.gz_AB2p_34_ori,/kaggle/working/oprb_test/nontext/img/Sim__110.tar_1507.04538.gz_AB2p_34_ori.jpg,/kaggle/working/oprb_test/nontext/gt/Sim__110.tar_1507.04538.gz_AB2p_34_ori.txt,138654,Sim,N/A,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"2α−2, 1/(Y2α−1 + Y2α) for pieces on the site 2α−1 and 0 for pieces on the site 2α. With this definition, we have the analog of [5d], namely
+
+∑n=0∞(−1)mXℓ(n)Jℓ(n)n=0forallℓ∈Z,n.
+
+where Xℓ(n) enumerates configurations of m hard pieces on ℓ(n).
+
+Let us now specialize this result upon introducing, for n > 0, the generating function knℓ(n) of heaps of n pieces on ℓ(n), of base {1} and with weights Y and P for pieces on odd or even sites respectively. From the above discussion, for n < 0, kℓ(n) must be defined as enumerating heaps of n pieces on ℓ(n) with weight Y for pieces on odd sites 1, 3, 5, · · · , 2α − 3, ̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅","COMPARING ENSEMBLES OF QUADRANGULATIONS VIA CONTINUED FRACTIONS 35 2α−1 2α 2α−2 3 4 1 2 0(α) G (cid:48) Figure 17. The graph G (α). 2α − 2, 1/(Y − + Y ) for pieces on the site 2α − 1 and 0 for pieces on the site 2α. With 2α 1 2α this deﬁnition, we have the analog of (50), namely (cid:88)α (cid:48) (cid:48) (−1)mX (α) j (−α) = 0 for all integers n . m n m m=0 (cid:48) (cid:48) where X (α) enumerates conﬁgurations of m hard pieces on G (α). m (cid:48) Let us now specialize this result upon introducing, for n > 0, the generating function k (α) (cid:48) n of heaps of n pieces on G (α), of base {1} and with weights Y and P for pieces on odd or even (cid:48) sites respectively. From the above discussion, for n < 0, k−(α) must be deﬁned as enumerating (cid:48) n heaps of n pieces on G (α) with weight Y˜ for pieces on odd sites 1, 3, 5, · · · , 2α − 3, P˜ for pieces on even sites 2, 4, · · · , 2α − 4 and the special weights P/(Y (Y + P)) for pieces on the site 2α − 2, 1/(Y + P) for pieces on the site 2α − 1 and 0 for pieces on the site 2α. With (cid:48) these deﬁnitions (and k (α) ≡ 1), we have 0 (cid:88)α (cid:48) (cid:48) (−1)mx (α) k (−α) = 0 for all integers n m n m m=0 (cid:48) (cid:48) where x (α) enumerates conﬁgurations of m hard pieces on G (α) with weight Y (resp. P) m (cid:48) per piece sitting on an odd (resp. even) site (in particular x (α) = 1). Setting α = i − 1, the 0 above equation becomes − (cid:88)i 1 (cid:48) − (cid:48) − (−1)mx (i 1) k (−i 1) = 0 for all integers n. m n m m=0 (cid:48) − Again, from their heap interpretation, it is clear that k = k (i 1) for n = 0, 1, · · · , i as well n (cid:48)n − as for n = −1, −2, · · · , −(i − 3). For 2 ≤ n ≤ i, all the k (i 1)’s appearing in the above p formula may thus be replaced by k ’s and (37) follows. For n = 1, the only term for which p (cid:48) − − this substitution fails is for m = i−1, since k−(i −1) = k− − −P˜i 3(P˜−P/(Y (Y +P))) (the (i 2) (i 2) two indeed diﬀer by the contribution of the last piece, at position 2(i − 2), in the the heap made of one piece on each even site from 2 to 2(i − 2)). This explains the right hand side − − (cid:48) − − − − (−1)i 1P˜i 3(P˜ − P/(Y (Y + P)))x (−i 1) = (−1)i 1Pi 1/Y i 2 in the ﬁrst line of (38) (note (cid:48) − − i 1 that x (−i 1) = Y i 2(Y + P)). For n = i + 1, the only term for which this substitution fails is i 1 (cid:48) − − for m = 0, since k (i 1) = k − Y Pi 1(Y + P) (the two indeed diﬀer by the contribution i+1 i+1 of the two heaps made of one piece on site 1, one piece on each even site from 2 to 2(i − 1) ##LTFigure## ##LTLine## ##LTLine##",12.547929561999808,272,False,True,0.779439969313387,0.8244147157190636,0.8983050847457628,0.17725752508361203,0.29608938547486036,598,118,
+text,Through_Stamp__110.tar_1705.08425.gz_text_1_ori,/kaggle/working/oprb_test/text/img/Through_Stamp__110.tar_1705.08425.gz_text_1_ori.jpg,/kaggle/working/oprb_test/text/gt/Through_Stamp__110.tar_1705.08425.gz_text_1_ori.txt,138235,Through_Stamp,N/A,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"Abstract
+
+Spatial organisation is a hallmark of all living cells, and recreating it in model systems is a necessary step in the creation of synthetic cells. It is therefore of both fundamental and practical interest to better understand the basic mechanisms underlying spatial organisation in cells. In this work, we use a continuum model of membrane and protein dynamics to study the behaviour of curvature-inducing proteins on membranes of spherical shape, such as living cells or lipid vesicles. We show that the interplay between curvature energy, entropic forces, and the geometric constraints on the membrane can result in the formation of patterns of highly-curved/protein-rich and weakly-curved/protein-poor domains on the membrane. The spontaneous formation of such patterns can be triggered either by an increase in the average density of curvature-inducing proteins, or by a relaxation of the geometric constraints on the membrane imposed by the membrane tension or by the tethering of the membrane to a rigid cell wall or cortex. These parameters can also be tuned to select the size and number of the protein-rich domains that arise upon pattern formation. The very general mechanism presented here could be related to protein self-organisation in many biological processes, ranging from (proto)cell division to the formation of membrane rafts.
+
+Certified Original","Abstract Spatial organisation is a hallmark of all living cells, and recreating it in model systems is a necessary step in the creation of synthetic cells. It is therefore of both fundamental and practical interest to better understand the basic mechanisms underlying spatial organisation in cells. In this work, we use a continuum model of membrane and protein dynamics to study the behaviour of curvature-inducing proteins on membranes of spherical shape, such as living cells or lipid vesicles. We show that the interplay between curvature energy, entropic forces, and the geometric constraints on the membrane can result in the formation of patterns of highly-curved/protein-rich and weakly- curved/protein-poor domains on the membrane. The spontaneous formation of such patterns can be triggered either by an increase in the average density of curvature-inducing proteins, or by a relaxation of the geometric constraints on the membrane imposed by the membrane tension or by the tethering of the membrane to a rigid cell wall or cortex. These parameters can also be tuned to select the size and number of the protein-rich domains that arise upon pattern formation. The very general mechanism presented here could be related to protein self-organisation in many biological processes, ranging from (proto)cell division to the formation of membrane rafts. 2",21.058655274000103,253,False,False,0.013980868285504048,0.019138755980861243,0.9856459330143541,0.9856459330143541,0.9856459330143541,209,209,
+nontext,White_Burnt__1p0pct__102.tar_1507.00198.gz_Kursungoz-RadialLimits-rev_2_ori,/kaggle/working/oprb_test/nontext/img/White_Burnt__1p0pct__102.tar_1507.00198.gz_Kursungoz-RadialLimits-rev_2_ori.jpg,/kaggle/working/oprb_test/nontext/gt/White_Burnt__1p0pct__102.tar_1507.00198.gz_Kursungoz-RadialLimits-rev_2_ori.txt,138489,White_Burnt,1p0pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"We will also show that this phenomenon does not necessarily occur for functions s(n) with exponential growth. For instance, we will prove that
+
+\[
+\lim _{q \rightarrow 1^{-}} \sum_{n \geq 0}(-1)^{n} q^{a^{n}}
+\]
+
+cannot exist for large enough a. This is interesting in the sense that replacing \(a^n\) with the Taylor polynomial of any degree approximating it (in n) will yield 1/2 for this limit.
+
+For asymptotic expansions, the q-integral, unfortunately, does not readily help. We have to resort to Euler's integral formula, or Mellin transform and computing contour integrals [4, Ch. 15].
+
+The paper is organized as follows. We introduce the idea of the q-integral in Section , present the main results in Section , give some applications in Section , and finally discuss asymptotic expansions in Section .
+
+2. PRELIMINARIES
+
+Suppose f: [0, 1] → [0, 1] is a continuous, therefore Riemann integrable function. To compute \(\int_{0}^{1} f(x) \mathrm{d} x\), instead of a finite subdivision of the domain [0, 1], we can consider the subintervals
+
+\[
+\ldots, \quad[q^3, q^2], \quad[q^2, q], \quad[q, 1]
+\]
+
+for q ∈ (0, 1). Using the right-hand endpoints of these intervals, we can write an approximating sum for our integral.
+
+\[
+\int_{0}^{1} f(x) \mathrm{d} x \approx \sum_{n \geq 0} f(q^n)(q^n - q^{n+1}) = (1-q) \sum_{n \geq 0} f(q^n) q^n
+\]
+
+As q → 1−, the approximations get more accurate, and
+
+\[
+\int_{0}^{1} f(x) \mathrm{d} x = \lim _{q \rightarrow 1^{-}} \sum_{n \geq 0} f(q^n) q^n
+\]","RADIAL LIMITS 3 We will also show that this phenomenon d(cid:88)oes not necessarily occur for functions s(n) with exponential growth. For instance, we will prove that − lim ( 1)nqan → − q 1 ≥ n 0 cannot exist for large enough a. This is interesting in the sense that replacing an with the Taylor polynomial of any degree approximating it (in n) will yield 1/2 for this limit. For asymptotic expansions, the q-integral, unfortunately, does not readily help. We have to resort to Euler’s integral formula, or Mellin transform and computing contour integrals [4, Ch. 15]. The paper is organized as follows. We introduce the idea of the q-integral in Section , present the main results in Section , give some applications in Section , and ﬁnally discuss asymptotic expansions in Section . 2. Preliminaries (cid:82) → Suppose f : [0, 1] [0, 1] is a continuous, therefore Riemann integrable function. To compute 1 f(x)dx, instead of a ﬁnite subdivision of the domain [0, 1], we can consider the subintervals 0 . . . , [q3, q2], [q2, q], [q, 1] ∈ for q (0, 1). Usi(cid:90)ng the right-h(cid:88)and endpoints of these interva(cid:88)ls, we can write an approxi- mating sum for our integral. 1 ≈ − − f(x) dx f(qn)(qn qn+1) = (1 q) f(qn)qn 0 ≥ ≥ n 0 n 0 (cid:90) → − (cid:88) As q 1 , the approximations get more accurate, and 1 − f(x) dx = lim (1 q) f(qn)qn → − 0 q 1 ≥ n 0 ##LTFigure##",21.058655274000103,472,False,False,0.24510514865844815,0.3254901960784314,0.7448559670781894,0.7098039215686275,0.7269076305220884,255,243,
+nontext,White_Burnt__1p0pct__101.tar_1705.04785.gz_document_4_ori,/kaggle/working/oprb_test/nontext/img/White_Burnt__1p0pct__101.tar_1705.04785.gz_document_4_ori.jpg,/kaggle/working/oprb_test/nontext/gt/White_Burnt__1p0pct__101.tar_1705.04785.gz_document_4_ori.txt,138904,White_Burnt,1p0pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"Figure 4: abnormal electromagnetic waves
+
+Figure 5: found thread calls the MOVNTDQ instruction
+
+(1) We use the electromagnetic waves emitted by the computer at the moment. If the frequency and amplitude of the emitted electromagnetic waves (sampled from (2)) fall within the range of the anomalous electromagnetic waves (sampled from (2)) emanating from the transmitter in the GSMem attack model at the current moment. The thread is considered to have invoked the MOVNTDQ instruction and continues the detect (proceed to (4)).
+
+(4) We use the string matching principle of sub-algorithm 3 in the new algorithm to detect whether sensitive information is exfiltrated in the thread regular use of MOVNTDQ instruction. Specifically, according to the time slice one by one to generate the binary string in the algorithm and the binary string of sensitive information in the step (1) to match, if the match is successful, we think that find an attack, immediately alarm!
+
+4.2 Experimental results
+
+If a computer is currently running radiated electromagnetic waves in the GSMem emitter radiated from the range of abnormal electromagnetic waves, the results shown in Figure 4. The figure shows the frequency and amplitude of the anomalous electromagnetic waves, which means that there is a possibility that a suspect attack uses this frequency and amplitude to transmit information.","Figure 4: abnormal electromagnetic waves Figure 5: found thread calls the MOVNTDQ instruction late the electromagnetic waves emitted by the computer at the moment. If the frequency and amplitude of the emitted electromagnetic waves (sampled from (2)) fall within the range of the anomalous electromagnetic waves (sampled from (2)) emanating from the transmitter in the GSMem attack model at the current moment. The thread is considered to have invoked the MOVNTDQ instruction and continues the detect (proceed to (4)). (4) We use the string matching principle of sub-algorithm 3 in the new algorithm to detect whether sensitive information is exﬁltrated in the thread regular use of MOVNTDQ instruction. Speciﬁcally, according to the time slice one by one to generate the binary string in the algorithm and the binary string of sensitive information in the step (1) to match, if the match is successful, we think that ﬁnd an attack, immediately alarm! 4.2 Experimental results If a computer is currently running radiated electromagnetic waves in the GSMem emitter radiated from the range of abnormal electromagnetic waves, the results shown in Figure 4. The ﬁgure shows the frequency and amplitude of the anomalous electromagnetic waves, which means that there is a possibility that a suspect attack uses this frequency and amplitude to transmit information. 5 ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure##",31.168435836500066,276,False,False,0.04449152542372881,0.03686635944700461,0.985981308411215,0.9723502304147466,0.9791183294663575,217,214,
+nontext,Sim__11.tar_1701.04900.gz_Part_II_MAPR_with_ack_15_ori,/kaggle/working/oprb_test/nontext/img/Sim__11.tar_1701.04900.gz_Part_II_MAPR_with_ack_15_ori.jpg,/kaggle/working/oprb_test/nontext/gt/Sim__11.tar_1701.04900.gz_Part_II_MAPR_with_ack_15_ori.txt,138968,Sim,N/A,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"16
+
+Fig. 8: Nonconvex problem: NISE for different values of the regularization parameter λ and for different surrogates of the l0 norm
+
+Fig. 9: Nonconvex problem: percentage of nonzeros in the solution for different values of the regularization parameter λ and for different surrogates of the l0 norm
+
+showing that our method is widely applicable and outperforms asynchronous state-of-the-art schemes in at least some classes of important problems.
+
+Acknowledgements
+
+We very gratefully acknowledge useful discussions with Daniel on reliability issues related to Proposition 2.
+
+References
+
+1. A. Beck and M. Teboulle. A fast iterative shrinkage-thresholding algorithm for linear inverse problems. SIAM Journal on Imaging Sciences, 2(1):183–202, Jan. 2009.
+
+2. D. Bertsekas and J. N. Tsitsiklis. Parallel computation: numerical methods. Prentice Hall, Englewood Cliffs, NJ, 1989.
+
+3. Loris Cannelli, F. Facchinei, V. Kungurtsevi, and G. Scutari. Asynchronous parallel algorithms for nonconvex big-data optimization - part I: Model and convergence. Submitted to Mathematical Programming, 2016.
+
+4. D. Davis. The asynchronous palm algorithm for nonsmooth nonconvex problems. arXiv preprint arXiv:1606.02338, 2016.
+
+5. D. Davis, B. Edmunds, and M. Udell. The sound of aplam clapping: Faster nonsmooth nonconvex optimization with stochastic asynchronous palm. arXiv preprint arXiv:1606.02338, 2016.
+
+6. F. Facchinei, G. Scutari, and S. Sagratella. Parallel selective algorithms for nonconvex optimization. IEEE Transactions on Signal Processing, 63(7):1874–1889, 2015.
+
+7. K. Fountoulakis and J. Gondzio. A second-order method for strongly convex ell 1-regularization problems. Mathematical Programming, 156(1-2):189–219, 2016.
+
+8. M. Hong. A distributed, asynchronous and incremental algorithm for nonconvex optimization: An admm based approach. arXiv preprint arXiv:1412.6058, 2014.
+
+9. X. Lian, Y. Huang, Y. Li, and J. Liu. Asynchronous parallel stochastic gradient for sparse optimization. European Journal of Operational Research, 244(1):26–46, 2015.
+
+10. X. Lian, Y. Huang, Y. Li, and J. Liu. Asynchronous parallel stochastic gradient for nonconvex optimization. In Advances in Neural Information Processing Systems, pages 2719–2727, 2015.
+
+11. J. Liu. Sensitivity analysis in nonlinear programs and variational inequalities via cone selections. SIAM Journal on Control and Optimization, 33:1040–1060, 1955.
+
+12. J. Liu and S. J. Wright. Asynchronous stochastic coordinate descent: Parallelism and convergence properties. SIAM Journal on Optimization, 25(1):351–376, 2015.","16 1 100% 0.8 75% 0.6 50% 0.4 25% 0.2 0 0% 10-4 10-2 1 10 10-4 10-2 1 10 Fig. 8: Nonconvex problem: NMSE for dif- Fig. 9: Nonconvex problem: percentage of ferent values of the regularization parameter nonzeros in the solution for diﬀerent values λ and for diﬀerent surrogates of the l0 norm of the regularization parameter λ and for dif- ferent surrogates of the l0 norm showing that our method is widely applicable and outperforms asynchronous state-of-the-art-schemes in at least some classes of important problems. Acknowledgments We very gratefully acknowledge useful discussions with Daniel Raph on stability issues related to Proposition 2. References 1. A. Beck and M. Teboulle. A fast iterative shrinkage-thresholding algorithm for linear inverse problems. SIAM Journal on Imaging Sciences, 2(1):183–202, Jan. 2009. 2. D. P. Bertsekas and J. N. Tsitsiklis. Parallel and distributed computation: numerical methods, volume 23. Prentice hall Englewood Cliﬀs, NJ, 1989. 3. Loris Cannelli, F. Facchinei, V. Kungurtsev, and G. Scutari. Asynchronous parallel algo- rithms for nonconvex big-data optimization - part i: Model and convergence. Submitted to Mathematical Programming, 2016. 4. D. Davis. The asynchronous palm algorithm for nonsmooth nonconvex problems. arXiv preprint arXiv:1604.00526, 2016. 5. D. Davis, B. Edmunds, and M. Udell. The sound of apalm clapping: Faster non- smooth nonconvex optimization with stochastic asynchronous palm. arXiv preprint arXiv:1606.02338, 2016. 6. F. Facchinei, G. Scutari, and S. Sagratella. Parallel selective algorithms for nonconvex big data optimization. IEEE Transactions on Signal Processing, 63(7):1874–1889, 2015. \ 7. K. Fountoulakis and J. Gondzio. A second-order method for strongly convex ell 1- regularization problems. Mathematical Programming, 156(1-2):189–219, 2016. 8. M. Hong. A distributed, asynchronous and incremental algorithm for nonconvex opti- mization: An admm based approach. arXiv preprint arXiv:1412.6058, 2014. 9. H. A. Le Thi, T P. Dinh, H. M. Le, and X. T. Vo. Dc approximation approaches for sparse optimization. European Journal of Operational Research, 244(1):26–46, 2015. 10. X. Lian, Y. Huang, Y. Li, and J. Liu. Asynchronous parallel stochastic gradient for nonconvex optimization. In Advances in Neural Information Processing Systems, pages 2719–2727, 2015. 11. J. Liu. Sensitivity analysis in nonlinear programs and variational inequalities via con- tinuous selections. SIAM Journal on Control and Optimization, 33:1040–1060, 1955. 12. J. Liu and S. J. Wright. Asynchronous stochastic coordinate descent: Parallelism and convergence properties. SIAM Journal on Optimization, 25(1):351–376, 2015. ##LTFigure## ##LTFigure## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",31.168435836500066,763,False,False,0.5621611516171247,0.5247208931419458,0.9193083573487032,0.5087719298245614,0.6550308008213552,627,347,
+text,Through_Stamp__111.tar_1507.05096.gz_main_5_ori,/kaggle/working/oprb_test/text/img/Through_Stamp__111.tar_1507.05096.gz_main_5_ori.jpg,/kaggle/working/oprb_test/text/gt/Through_Stamp__111.tar_1507.05096.gz_main_5_ori.txt,138678,Through_Stamp,N/A,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"For the 2HDM the unitarity constraints have been given in [60-63]. As in [56], we extend the method of [62, 63] to our field content. The eigenvalues are given by
+
+\begin{equation}
+16\pi \Lambda_{21\pm}^{\mathrm{even}}=\lambda_{1}+\lambda_{2}\pm\sqrt{(\lambda_{1}-\lambda_{2})^{2}+\lambda_{5}^{2}},
+\tag{3.2}
+\end{equation}
+
+\begin{equation}
+16\pi \Lambda_{20}^{\mathrm{odd}}=\lambda_{3}+\lambda_{4},
+\tag{3.3}
+\end{equation}
+
+\begin{equation}
+16\pi \Lambda_{20}^{\mathrm{odd}}=\lambda_{3}-\lambda_{4},
+\tag{3.4}
+\end{equation}
+
+\begin{equation}
+16\pi \Lambda_{01\pm}^{\mathrm{even}}=\lambda_{1}+\lambda_{2}\pm\sqrt{(\lambda_{1}-\lambda_{2})^{2}+\lambda_{4}^{2}},
+\tag{3.5}
+\end{equation}
+
+\begin{equation}
+16\pi \Lambda_{00\pm}^{\mathrm{odd}}=\lambda_{3}+2\lambda_{4}\pm2\lambda_{5}.
+\tag{3.6}
+\end{equation}
+
+and $\Lambda_{001,2,3}^{\mathrm{even}}$ are given by $\frac{1}{16\pi}$ times the three roots of the polynomial equation
+
+\begin{equation}
+2x^{3}-x^{2}(12\lambda_{1}+12\lambda_{2}+\sqrt{2}\lambda_{S})+12\lambda_{2}\lambda_{SL}^{2}+(2\lambda_{3}+\lambda_{4})(\sqrt{2}(2\lambda_{3}+\lambda_{4})\lambda_{S}-4\lambda_{SL}\lambda_{SQ})+12\lambda_{1}(-3\sqrt{2}\lambda_{2}\lambda_{S}+\lambda_{SQ}^{2})-2r(2\lambda_{3}+\lambda_{4})^{2}-3(12\lambda_{1}\lambda_{2}+\sqrt{2}\lambda_{1}\lambda_{S}+\sqrt{2}\lambda_{2}\lambda_{S})+\lambda_{SL}^{2}+\lambda_{SQ}^{2})=0.
+\tag{3.7}
+\end{equation}
+
+\subsection{Vacuum stability}
+
+The potential is bounded below in the limit of large field values if the quartic couplings satisfy the copositivity conditions [64]
+
+\begin{equation}
+\lambda_{1}>0,\qquad\lambda_{2}>0,\qquad\lambda_{S}>0,
+\tag{3.8}
+\end{equation}
+
+\begin{equation}
+2\sqrt{\lambda_{1}\lambda_{2}}+\lambda_{3}+\lambda_{4}-|\lambda_{5}|>0\quad 2\sqrt{\lambda_{1}\lambda_{S}}+\lambda_{SL}>0\quad 2\sqrt{\lambda_{2}\lambda_{S}}+\lambda_{SQ}>0
+\tag{3.9}
+\end{equation}
+
+\begin{equation}
+2\sqrt{\lambda_{2}\lambda_{2}\lambda_{S}}+\sqrt{\lambda_{1}\lambda_{1}\lambda_{2}}+\lambda_{3}+\lambda_{4}-|\lambda_{5}|>0\quad 2\sqrt{\lambda_{1}\lambda_{S}}+\lambda_{SL}>0\quad 2\sqrt{\lambda_{2}\lambda_{S}}+\lambda_{SQ}>0
+\tag{3.10}
+\end{equation}
+
+\begin{equation}
++\sqrt{(lambda_{2}\lambda_{2}\lambda_{S}}+\lambda{\lambda_{1}\lambda_{SQ}}+\sqrt{\lambda_{2}\lambda_{SL}}+\sqrt{\lambda_{S}}(\lambda_{3}+\lambda_{4}-|\lambda_{5}|)}>0.
+\tag{3.10}
+\end{equation}
+
+We have derived the renormalisation group equations (RGEs) for our model with the help of the Pythia@TE package [65]. The $\beta$-functions are given in the Appendix . We use the RGEs to find the scale $\Lambda$ at which the model becomes non-perturbative or loses vacuum stability. The results are shown in figure 1 as a function of $m_{A}$ and $m_{H}$.
+
+\subsection{Electroweak precision data}
+
+The electroweak oblique parameters $S$, $T$ and $U$ parametrise the effect of new physics on the gauge bosons two point functions [66].
+
+The latest results from the Gfitter group [67] are
+
+\begin{equation}
+\Delta S=0.05\pm0.11,\quad\Delta T=0.09\pm0.13.
+\tag{3.11}
+\end{equation}
+
+In the SM-like limit $\sin(\beta-\alpha)\rightarrow1$, the electroweak precision $S$, $T$ and $U$ parameters [66] reduce to those of the inert doublet model [40]. If $m_{A}\ll m_{Z}\ll m_{H^{\pm}}\approx m_{H}$, they are [58]","For the 2HDM the unitarity constraints have been given in [60–63]. As in [56], we extend the method of [62, 63] to our ﬁeld content. The eigenvalues are given by (cid:113) ± − 16πΛeve±n = λ + λ (λ λ )2 + λ2, (3.2) 21 1 2 1 2 5 16πΛo21dd = λ3 + λ4, (cid:113) (3.3) − 16πΛodd = λ λ , (3.4) 20 3 4 ± − 16πΛeve±n = λ + λ (λ λ )2 + λ2, (3.5) 01 1 2 1 2 4 ± 16πΛod±d = λ + 2λ 2λ , (3.6) 00 3 4 5 × and the Λeven are given by 1 the three roots of the polynomial equation 001,2,3 16π √ √ − − 2x3 x2(12√λ + 12λ + 2λ ) + 12λ λ2 + (2λ + λ )( 2√(2λ + λ )λ√ 4λ λ ) 1 2 S 2 SL 3 4 3 4 S SL SQ − − − + 12λ ( 3 2λ λ + λ2 ) 2x((2λ + λ )2 3(12λ λ + 2λ λ + 2λ λ ) (3.7) 1 2 S SQ 3 4 1 2 1 S 2 S + λ2 + λ2 ) = 0. SL SQ 3.2 Vacuum stability The potential is bounded below in the limit of large ﬁeld values if the quartic couplings satisfy the copositivity conditions [64] (cid:112) (cid:112) (cid:112) λ1 >(cid:112)0, (cid:112) λ2 >(cid:112)0, (cid:112) λS > 0, (3.8) − | | 2 λ1λ2 +(cid:113)λ3 +(cid:112)λ4 λ5 > 0 (cid:112)2 λ1λS + λSL (cid:112)> 0 2 λ2λS + λSQ > 0 (3.9) − | | 2 λ λ λ + λ λ + λ λ + λ (λ + λ λ ) (3.10) 2 2 S 1 SQ 2 SL S 3 4 5 − | | + (2 λ λ + λ )(2 λ λ + λ )(2 λ λ + λ + λ λ ) > 0. 1 S SL 2 S SQ 1 2 3 4 5 We have derived the renormalisation group equations (RGEs) for our model with the help of the PyR@TE package [65]. The β-functions are given in the Appendix . We use the RGEs to ﬁnd the scale Λ at which the model becomes non-perturbative or loses vacuum stability. The results are shown in ﬁgure 1 as a function of m and m . A H 3.3 Electroweak precision data The electroweak oblique parameters S, T and U parametrise the eﬀect of new physics on the gauge bosons two point functions [66]. The latest results from the GFitter group [67] are ± ± ∆S = 0.05 0.11, ∆T = 0.09 0.13. (3.11) − → In the SM-like limit sin(β α) 1, the electroweak precision S, T and U parameters (cid:28) (cid:28) ≈ [66] reduce to those of the inert doublet model [40]. If m m m ± m , they A Z H H are [58] – 5 – ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",61.57307394999998,1254,False,False,0.9691049522944116,0.6686507936507936,0.680161943319838,0.3333333333333333,0.44740346205059917,504,247,
+text,Black_Ink__1p0pct__10.tar_1401.6238.gz_fast_hotf_14_ori,/kaggle/working/oprb_test/text/img/Black_Ink__1p0pct__10.tar_1401.6238.gz_fast_hotf_14_ori.jpg,/kaggle/working/oprb_test/text/gt/Black_Ink__1p0pct__10.tar_1401.6238.gz_fast_hotf_14_ori.txt,138889,Black_Ink,1p0pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"the 2D signal can be rewritten into a compact form
+
+$x_{n_{1}n_{2}}=\sum_{k=1}^{K}c_{k}z_{1,k}^{n_{1}}z_{2,k}^{n_{2}}.$
+
+And our aim is still to estimate the poles $\left\{z_{1,k}\right\}$ and $\left\{z_{2,k}\right\}$ of the signal from the samples $\left\{x_{n_{1}n_{2}}\right\}_{n_{1}=0,1,\ldots,N_{1}-1}^{N_{1}}$ that we receive.
+
+Denote matrix $X=\left(x_{n_{1}n_{2}}\right)_{N_{1}\times N_{2}}$. Then we construct a BHHB tensor $\mathcal{H}$ with the generating matrix $X$ of a fixed order $m$, size $\left(I_{1}J_{1}\right)\times\left(I_{2}J_{2}\right)\times\cdots\times\left(I_{m}J_{m}\right)$, and block size $I_{1}\times I_{2}\times\cdots\times I_{m}$. The order $m$ can be selected arbitrarily and the size $I_{p}$ and $J_{p}$ of each dimension should be no less than $K$. Then the BHHB tensor $\mathcal{H}$ has the level-2 Vandermonde decomposition
+
+$\mathcal{H}=\mathcal{C}\times_{1}\left(Z_{2,1}\otimes Z_{1,1}\right)^{\top}\times_{2}\left(Z_{2,2}\otimes Z_{1,2}\right)^{\top}\cdots\times_{m}\left(Z_{2,m}\otimes Z_{1,m}\right)^{\top},$
+
+where $\mathcal{C}$ is a diagonal tensor with diagonal entries $\left\{c_{k}\right\}_{k=1}^{K}$, e.g., for $Z_{2,p}$ is a Vandermonde matrix
+
+$Z_{i,p}^{\top}=\begin{bmatrix}1&z_{1,1}&z_{1,2}^{2}&\cdots&z_{1,l_{p}-1}^{l_{p}-1}\\1&z_{1,2}&z_{1,2}^{2}&\cdots&z_{1,l_{p}-1}\\ \vdots&\ddots&\vdots&\vdots&\vdots\\1&z_{1,K}&\cdots&z_{1,l_{p}-1}^{l_{p}-1}\end{bmatrix},\quad Z_{2,p}^{\top}=\begin{bmatrix}1&z_{2,1}&z_{2,1}^{2}&\cdots&z_{2,l_{p}-1}^{l_{p}-1}\\1&z_{2,2}&z_{2,2}^{2}&\cdots&z_{2,l_{p}-1}^{l_{p}-1}\\ \vdots&\ddots&\vdots&\vdots&\vdots\\1&z_{2,K}&z_{2,K}^{2}&\cdots&z_{2,l_{p}-1}^{l_{p}-1}\end{bmatrix},$
+
+and the notation $\otimes$ denotes the column-wise Kronecker product of two matrices with the same column sizes, i.e.,
+
+$(A\otimes B)(:,j)=A(:,j)\otimes B(:,j).$
+
+So the target will be attained, if we obtain the level-2 Vanderemonotem decomposition of this BHHB tensor $\mathcal{H}_{2,p}^{2}\cdots\times_{2K}^{K}^{K}K}}1}$)
+
+We can use HOOI as well to compute the best rank- BHH approximation of the BHHB tensor $\mathcal{H}
+
+ where $\mathcal{H)=otimes B)(:;j)=A(;j)\otimes B(;j)$","(cid:88) the 2D signal can be rewritten into a compact form K x = c zn1 zn2 . n1n2 k 1,k 2,k k=1 { } { } And our aim is still to estimate the poles z and z of the signal from { } 1,k 2,k the samples x − that we receive. n1n2 n1=0,1,...,N1−1 n2=0,1,...,N2 1 Denote matrix X = (x ) × . Then we construct a BHHB tensor H n1n2 N1 N2 × × with the generating matrix X of a ﬁxed order m, size (I J ) (I J ) · · · × × × · · · × 1 1 2 2 (I J ), and block size I I I . The order m can be selected m m 1 2 m arbitrarily and the size I and J of each dimension should be no less than p H p K. Then the BHHB tensor has the level-2 Vandermonde decomposition H C × (cid:11) (cid:62) × (cid:11) (cid:62) · · · × (cid:11) (cid:62) = (Z Z ) (Z Z ) (Z Z ) , 1 2,1 1,1 2 2,2 1,2 m 2,m 1,m C { } where is a diagonal tensor with diagonal entries c K , each Z or Z k k=1 1,p 2,p is a Vandermonde matrix      · · · −   · · · −  1 z z2 zIp 1 1 z z2 zJp 1  1,1 1,1 · · · 1,1−   2,1 2,1 · · · 2,1−  (cid:62) 1 z1,2 z12,2 z1Ip,2 1 (cid:62) 1 z2,2 z22,2 z2J,p2 1 Z = . . . . . , Z = . . . . . , 1,p . . . . . 2,p . . . . . . . . . . . . . . . · · · − · · · − 1 z z2 zIp 1 1 z z2 zJp 1 1,K 1,K 1,K 2,K 2,K 2,K (cid:11) and the notation “ ” denotes the column-wise Kronecker product of two matrices with the same column sizes, i.e., (cid:11) ⊗ (A B)(:, j) = A(:, j) B(:, j). So the target will be attained, if we obtain the level-2 Vandermonde decom- H position of this BHHB tensor . We can use HOOI as well to compute the best rank-(K, K, . . . , K) ap- H proximation of the BHHB tensor H S × (cid:62) × (cid:62) · · · × (cid:62) = U U U , 1 1 2 2 m m S ∈ C × ×···× ∈ C × where K K K is the core tensor and U (IpJp) K has orthogonal p columns. Note that the tensor-vector products in HOOI should be computed by our fast algorithm for BHHB tensor-vector products in Section 3. Then (cid:11) U and Z Z have the common column space, which is equivalent to p 2,p 1,p that there is a nonsingular matrix T such that (cid:11) Z Z = U T. 2,p 1,p p 15",61.57307394999998,910,False,False,0.775049115913556,0.74609375,0.7444444444444445,0.26171875,0.3872832369942197,512,180,
+text,White_Whitener__2p0pct__105.tar_1606.01317.gz_Commuters_0_ori,/kaggle/working/oprb_test/text/img/White_Whitener__2p0pct__105.tar_1606.01317.gz_Commuters_0_ori.jpg,/kaggle/working/oprb_test/text/gt/White_Whitener__2p0pct__105.tar_1606.01317.gz_Commuters_0_ori.txt,139032,White_Whitener,2p0pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"Allowed Patterns of Symmetric Tent M Commuter Functions
+
+Kassie Archer and Scott M. Lalonde
+
+Abstract: We introduce a new technique to study pattern avoidance in dynamical systems, namely the use of a commuter function between non-conjugate dynamical systems. We investigate the properties of such a commuter function, specifically $h:[0,1]\rightarrow[0,1]$ satisfying $T_1\circ h=h\circ T_\mu$, where $T_\mu$ denotes a symmetric tent map of height $\mu$. We make use of this commuter function to prove strict inclusion of the set of allowed patterns of $T_\mu$ in the set of allowed patterns of $T_1$.
+
+1. Introduction
+
+Let $\mathcal{S}_n$ denote the set of permutations of $[n]=\{1,2,\ldots,n\}$. We always write permutations in one-line notation: if $\pi\in\mathcal{S}_n$, we write
+
+$\pi=\pi_1\pi_2\ldots\pi_n.$
+
+Given a one-dimensional discrete dynamical system $f:[0,1]\rightarrow[0,1]$ and a positive integer $n$, we can associate permutations of length $n$ to certain points of $[0,1]$ as follows. Let $x\in[0,1]$, and assume $x$ is not a $k$-periodic point for any $k<n$. Define Pat$(x,f,n)$ to be the permutation $\pi_1\pi_2\ldots\pi_n\in\mathcal{S}_n$ whose entries are in the same relative order as the first $n$ elements of the orbit of $x$ with respect to $f$. That is,
+
+$x,f(x),f^2(x),\ldots,f^{n-1}(x).$
+
+The pattern of 0.23 with respect to the standard tent map, $T$, of permutation of length 5 in the same relative order as
+
+$0.23,T(0.23),T^2(0.23),T^3(0.23),T^4(0.23)$
+
+which when evaluated, gives:
+
+$0.23,0.46,0.92,0.16,0.32.$
+
+Therefore, the pattern is Pat$(0.23,T,5)=24513$.
+
+We call the set of all such patterns realized by elements of $[0,1]$ the allowed patterns of $f$, denoted by Allow$(f)$. The set of allowed patterns of $f$ of length $n$ is denoted by Allow$_n(f)$. Any permutation which is not realized as an allowed pattern of $f$ is called a forbidden pattern of $f$. For example, the permutation","ALLOWED PATTERNS OF SYMMETRIC TENT MAPS VIA COMMUTER FUNCTIONS KASSIE ARCHER AND SCOTT M. LALONDE Abstract. We introduce a new technique to study pattern avoidance in dy- namical systems, namely the use of a commuter function between non-conjugate dynamical systems. We investigate the properties of such a commuter func- → ◦ ◦ tion, speciﬁcally h : [0,1] [0,1] satisfying T1 h = h Tµ, where Tµ denotes a symmetric tent map of height µ. We make use of this commuter function to prove strict inclusion of the set of allowed patterns of Tµ in the set of allowed patterns of T1. 1. Introduction S { } Let denote the set of permutations of [n] = 1, 2, . . . , n . We always write n ∈ S permutations in one-line notation: if π , we write n π = π π . . . π . 1 2 n → Given a one-dimensional discrete dynamical system f : [0, 1] [0, 1] and a positive integer n, we can associate permutations of length n to certain points of [0, 1] as ∈ follows. Let x [0, 1], and assume x is not a k-periodic point for any k < n. Deﬁne · · · ∈ S Pat(x, f, n) to be the permutation π π π whose entries are in the same 1 2 n n relative order as the ﬁrst n elements of the orbit of x with respect to f. That is, π , π , . . . , π are in the same relative order as 1 2 n − x, f(x), f2(x), . . . , fn 1(x). We call Pat(x, f, n) the ordinal pattern, or simply pattern, of x with respect to f of length n. Example 1.1. The pattern of 0.23 with respect to the standard tent map, T, of length 5 is the permutation of length 5 in the same relative order as 0.23, T(0.23), T2(0.23), T3(0.23), T4(0.23) which when evaluated, gives: 0.23, 0.46, 0.92, 0.16, 0.32. Therefore, the pattern is Pat(0.23, T, 5) = 24513. We call the set of all such patterns realized by elements of [0, 1] the allowed patterns of f, denoted by Allow(f). The set of allowed patterns of f of length n is denoted by Allow (f). Any permutation which is not realized as an allowed n pattern of f is called a forbidden pattern of f. For example, the permutation Date: May 28, 2020. 2010 Mathematics Subject Classiﬁcation. 05A05, 37E05 (primary) and 37E15 (secondary). Key words and phrases. Allowed pattern, forbidden pattern, tent map, commuter function. 1 ##LTLine##",34.06624813849976,604,False,False,0.3236627379873073,0.46559633027522934,0.8478260869565217,0.536697247706422,0.6573033707865169,436,276,
+nontext,Through_Dust__1p0pct__107.tar_1408.5240.gz_PhysicsA_6_ori,/kaggle/working/oprb_test/nontext/img/Through_Dust__1p0pct__107.tar_1408.5240.gz_PhysicsA_6_ori.jpg,/kaggle/working/oprb_test/nontext/gt/Through_Dust__1p0pct__107.tar_1408.5240.gz_PhysicsA_6_ori.txt,139035,Through_Dust,1p0pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"Figure 4: Comparison of the density of the user projection networks after each macro-step between different strategies of removing links. Each subfigure corresponds to result in different data sets. (a) Lastfm and (b) Epinions.
+
+Figure 5: Comparison of the density of objects whose degree is larger than 0 in TN at each macro-step for 4 strategies. Each subfigure corresponds to result in different data sets. (a) Lastfm and (b) Epinions.
+
+high popularity) in TN. These popular objects keep much more user-object-user triangular relationships indicating the usable information of similarity, which is consistency with these results in user projection network. On the other hand, in TN-based recommendation system, recommending process tries to create user-object links and form more rectangles. The isolated objects resulting from LPR and LPRE cannot be recommended precisely to users. On the contrary, MPR and MPRE only reduce the redundant information of popular objects but still maintain as many as objects of recommendation system. Thus, the usable information obtained from TN for predicting missing friendships emphasizes user-object-user triangular relationships, while the usable information in TN-based recommendation system describes user-object relationships. Based on the above-mentioned analysis, there is no conflict from the perspective of usable information, but both aim to keep more useful information for themselves.
+
+Then, we can also explain the difference between the two curves in Fig. 1(b). As discussed above, the effectiveness of behavior information depends on the density of the projection networks. As shown in Fig. 4, it can be found that the density for Lastfm is mostly up to 0.57, while that for Epinions is even below 0.03. Thus, most of the similarities between users of Epinions are 0 when considering only the behavior information. As a result, although we exchange the links in TN, not many pairs of users whose similarity is 0 would newly appear which makes the difference of AUC in Fig. 1(b) be not obvious.
+
+4. Conclusion","0.7 (a) 0.03 (b) 0.6 00..45 0.02 Density -00000.....10123 0. 0RMMLLPPRPPRRRREE 0.2fraction0 .o4f rem0o.v6al link0s.8 1.0 Density 00..0001 0.0 RMMLLPPRPPRRRREE 0.2fraction0 .4of remo0.v6al links0.8 1.0 Figure 4: Comparison of the density of the user projection networks after each macro-step between diﬀerent strategies of removing links. Each subﬁgure corresponds to result in diﬀerent data sets, (a) Lastfm and (b) Epinions. 1.2 (a) 1.2 (b) 1.0 1.0 Density of objects -000000......202468 RMMLLPPRPPRRRREE Density of objects -000000......024682 RMMLLPPRPPRRRREE 0.0 0.2 0.4 0.6 0.8 1.0 0.0 0.2 0.4 0.6 0.8 1.0 fraction of removal links fraction of removal links Figure 5: Comparison of the density of objects whose degree are larger than 0 in TN at each macro-step for 4 strategies. Each subﬁgure corresponds to result in diﬀerent data sets, (a) Lastfm and (b) Epinions. high popularity) in TN. These popular objects keep much more user-object-user triangular rela- tionships indicating the usable information of similarity, which is consistency with these results in user projection network. On the other hand, in TN-based recommendation system, recom- mending process tries to create user-object links and form more rectangles. The isolated objects resulting from LPR and LPRE cannot be recommended precisely to users. On the contrary, MPR and MPRE only reduce the redundant information of popular objects but still maintain as many as objects of recommendation system. Thus, the usable information obtained from TN for pre- dicting missing friendships emphasizes user-object-user triangular relationships, while the usable information in TN-based recommendation system describes user-object relationships. Based on the above-mentioned analysis, there is no conﬂict from the perspective of usable information, but both aim to keep more useful information for themselves. Then, we can also explain the diﬀerence between the two curves in Fig. 1(b). As discussed above, the eﬀectiveness of behavior information depends on the density of the projection net- works. As shown in Fig. 4, it can be found that the density for Lastfm is mostly up to 0.57, while that for Epinions is even below 0.03. Thus, most of the similarities between users of Epinions are 0 when considering only the behavior information. As a result, although we exchange the links in TN, not many pairs of users whose similarity is 0 would newly appear which makes the diﬀerence of AUC in Fig. 1(b) be not obvious. 4. Conclusion 7 ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",34.06624813849976,411,False,False,0.6238330587589237,0.5238095238095238,0.9779179810725552,0.47619047619047616,0.640495867768595,651,317,
+text,White_Burnt__1p0pct__102.tar_1507.00299.gz_PhD_thesis_ETH_arxiv_137_ori,/kaggle/working/oprb_test/text/img/White_Burnt__1p0pct__102.tar_1507.00299.gz_PhD_thesis_ETH_arxiv_137_ori.jpg,/kaggle/working/oprb_test/text/gt/White_Burnt__1p0pct__102.tar_1507.00299.gz_PhD_thesis_ETH_arxiv_137_ori.txt,139070,White_Burnt,1p0pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"Appendix A
+
+Supporting Material for Chapter 2
+
+A.1 Some Additional Mathematical Concepts
+
+A.1.1 Basic definitions
+
+Definition A.1.1. Let (X, T_E) be a topological space, F a set and φ : X → F a map. φ induces a topology T_F on F by: U ⊆ F open if and only if φ^(-1)(U) ∈ T_E. This topology is called quotient topology on F induced by φ. It is the strongest topology on F under the condition that φ is continuous.
+
+Definition A.1.2. Let K be a field. The polynomial ring K[X] is defined as the free (additive) abelian group generated by the ""independent"" symbols X^0, X^1, X^2, … with coefficients in K, equipped with an abelian multiplication rule X^kX^l := X^(k+l), which is then linearly extended to the product of arbitrary elements of K[X]. The elements of K[X] are called polynomials of the variable X over the field K.
+
+We abbreviate X^0 ≡ 1 and X^1 ≡ X. Moreover, we can extend the definition of a polynomial ring K[X_1, X_2, …, X_n] over independent variables X_1, X_2, …, X_n.
+
+Definition A.1.3. The roots of a polynomial p(X) ∈ K[X] is the set of solutions of the equation p(X) = 0, where X now takes concrete values in K.
+
+Definition A.1.4. A field K is said to be algebraically closed if every polynomial p(X) ∈ K[X] with one variable of degree at least 1 has a root in K.
+
+This definition is equivalent with the property that every polynomial p(X) ∈ K[X] with one variable of degree at least one could be written as a product of degree 1 polynomials. We give some examples:
+
+- The field C of complex numbers is algebraically closed.
+- The field R is not algebraically closed since X^2 + 1 = 0 has no solution in R.","Appendix A Supporting Material for Chapter 2 A.1 Some Additional Mathematical Concepts A.1.1 Basic deﬁnitions → Deﬁnition A.1.1. Let (X, T ) be a topological space, F a set and ϕ : X F a map. E ⊆ − ∈ ϕ induces a topology T on F by: U F open if and only if ϕ 1(U) T . This F E topology is called quotient topology on F induced by ϕ. It is the strongest topology on F under the condition that ϕ is continuous. K K Deﬁnition A.1.2. Let be a ﬁeld. The polynomial ring [X] is deﬁned as the free (additive) abelian group generated by the ‘independent’ symbols X0, X1, X2, . . . with K coeﬃcients in , equipped with an abelian multiplicative structure deﬁned by the rule XkXl := Xk+l, which is then linearly extended to the product of arbitrary elements of K K [X]. The elements of [X] are called polynomials of the variable X over the ﬁeld K . ≡ ≡ We abbreviate X0 1 and X1 X. Moreover, we can extend the deﬁnition of a polynomial ring in one variable X in the natural way to the polynomial ring K [X , X , . . . , X ] of independent variables X , X , . . . , X . 1 2 n 1 2 n ∈ K Deﬁnition A.1.3. The roots of a polynomial p(X) [X] is the set of solutions of K the equation p(X) = 0, where X now takes concrete values in . K Deﬁnition A.1.4. A ﬁeld is said to be algebraically closed iﬀ every polynomial ∈ K K p(X) [X] with one variable of degree at least 1 has a root in . ∈ K This deﬁnition is equivalent with the property that every polynomial p(X) [X] with one variable of degree at least one could be written as product of degree 1 poly- nomials. We give some examples: • C The ﬁeld of complex numbers is algebraically closed • R R The ﬁeld is not algebraically closed since X2 + 1 = 0 has no solution in . 133",31.441319484999894,452,False,False,0.13904982618771727,0.3389355742296919,0.8637873754152824,0.7282913165266106,0.7902735562310029,357,301,
+text,White_Burnt__1p0pct__102.tar_1408.2472.gz_On_the_containment_hierarchy_for_simplicial_ideals_6_ori,/kaggle/working/oprb_test/text/img/White_Burnt__1p0pct__102.tar_1408.2472.gz_On_the_containment_hierarchy_for_simplicial_ideals_6_ori.jpg,/kaggle/working/oprb_test/text/gt/White_Burnt__1p0pct__102.tar_1408.2472.gz_On_the_containment_hierarchy_for_simplicial_ideals_6_ori.txt,139154,White_Burnt,1p0pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"During the investigation of ordinary and symbolic powers we observed the following behavior of these ideals.
+
+Lemma 3.1. The ideal E is a complete intersection ideal.
+
+Since the powers of a complete intersection ideal ([9], p.466) are arithmetically Cohen-Macaulay this implies that for all positive integers k we have E^k = E^(k).
+
+Proposition 3.2. The ideal V^(m) is generated by monomials of the form x^(m-k) * x^(m-k) * x^(k) for any permutation σ of {1,2,3} and k ∈ {0,1,..., [m/2]}.
+
+Proof. Note either directly from the definition of symbolic power or from Proposition 2.5 that monomials of the form x^(m-k) * x^(m-k) * x^(k) are in V^(m). Next, consider any monomial x^(a) = x^(i) * x^(j) * x^(k) ∈ V^(m); then i,j,k satisfies condition (4) with c=2. We are looking for a monomial of the form x^(m-k) * x^(m-k) * x^(k) that divides x^(a). This is certainly the case for the monomials of the form x^(i-j-k) * x^(j-k) * x^(k) for some k ≥ 0. Without loss of generality we may assume that 0 ≤ k ≤ j ≤ i ≤ m. We are asking about the maximal possible value of k for which the condition (4) is fulfilled. We obtain
+
+m ≤ i - k + j - k ≤ 2m - 2k;
+
+or equivalently k ≤ |m/2|.
+
+Example 3.3. V^(2) = <x_0^2x_1^2, x_0^2x_2^2, x_1^2x_2^2, x_0x_1x_2>.
+
+The following proposition is a special case of Theorem A (when c=n=2). The proof of Theorem A is given in section 5. This result is also a special case of Theorem 2.18 of [4].
+
+Theorem 3.4. For all positive integers r and m, V^(m) ⊂ V^r if and only if 2r ≤ [3m/2].
+
+Proposition 3.5. For all positive integers m we have
+
+a) E^(m) ⊂ V^(2m),
+
+b) E^(m+1) ⊂ V^(2) · E^(m) ⊂ V · E^(m).
+
+Proof. a) From Proposition 3.2 we get (x_0x_1x_2)^m ∈ V^(2m), but E^(m) = ((x_0x_1x_2)^m).
+
+b) We have V^(2) = <x_0^2x_1^2, x_0^2x_2^2, x_1^2x_2^2, x_0x_1x_2> and E = <x_0x_1x_2>. It is easy to see that then E ⊂ V^(2). That implies E^(m+1) ⊂ V^(2) · E^(m), which by Lemma 3.1 is","7 During the investigation of ordinary and symbolic powers we observed the fol- lowing behavior of these ideals. Lemma 3.1. The ideal E is a complete intersection ideal. Since the powers of a complete intersection ideal ([9], p.466) are arithmetically Cohen-Macaulay this implies that for all positive integers k we have Ek = E(k). (cid:8) (cid:9) − − Proposition 3.2. The ideal V (m) is generated by monomials of the form xm kxm kxk σ(0) σ(1) σ(2) { } ∈ (cid:98) (cid:99) for any permutation σ of 1, 2, 3 and k 0, 1, . . . , m . 2 Proof. Note either directly from the deﬁnition of symbolic power or from Proposition − − 2.5 that monomials of the form xm kxm kxk are in V (m). Next, consider any σ(0) σ(1) σ(2) ∈ monomial xa = xi xj xk V (m); then i, j, k satisﬁes condition (4) with c = 2. σ(0) σ(1) σ(2) − − We are looking for a monomial of the form xm kxm kxk that devides xa. This σ(0) σ(1) σ(2) − − (cid:62) is certainly the case for the monomials of the form xi k xj k xk for some k 0. σ(0) σ(1) σ(2) (cid:54) (cid:54) (cid:54) (cid:54) Without loss of generality we may assume that 0 k j i m. We are asking about the maximal possible value of k for which the condition (4) is fulﬁlled. We obtain (cid:54) − − (cid:54) − m i k + j k 2m 2k, (cid:54) (cid:98) (cid:99) or equivalently k m . 2 (cid:104) (cid:105) Example 3.3. V (2) = x2x2, x2x2, x2x2, x x x . 0 1 0 2 1 2 0 1 2 The following proposition is a special case of Theorem A (when c = n = 2). The proof of Theorem A is given in section 5. This result is also a special case of Theorem 2.18 of [4]. ⊂ Proposition 3.4. For all positive integers r and m, V (m) V r if and only if (cid:54) (cid:100) (cid:101) 2r 3m . 2 Proposition 3.5. For all positive integers m we have ⊂ a) E(m) V (2m), ⊂ · ⊂ · b) E(m+1) V (2) E(m) V E(m). ∈ (cid:104) (cid:105) Proof. a) From Proposition 3.2 we get (x x x )m V (2m), but E(m) = (x x x )m . 0 1 2 0 1 2 (cid:104) (cid:105) (cid:104) (cid:105) b) We have V (2) = x2x2, x2x2, x2x2, x x x and E = x x x . It is easy to see 0 1 0 2 1 2 0 1 2 0 1 2 ⊂ ⊂ · that then E V (2). That implies Em+1 V (2) Em, which by Lemma 3.1 is ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",31.441319484999894,729,False,False,0.32650273224043713,0.4840085287846482,0.7642045454545454,0.5735607675906184,0.6552984165651645,469,352,
+text,White_Whitener__0p5pct__103.tar_1507.01100.gz_mosRoundTaylorMethod_27_ori,/kaggle/working/oprb_test/text/img/White_Whitener__0p5pct__103.tar_1507.01100.gz_mosRoundTaylorMethod_27_ori.jpg,/kaggle/working/oprb_test/text/gt/White_Whitener__0p5pct__103.tar_1507.01100.gz_mosRoundTaylorMethod_27_ori.txt,139526,White_Whitener,0p5pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"We will use the observation above to finish the proof of the lemma. We will bound |ρ(t,a,b)−ρ(t,a0,b0)| using Theorem 2.4 with the vector fields U and U0, where U0 is the vector field U with a replaced by a0. A direct computation shows that
+
+δU = U − U0 = (0,0,0,φ54,0,0,0,φ58)
+
+Using the information on section we obtain that |δU| < 1/25000. Therefore, using Theorem 2.4 we conclude that the values of the the solution of the differential equation using U (with a general a and b) compare with those of the solution of the differential equation using U0 differ by less than
+
+|b−b0|eK0a(t0+6(st+dt)) + 1/25000K0a(eK0a(t0+6(st+dt))−1) < 1281341/50000000
+
+Therefore we have that for any a ∈ [a0−3(sa+da),a0+3(sa+da)], b ∈ [b0−sb,b0+sb] and t ∈ [t0−6(st+dt),t0+6(st+dt)]
+
+|F̅b(t,a,b)−50798112898451/100000000000000| < 1281341/50000000 + 6(st+dt)M0u + H̅ ≤ 2568201/100000000
+
+We have a similar computation for the function F̅b. This finishes the proof.
+
+Lemma 7.8. Let ε = 1334567/100000000. For any a ∈ [a0−3(sa+da),a0+3(sa+da)], b ∈ [b0−sb,b0+sb] and t ∈ [t0−6(st+dt),t0+6(st+dt)] we have that
+
+|F(t,a,b)−247458249564811/100000000000000| < ε,
+
+|R(t,a,b)−189061430242601/200000000000000| < ε
+
+Proof. Let us consider the following intervals J5 = [−1/100,7/5] and I1, I2, I3, I4 defined on the proof of Lemma 7.5.
+
+A direct computation shows that if
+
+M0w = 3/2, K0w = 25282/15625, K1w = 260901/200000, M1w = 19453263/25000000, M3w = 14977713/20000000
+
+M2w = 493485626283/500000000000, M4w = 1334089805457/1000000000000, M5w = 5396988231/1250000000000","We will use the observation above to ﬁnish the proof of the lemma. We will bound | − | ρ(t, a, b) ρ(t, a , b ) using Theorem 2.4 with the vector ﬁelds U and U , where U 0 0 0 0 is the vector ﬁeld U with a replaced by a . A direct computation shows that 0 − δU = U U = (0, 0, 0, φ , 0, 0, 0, φ ) 0 54 58 | | Using the information on section we obtain that δ < 1 . Therefore, using U 25000 Theorem 2.4 we conclude that the values of the the solution of the diﬀerential equa- tion using U (with a general a and b) compare with those of the solution of the diﬀerential equation using U diﬀer by less(cid:16)than (cid:17) 0 | − | 1 − 1281341 b b eK0u(t0+6(st+dt)) + eK0u(t0+6(st+dt)) 1 < 0 25000K 50000000 0u ∈ − ∈ − Therefore we have that for any a [a 3(sa+da), a +3(sa+da)], b [b sb, b +sb] ∈ − 0 0 0 0 and t [t 6(st + dt), t + 6(st + dt)] 0 0 | − 50798112898451 | 1281341 ≤ 2568201 F˙ (t, a, b) < + 6(st + dt)M + H˜ b 0u 100000000000000 50000000 100000000 We have a similar computation for the function R˙ . This ﬁnishes the proof. b ∈ − Lemma 7.8. Let (cid:15) = 134567 . For any a [a 3(sa + da), a + 3(sa + da)], ∈ − 400∈00000− 0 0 b [b sb, b + sb] and t [t 6(st + dt), t + 6(st + dt)] we have that 0 0 0 0 | − 247458249564811| | − 189061430242601| F (t, a, b) < (cid:15), R(t, a, b) < (cid:15) 100000000000000 20000000000000 − Proof. Let us consider the following intervals J = [ 1 , 7] and I , I , I , I deﬁned 5 100 5 1 2 3 4 on the proof of Lemma 7.5. A direct computation using the bounds on section shows that if 3 25282 260901 19453263 14977713 M = , K = , K = , M = M = 0w 0w 1w 1w 3w 2 15625 200000 25000000 20000000 493485626283 1334089805457 5396988231 M = M = , M = , 2w 4w 5w 500000000000 1000000000000 125000000000 28 ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",35.382920555000055,806,False,False,0.4330827067669173,0.6175771971496437,0.7511111111111111,0.4014251781472684,0.5232198142414861,421,225,
+nontext,White_Burnt__2p0pct__102.tar_1606.00285.gz_robocup-symposium-2016_10_ori,/kaggle/working/oprb_test/nontext/img/White_Burnt__2p0pct__102.tar_1606.00285.gz_robocup-symposium-2016_10_ori.jpg,/kaggle/working/oprb_test/nontext/gt/White_Burnt__2p0pct__102.tar_1606.00285.gz_robocup-symposium-2016_10_ori.txt,139584,White_Burnt,2p0pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"Policy Initialization
+
+Fig. 5. Normalized reward of the local learner (orange) and the non-initialized policy learner (purple) during a match.
+
+Contributions
+
+The main contribution of this paper consists in the combination of data aggregation together with Monte Carlo search. The use of Monte Carlo search results in a practical algorithm, that allows a real-world implementation on a robot domain. By relying on data aggregation, instead, MCSDA preserves the main characteristics of algorithms like AGGREVATE and can be easily transformed to an online method. Finally, we also show that using MCSDA with a simplified representation of the domain a good policy improvement can be obtained on complex and challenging robotic scenarios.
+
+Limitations and Future Work
+
+Our algorithm still presents some limitations. In fact, even if Monte Carlo simulations make MCSDA practical, it requires expensive calls to a simulator and, hence, it has been applied to a single robot player. While simple simulators can be used, neither the online application of the algorithm, nor its use on a larger number of robots are straightforward. For this reason, as future work, we would like to adapt and test our algorithm to learn policies online and consequently apply the algorithm to the whole robot soccer team. Furthermore, we plan to perform additional studies on the performance guarantees that MCSDA can achieve.
+
+References
+
+1. Biswas, J., Mendoza, J.P., Zhu, D., Choi, B., Klee, S., Veloso, M.: Opponent-driven planning and execution for pass, attack, and defense in a multi-robot soccer team. In: Proceedings of the 2014 international conference on Autonomous agents and multi-agent systems, pp. 493–500. International Foundation for Autonomous Agents and Multiagent Systems (2014)
+
+2. Chang, K.W., Krishnamurthy, A., Agarwal, A., Daume, H., Langford, J.: Learning to search better than your teacher. In: Proceedings of the 32nd International Conference on Machine Learning (ICML-15). pp. 2058–2066 (2015)","Policy Initialization 1,2 1,0 0,8 0,6 0,4 0,2 0,0 Game after Initialization Imitation Not-initialized Fig. 5. Normalized average reward of the learner (orange) and the non-initialized policy learner (purple) during a match. Contributions The main contribution of this paper consists in the combination of data aggre- gation together with Monte Carlo search. The use of Monte Carlo search results in a practical algorithm, that allows a real-world implementation on a robot domain. By relying on data aggregation, instead, MCSDA preserves the main characteristics of algorithms like AggreVate and can be easily transformed to an online method. Finally, we also show that using MCSDA with a simpliﬁed representation of the domain a good policy improvement can be obtained on complex and challenging robotic scenarios. Limitations and Future Work Our algorithm still presents some limitations. In fact, even if Monte Carlo simulations make MCSDA practical, it requires expensive calls to a simulator and, hence, it has been applied to a single robot player. While simple simulators can be used, neither the online application of the algorithm, nor its use on a larger number of robots are straightforward. For this reason, as future work, we would like to adapt and test our algorithm to learn policies online and consequently apply the algorithm to the whole robot soccer team. Furthermore, we plan to perform additional studies on the performance guarantees that MCSDA can achieve. References 1. Biswas, J., Mendoza, J.P., Zhu, D., Choi, B., Klee, S., Veloso, M.: Opponent- driven planning and execution for pass, attack, and defense in a multi-robot soccer team. In: Proceedings of the 2014 international conference on Autonomous agents and multi-agent systems. pp. 493–500. International Foundation for Autonomous Agents and Multiagent Systems (2014) 2. Chang, K.w., Krishnamurthy, A., Agarwal, A., Daume, H., Langford, J.: Learn- ing to search better than your teacher. In: Proceedings of the 32nd International Conference on Machine Learning (ICML-15). pp. 2058–2066 (2015) drawer gva dezilamroN ##LTFigure##",35.382920555000055,444,False,False,0.06392045454545454,0.078125,0.9833887043189369,0.925,0.9533011272141708,320,301,
+nontext,Black_Ink__0p5pct__1.tar_1401.0060.gz_main_11_ori,/kaggle/working/oprb_test/nontext/img/Black_Ink__0p5pct__1.tar_1401.0060.gz_main_11_ori.jpg,/kaggle/working/oprb_test/nontext/gt/Black_Ink__0p5pct__1.tar_1401.0060.gz_main_11_ori.txt,139155,Black_Ink,0p5pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"12
+YEVGENY LIOKUMOVICH
+
+T-maps of these smaller regions to obtain one map from M with the desired bound on lengths of fibers.
+
+Fix ε > 0 and let A be as in Lemma [14]. Let N = [log4/3(1/M)]. We claim that for every Mk ⊂ Mp with (3/4)n+1|Mk| < |Mk| ≤ (3/4)n|Mp| there exists a T-map with fibers of length
+
+(1) ≤ |∂Mk| + 4(N − n + k)√A + ∑N−1i=nc(r)(3/4)i/2√|Mk| + ε
+
+When n = N the inequality (1) is true by Lemma [14]. We assume it to be true for n + 1 ≤ N and prove it for n.
+
+By Proposition [14] there exists γ ∈ S(Mk, r) of length ≤ c(r) + ε'.
+
+We have two possibilities.
+
+Case 1. γ is a simple closed curve.
+
+In this case γ separates Mk into two regions N1 and N2 of area |N1| ≤ (3/4)n+1|M|. The number of connected components of ∂N1 is at most k + 1.
+
+By inductive assumption N1 and N2 admit T-maps into trees T1 and T2 respectively. We construct T by identifying the terminal vertex f1(γ) of T1 with the terminal vertex f2(γ) of T2. T-map f is defined by setting it equal to f1 when restricted to Ni. A simple calculation shows that lengths of fibers of f satisfy the desired bound.
+
+Case 2. γ is a collection of arcs with endpoints on ∂Mk.
+
+Let {S1, ..., Sn} be connected components of ∂Mk that intersect arcs of γ. For a sufficiently small δ the normal neighbourhood Nδ(Si) is foliated by closed curves of length very close to |Si|, which are transverse to the arcs of γ. In particular, each","12 YEVGENY LIOKUMOVICH Figure 6. Inductive step of the proof of Lemma 14 − T maps on these smaller regions to obtain one map from M with the desired bound on lengths of ﬁbers. (cid:100) | | (cid:101) Fix (cid:15) > 0 and let A be as in Lemma 14. Let N = log ( M ) . We claim that ⊂ | | | | ≤ | | 4/3 A − for every M M with (3)n+1 M < M (3)n M there exists a T map with k p 4 p k 4 p ﬁbers of length (cid:88) (cid:112) √ − ≤ | | − N 1 3 | | (1) ∂M + 4(N n + k) A + c(r)( )i/2 M + (cid:15) k k 4 i=n When n = N the inequality (1) is true by Lemma 14. We assume it to be true for ≤ n + 1 N and prove it for n. ∈ ≤ (cid:48) By Proposition 7 there exists γ S(M , r) of length c(r) + (cid:15) . k We have two possibilities. Case 1. γ is a simple closed curve. | | ≤ | | In this case γ separates M into two regions N and N of area N (3)n+1 M . k 1 2 i 4 The number of connected components of ∂N is at most k + 1. i − By inductive assumption N and N admit T maps into trees T and T respec- 1 2 1 2 tively. We construct T by identifying the terminal vertex f (γ) of T with the terminal − 1 1 vertex f (γ) of T . T map f is deﬁned by setting it equal to f when restricted to 2 2 i N . A simple calculation shows that lengths of ﬁbers of f satisfy the desired bound. i Case 2. γ is a collection of arcs with endpoints on ∂M . { } k Let S , ..., S be connected components of ∂M that intersect arcs of γ. For a 1 j k suﬃciently small δ the normal neighbourhood N (S ) is foliated by closed curves of | | δ i length very close to S , which are transverse to the arcs of γ. In particular, each i ##LTFigure## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",69.12571583350018,443,False,False,0.27386634844868735,0.4362244897959184,0.8442028985507246,0.5943877551020408,0.6976047904191617,392,276,
+text,White_Burnt__0p5pct__101.tar_1506.09030.gz_Continuity_arXiv_15_ori,/kaggle/working/oprb_test/text/img/White_Burnt__0p5pct__101.tar_1506.09030.gz_Continuity_arXiv_15_ori.jpg,/kaggle/working/oprb_test/text/gt/White_Burnt__0p5pct__101.tar_1506.09030.gz_Continuity_arXiv_15_ori.txt,139370,White_Burnt,0p5pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"is unitary, $\operatorname{Tr}\left(D_{x}-U D_{x} U^{\dagger}\right)^{2}=\operatorname{Tr}\left(U^{\dagger} D_{y} U-D_{x}\right)^{2}$. Expanding the trace inside the exponential we have
+
+$\operatorname{Tr}\left(D_{y}-U D_{x} U^{\dagger}\right)^{2}=\operatorname{Tr} D_{y}^{2}+\operatorname{Tr} D_{x}^{2}-2 \operatorname{Tr} D_{x} U^{\dagger} D_{y} U .$
+
+Therefore,
+
+$\frac{\partial Q_{1}}{\partial x_{j}}(x, y)=c_{n}^{\prime} \int_{\mathcal{U}(n)} \Delta(y)^{2}\left(\left(U^{\dagger} D_{y} U\right)_{j j}-x_{j}\right) \exp \left(-\frac{1}{2} \operatorname{Tr}\left(D_{x}-U^{\dagger} D_{y} U\right)^{2}\right) d U,$
+
+where $c_{n}^{\prime}=(2 \pi)^{-n / 2} c_{n}$. For a Hermitian matrix $H$, one can check that $\operatorname{Tr} H^{2}=\sum_{i=1}^{n} h_{i i}^{2}+2 \sum_{i<j}|h_{ij}|^{2}$ and therefore $\operatorname{Tr}\left(D_{x}-U^{\dagger} D_{y} U\right)^{2}=\sum_{i=1}^{n}\left(x_{i}-\left(U^{\dagger} D_{y} U\right)_{i i}\right)^{2}+2 \sum_{i<j}\left|\left(U^{\dagger} D_{y} U\right)_{i j}\right|^{2}$. Then,
+
+$\left|\frac{\partial Q_{1}}{\partial x_{j}}(x, y)\right|$
+
+$\leq C c_{n}^{\prime} \int_{\mathcal{U}(n)} \Delta(y)^{2} \exp \left(-\frac{1}{4} \sum_{i=1}^{n}\left(\left(U^{\dagger} D_{y} U\right)_{i i}-x_{i}\right)^{2}-\frac{1}{2} \sum_{i<j}\left|\left(U^{\dagger} D_{y} U\right)_{i j}\right|^{2}\right) d U,$
+
+where $C=2 \sup _{x \in \mathbb{R}} x e^{-x^{2}}=\sqrt{2 / e}$. Hence,
+
+$\int_{\mathbb{R}}\left|\frac{\partial K}{\partial x_{j}}(x, y)\right| d \gamma_{1} \leq C c_{n}^{\prime} \int_{\tilde{B}^{n}} \int_{\mathcal{U}(n)} \Delta(y)^{2} \exp \left(-\frac{1}{4} \operatorname{Tr}\left(U^{\dagger} D_{y} U-D_{x}\right)^{2}\right) d U \prod_{i=1}^{n} d \gamma_{i} .$
+
+We can make a change of variables to the space of $n \times n$ Hermitian matrices $\mathcal{H}(n)$ by the rule $d Y=Z_{n} \Delta(y)^{2} d \mu d U$ where $Z_{n}=c_{n} \pi^{n(n-1) / 2}$ and $d Y$ is the product of Lebesgue measures $\prod_{i \leq j} d y_{i} \prod_{i<j} d y_{ji}$. The right hand side of the previous display is then equal to
+
+$\begin{aligned} & 2^{-n / 2} \pi^{-n^{3} / 2} \int_{\mathcal{H}(n)} e^{-\operatorname{Tr}\left(Y-D_{x}\right)^{2} / 4} d Y \\ & =2^{-n / 2} \pi^{-n^{3} / 2} \int_{\mathbb{R}^{n, 2}} \prod_{i=1}^{n} e^{-(y_{i i}-x_{i})^{2} / 4} \prod_{i<j} e^{-(y_{i j}^{2}+y_{j i}^{2}) / 2} d Y \leq 2^{n^{2} / 4} . \end{aligned}$
+
+It remains to justify the swapping of the derivative and the integral in (30) and (31). For this we shall use the following result from [Bi95, Theorem 16.8].
+
+Proposition 3.4. Let $(Y, \mu)$ be a measure space. Suppose that $f(x, y)$ is a continuous and integrable function of $y$ for each $x \in I$, where $I$ can be taken to be $\mathbb{R}$ and that for each $y \in Y$, $\frac{\partial f}{\partial y}(x, y)$ exists. If for each $x^{*}$ there exists a function $g(x^{*}, y)$ integrable in $y$ such that $\left|\frac{\partial f}{\partial x}(x, y)\right| \leq g(x^{*}, y)$ for all $y$ and all $x$ in some neighbourhood of $x^{*}$, then
+
+$\frac{\partial}{\partial x} \int_{Y} f(x, y) \mu(d y)=\int_{Y} \frac{\partial f}{\partial x}(x, y) \mu(d y) .$
+
+Thus, we need to show that $Q_{1}(x, y)$ satisfies the hypothesis of the above proposition. Since the function $x \mapsto p_{s}^{*}(t, x, y) / \Delta(x) \Delta(y)$ is smooth on $\mathbb{R}^{n}$, the same is true for $Q_{1}(x, y)$ so it remains to find a $\gamma$-dominating function $g$.
+
+Firstly, for (31), one can apply Proposition 3.4 with $ is smooth on $\mathbbmathbb{R}^{n}$, the same is true for $Q_{1}(x, y)$ and it it remains to find $\gamma$-dominating function $g$..
+
+For (31),31), one can see Proposition 3.4 with $g$ equal to a constant since $e^{-\operatorname{Tr}\left(D_{y}-U D_{x} U^{\dagger}\right)^{2} / 2} \leq 1$ and $\gamma$ is compact. For (30), consider the interval $[x_{j}^{*}-\gamma]$","CONTINUITY AND STRICT POSITIVITY OF THE MULTI-LAYER EXTENSION OF THE SHE 16 − † † − is unitary, Tr (D UD U )2 = Tr (U D U D )2. Expanding the trace inside the y x y x exponential we have − † − † Tr (D UD U )2 = Tr D2 + Tr D2 2Tr D U D U. y x y x x y Therefore, (cid:90) (cid:0) (cid:1) (cid:16) (cid:17) ∂Q (cid:48) † − − 1 − † 1 (x, y) = c ∆(y)2 (U D U) x exp Tr (D U D U)2 dU, (31) ∂x n U y jj j 2 x y (cid:80) j (cid:80) (n) (cid:80) (cid:0) (cid:1) (cid:48) − w(cid:80)here c(cid:12) = (2π) n(cid:12)/2c . For a Hermitian matrix H, one can check that Tr H2 = n h2 +(cid:12)n2 |h (cid:12) |2 annd therefore Tr (D − U†D U)2 = n x − (U†D U) 2 i=1 ii i<j ij x y i=1 i y ii (cid:12) †(cid:12) 2 + 2(cid:12)(cid:12) i<j (U (cid:12)(cid:12)DyU)ij . Then, (cid:12) (cid:12) ∂Q1 (x, y(cid:90)) (cid:16) (cid:88) (cid:0) (cid:1) (cid:88) (cid:12) (cid:12) (cid:17) ∂x (cid:12) (cid:12) j ≤ (cid:48) − 1 n † − − 1 † Cc ∆(y)2 exp (U D U) x 2 (U D U) 2 dU, n U 4 y ii i 2 y ij (n) (cid:112) i=1 i<j (32) (cid:90) (cid:12)(cid:12) (cid:12)(cid:12) − (cid:90) (cid:90) (cid:16) (cid:17) (cid:89) w(cid:12)here C = 2(cid:12)sup ∈R xe x2 = 2/e. Hence, (cid:12) (cid:12) x ∂K ≤ (cid:48) − 1 † − n (x, y ) dy Cc ∆(y)2 exp Tr (U D U D )2 dU dy . R ∂x 1 1 n R U 4 y x i j n (n) i=1 (cid:81) (cid:81) × We can make a standard change of variables to the space of n n Hermitian matrices H − (n) by the rule dY = Z ∆(y)2 dydU where Z = c πn(n 1)/2 and dY is the product n n n of Lebesgue measu(cid:90)res ≤ dy dy . The right hand side of the previous display i j ij i<j ji is then equal to 2−n/2π−n2/2 e−Tr (Y −D(cid:90)x)2/4(cid:89)dY (cid:89) H (n) − − n − − − ≤ = 2 n/2π n2/2 e (yii xi)2/4 e (yi2j+yj2i)/2 dY 2n2/2. R n2 i=1 i<j It remains to justify the swapping of the derivative and the integral in (30) and (31). For this we shall use the following result from [Bil95, Theorem 16.8]. Proposition 3.4. Let (Y, µ) be a measure space. Suppose that f(x, y) is a continuous (cid:12) (cid:12) ∈ R and integrab(cid:12)le functio(cid:12)n of y for each x I, where I can be taken to be and that for ∈ ∗ ∗ each y Y , ∂f (x, y) exists(cid:90). If for each x the(cid:90)re exists a function g(x , y) integrable in ∂x ≤ ∗ ∗ y such that ∂f (x, y) g(x , y) for all y and all x in some neighbourhood of x , then ∂x ∂ ∂f f(x, y) µ(dy) = (x, y) µ(dy). ∂x ∂x Y Y Thus, we need to show that Q (x, y) satisﬁes the hypothesis of the above proposition. (cid:55)→ ∗ 1 R Since the function x p (t, x, y)/∆(x)∆(y) is smooth on n, the same is true for n Q (x, y) so it remains to ﬁnd a dominating function g. t Firstly, for (31), one can apply Proposition 3.4 with g equal to a constant since − − † ≤ U ∗ − e Tr (Dy UDxU )2/2 1 and (n) is compact. For (30), consider the interval [x j ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",69.12571583350018,1599,False,False,0.8300312825860271,0.7745571658615137,0.4482758620689655,0.33494363929146537,0.38341013824884795,621,464,
+text,White_Whitener__2p0pct__105.tar_1507.01920.gz_DPD_13_ori,/kaggle/working/oprb_test/text/img/White_Whitener__2p0pct__105.tar_1507.01920.gz_DPD_13_ori.jpg,/kaggle/working/oprb_test/text/gt/White_Whitener__2p0pct__105.tar_1507.01920.gz_DPD_13_ori.txt,139609,White_Whitener,2p0pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"by C Since lim infn→∞f(n,m)=0 and the last sum is increasing in n, the result follows.
+For real t≥0, we define f(t,m)=f(|t|,m).
+Lemma 8. For n≥0, m≥1 we have
+f(n,m)=∫∞0f(t,m)t+m(e−γ−ω(n+m)m−1)dt+E(n,m),
+where
+E(n,m)≪E0(n,m):=∫∞0f(t,m)(t+m)2exp(−n+m)m+tn+m.
+Proof. Lemmas 6 and 7 imply
+f(n,m)=∑0≤k<n−m2f(k,m)(λq(k+m)−r(n−k,k+m))
++k≥n−m2f(k,m)λq(k+m)=:S1+S2,
+say. We approximate r(n−k,k+m) in S1 by Theorem 2 to get
+S1=∑0≤k<n−m2f(k,m)λq(k+m)eγ(e−γ−ω(n−k)m+k+m)+E1(n,m),
+where E1(n,m)≪E0(n,m). Next, we approximate λq(k+m) in S1 and S2 by the second estimate in Proposition 7. The resulting error term is again ≪E0(n,m) by Lemma 1. Thus
+f(n,m)=S1+S2=∑k≥0f(k,m)k+m(e−γ−ω(n+m)m−1)+E2(n,m),
+where E2(n,m)≪E0(n,m), since ω(1)=1 and ω(u)=0 for u<1. It remains to replace the sum by an integral. If g(k) represents the k-th term of the sum, we estimate the error simply by g(k)−∫k+1g(t)dt≪maxl∈[k,k+1]|g′(l)| and use Lemma 1 and ω′(u)≪e−2u for u≥1 (see [17, Theorem III.6.4]). The discontinuity of ω(u) at u=1 leads to an error of ≲f(n−m2,m)/(n+m). Thus we find that the error from replacing the sum by the integral is also ≲E0(n,m).
+Proof of Theorem 3. Note that replacing the integer n in Lemma 8 by the real number x with n=[x] leaves the left-hand-side unchanged, and alters the integral by ≲E0(x,m). Thus, for x≥0,
+f(x,m)=α(m)−∫∞0f(t,m)t+m1−1dt+E(x,m),","14 ANDREAS WEINGARTNER by Corollary 2. Since lim inf →∞ f(n, m) = 0 and the last sum is increasing n (cid:3) in n, the result follows. ≥ (cid:98) (cid:99) For real t 0, we deﬁne f(t, m) = f( t , m). (cid:90) (cid:18) (cid:18) (cid:19)(cid:19) ≥ ≥ Lemma 8. For n 0, m 1 we have ∞ f(t, m) − − n + m − f(n, m) = e γ ω 1 dt + E(n, m), t + m(cid:90) t +(cid:18)m (cid:19) 0 where ∞ − (cid:28) f(t, m) −n + m f(n m, m) E(n, m) E (n, m) := exp dt + 2 . 0 (t + m)2 t + m n + m 0 (cid:88) (cid:16) (cid:17) Proof. Lemmas 6 and 7 imply − − f(n, m) = f(k, m) λ (k + (cid:88)m) r(n k, k + m) q ≤ − 0 k<n m 2 + f(k, m) λ (k + m) =: S + S , q 1 2 ≥ − k (cid:18)n m (cid:18) (cid:19)(cid:19) (cid:88) − 2 say. We approximate r(n k, k + m) in S by Theorem 2 to get 1 − − − n k S = f(k, m) λ (k + m) eγ e γ ω + E (n, m), 1 q 1 k + m ≤ − 0 k<n m 2 (cid:28) where E (n, m) E (n, m). Next, we approximate λ (k + m) in S and S 1 0 q 1 2 (cid:18) (cid:18) (cid:19)(cid:19) by the second estimate(cid:88)in Proposition 7. The resulting error term is again (cid:28) E (n, m) by Lemma 1. Thus 0 f(k, m) − − n + m − f(n, m) = S + S = e γ ω 1 + E (n, m), 1 2 2 ≥ k + m k + m k 0 (cid:28) (cid:82) where E (n, m) E (n, m), since ω(1) = 1 and ω(u) = 0 for u < 1. 2 0 It remains to replace the sum by an integral. If g(k) represents the k-th − (cid:28) k+1 term of the sum, we estimate the error simply by g(k) g(t) dt | (cid:48) | (cid:48) (cid:28) − k≥ max ∈ g (t) and use Lemma 1 and ω (u) e 2u for u 1 (see [17, t [k,k+1] Theorem III.6.4]). The discontinuity of ω(u) at u = 1 leads to an error of (cid:28) − f(n m, m)/(n + m). Thus we ﬁnd that the error from replacing the sum 2 (cid:28) (cid:3) by the integral is also E (n, m). 0 Proof of Theorem 3. Note that replacing the integer n in Lemma 8 by the (cid:90) (cid:18) (cid:19) real number x with n = [x] leaves the left-hand-side unchanged, and alters (cid:28) ≥ the integral by E (x, m). Thus, for x 0, 0 ∞ − f(t, m) x + m − f(x, m) = α(m) ω 1 dt + E(x, m), t + m t + m 0 ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",33.3826025190001,583,False,False,0.47069681587448087,0.7054263565891473,0.8138297872340425,0.29651162790697677,0.43465909090909094,516,188,
+text,White_Whitener__0p5pct__104.tar_1408.3579.gz_Malomed_minireview_11_ori,/kaggle/working/oprb_test/text/img/White_Whitener__0p5pct__104.tar_1408.3579.gz_Malomed_minireview_11_ori.jpg,/kaggle/working/oprb_test/text/gt/White_Whitener__0p5pct__104.tar_1408.3579.gz_Malomed_minireview_11_ori.txt,139642,White_Whitener,0p5pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"the Kerr term (B = 0), the nonlinearity in Eq. (55) being represented solely by the local cubic loss (∼ E) is similar to one with the self-focusing or defocusing nonlinearity, if the linear potential of the HS is, respectively, attractive or repulsive, i.e., Γ2 > 0 or Γ3 < 0 (note that a set of two local repulsive potentials may stably trap solitons in an effective cavity between them [40]). An additional noteworthy feature of the former setting is the coexistence of the stable fundamental modes with robust breathers.
+
+III. SOLITONS PINNED TO THE PT-SYMMETRIC DIPOLE
+
+A. Analytical results
+
+The nonlinear Schrödinger equation (NLSE) in the form of Eq. (20) is a unique example of a PT-symmetric system in which a full family of solitons can be found in an exact analytical form [71]. Indeed, looking for stationary solutions with real propagation constant k as u(x, z) = eikxU(x), where the PT symmetry is provided by condition U*(x) = U(−x), one can readily find, for the SF and SDF signs of the nonlinearity, respectively,
+
+U(x) = √2k cos θ + i sgn θ sin θ / cosh (√2k(|x| + ξ)), for σ = +1,
+(56)
+U(x) = √2k cos θ + i sgn θ sin θ / sinh (√2k(|x| + ξ)), for σ = −1,
+(57)
+
+with real constants θ and ξ, cf. Eq. (27). The form of this solution implies that Im(U(x = 0)) = 0, while jumps Δ of the imaginary part and first derivative of the real part at x = 0 are determined by the b.c. produced the degeneration of the δ- and δ'- functions in an infinitesimal vicinity of x = 0, cf. Eq. (26):
+
+Δ{Im(U)}|x=0 = 2γRe(U)|x=0,
+(58)
+Δ{∂/dx Re(U)}|x=0 = −2ε0 Re(U)|x=0.
+(59)
+
+The substitution of expressions (56) and (57) into these b.c. yields
+
+θ = arctan(γ),
+(60)
+
+which does not depend on k and is the same for σ = ±1, and
+
+ξ = 1/(2√2k) ln (√2k + ε0)/(√2k − ε0),
+(61)
+
+which does not depend on the PT coefficient, γ.
+
+The total power (32) of the localized mode is
+
+Pc = 2σ (√2k − ε0).
+(62)
+
+As seen from Eq. (61), the solutions exist at
+
+{√2k > ε0 for σ = +1,
+√2k < ε0 for σ = −1.
+(63)
+
+As concerns stability of the solutions, it is relevant to mention that expression (62) with σ = +1 and −1 satisfy, respectively, the Vakhitov-Kolokolov (VK) [88, 89] and “anti-VK” [90] criteria, i.e.,
+
+dP+1/dk > 0, dP−1/dk < 0,
+(64)","12 ∼ the Kerr term (B = 0), the nonlinearity in Eq. (55) being represented solely by the local cubic loss ( E) is similar to one with the self-focusing or defocusing nonlinearity, if the linear potential of the HS is, respectively, attractive or repulsive, i.e., Γ > 0 or Γ < 0 (note that a set of two local repulsive potentials may stably trap solitons in an 2 2 eﬀective cavity between them [40]). An additional noteworthy feature of the former setting is the coexistence of the stable fundamental modes with robust breathers. PT III. SOLITONS PINNED TO THE -SYMMETRIC DIPOLE A. Analytical results PT The nonlinear Schr¨odinger equation (NLSE) in the form of Eq. (20) is a unique example of a -symmetric system in which a full family of solitons can be found in an exact analytical form [71]. Indeed, looking for stationary PT solutions with real propagation constant k as u (x, z) = eikzU(x), where the symmetry is provided by condition ∗ − U (x) = U( x), one can readily ﬁnd, for the SF and SDF signs of the nonlinearity, respectively, (cid:16) (cid:17) √ cos θ +√i sgn(x) sin θ U(x) = 2k , for σ = +1, (56) | | cosh(cid:16) 2k ( x + ξ)(cid:17) √ cos θ +√i sgn(x) sin θ − U(x) = 2k , for σ = 1, (57) | | sinh 2k ( x + ξ) with real constants θ and ξ, cf. Eq. (27). The form of this solution implies that Im (U(x = 0)) = 0, while jumps (∆) of the imaginary part and ﬁrst derivative of the real part at x = 0 are determined by the b.c. produced the (cid:48) integration of the δ- and δ - functions in an inﬁnitesimal vicinity of x = 0, cf. Eq. (26): (cid:26)(cid:18) (cid:19)(cid:27) { } | | ∆ Im (U) = 2γRe (U) , (58) x=0 x=0 d | − | ∆ Re (U) = 2ε Re (U) . (59) dx x=0 0 x=0 The substitution of expressions (56) and (57) into these b.c. yields θ = arctan (γ) , (60) ± which does not depend on k and is the same for σ = 1(cid:32), and (cid:33) √ √1 √2k + ε ξ = ln σ − 0 , (61) 2 2k 2k ε 0 PT which does not depend on the coeﬃcient, γ. The total power (32) of the localized mode is (cid:16) (cid:17) √ − P = 2σ 2k ε . (62) σ 0 As seen from Eq. (61), the solutions exist a(cid:26)t √ √ 2k > ε for σ = +1, 0 − (63) 2k < ε for σ = 1. 0 − As concerns stability of the solutions, it is relevant to mention that expression (62) with σ = +1 and 1 satisfy, respectively, the Vakhitov-Kolokolov (VK) [88, 89] and “anti-VK” [90] criteria, i.e., dP /dk > 0, dP− /dk < 0, (64) +1 1 ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",33.3826025190001,755,False,False,0.21566312475403385,0.32612966601178783,0.8711217183770883,0.7170923379174853,0.7866379310344828,509,419,
