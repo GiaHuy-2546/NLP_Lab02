@@ -8011,3 +8011,658 @@ Let \( x^* \in \mathbb{R}^n \) be the unique solution of the Karush-Kuhn-Tucker 
 &= -\delta(x - x^*)^T\mathbf{L}(x - x^*) - (x - x^*)^T\left(\nabla h(x) - \nabla h(x^*)\right) + \frac{1}{2}\|\Sigma(t)\|_F^2 \\
 &\leq -\gamma(\|x - x^*\|_2^2) + \frac{1}{2}\|\Sigma(t)\|_F^2.
 \end{align}","Remark 3.4. (Itˆo formula and exponential dissipativity). Interestingly, the condi- tions (3.3) and (3.4) are equivalent to (cid:0) (cid:1) (3.5) L[V](x, t) ≤ −η−1(V(x)) + σ |Σ(t)| , F R for all x ∈ n, where η−1 ∈ K is convex. Note that, since L[V] is not the Lie ∞ derivative of V (as it contains the Hessian of V), one cannot directly deduce from (3.5) the existence of a continuously twice diﬀerentiable function V˜ such that (cid:0) (cid:1) (3.6) L[V˜](x, t) ≤ −cV˜(x) + σ˜ |Σ(t)| , F as instead can be done in the context of ISS, see e.g. [19]. • R R Example 3.5. (A noise-dissipative Lyapunov function). Assume that h : n → is continuously diﬀerentiable and veriﬁes (3.7) γ((cid:107)x − x(cid:48)(cid:107)2) ≤ (x − x(cid:48))T(∇h(x) − ∇h(x(cid:48))) 2 R for some convex function γ ∈ K for all x, x(cid:48) ∈ n. In particular, this implies that h ∞ is strictly convex. (Incidentally, any strongly convex function veriﬁes (3.7) for some choice of γ linear and strictly increasing.) Consider now the dynamics (cid:0) (cid:1) (3.8) dx(ω, t) = − δLx(ω, t) + ∇h(x(ω, t)) dt + Σ(t) dB(ω, t), R for all t ∈ [t , ∞), where x(ω, t ) = x with probability 1 for some x ∈ n, and δ > 0. 0 R 0 0 0 Here, the matrix L ∈ n×n is symmetric and positive semideﬁnite, and the matrix- R valued function Σ : [t , ∞) → n×m is continuous. This dynamics corresponds to the 0 (cid:44) (cid:44) R SDE (2.1) with f(x, t) −δLx − ∇h(x) and G(x, t) I for all (x, t) ∈ n × [t , ∞). n 0 R Let x∗ ∈ n be the unique solution of the Karush-Kuhn-Tucker [2] condition δLx∗ = (cid:44) −∇h(x∗), corresponding to the unconstrained minimization of F(x) δxTLx + h(x). R R 2 (cid:44) Consider then the candidate Lyapunov function V ∈ C2( n; ) given by V(x) R ≥ 0 1(x − x∗)T(x − x∗). Using (2.2), we obtain that, for all x ∈ n, 2 (cid:16) (cid:17) (cid:16) (cid:17) L[V](x, t) = −(x − x∗)T δLx + ∇h(x) + 1 trace Σ(t)TΣ(t) 2 (cid:16) (cid:17) = −δ(x − x∗)TL(x − x∗) − (x − x∗)T ∇h(x) − ∇h(x∗) + 1|Σ(t)|2 2 F ≤ −γ((cid:107)x − x∗(cid:107)2) + 1|Σ(t)|2 . 2 2 F 8 ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",46.46554424299984,1115,False,False,0.6298607777244359,0.6182266009852216,0.517948717948718,0.4975369458128079,0.507537688442211,406,390,
+text,Sim__110.tar_1408.6775.gz_Eulerblowup-final_24_ori,/kaggle/working/oprb_test/text/img/Sim__110.tar_1408.6775.gz_Eulerblowup-final_24_ori.jpg,/kaggle/working/oprb_test/text/gt/Sim__110.tar_1408.6775.gz_Eulerblowup-final_24_ori.txt,129841,Sim,N/A,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"Therefore,
+\begin{equation}
+\frac{a_{0}}{a_{2}}(x,t)\leq N^{2}_{\alpha,\beta},\ \forall(x,t)\in\Omega_{\alpha,\beta,T}.
+\tag{3.40}
+\end{equation}
+
+Furthermore, we define
+\begin{equation}
+\widetilde{Y}:=\mathop{\inf}\limits_{x\in[\alpha,\beta]}\Bigl\{N_{\alpha,\beta},\
+\sup\limits_{x\in[\alpha,\beta]}\{y(x,0)\}\Bigr\},
+\tag{3.41}
+\end{equation}
+\begin{equation}
+\widetilde{Q}:=\max\Bigl\{N_{\alpha,\beta},\ \sup\limits_{x\in[\alpha,\beta]}\{\mathop{\inf}\limits_{y\in[0]}0\}\Bigr\}.
+\end{equation}
+
+It is now clear that, the same method used in the proof of Lemma 3.7 gives
+
+Lemma 3.11. Let $(\tau(x,t),u(x,t),S(x))$ be a $C^1$ solution of (3.1) defined in $\Omega_{\alpha,\beta,T}$, with initial data $(\tau_0(x),u_0(x),S_0(x))$ satisfying conditions in Assumption 3.1. If $1<\gamma<3$, then for any $(x,t)\in\Omega_{\alpha,\beta,T}$, there is a positive constant $\widetilde{K}_6$ depending only on $\gamma$ and $M_U$, such that
+\begin{equation}
+\tau(x,t)\leq\bigl[\tau_0^{\frac{3-\gamma}{\gamma}}(x)+\widetilde{K}_6(\widetilde{Y}+\widetilde{Q})t\bigr]^{\frac{4}{3-\gamma}}.
+\end{equation}
+
+Therefore, we have the following estimate on $a_2$ for any $(x,t)\in\Omega_{\alpha,\beta,T}$
+\begin{equation}
+a_2(x,t)\geq\begin{cases}
+K_\epsilon^{}\bigl[\frac{\gamma+1}{2(\gamma-1)}\bigr]\ M_L^{\frac{3(3-\gamma)}{2(3-\gamma-1)}}\ E_U^{\frac{2(3-\gamma-1)}{3-\gamma}}:=K_8, & \text{if }\gamma\geq3,\\
+K_\gamma^{}\bigl[M_2^{\frac{3-\gamma}{2}}+\widetilde{K}_6(\widetilde{Y}+\widetilde{Q})t\bigr]^{-1}, & \text{if }1<\gamma<3.
+\end{cases}
+\tag{3.42}
+\end{equation}
+where
+\begin{equation}
+K_7^{}=K_\epsilon^{}\bigl[\frac{\gamma+1}{2(\gamma-1)}\bigr]\ M_L^{\frac{3(3-\gamma)}{2(3-\gamma-1)}}\ (\frac{2\sqrt{\gamma}}{\gamma-1})^{\frac{3-\gamma}{2}}.
+\end{equation}
+We further introduce the following constants $K_9$ and $K_{10}$ by
+\begin{equation}
+K_9=\widetilde{K}_6(\widetilde{Y}+\widetilde{Q})M_2^{\frac{3-\gamma}{2}},\quad K_{10}=K_7M_2^{\frac{\gamma-3}{4}},
+\tag{3.43}
+\end{equation}
+so that
+\begin{equation}
+a_2\geq K_{10}[1+K_9t]^{-1},\ \text{if }1<\gamma<3.
+\tag{3.44}
+\end{equation}
+We introduce below constant to assist the measurement on the non-linear compression. Let positive constant $B_{\alpha,\beta}$ be a solution of
+\begin{equation}
+\frac{B_{\alpha,\beta}(2+B_{\alpha,\beta})}{(1+B_{\alpha,\beta})}\geq\begin{cases}
+(K_S^{}\ N_{\alpha,\beta}T_{\alpha,\beta})^{-1}, & \gamma\geq3,\\
+\Bigl(\frac{K_{\beta}^{\frac{3-\gamma}{2}}}{K_S^{}\ }\ N_{\alpha,\beta}\ \ln(1+K_9T_{\alpha,\beta})\Bigr)^{-1}, & 1<\gamma<3.
+\end{cases}
+\tag{3.45}
+\end{equation}
+
+Theorem 3.12. Assume the initial data $(\tau_0,u_0,S_0)(x)$ satisfy conditions in Assumption 3.1. If there exists some interval $(\alpha,\beta)$ such that the initial data satisfy
+\begin{equation}
+\inf\limits_{x\in[\alpha,\beta]}\{y(x,0),q(x,0)\}<-N_{\alpha,\beta}(1+B_{\alpha,\beta}),
+\tag{3.46}
+\end{equation}
+then $|u_x|$ and/or $|\tau_x|$ blow up in finite time.","SINGULARITY FORMATION FOR COMPRESSIBLE EULER EQUATIONS 25 Therefore, a ≤ ∀ ∈ 0 (x, t) N2 , (x, t) Ω . (3.40) a (cid:110) α,β α,β,T(cid:111) (cid:101) 2 Furthermore, we deﬁne (cid:110) { }(cid:111) Y(cid:101) := max Nα,β, ∈sup y(x, 0) , x [α,β] (3.41) { } Q := max N , sup q(x, 0) . α,β ∈ x [α,β] It is now clear that, the same method used in the proof of Lemma 3.7 gives Lemma 3.11. Let (τ(x, t), u(x, t), S(x)) be a C1 solution of (3.1) deﬁned in Ω ,(cid:101)with initial data (τ (x), u (x), S (x)) satisfying conditions in As- α,β,T 0 0 0 ∈ sumption 3.1. If 1 < γ < 3,(cid:2)then for any (x, t) Ωα(cid:3),β,T , there is a positive (cid:101) (cid:101) (cid:101) constant K depending only on γ and M , such that 6 U ≤ 3−γ −4  τ(x, t) τ0 4 (x) + K6(Y + Q)t 3 γ . ∈  Therefore, we have the following e(cid:101)stimate on a for any (x, t) Ω 2 α,β,T  (cid:2) − − (cid:3) 3(cid:101)(3 −γ(cid:101)) (cid:101)3 −γ ≥ ≥ K γ+−1 M 2(3γ 1) E 2(γ 1) := K , if γ 3, a2(x, t) c 2(γ 3−1)γ L U −1 8 (3.42) K M 4 + K (Y + Q)t , if 1 < γ < 3. 7 2 6 where K7 = Kc 2(γγ+−11) ML23((33γ−−γ1)) (2γ√−K1γ )2(3γ−−γ1) . (cid:101) (cid:101) (cid:101) We further introduce the following constants K and K by 9 10 − − γ 3 γ 3 K = K (Y + Q)M 4 , K = K M 4 , (3.43) 9 6 2 10 7 2 so that ≥ − a K [1 + K t] 1, if 1 < γ < 3. (3.44) 2 10 9 We introduce another below constant to assist the measurement on the non-  linear compression. Let positive constant B be a solution of α,β (cid:16) (cid:17) (K N T )−1 , γ ≥ 3 , B (2 + B ) ≥ 8 α,β α,β α,β α,β − (3.45) (1 + Bα,β) K10 N ln(1 + K T ) 1 , 1 < γ < 3 . K9 α,β 9 α,β Theorem 3.12. Assume the initial data (τ , u , S )(x) satisfy conditions 0 0 0 in Assumption 3.1. If there exists some interval (α, β) such that the initial data satisfy { } − inf y(x, 0), q(x, 0) < N (1 + B ) , (3.46) ∈ α,β α,β x [α,β] | | | | then u and/or τ blow up in ﬁnite time. x x ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",51.30476328699979,1238,False,False,1.0024354603019971,0.7467248908296943,0.5576923076923077,0.25327510917030566,0.3483483483483484,458,208,
+nontext,Black_Ink__0p5pct__1.tar_1401.0220.gz_Trees_in_Sparse_Graphs_30_ori,/kaggle/working/oprb_test/nontext/img/Black_Ink__0p5pct__1.tar_1401.0220.gz_Trees_in_Sparse_Graphs_30_ori.jpg,/kaggle/working/oprb_test/nontext/gt/Black_Ink__0p5pct__1.tar_1401.0220.gz_Trees_in_Sparse_Graphs_30_ori.txt,130033,Black_Ink,0p5pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"TREES IN RANDOM SPARSE GRAPHS WITH A GIVEN DEGREE SEQUENCE 31
+
+Figure 3.1. The process of changing a weighted bipartite graph to a bipartite graph with weights in {0, 1}.
+
+[Graph]
+
+The figure on the upper left hand side shows the live edges of a bipartite graph on 7 vertices. We pick a loop that is shown in green, and change the weights on it.
+
+We add 0.2 to the weights of edges (1,5) and (3,6), and subtract 0.2 from w((5,3)) and w((6,1)). Now, the edge (1,6) dies and we get the figure on the upper right hand side. Since we have no other loops, we choose the biggest path that is shown in green. If we add and subtract 0.1 to and from the weights of edges of this path alternatively, we get the third graph, where the edge (3,7) becomes dead.
+
+If G1 ∪ G2 is the union of edges of the two graphs G1 and G2, and the graph ∅A is a graph on vertices of A with no edges.
+
+We actually prove the above theorem for A = I[10] and B = [n] \ I[10], where Iα, for any α > 0, is defined as
+
+Iα := {i | di ≤ logα(n)}.
+
+Our proof has two steps. First, we build the deterministic graph T, and then we show that it can be extended to a graph with an almost given degree sequence with high probability.
+
+Lemma 3.19. Let us define
+
+D(i,A) := ∑j∈A\{i} pij,
+
+where i ∈ [n] and A is a subset of [n] = {1, …, n}. Then, for every A ⊆ [n], there is a bipartite graph T with vertex sets A and B = [n] \ A, and edges inside Ed(A,B) such that
+
+a)
+
+bi ∈ { [D(i,B)] , [D(i,B)] + 1 }, where i ∈ A.","TREES IN RANDOM SPARSE GRAPHS WITH A GIVEN DEGREE SEQUENCE 31 Figure 3.1. The process of changing a weighted bipartite graph { } to a bipartite graph with weights in 0, 1 . The ﬁgure on the upper left hand side shows the live edges of a bipartite graph on 7 vertices. We pick a loop that is shown in green, and change the weights on it. (cid:104) (cid:105) (cid:104) (cid:105) We add 0.2 to the weights of edges 1, 5 and 3, 6 , and subtract 0.2 from (cid:104) (cid:105) (cid:104) (cid:105) (cid:104) (cid:105) w ( 5, 3 ) and w ( 6, 1 ). Now, the edge 1, 6 dies and we get the ﬁgure on the upper right hand side. Since we have no other loops, we choose the biggest path that is shown in green. If we add and subtract 0.1 to and from the weights of (cid:104) (cid:105) edges of this path alternatively, we get the third graph, where the edge 3, 7 becomes dead. ∪ ∅ Here G G is the union of edges of the two graphs G and G , and the graph 1 2 1 2 A is a graph on vertices of A with no edges. \ We actually prove the above theorem for A = I and B = [n] I , where I , 10 10 α for any α > 0, is deﬁned as (cid:8) (cid:12) (cid:9)a1 a1 (cid:12) ≤ (3.25) I := i d logα(n) . α i Our proof has two steps. First, we build the deterministic graph T, and then we show that it can be extended to a graph with an almost given degree sequence with high probability. (cid:88) Lemma 3.19. Let us deﬁne (cid:101) D (i, A) := p , ij ∈ \{ } j A i ∈ { · · · } ⊆ where i [n] and A is a subset of [n] = 1, , n . Then, for every A [n], there \ is a bipartite graph T with vertex sets A and B = [n] A, and edges inside Ed(A, B) such that a) ∈ {(cid:98) (cid:99) (cid:98) (cid:99) } ∈ (3.26) b D (i, B) , D (i, B) + 1 , where i A, i ##LTFigure## ##LTLine## ##LTLine##",51.30476328699979,462,False,False,0.22878440366972477,0.3193717277486911,0.8852459016393442,0.7068062827225131,0.7860262008733625,382,305,
+text,White_Whitener__2p0pct__105.tar_1507.02096.gz_hg-draft-v2_26_ori,/kaggle/working/oprb_test/text/img/White_Whitener__2p0pct__105.tar_1507.02096.gz_hg-draft-v2_26_ori.jpg,/kaggle/working/oprb_test/text/gt/White_Whitener__2p0pct__105.tar_1507.02096.gz_hg-draft-v2_26_ori.txt,130119,White_Whitener,2p0pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"The genus one free energies (both standard and refined) have been obtained in [27]. The (standard) genus one free energy is given by
+
+\[ F_1(t_1,t_2) = -\frac{1}{12} \log \left( \Delta z_1^{38/5} z_2^{39/5} \right) - \frac{1}{2} \log \det(J_{t_1}) \]
+
+where
+
+\[ J_{ij} = \frac{\partial z_i}{\partial z_j} \]
+
+is the Jacobian of the mirror map, and the discriminant (4.7). One finds, by explicit expansion,
+
+\[ F_1(t_1,t_2) = \frac{2t_1}{15} + \frac{3t_2}{20} + \frac{Q_2}{6} - \frac{3Q_1^2}{8} + \frac{Q_1 Q_2}{3} - \frac{Q_2^2}{12} + \cdots \]
+
+Similarly, one finds the NS refined free energy,
+
+\[ F_1^\text{NS}(t_1,t_2) = -\frac{1}{24} \log \left( \Delta z_1^{-2} z_2^3 \right), \]
+
+which has the expansion
+
+\[ F_1^\text{NS}(t_1,t_2) = -\frac{t_1}{12} - \frac{t_2}{8} - \frac{7Q_1}{8} + \frac{Q_2}{6} + \frac{129Q_1^2}{16} - \frac{5Q_1 Q_2}{6} + \frac{Q_2^2}{12} + \cdots. \]
+
+Higher genus free energies, as well as higher \( F_1^\text{NS}(t_1,t_2) \), have been determined in [27] up to order 3. We will however not use them in this paper.
+
+**4.2 The generalized spectral determinant**
+
+The resolved \(\mathbb{C}^3/\mathbb{Z}_5\) geometry involves two canonical operators, obtained by Weyl's quantization of (2.34). They read,
+
+\[ \mathsf{O}_1 = \mathrm{e}^x + \mathrm{e}^y + \mathrm{e}^{-2x-2y} + x_3 \mathrm{e}^{-x-y} = \mathsf{O}_{2,2} + x_3 \mathrm{e}^{-x-y}, \]
+\[ \mathsf{O}_2 = \mathrm{e}^x + \mathrm{e}^y + \mathrm{e}^{-3x-y} + x_0 \mathrm{e}^{-x} = \mathsf{O}_{3,1} + x_0 \mathrm{e}^{-x}. \]
+
+As we have seen in section (), the generalized spectral determinant can be expressed in many ways. A particularly useful representation in this geometry comes from (2.73), and we find
+
+\[ \Xi(x_0,x_3;\hbar) = \det \left( 1 + x_0 \left( \mathsf{O}_{2,2} + x_3 \mathsf{P}_{12} \right)^{-1} \right) \det \left( 1 + x_3 \mathsf{O}_{3,1}^{-1} \right) \]
+\[ = \det \left( 1 + x_3 \left( \mathsf{O}_{3,1} + x_0 \mathsf{P}_{21} \right)^{-1} \right) \det \left( 1 + x_0 \mathsf{O}_{2,2}^{-1} \right). \]
+
+In particular, we have
+
+\[ \det \left( 1 + x_0 \left( \mathsf{O}_{2,2} + x_3 \mathsf{P}_{12} \right)^{-1} \right) = \frac{\Xi(x_0,x_3;\hbar)}{\Xi(0,x_3;\hbar)}, \]
+\[ \det \left( 1 + x_3 \left( \mathsf{O}_{3,1} + x_0 \mathsf{P}_{21} \right)^{-1} \right) = \frac{\Xi(x_0,x_3;\hbar)}{\Xi(x_0,0;\hbar)}. \]
+
+The defining formula for the spectral determinant is (2.54). For convenience, we will choose as our reference operator \(\mathsf{O}_{2,2}\). We will choose \(j=2\) in (2.54)). The relevant operators are then,
+
+\[ \mathsf{A}_{21} = \rho_{3,1} \mathsf{P}_{21}, \quad \mathsf{A}_{22} = \rho_{3,1}, \]","The genus one free energies (both standard and reﬁned) have been obtained in [27]. The (cid:16) (cid:17) (standard) genus one free energy is given by − 1 − 1 38/5 39/5 F (t , t ) = log ∆z z log det(J ), (4.18) 1 1 2 12 1 2 2 ij where ∂t i J = (4.19) ij ∂z j is the Jacobian of the mirror map, and ∆ is the discriminant (4.7). One ﬁnds, by explicit expansion, 2t 3t Q − Q − 3Q2 Q Q − Q2 · · · F (t , t ) = 1 + 2 + 1 2 1 + 1 2 2 + (4.20) 1 1 2 15 20 4 6 8 3 12 (cid:0) (cid:1) Similarly, one ﬁnds the NS reﬁned free energy, − 1 − − F NS(t , t ) = log ∆z 2z 3 , (4.21) 1 1 2 24 1 2 which has the expansion − t − t − 7Q Q 129Q2 − 5Q Q Q2 · · · F NS(t , t ) = 1 2 1 + 2 + 1 1 2 + 2 + . (4.22) 1 1 2 12 8 8 6 16 6 12 Higher genus free energies, as well as higher F NS(t , t ), have been determined in [27] up to order n 1 2 3. We will however not use them in this paper. 4.2 The generalized spectral determinant C Z The resolved 3/ geometry involves two canonical operators, obtained by Weyl’s quanti- 5 zation of (2.34). They read, − − − − − − O = ex + ey + e 2x 2y + x e x y = O + x e x y, 1 3 2,2 3 − − − − (4.23) O = ex + ey + e 3x y + x e x = O + x e x. 2 0 3,1 0 As we have seen in section (), the(cid:16)generalized spectral det(cid:17)ermin(cid:16)ant can be(cid:17)expressed in many ways. A particularly useful representation in this geometry comes from (2.73), and we ﬁnd (cid:126) (cid:16) − (cid:17) (cid:16) − (cid:17) Ξ(x , x ; ) = det 1 + x (O + x P ) 1 det 1 + x O 1 0 3 0 2,2 3 12 3 3,1 (4.24) − − = det 1 + x (O + x P ) 1 det 1 + x O 1 . 3 3,1 0 21 0 2,2 (cid:16) (cid:17) In particular, we have (cid:126) det (cid:16)1 + x0 (O2,2 + x3P12)−1(cid:17) = Ξ(x0, x3;(cid:126) ), Ξ(0, x ; ) 3 (cid:126) (4.25) − Ξ(x , x ; ) det 1 + x3 (O3,1 + x0P21) 1 = 0 3 (cid:126) . Ξ(x , 0; ) 0 The deﬁning formula for the generalized spectral determinant is (2.54). For convenience, we will choose as our reference operator O (i.e. we will choose j = 2 in (2.54)). The relevant operators 3,1 are then, A = ρ P , A = ρ , (4.26) 21 3,1 21 22 3,1 – 26 – ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",46.542184739500044,1125,False,False,0.6653456627036548,0.6616822429906543,0.5586592178770949,0.37383177570093457,0.4479283314669653,535,358,
+text,Through_Stamp__111.tar_1409.0227.gz_neural_networks22_9_ori,/kaggle/working/oprb_test/text/img/Through_Stamp__111.tar_1409.0227.gz_neural_networks22_9_ori.jpg,/kaggle/working/oprb_test/text/gt/Through_Stamp__111.tar_1409.0227.gz_neural_networks22_9_ori.txt,130129,Through_Stamp,N/A,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"f_{k+1} \geq \frac{1}{2} \log \cosh \left\{ h + \beta J \left[ m(2^{(k+1)(1-2\sigma)}) + m_1 \left( \sum_{l=1}^k 2^{l(1-2\sigma)} - \sum_{l=1}^{k+1} 2^{-2l\sigma} \right) \right] \right\}
++
+\frac{1}{2} \log \cosh \left\{ h + \beta J \left[ m(2^{(k+1)(1-2\sigma)}) + m_2 \left( \sum_{l=1}^k 2^{l(1-2\sigma)} - \sum_{l=1}^{k+1} 2^{-2l\sigma} \right) \right] \right\}
+-
+\frac{\beta J}{2} \left[ \left( \sum_{l=1}^k 2^{l(1-2\sigma)} - \sum_{l=1}^{k+1} 2^{-2l\sigma} \right) \left( \frac{m_1^2 + m_2^2}{2} \right) - 2^{(k+1)(1-2\sigma)} m^2 \right]
++
+\log 2.
+
+Notice that, thanks to the gauge symmetry S_i \rightarrow -S_i, the state considered mirrors the parallel retrieval of two patterns in the Hopfield counterpart. Identifying m_1 = m_2 = m we recover the previous bound as expected, and, quite remarkably, in the thermodynamic limit the two free energies assume the same values, thus serial and parallel retrieval are both equally accomplished by the network. Imposing thermodynamic stability we obtain the following self-consistencies
+
+m^2 = \tanh h + 2\beta J \left( (\xi_{i,j})^2 - (\xi_{i,j}^*)^2 \right)
+
+whose behavior is depicted in Fig. 2.
+
+2.2 Serial versus parallel retrieval in Hopfield hierarchical model
+
+Guided by the ferromagnetic model just described, we now turn to the hierarchical Hopfield model (HHM) and start its analysis from a statistical mechanical perspective, namely we infer the thermodynamic behavior of a system described by the following recursive Hamiltonian
+
+H_{k+1}^{HHM}(S|\xi,\sigma) &= H_k^{HHM}(S_1|\xi,\sigma) + H_k^{HHM}(S_2|\xi,\sigma)
+-
+\frac{1}{2} \frac{1}{2^{2\sigma(k+1)}} \sum_{\mu=1}^p \sum_{i,j} \xi_i^\mu \xi_j^\mu \sigma_i \sigma_j.
+
+To this task, we introduce suitably p Mattis magnetizations (or Mattis overlaps), over the whole system, as
+
+m^\mu = \frac{1}{2^{k+1}} \sum_{i=1}^{2^{k+1}} \xi_i^\mu S_i, \; \mu \in [1,p].
+
+Even in this context, the definition above can account for the state of inner clusters by the sum over the (pertinent) spins. For instance, focusing on the two larger communities we have the 2p Mattis magnetizations
+
+m_{left}^\mu = \frac{1}{2^k} \sum_{i=1}^{2^k} \xi_i^\mu S_i, \quad m_{right}^\mu = \frac{1}{2^k} \sum_{i=2^k+1}^{2^{k+1}} \xi_i^\mu S_i,","(cid:40) (cid:34) (cid:32) (cid:33)(cid:35)(cid:41) (cid:88) (cid:88) ≥ 1 (cid:40) (cid:34) (cid:32) k − k+1 (cid:33)(cid:35)(cid:41) fk+1 log cosh h + βJ m(2(k+1)(1−2σ)) + m1 (cid:88) 2l(1−2σ) (cid:88) 2−2lσ 2 l=1 l=1 + 1 lo(cid:34)g(cid:32)co(cid:88)sh h + βJ m(cid:88)(2(k+1)((cid:33)1−(cid:18)2σ)) + m2 (cid:19) k 2l(1−2σ) − k+1 2(cid:35)−2lσ 2 l=1 l=1 − βJ k − k+1 m2 + m2 − 2l(1−2σ) 2−2lσ 1 2 2(k+1)(1−2σ)m2 2 2 l=1 l=1 + log 2. (27) → − Notice that, thanks to the gauge simmetry S S , the state consid- i i ered mirrors the parallel retrieval of two patterns in the Hopﬁeld counterpart. Identifying m = m = m we recover the previous bound as expected, and, 1 2 quite remarkably, in the thermodynamic limit the two free energies assume the same values, thus serial and parallel retrieval are both equally accomplished by the network. Imposing thermodynamic stability we obtain the following self-consistencies − m = tanh(h + βJm (C C )), (28) 1,2 1,2 2σ−1 2σ whose behavior is depicted in Fig. 2. 2.2 Serial versus parallel retrieval in Hopﬁeld hierarchical model Guided by the ferromagnetic model just described, we now turn to the hierar- chical Hopﬁeld model (HHM) and start its analysis from a statistical mechanical perspective, namely we infer the thermodynamic behavior of a system described by the following recursive Hamiltonian | |(cid:88) (cid:88) | HHHM(S ξ, σ) = HHHM(S ξ, σ) + HHHM(S ξ, σ) (29) k+1 k 1 k 2 − 1 1 p 2k+1 ξµξµσ σ . 2 22σ(k+1) i j i j µ=1 i,j To this task, we introduce suitably p Mattis magnetizations (or Mattis over- laps), over the whole system, as (cid:88) 1 2k+1 ∈ mµ = ξµS , µ [1, p]. (30) 2k+1 i i i=1 Even in this context, the deﬁnition above can account for the state of inner clusters by the sum over the (pertinent) spins. For instance, focusing on the two larger communities we(cid:88)have the 2p Mattis magne(cid:88)tizations 2k 2k+1 1 1 mµ = ξµS , mµ = ξµS , (31) left 2k i i right 2k i i i=1 i=2k+1 10 ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",46.542184739500044,822,False,False,0.44498539435248297,0.5138888888888888,0.62751677852349,0.5194444444444445,0.5683890577507599,360,298,
+text,White_Burnt__2p0pct__103.tar_1408.3114.gz_MMS_MORALE_ZANELLA_CAPASSO_JAEGER_REVISED_3_9_ori,/kaggle/working/oprb_test/text/img/White_Burnt__2p0pct__103.tar_1408.3114.gz_MMS_MORALE_ZANELLA_CAPASSO_JAEGER_REVISED_3_9_ori.jpg,/kaggle/working/oprb_test/text/gt/White_Burnt__2p0pct__103.tar_1408.3114.gz_MMS_MORALE_ZANELLA_CAPASSO_JAEGER_REVISED_3_9_ori.txt,130389,White_Burnt,2p0pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"Stochastic Modelling and Simulation in Ion Channels
+
+10
+
+$\bar{H}_{L J}(r)=\varepsilon_{L J}\left[\left(\frac{\tilde{\epsilon}}{r}\right)^{12}-2\left(\frac{\tilde{\epsilon}}{r}\right)^{6}\right]$
+
+In (17), $\varepsilon_{L J}$ is the well depth (in m) and a measure of how strongly the two particles attract each other; $\tilde{\epsilon}$ is the distance at which the intermolecular potential between the two particles is zero; it gives a measurement of how close two nonbonding particles can get and is thus referred to as the van der Waals radius. Here we treat $\tilde{\epsilon}$ as the diameter of the ions, i.e., it is of same order of the van der Waals radius. Table 1 shows the size of some families of ions.
+
+Table 1: Van der Waals radii $\tilde{\epsilon}$ for some families of ions in picometers ($10^{-12}m$).
+
+If we consider the truncated Lennard-Jones potential (16) with a cutoff $x_c=\tilde{\epsilon}$, only the repelling part of the potential $\bar{H}_{IJ}$ is taken into account; indeed,
+
+$\bar{H}_{L J}(\tilde{\epsilon})=-\varepsilon_{L J},$
+
+and (16) becomes
+
+$\begin{aligned} H_{L J}(r) & =\left(\bar{H}_{L J}(r)+\varepsilon_{L J}\right) 1_{[0,\tilde{\epsilon}]}(r) \\ & =-\varepsilon_{L J}\left\{1-\left[\left(\frac{\tilde{\epsilon}}{r}\right)^{12}-2\left(\frac{\tilde{\epsilon}}{r}\right)^{6}\right]\right\} 1_{[0,\tilde{\epsilon}]}(r). \end{aligned}$
+
+The choice of $\varepsilon_{LJ}$ influences how much the potential $H_{LJ}$ tends to hard-sphere potential $H_{hs}$. For the truncated Lennard-Jones potential the choice $\varepsilon_{LJ}=1$ describes relatively ""soft"" molecules; that is, molecules can partially overlap during collisions, whereas if they are closer than $\tilde{\epsilon}$ they start to repel each other. By increasing $\varepsilon_{LJ}$, a hard-sphere behavior is mimicked.
+
+In Table 1 the value of the model parameters is listed, in the case of $K^{+}$. We observe that their order of magnitude may be very different; in particular, mass $m\sim O(10^{-26})$, while the friction term $m\gamma\sim O(10^{-12})$, the charge $q\sim O(10^{-19})$, and the interaction $\sim O(10^{-10})$.
+
+It is clear that in order to better manage System (6) and (9)-(10), a nondimensionalization procedure is needed.","Stochastic Modelling and Simulation in Ion Channels 10 (cid:34)(cid:18) (cid:19) (cid:18) (cid:19) (cid:35) (cid:101) (cid:15)˜ 12 − (cid:15)˜ 6 H (r) = ε 2 . (17) LJ LJ r r In (17), ε is the well depth (in m) and a measure of how strongly the two LJ particles attract each other; (cid:15)˜ is the distance at which the intermolecular po- tential between the two particles is zero; it gives a measurement of how close two nonbonding particles can get and is thus referred to as the van der Waals radius. Here we treat (cid:15)˜ as the diameter of the ions, i.e. it is of same order of the van der Waals radius. Table shows the size of some families of ions. Ions vdW radius Ca2+ 114 pm Na+ 116 pm K+ 152 pm − Cl 167 pm (cid:101) − Table 1: Van der Waals radii (cid:15) for some families of ions in picometers (10 12m). (cid:101) If we consider the truncated Lennard–Jones potential (16) with a cutoﬀ x = (cid:15)˜, c (cid:101) only the repelling part of the potential H is taken into account; indeed, IJ − H ((cid:15)˜) = ε , LJ LJ and (16) becomes (cid:16) (cid:17) (cid:101) (cid:40) (cid:34)(cid:18) (cid:19) (cid:18) (cid:19) (cid:35)(cid:41) H (r) = H (r) + ε 1 (r) (18) LJ LJ LJ (0,(cid:15)˜] − − (cid:15)˜ 12 − (cid:15)˜ 6 = ε 1 2 1 (r). LJ r r (0,(cid:15)˜] The choice of ε inﬂuences how much the potential H tends to hard-sphere LJ LJ potential H . For the truncated Lennard–Jones potential the choice ε = 1 hs LJ describes relatively “soft” molecules; that is, molecules can partially overlap during collisions, whereas if they are closer than (cid:15)˜ they start to repel each other. By increasing ε , a hard-sphere behavior is mimicked. LJ In Table the value of the model parameters is listed, in the case of K+. We observe that their order of magnitude may be very diﬀerent; in particu- ∼ − ∼ − lar, mass m O(10 26), while the friction term mγ O(10 12), the charge ∼ − ∼ − q O(10 19), and the interaction O(10 10). It is clear that in order to better manage System (6) and (9)-(10), a nondimen- sionalization procedure is needed. ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",28.775612003999868,689,False,False,0.4626547161758429,0.45083932853717024,0.823943661971831,0.5611510791366906,0.6676176890156917,417,284,
+text,White_Burnt__2p0pct__102.tar_1606.00226.gz_crowdsourcing_arxiv_14_ori,/kaggle/working/oprb_test/text/img/White_Burnt__2p0pct__102.tar_1606.00226.gz_crowdsourcing_arxiv_14_ori.jpg,/kaggle/working/oprb_test/text/gt/White_Burnt__2p0pct__102.tar_1606.00226.gz_crowdsourcing_arxiv_14_ori.txt,130415,White_Burnt,2p0pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"for clarity. Consider λ ∈ R and:
+ln(EU(eλZ|Vi)) = ln(EU(eλUiVi∑j≠iUjVj/Nj|Vi))
+= ∑j≠i ln(EU(eλUiVjVj/Nj|Vi))
+≤ ∑j≠i ln(EU(eλUiVjθj/Nj + λ2UiUj/(2Nj2)|Vi))
+= λ2∑j≠i UjUj/2Nj2 + ln(EU(eλUiVi∑j≠iUjθj/Nj|Vi)),
+using the independence of V1,...,Vn, and the fact that if Y is a random variable with |Y| ≤ 1, then ln(Ex(eλY)) ≤ λE(Y) + λ2/2 by Hoeffding's lemma. Taking expectation over Vi:
+ln(EU(eλUiVi∑j≠iUjθj/Nj)) ≤ λ∑j≠i UjUjθj/Nj + λ22 (∑j≠i UjUjθj/Nj)2,
+we have used Hoeffding's lemma again. Putting it together, we have proven:
+ln(EU(eλZ)) ≤ λ∑j≠i UjUjθj/Nj + λ22 (∑j≠i UjUjθj/Nj)2.
+Define N = minj≠i Nj, S = ∑s=1t (∑j≠i Ui(s)Uj(s)θj)2 and σ2 = (n−1)N+S/N2. It is noted that N, S and σ2 depend on (Uj(t))j,t but not on (Vj(t))j,t.
+
+Using independence,
+ln(EU(eλZ)) = ∑s=1l ln(EU(eλZ(s))),
+≤ λE(Z) + λ22 (∑j≠i 1/Nj + ∑s=1l (∑j≠i Uj(s)Uj(s)θj/Nj)2),
+≤ λE(Z) + λ2σ22,
+where we used the fact that EU(Z) = θi ∑j≠iθj.
+
+Chernoff bound
+
+We now derive a Chernoff bound for Z̅. For all ε > 0, we have
+P_U(Z̅ − E(Z̅) ≥ ε) ≤ minλ≥0 e−λεEU(eλ(Z̅ − E(Z̅))) ≤ minλ≥0 e−λε + λ2σ2/2 = e−ε2/σ2,
+the minimum being attained at λ = 2ε/σ2.
+
+Controlling the fluctuations of σ2
+
+To remove the conditioning on U, so that we need to control the fluctuations of σ2, thus those of N and S. First consider N. Since Nj is the sum of t independent Bernoulli variables with expectation α2, we have by Lemma [7]:
+P(Nj ≤ α2t/2) ≤ e−tα2/8.
+Using a union bound,
+P(N ≤ α2t/2) ≤ ∑j≠i P(Nj ≤ α2t/2) ≤ (n−1)e−tα2/8.","for clarity. Consider λ ∈ R and: (cid:80) (cid:88) E | E | ln( U(eλZ Vi)) = ln( U(eλUiVi j(cid:54)=i UjVj/Nj Vi)) = (cid:88) ln(E (eλUiUjViVj/Nj|V )) U i (cid:54) j=i ≤ (cid:88)ln(EU(eλUiUjViθj/Nj+λ2UiUj/(2Nj2)|Vi)) (cid:54) (cid:80) j=i = λ2 j(cid:54)=i U2NiUj2j + ln(EU(eλUiVi j(cid:54)=i Ujθj/Nj|Vi)), | | ≤ usinEg the ind≤epenEdence of V1, ..., Vn, and the fact that, if Y is a random variable with Y 1, then ln( (eλY )) λ (Y ) + λ2/2 by Hoeffding’s l(cid:88)emma. Taking expectat(cid:88)ion over V : i (cid:80)   2 ln(EU(eλUiVi j(cid:54)=i Ujθj/Nj)) ≤ λ (cid:54) UiUNjjθiθj + λ22 (cid:54) UiNUjjθj , j=i j=i     where we have used Hoeffding(cid:88)’s lemma once again. P(cid:88)utting it togeth(cid:88)er, we have proven:       2 ln(E (eλZ)) ≤ λ UiUjθiθj + λ2 UiUj + UiUjθj . U (cid:80)j(cid:54)=i (cid:16)N(cid:80)j 2 j(cid:54)=i N(cid:17) j2 j(cid:54)=i Nj 2 − Deﬁne N = min (cid:54) N , S = t (cid:54) U (s)U (s)θ and σ2 = (n 1)N+S . It is noted that j=i j s=1 j=i i j j N2 N, S and σ2 depend on (U (t)) but not on (V (t)) . j j,t j j,t Using independence, (cid:88) t ln(E (eλZ¯)) = ln(E (eλZ(s))),    U U (cid:88) (cid:88) (cid:88) s=1     2 ≤ λE(Z¯) + λ2 1 + t Ui(s)Uj(s)θj , 2 (cid:54) Nj (cid:54) Nj j=i s=1 j=i ≤ λE(Z¯) + λ2σ2 , (cid:80) 2 where we used the fact that E (Z¯) = E(Z¯) = θ (cid:54) θ . U i j=i j Chernoff bound We now derive a Chernoff bound for Z¯. For all ε > 0, we have P (Z¯ − E(Z¯) ≥ ε) ≤ min e−λεE (eλ(Z¯−E(Z¯))) ≤ min e−λε+λ2σ2/2 = e−ε2/σ2, U ≥ U ≥ λ 0 λ 0 the minimum being attained for λ = 2ε/σ2. Controlling the ﬂuctuations of σ2 To remove the conditioning on U, so that we need to control the ﬂuctuations of σ2, thus those of N and S. First consider N. Since N is the sum of t independent Bernoulli variables with expectation j α2, we have by Lemma 7, P(N(cid:88)j ≤ α2t/2) ≤ e−tα82 . Using a union bound, P(N ≤ α2t/2) ≤ P(Nj ≤ α2t/2) ≤ (n − 1)e−tα82 . (cid:54) j=i 15 ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",28.775612003999868,706,False,False,0.4192488262910798,0.6024096385542169,0.6932270916334662,0.41927710843373495,0.5225225225225225,415,251,
+nontext,Black_Ink__2p0pct__100.tar_1506.08661.gz_Response_Nonlinearity_13_ori,/kaggle/working/oprb_test/nontext/img/Black_Ink__2p0pct__100.tar_1506.08661.gz_Response_Nonlinearity_13_ori.jpg,/kaggle/working/oprb_test/nontext/gt/Black_Ink__2p0pct__100.tar_1506.08661.gz_Response_Nonlinearity_13_ori.txt,130844,Black_Ink,2p0pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"WAE L BAHSOON, STEFANO GALATOLO, ISAIA NISOLI, AND XIAOLOU ZHOU
+
+14
+
+(a) A plot of of the invariant density
+
+(b) The computed linear response
+
+Figure 1. The computed response in the stochastic case, and a plot of the invariant density for the non-perturbed map.
+
+To compute the linear response we need to compute an approximation $f_{\eta}$ to $\gamma h^{\prime}$; to do so we use the discretization in Subsection . Let us choose $l=12$ and $\eta=524288$ both for the approximation of the density in $C^{2}$ and the computation of the linear response; we approximate the linear response by
+
+$\hat{h}_{appr}=\sum_{i=0}^{11} \mathcal{L}_{i} f_{\eta}$
+
+In figure 1 a plot of the invariant density and of the linear response of the map under stochastic perturbation are presented. We are going to estimate the error using the algorithm developed in the present paper (refer to Theorem 3.1 and the subsequent discussion):
+
+$\begin{aligned} & \left.\|\sum_{i=1}^{+\infty} \mathcal{L}^{\prime} \mathcal{L} h\|_{\infty}\right. \\ & +\left.\|\sum_{i=0}^{l-1} \mathcal{L}^{\prime} f_{\eta}-\sum_{i=0}^{l-1} \mathcal{L}_{i}^{\prime} f_{\eta}\|_{\infty}\right.+\left.\|\sum_{i=0}^{l-1} \mathcal{L}^{\prime}\left(f_{\eta}-\hat{L} h\right)\|_{\infty}\right. \end{aligned}$
+
+In the following subsections we are going to estimate the different summands separately.
+
+Remark 4.5. To do our validated numerics with SAGE [39] and the validated numerics packages shipped with it (the interface package is a binding to MPFI [37]), running either on local computers or on a cloud based version called SageMathCloud, https://sagemathcloud.com/.
+
+The discretized operators are computed using a rigorous interval Newton method [40], while the estimates for the norm of the discretized operators are made using Scipy [26], with rigorous error bounds on the error made during matrix-vector products.","14 WAEL BAHSOUN, STEFANO GALATOLO, ISAIA NISOLI, AND XIAOLONG NIU 1.01 0.15 1.005 0.1 1 0.05 0.995 0.2 0.4 0.6 0.8 1 0.99 -0.05 0.985 -0.1 0.98 -0.15 0 0.2 0.4 0.6 0.8 1 (a) A plot of of the invariant density (b) The computed linear response Figure 1. The computed response in the stochastic case, and a plot of the invariant density for the non-perturbed map. (cid:48) To compute the linear response we need to compute an approximation f to γh ; to η do so we use the discretization in Subsection . Let us choose l = 12 and η = 524288 both for the approximation of the density in C2 and the computation of the linear (cid:88) response; we approximate the linear response by 11 L hˆ = f . appr η η i=0 In ﬁgure 1 a plot of the invariant density and of the linear response of the map under stochastic perturbation are presented. We are going to estimate the error using the algorithm developed in the present paper (refer to Theorem 2.2 and the subsequent discussion): || (cid:88)− || ≤ (cid:88) (cid:88) (cid:88) hˆ hˆ ∞ appr ∞ ∗− ∗− ∗− || + L L || || l 1 L − l 1 L || || l 1 L − L || i ˆh ∞ + if i f ∞ + i(f ˆh) ∞. η η η η ∗ i=l i=0 i=0 i=0 In the following subsections we are going to estimate the diﬀerent summands sep- arately. Remark 4.5. To do our validated numerics we used SAGE [39] and the validated numerics packages shipped with it (the interval package is a binding to MPFI [37]), running either on locale computers or on a cloud based version called SageMath- Cloud, https://sagemathcloud.com/. The discretized operators are computed using a rigorous interval Newton method [40], while the estimates for the norm of the discretized operators are made using Scipy [26], with rigorous error bounds on the error made during matrix-vector products. ##LTFigure## ##LTFigure## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",22.880473916499795,556,False,False,0.6182273723770748,0.5344827586206896,0.8616600790513834,0.4698275862068966,0.608089260808926,464,253,
+nontext,White_Whitener__2p0pct__105.tar_1705.06176.gz_Zbmesons051517_13_ori,/kaggle/working/oprb_test/nontext/img/White_Whitener__2p0pct__105.tar_1705.06176.gz_Zbmesons051517_13_ori.jpg,/kaggle/working/oprb_test/nontext/gt/White_Whitener__2p0pct__105.tar_1705.06176.gz_Zbmesons051517_13_ori.txt,130904,White_Whitener,2p0pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"FIG. 4: Coupled integral equations for the amplitude T1 of ZiB scattering with incoming spin index i and isospin indices A, α, and the corresponding outgoing indices j and B, β.
+
+Using once more the short-hand notation
+
+(T1)jℓ(p) ∼ δjℓδkj + (T1)ℓik(q) + (Um)jℓ(T2)mk(q),
+
+(T2)ik(p) ∼ (Uj)ki + (Uj)rm(T1)lmk(q),
+
+this leads to the spin factors
+
+(T1)S=0(p) ∼ 1 + (T1)S=0(q),
+
+(T1)S=1(p) ∼ −1 − (T1)S=1(q) + √2(T2)S=1(q),
+
+(T2)S=1(p) ∼ √2 + √2(T1)S=1(q),
+
+(T1)S=2(p) ∼ 1 + (T1)S=2(q).
+
+expected, there is no T2 contribution to the S = 0 and S = 2 channel because scattered particles in this canal can only couple to a total spin of S = 1. The final integral equations for all six scattering channels are obtained by combining the spin factors in Eq. (41) with the isospin factors in Eq. (34). We do not explicitly write down the result of this straightforward procedure here.
+
+C. ZbB scattering
+
+The scattering process ZbB → ZiB has the same isospin structure as described in the previous sections. This yields the isospin factors (34) in the two amplitudes. Although the only spin channel is S = 1 and thus the projection operator is the same as in Sec., the vertices appearing in the amplitudes are different. This leads to different spin factors in these amplitudes. Applying the spin projection δmi(T1)iδjn ≡ (T1)S=1 to the first amplitude","i A j B i A ℓ C β T = T 1 2 α β α m γ j B i A j B i A k β i A ℓ C k β i A ℓ C k β T = + T + T 2 1 2 α k β α j B α γ j B α m γ j B (cid:48) FIG. 4: Coupled integral equations for the amplitude T of Z B scattering with incoming spin 1 b index i and isospin indices A, α, and the corresponding outgoing indices and j and B, β. Using once more the short-hand notation (T )j(cid:96)(p) ∼ δ δ + (T )(cid:96)j(q) + (U ) (T )m(q) , (39) 1 ik i(cid:96) kj 1 ik m j(cid:96) 2 ik (T )j (p) ∼ (U ) + (U ) (T )mr(q) , (40) 2 ik j ki j rm 1 ik this leads to the spin factors (T )S=0(p) ∼ 1 + (T )S=0(q) , 1 1 √ (T )S=1(p) ∼ −1 − (T )S=1(q) + 2 (T )S=1(q) , 1 1 2 √ √ (T )S=1(p) ∼ 2 + 2 (T )S=1(q) , 2 1 (T )S=2(p) ∼ 1 + (T )S=2(q) . (41) 1 1 As expected, there is no T contribution to the S = 0 and S = 2 channel because 2 the scattered particles in this cannel can only couple to a total spin of S = 1. The ﬁnal integral equations for all six scattering channels are obtained by combining the spin factors in Eq. (41) with the isospin factors in Eq. (34). We do not explicitly write down the result of this straightforward procedure here. (cid:48) C. Z B scattering b (cid:48) (cid:48) The scattering process Z B → Z B has the same isospin structure as described in the b b previous sections. This yields the isospin factors (34) in the two amplitudes shown in Fig. 4. Although the only spin channel is S = 1 and thus the projection operator is the same as in Sec. , the vertices appearing in the amplitudes are diﬀerent. This leads to diﬀerent spin factors in these amplitudes. Applying the spin projection δ (T )jδ ≡ (T )S=1 to the ﬁrst mi 1 i jn 1 amplitude 14 ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",22.880473916499795,429,False,False,0.5192527640106748,0.5783898305084746,0.8766519823788547,0.4216101694915254,0.5693848354792561,472,227,
+nontext,Sim__11.tar_1801.04496.gz_48ca_bb_v4_8_ori,/kaggle/working/oprb_test/nontext/img/Sim__11.tar_1801.04496.gz_48ca_bb_v4_8_ori.jpg,/kaggle/working/oprb_test/nontext/gt/Sim__11.tar_1801.04496.gz_48ca_bb_v4_8_ori.txt,130514,Sim,N/A,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"TABLE Same as Tables V, for the short-range contribution to the ηνβ̅β diagram, corresponding to the dimension 9 Lagrangian for the St-Ma set of Hamiltonians.
+
+SRC
+ηLNV | ε1 · 108 | ε2 | 1010 | |ε3RR(LLL)| · 109 | |ε5LR(RLz)| · 109 | |ε4| · 106 | |ε5| · 108 | |ηπN| · 109
+
+CD-Bonn 6.77 4.12 3.12 5.19 3.62 3.28 1.61
+AV-18 8.15 5.89 4.29 7.90 5.17 3.95 1.52
+
+M^2_{LNV} M^2_1 · 1013 M^2_2 · 108 M^2_{3/LLz(RRz)} · 1010 M^2_{3/LRz(RLz)} · 1011 M^2_4 · 1010 M^2_5 · 1012 M^2_{πN} · 1010
+
+48Ca 3.31 0.89 1.56 5.61 1.19 1.45 7.43
+76Ge 1.47 0.40 0.70 2.55 0.57 0.68 3.01
+82Se 5.38 1.46 2.56 9.26 1.96 2.36 11.3
+130Te 12.0 3.25 5.68 20.5 4.22 5.11 21.3
+136Xe 7.83 2.11 3.70 13.3 2.74 3.33 13.9
+
+48Ca 2.28 0.43 0.82 2.40 0.58 1.00 8.21
+76Ge 1.02 0.20 0.","9 TABLE VI. Same as Tables V, for the short-range contribution to the 0νββ diagram, corresponding to the dimension 9 Lagrangian for the St-Ma set of Hamiltonians. | | · | | · | | · | | · | | · | | · | | · SRC η ε 108 ε 1010 εRRz(LLz) 109 εLRz(RLz) 109 ε 109 ε 108 η 109 LNV 1 2 3 3 4 5 πN CD-Bonn 6.77 4.12 3.12 5.19 3.62 3.28 1.61 AV-18 8.15 5.89 4.29 7.90 5.17 3.95 1.52 M M · M · M · M · M · M · M · 2 2 1013 2 108 2 1010 2 1011 2 1010 2 1012 2 1010 LNV 1 2 3/LLz(RRz) 3/LRz(RLz) 4 5 πN 48Ca 3.31 0.89 1.56 5.61 1.19 1.45 7.43 76Ge 1.47 0.40 0.70 2.55 0.57 0.68 3.01 CD-Bonn 82Se 5.38 1.46 2.56 9.26 1.96 2.36 11.3 130Te 12.0 3.25 5.68 20.5 4.22 5.11 21.3 136Xe 7.83 2.11 3.70 13.3 2.74 3.33 13.9 48Ca 2.28 0.43 0.82 2.40 0.58 1.00 8.21 76Ge 1.02 0.20 0.37 1.11 0.28 0.47 3.33 AV-18 82Se 3.73 0.73 1.36 4.05 0.97 1.64 12.5 130Te 8.26 1.59 2.99 8.86 2.07 3.52 23.8 136Xe 5.41 1.04 1.95 5.75 1.34 2.30 15.5 · − T 10 26 T T T T T T T LNV 1 2 3/RRz(LLz) 3/LRz(RLz) 4 5 πN 48Ca 2.53 2.54 2.54 2.54 2.46 2.45 2.01 76Ge 5.68 5.61 5.62 5.58 5.18 5.25 4.96 CD-Bonn 82Se 1.56 1.54 1.55 1.54 1.50 1.51 1.32 130Te 0.70 0.70 0.70 0.69 0.69 0.70 0.70 48Ca 2.54 2.56 2.56 2.57 2.48 2.46 2.03 76Ge 5.67 5.57 5.59 5.52 5.14 5.24 4.99 AV-18 82Se 1.55 1.53 1.53 1.52 1.48 1.50 1.33 130Te 0.70 0.70 0.70 0.69 0.69 0.70 0.70 6 5 4 3 2 1 0 εV+A εV+A εS+P εTR η ε ε εRR εLR ε ε 0 -A S±P TR πν 1 2 0N 3 3 4 5 FIG. 2. Same as Fig. 1, but for the Strasbourg-Madrid choice of Hamiltonians. (cid:1) (cid:2) V (cid:0) (cid:3) V (cid:1) ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",62.52681876049974,554,False,False,0.7281927710843373,0.7309644670050761,0.8689655172413793,0.3197969543147208,0.46753246753246763,394,145,
+text,Black_Ink__1p0pct__10.tar_1601.04642.gz_gmgcbcla_11_ori,/kaggle/working/oprb_test/text/img/Black_Ink__1p0pct__10.tar_1601.04642.gz_gmgcbcla_11_ori.jpg,/kaggle/working/oprb_test/text/gt/Black_Ink__1p0pct__10.tar_1601.04642.gz_gmgcbcla_11_ori.txt,130561,Black_Ink,1p0pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"12
+
+G. SIMONS, C. TARDIF, D. WEHLAU
+
+(4)
+
+\(\left(\sum_{(u,v) \in A(H)}\left(X_{u, v}-X_{v, u}\right) \cdot(u, v)\right) / \theta(\mathcal{D})=0_{\mathcal{G}_{\mathcal{D}}(H)}\),
+
+and the \(\mathcal{D}\)-signature system is the system consisting of the flow constraints (1), the parity constraint (2) and the \(\mathcal{D}\)-signature constraint (4).
+
+Proposition 11. Let \(H\), \(H'\) be graphs such that there exists a homomorphism \(\psi: H \rightarrow H'\). If the \(\mathcal{D}\)-signature system has integer solutions on \(H\), then it has integer solutions on \(H'\).
+
+Proof. Observe that \(\hat{\psi}: A(H) \rightarrow A(H')\) defined by \(\hat{\psi}(u, v)=(\psi(u), \psi(v))\) extends to a group homomorphism of \(\mathbb{Z}^{A(H)}\) to \(\mathbb{Z}^{A(H')}\), which we also denote by \(\hat{\psi}\). We will show that \(\hat{\psi}\) maps \(0_{\mathbb{Z}^{A(H)}} / \theta(\mathcal{D})\) to \(0_{\mathbb{Z}^{A(H')}} / \theta(\mathcal{D})\). Indeed any generator of \(0_{\mathbb{Z}^{A(H)}} / \theta(\mathcal{D})\) is of the form \(\sum_{(u, v) \in A(D)} \phi(u, v) \cdot(f(u), f(v))\), where \((D, \phi)\) is in \(\mathcal{D}\) and \(f\) is a homomorphism of \(D\) in \(H\). It is mapped by \(\psi\) to \(\sum_{(u, v) \in A(D)} \phi(u, v) \cdot(\psi \circ f(u), \psi \circ f(v))\). The latter is in \(0_{\mathbb{Z}^{A(H')}} / \theta(\mathcal{D})\), since \(\psi \circ f\) is an homomorphism of \(D\) to \(H'\). Therefore \(\hat{\psi}\) induces a group homomorphism of \(\mathbb{Z}^{A(H)} / \theta(\mathcal{D})=\mathcal{G}_{\mathcal{D}}(H)\) to \(\mathbb{Z}^{A(H')} / \theta(\mathcal{D})=\mathcal{G}_{\mathcal{D}}(H')\), which we again call \(\hat{\psi}\).
+
+Now suppose that \(X_{u, v},(u, v) \in A(H)\) and \(N\) are solutions to the \(\mathcal{D}\)-signature system of \(H\). For \((u', v') \in A(H')\), put
+
+\(X_{u', v'}^{\prime}=\sum\{X_{u, v}: \psi(u, v)=u' \text { and } \psi(v)=v'\}\).
+
+Claim 1. \(X_{u', v'}^{\prime},(u', v') \in A(H')\) and \(N\) satisfy the flow constraint (1) on \(H'\).
+
+Indeed for \(u' \in V(H')\) we have
+
+\(\sum_{v' \in N_{H'}(u')} \left(X_{u', v'}^{\prime}-X_{v', u'}^{\prime}\right)=\sum_{u \in \psi^{-1}(u')} \sum_{v \in N_H(u)}\left(X_{u, v}-X_{v, u}\right)=0\).
+
+Claim 2. \(X_{u', v'}^{\prime},(u', v') \in A(H')\) and \(N\) satisfy the parity constraint (2) on \(H'\).
+
+Indeed we have
+
+\(\sum_{(u', v') \in A(H')} X_{u', v'}^{\prime}-2 N=\sum_{(u, v) \in A(H)} X_{u, v}-2 N=1\).
+
+Claim 3. \(X_{u', v'}^{\prime},(u', v') \in A(H')\) and \(N\) satisfy the \(\mathcal{D}\)-signature constraint (4) on \(H'\).
+
+Indeed since
+
+\(\left.\sum_{(u, v) \in A(H)}\left(X_{u, v}-X_{v, u}\right) \cdot(u, v)\right) / \theta(\mathcal{D})=0_{\mathbb{Z}^{V}(H)}\)
+
+and \(\hat{\psi}\) is a group homomorphism, we have
+
+\(\left(\sum_{(u, v) \in A(H)}\left(X_{u, v}-X_{v, u}\right) \cdot(\psi(u), \psi(v))\right) / \theta(\mathcal{D})=0_{\mathbb{Z}^{V}(H')}\).","12 G. SIMONS, C. TARDIF, D. WEHLAU   (cid:88)   − · D (4) (X X ) (u, v) /θ( ) = 0G , u,v v,u D(H) ∈ (u,v) A(H) D and the -signature system is the system consisting of the ﬂow constraints (1), D the parity constraint (2) and the -signature constraint (4). (cid:48) Proposition 11. Let H, H be graphs such that there exists a homomorphism → (cid:48) D ψ : H H . If the -signature system has integer solutions on H, then it has (cid:48) integer solutions on H . → (cid:48) Proof. First note that ψˆ : A(H) A(H ) deﬁned by ψˆ(u, v) = (ψ(u), ψ(v)) extends to a group homomo(cid:80)rphism of ZA(H) to ZA(H(cid:48)), which we also denote ψˆ. We will show that ψˆ maps 0Z /θ(D) to 0Z (cid:48) /θ(D). Inde(cid:80)ed any generator of D A(H) A(·H ) D 0Z /θ( ) is of the form ∈ φ(u, v) (f(u), f(v)), where (D, φ) is in A(H) (u,v) A(D) · and f is a homomorphism of D in H. It is mapped by ψ to ∈ φ(u, v) ◦ ◦ D ◦ (u,v) A(D) (ψ f(u), ψ f(v)). The latter is in 0Z (cid:48) /θ( ), since ψ f is a homomorphism of D to H(cid:48). Therefore ψˆ induces a grouAp(Hh)omomorphism of ZA(H)/θ(D) = GD(H) to ZA(H(cid:48))/θ(D) = GD (cid:48) , which we again call ψˆ. (H ) ∈ D Now suppose that X (cid:88), (u, v) A(H) and N are solutions to the -signature (cid:48) (cid:48)u,∈v (cid:48) system of H. For (u , v ) A(H ), put (cid:48) { (cid:48) (cid:48)} X (cid:48) (cid:48) = X : ψ(u, v) = u and ψ(v) = v . u ,v u,v (cid:48) (cid:48) (cid:48) ∈ (cid:48) (cid:48) Claim 1. X (cid:88)(cid:48) (cid:48), (u , v ) A(H ) and N s(cid:88)atisfy th(cid:88)e ﬂow constraint (1) on H . u ,v(cid:48) ∈ (cid:48) Indeed for u V (H ) we have (cid:48) − (cid:48) − (X (cid:48) (cid:48) X (cid:48) (cid:48)) = (X X ) = 0. u ,v v ,u u,v v,u v(cid:48)∈NH(cid:48)(u(cid:48)) u∈ψ−1(u(cid:48)) v∈NH(u) (cid:48) (cid:48) (cid:48) ∈ (cid:48) (cid:48) Claim 2. X (cid:48) (cid:48), (u (cid:88), v ) A(H ) and N satisf(cid:88)y the parity constraint (2) on H . u ,v Indeed we have (cid:48) − − X (cid:48) (cid:48) 2N = X 2N = 1. u ,v u,v (cid:48) (cid:48) ∈ (cid:48) ∈ (u ,v ) A(H ) (u,v) A(H) (cid:48) (cid:48) (cid:48) ∈ (cid:48) D Claim 3. X (cid:48) (cid:48), (u , v ) A(H ) and N satisfy the -signature constraint (4) on (cid:48) u ,v H .   (cid:88) Indeed since   − · D (X X ) (u, v) /θ( ) = 0G u,v v,u D(H) ∈ (u,v) A(H)   and ψˆ is a group (cid:88)homomorphism, we have   − · D (Xu,v Xv,u) (ψ(u), ψ(v)) /θ( ) = 0GD(H(cid:48)). ∈ (u,v) A(H)",62.52681876049974,1184,False,False,0.7275747508305648,0.6767676767676768,0.49570200573065903,0.34949494949494947,0.4099526066350711,495,349,
+nontext,White_Whitener__2p0pct__105.tar_1408.4154.gz_ABNraremutnum_arxiv_15_ori,/kaggle/working/oprb_test/nontext/img/White_Whitener__2p0pct__105.tar_1408.4154.gz_ABNraremutnum_arxiv_15_ori.jpg,/kaggle/working/oprb_test/nontext/gt/White_Whitener__2p0pct__105.tar_1408.4154.gz_ABNraremutnum_arxiv_15_ori.txt,131158,White_Whitener,2p0pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"A.L. AMADORI, M. BRIANI, R. NATALINI
+
+16
+
+Figure 5. Unfair mutation with γ₀ = 0.1 and x̄ = 0.2: solution value at point x = 0 as function of time. The red line is the theoretical asymptotic lower bound x̄ and the black one is the theoretical upper bound x̄/(1 - γ₀) given in Proposition 2.3. The green and the blue lines are the values obtained by the Adaptive grid and the Uniform grid respectively. The two schemes have been applied with Δxbig = 0.07. We then get with the adaptive grid a solution that meets the theoretical bounds.
+
+(a)
+
+(b)
+
+Figure 6. Coexistence region C₀ (unfair mutation). Plot of the numerical asymptotic equilibrium γ₀ → û(γ₀, 0), varying m₀ ∈ (0.05, s/f₀) for (a) s/f₀ = 0.4 and (b) s/f₀ = 0.8 respectively. We can observe that the asymptotic value is a continuous function with respect to γ₀, for any value of m₀.
+
+with αjα defined by 3.4.
+
+First we fix s = 1, s/f₀ = 0.3, and plot the asymptotic value ûγ₀,γ₁ in the plane (γ₀, γ₁) ∈ (0, 1)², assuming that the couple (m₀, m₁) takes values into the following set
+
+S = {(0.1, 0.1), (0.1, 0.9), (0.9, 0.1), (0.9, 0.9)}.
+
+All the graphs in Figure 9 show that the asymptotic value at x = 0 is a continuous function with respect the couple (γ₀, γ₁).","16 A.L. AMADORI, M. BRIANI, R. NATALINI Figure 5. Unfair mutation with γ = 0.1 and x¯ = 0.2: solution value 0 at point x = 0 as function of time. The red line is the theoretical asymptotic lower bound x¯ and the black one is the theoretical upper − bound x¯/(1 γ ) given in Proposition 2.3. The green and the blue 0 lines are the values obtained by the Adaptive grid and the Uniform grid respectively. The two schemes have been applied with ∆x = big 0.07. We then get with the adaptive grid a solution that meets the theoretical bounds. (a) (b) Figure 6. Coexistence region C (unfair mutation). Plot of the 0 (cid:55)→ ∈ numerical asymptotic equilibrium γ u¯(γ , 0), varying m 0 0 0 (0.05, s /f ) for (a) s /f = 0.4 and (b) s /f = 0.8 respectively. We 0 0 0 can observe that the asymptotic value is a continuous function with respect to γ , for any value of m . 0 0 with αn deﬁned by (3.4). j First we ﬁx s = 1, s /f = 0.3, and plot the asymptotic value u¯ in the plane ∈ 0 γ0,γ1 (γ , γ ) (0, 1)2, assuming that the couple (m , m ) takes values into the following 0 1 0 1 set { } S = (0.1, 0.1), (0.1, 0.9), (0.9, 0.1), (0.9, 0.9) . All the graphs in Figure 9 show that the asymptotic value at x = 0 is a continuous function with respect the couple (γ , γ ). 0 1 ##LTFigure## ##LTFigure## ##LTFigure##",43.02142744599996,409,False,False,0.11697247706422019,0.2898550724637681,0.8733624454148472,0.7246376811594203,0.7920792079207921,276,229,
+text,Through_Dust__0p5pct__106.tar_1606.02004.gz_Paper01-arXiv_32_ori,/kaggle/working/oprb_test/text/img/Through_Dust__0p5pct__106.tar_1606.02004.gz_Paper01-arXiv_32_ori.jpg,/kaggle/working/oprb_test/text/gt/Through_Dust__0p5pct__106.tar_1606.02004.gz_Paper01-arXiv_32_ori.txt,131237,Through_Dust,0p5pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"suppose that η and ν are in α−1Vj. Since Vj is a max-norm ball of radius ε we have
+
+∥α(η−ν)∥max=∥α(η)−α(ν)∥max≤diam(Vj)≤2ε
+
+By the supposed bound, we obtain
+
+∥η−ν∥≤max1≤i≤k|αi(η−ν)|+ε=∥α(η−ν)∥max+ε≤3ε.
+
+For each j ∈ {1, …, k}, select ηj ∈ α−1Vj and let Bj be the open ∥·∥-ball of radius 4ε centered at ηj. By the choice of radius, we see that α−1Vj ⊂ Bj. Therefore, (B1, …, Bk) is an open cover of U1 by balls of radius 4ε. Since ε > 0 was arbitrary, we conclude that U1 is totally bounded with respect to the metric induced by ∥·∥. Therefore, U is a compactly embedded subspace of the Banach space.
+
+Lemma 6.3. The space L is compactly embedded into H.
+
+Proof. Recall that L and H are respectively Lipschitz and Hölder functions on [0, 1]. The result is classical.
+
+Proof of Proposition 6.7. Fix ε > 0. Chose a set {w1, …, wm} ⊂ [p, q] that is ε/2-dense. Chose {ξ1, …, ξn} ⊂ L that is ε/2-dense in the unit ball of L with respect to ∥·∥H. Note that for all j ∈ {1, …, n}, ∥ξj∥H ≤ ∥ξj∥L ≤ 1.
+
+For η ∈ L with ∥η∥S < ∞, i ∈ {1, …, m}, and j ∈ {1, …, n}, define αij(η) = ∫01η(wi, y)ξj dy. These linear functionals are in Wn with norm at most 1. Therefore, the functionals αij are defined on the linear subspace S ⊂ W.
+
+For all η ∈ L with ∥η∥S < ∞, x ∈ [p, q], ψ ∈ L, i ∈ {1, …, m}, and j ∈ {1, …, n},
+
+∫01η(x, y)ψ(y)dy = ∫01η(x, y)[ψ − ξj](y)dy + ∫01[η(x, y) − η(wi, y)]ξj(y)dy + ∫01η(x, y)ξj(y)dy ≤ ∥η∥S∥ψ − ξj∥H + Lip∗(η)|x − wi| + |αij(η)|
+
+By selecting i so that wi and x are close, and selecting j so that ψ and ξj are close we see that
+
+∫01η(x, y)ψ(y)dy ≤ |αij(η)| + ε.
+
+Take a maximum over i ∈ {1, …, m} and j ∈ {1, …, n} on the right hand side of the inequality above, and a supremum over x ∈ [p, q] and ψ ∈ L with ∥ψ∥L ≤ 1 on the left hand side to obtain","− suppose that η and ν are in α 1V . Since V is a max-norm ball of radius (cid:15) we j j have (cid:107) − (cid:107) (cid:107) − (cid:107) ≤ ≤ α(η ν) = α(η) α(ν) diam(V ) 2(cid:15) max max j By the supposed bound, we obtain (cid:107) − (cid:107) ≤ | − | (cid:107) − (cid:107) ≤ η ν max α (η ν) + (cid:15) = α(η ν) + (cid:15) 3(cid:15). ≤ ≤ i max 1 i k ∈ { } ∈ − (cid:107) · (cid:107) For each j 1, . . . , k , select η α 1V and let B be the open -ball j j j − ⊂ of radius 4(cid:15) centered at η . By the choice of radius, we see that α 1V B . { } j j j Therefore, B , . . . , B is an open cover of U by balls of radius 4(cid:15). Since (cid:15) > 0 1 k 1 was arbitrary, we conclude that U is totally bounded with respect to the metric (cid:107)·(cid:107) 1 induced by . Therefore, U is a compactly embedded subspace of the Banach space. L H Lemma 6.3. The space is compactly embedded into . L H Proof. Recall that and are respectively Lipschitz and H¨older functions on [0, 1]. The result is classical. { } ⊂ Proof of Proposition 6.1. Fix (cid:15) > 0. Chose a set w , . . . , w [p, q] that { } ⊂ L 1 m L is (cid:15) -dense. Chose ξ , . . . , ξ that is (cid:15) -dense in the unit ball of with 2 (cid:107)·(cid:107) 1 n ∈ { 2 } (cid:107) (cid:107) ≤ (cid:107) (cid:107) ≤ respect to H. Note that for all j 1, . . . , n , ξ H ξ L 1. (cid:82) j j ∈ (cid:107) (cid:107) ∞ ∈ { } ∈ { } For η L with η S < , i 1, . . . , m , and j 1, . . . , n , deﬁne α (η) = W∗ ij 1 η(w , y) ξ dy. These linear functionals are in with norm at most 1. 0 i j S ⊂ W Therefore, the functionals α are deﬁned on the linear subspace . ij ∈ (cid:107) (cid:107) ∞ ∈ ∈ L ∈ { } For (cid:90)all η L with η S(cid:90) < , x [p, q], ψ , i 1, . . . , m , and ∈ { } j 1, . . . , n , 1 (cid:90) 1 − η(x, y) ψ(y) dy = η(x, y) [ψ ξ ] (y) dy j 0 0 (cid:90) 1 − + [η(x, y) η(w , y)] ξ (y) dy i j 0 1 + η(x , y) ξ (y) dy i j ≤ (cid:107)0 (cid:107) (cid:107) − (cid:107) | − | | | η S ψ ξ H + Lip (η) x w + α (η) j s i ij (cid:90) By selecting i so that w and x are close, and selecting j so that ψ and ξ are i j close we see that 1 ≤ | | η(x, y) ψ(y) dy α (η) + (cid:15). ij 0 ∈ { } ∈ { } Take a maximum over i 1, . . . , m and j 1, . . . , n on the right hand ∈ ∈ L side of the inequality above, and a supremum over x [p, q] and ψ with (cid:107) (cid:107) ≤ ψ L 1 on the left hand side to obtain 33 ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",43.02142744599996,746,False,False,0.4208181449979749,0.6256077795786061,0.7479674796747967,0.4473257698541329,0.5598377281947261,617,369,
+text,White_Burnt__1p0pct__101.tar_1605.09773.gz_draft_38_ori,/kaggle/working/oprb_test/text/img/White_Burnt__1p0pct__101.tar_1605.09773.gz_draft_38_ori.jpg,/kaggle/working/oprb_test/text/gt/White_Burnt__1p0pct__101.tar_1605.09773.gz_draft_38_ori.txt,131332,White_Burnt,1p0pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"conclude that it is Lipschitz using the Lipschitzness of Q(τ|x0), which also follows from Assumption 7 (v). The same reasoning applies to ∂/∂xQ(τ|x0−). This shows that Assumption 6 (iii) (a) holds.
+
+Fourth, Assumption 7 (v) implies that Q(τ|·) is continuous at x0 for each τ ∈ T. This shows that the first statement of Assumption 6 (iii) (b) holds. Finally, note that, by Assumption 7 (i)-(v) and by the chain rule,
+
+∂2Q(τ|x)
+= [c1f1(Q(τ|x), x) − c2f2(Q(τ|x), x)]c3∂/∂xf3(Q(τ|x), x) − c3f3(Q(τ|x), x)∂/∂xc1f1(Q(τ|x), x) − c2f2(Q(τ|x), x)c2f22(Q(τ|x), x)
+
+exists and is Lipschitz. A similar argument holds for higher order derivatives. This shows that the second statement of Assumption 6 (iii) (b) holds.
+
+B Practical Guideline
+
+B.1 Bandwidth Choice
+
+This section presents a guide to practice for bandwidth choice. Imbens and Kalyanaraman (2012), Calonico, Cattaneo and Titunik (2014), and Arai and Ichimura (2016) provide data-driven optimal bandwidth selection algorithms for the mean regression discontinuity design. In this section, we propose a bandwidth selection rule based on the MSE for the local linear estimation of the conditional CDF, which is compatible with orders p > 1 for biased-corrected estimation.
+
+We define the following notations: u1 = [1, ud+u, ud−u]′, N1 = ∫R[1, ud+u, ud−u][1, ud+u, ud−u]′K(u)du, T1 = (c(τ))−1∫R[1, ud+u, ud−u][1, ud+u, ud−u]′K2(u)du and j2 = [0, 1, 0]′, j3 = [0, 0, 1]′. With the order of polynomial set to one, Lemma 1 and Theorem 2 together imply that the approximate MSE is","| conclude that it is Lipschitz using the Lipschitzness of Q(τ x ), which also follows from Assumption 0 | − 7 (v). The same reasoning applies to ∂ Q(τ x ). This shows that Assumption 6 (iii) (a) holds. ∂τ 0 |· ∈ Fourth, Assumption 7 (v) implies that Q(τ ) is continuous at x for each τ T . This shows that 0 the ﬁrst statement of Assumption 6 (iii) (b) holds. Finally, note that, by Assumption 7 (i)-(v) and by the chain rule, ∂2 | Q(τ x) ∂x2 | − | | − | | − | [c f (Q(τ x), x) c f (Q(τ x), x)]c ∂ f (Q(τ x), x) c f (Q(τ x), x) ∂ [c f (Q(τ x), x) c f (Q(τ x), x)] = 1 1 2 2 3 ∂x 3 |3 3 ∂x 1 1 2 2 c2f2(Q(τ x), x) 3 3 exists and is Lipschitz. A similar argument holds for higher order derivatives. This shows that the second statement of Assumption 6 (iii) (b) holds. B Practical Guideline B.1 Bandwidth Choice This section presents a guide to practice for bandwidth choice. Imbens and Kalyanaraman (2012), Calonico, Cattaneo and Titiunik (2014), and Arai and Ichimura (2016) provide data-driven optimal bandwidth selection algorithms for the mean regression discontinuity design. In this section, we propose a bandwidth selection rule based on the MSE for the local linear estimation of the conditional (cid:82) CDF, which is compatible with orders p > 1 for biased-corrected estimation. (cid:82) − (cid:48) − − (cid:48) We deﬁne the following notations: u = [1, ud+, ud ] , N = [1, ud+, ud ][1, ud+, ud ] K(u)du, 1 u u 1 R u u u u 1 − − − (cid:48) (cid:48) (cid:48) T = (c(τ)) 1 [1, ud+, ud ][1, ud+, ud ] K2(u)du and  = [0, 1, 0] ,  = [0, 0, 1] . With the order 1 R u u u u 2 3 of polynomial set to one, Lemma 1 and Theorem 2 together imply that the approximate MSE is 39 ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",25.49764520150029,533,False,False,0.21102982554867755,0.4301675977653631,0.8630705394190872,0.5810055865921788,0.6944908180300502,358,241,
+text,Black_Ink__0p5pct__1.tar_1401.0223.gz_UnbalAlarxiv_8_ori,/kaggle/working/oprb_test/text/img/Black_Ink__0p5pct__1.tar_1401.0223.gz_UnbalAlarxiv_8_ori.jpg,/kaggle/working/oprb_test/text/gt/Black_Ink__0p5pct__1.tar_1401.0223.gz_UnbalAlarxiv_8_ori.txt,131559,Black_Ink,0p5pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"and $S_t = \{3,4,5\}$, the ball goes into bin $B_{3(t)}$ and at time $t+1$, the configuration is $(a_{3(t+1)}(t+1), b_{6(t+1)}(t+1), \ldots, b_{6(t+1)}(t+1)) = (3,2,2,1,0)$. Even though the option set was within the least $(2/3)n$ bins, the load of the least $(2/3)n$ bins didn't change.
+
+We now find a lower bound on the number of balls in the least $xn$ bins which holds for arbitrary $m,n,d,x$. The proof of this theorem uses a more in-depth analysis of possible configurations and is fairly involved. For ease of exposition, we give a simplified proof here.
+
+Theorem 9: For all values of $m$, $n$, and $d$, we have the following lower bounds on the expected number of balls under GREEDY($m,n,d$) in the smallest $xn$ bins.
+
+When $xn > d$, the expected number is at least $\left(\frac{1}{2ed}\right)^{x^{d+1}m}$.
+
+When $1 < xn \leq d$, the expected number is at least $e^{-d}x^dm$.
+
+When $xn = 1$, the expected number is at least $x^{d+1}m$.
+
+Proof: The contradictory behavior in our example above happened because the first, second, and third bins had the same load. When the $(xn+j)^{th}$ bin is given a ball, the $(xn-k)^{th}$ bin increases if and only if the bins between the $(xn-k)^{th}$ and the $(xn+j)^{th}$ all had the same load, and the $(xn-k-1)^{st}$ bin was larger. More formally, when $i_m(t) = xn+j$, then $b_{(xn+j)(t)}(t) = b_{(xn+j)(t+1)}(t+1)$ and $b_{(xn-k)(t)}(t) + 1 = b_{(xn-k)(t+1)}(t+1)$, if and only if $b_{xn-k-1}(t) > b_{(xn-k)(t)}(t) = \ldots = b_{(xn+j)(t)}(t)$.
+
+In order to find a lower bound on the load of the last $x$ bins, we will bound the probability of a string of equally-loaded bins.
+
+We here give the main ideas of the proof, using simple parameters. The bounds in Theorem 9 are found by optimizing these parameters. We bound how many balls are in","{ } and S = 3, 4, 6 , the ball goes into bin B and at time t + 1, the conﬁguration is t 3(t) (b (t + 1), b (t + 1), . . . b (t + 1)) = (3, 2, 2, 1, 1, 0). 1(t+1) 2(t+1) 6(t+1) Even though the option set was within the least (2/3)n bins, the load of the least (2/3)n bins didn’t change. We now ﬁnd a lower bound on the number of balls in the least xn bins which holds for arbitrary m, n, d, x. The proof of this theorem uses a more in-depth analysis of possible conﬁgurations and is fairly involved. For ease of exposition, we give a simpliﬁed proof here. Theorem 9. For all values of m, n, and d, we have the following lower bounds on the expected number of balls under GREE(cid:18)DY(m(cid:19), n, d) in the smallest xn bins. When xn > d, the expected number is at least 1 xd+1m. 2ed ≤ When 1 < xn d, the expected number is at least − e dxdm. When xn = 1, the expected number is at least xd+1m. Proof. The contradictory behavior in our example above happened because the ﬁrst, sec- ond, and third bins had the same load. When the (xn + j)th bin is given a ball, the − − (xn k)th bin increases if and only if the bins between the (xn k)th and the (xn + j)th − − all had the same load, and the (xn k 1)st bin was larger. More formally, when i (t) = xn + j, m then b (t) = b (t + 1) (xn+j)(t) (xn+j)(t+1) and b − (t) + 1 = b − (t + 1), (xn k)(t) (xn k)(t+1) if and only if b − − (t) > b − (t) = b − (t) = . . . = b (t). xn k 1 (xn k)(t) (xn k+1)(t) (xn+j)(t) In order to ﬁnd a lower bound on the load of the last x bins, we will bound the probability of a string of equally-loaded bins. We here give the main ideas of the proof, using simple parameters. The bounds in Theorem 9 are found by optimizing these parameters. We bound how many balls are in 9 ##LTLine##",25.49764520150029,594,False,False,0.21279003961516696,0.36623376623376624,0.8361774744027304,0.6363636363636364,0.7227138643067845,385,293,
+text,Through_Dust__2p0pct__107.tar_1507.03253.gz_MDP_ArXiv_3_ori,/kaggle/working/oprb_test/text/img/Through_Dust__2p0pct__107.tar_1507.03253.gz_MDP_ArXiv_3_ori.jpg,/kaggle/working/oprb_test/text/gt/Through_Dust__2p0pct__107.tar_1507.03253.gz_MDP_ArXiv_3_ori.txt,131585,Through_Dust,2p0pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"dβμdt=gμν∂Δ1S∂βνdt=γμν∂Δ1S∂γν+BμJν(ext.)
+γμ2βμγμβμαμ
+αμβ̂δμΔ1S(βμ,γν)βμγμβμγμβ̂μγμγ̅μγμ=α̅μβμγμγμ−β̅μ
+γμβ̂μγμβ̂μ
+
+B. Estimating the Error
+
+N,γγ0
+γ̂γ=γγγ̂β̂γ̂γ̂It is this transitory deviation of γ from γ0 which contributes an unavoidable error to the Onsager-Machlup functional for the probability of a given relaxation to a steady state.
+
+β̂γ̂β̂=γ̂0=0
+Δ1S=3α̅β+γ̅b̅β̅+γ̅c̅γ̅
+X=∂Δ1S∂γ̅=β̅1±2γ̅c̅
+γ=12e−1b̅β̅1
+
+γ̂β̂γ̂
+Δ1S=∑iS̅i+δΔ1S̅;Δ1S̅=β̅α̅β̅δΔ1S̅=β̅b̅e−z̅1β̅
+
+Δ1S̅2?δΔ1S̅ac~b2acβ̂γ̂
+
+The Onsager-Machlup functional, restricted to the quantities β which have no external interactions, approximates the probability of a particular relation to a stationary state up to corrections which are suppressed by the square of those transport coefficients which mix the quantities with and without external interactions.
+
+V. EXAMPLE: NONLINEAR DIFFUSION
+
+x10=0x=LxyxAy
+Xx=∂1T∂xXy=∂1T∂y
+Jy=y2y
+Jx=λxxT2XxJy=λyyLT2X2y+λyyT2Xy
+gx=λxxT2gx=0gy=λyyT2gy=λyyT2
+Xx=ATL2
+y
+Jy=A2λxyA2λxy
+Xy=AT2λyyA2λyy
+yJy=0
+Xy=AT2λyy
+y
+∂T∂y=A2λxy
+yx
+∂T∂t=−∇⋅J=∂∂x(AλxxL)−∂∂y0=0","dβ ∂∆ S dγ ∂∆ S µ = g I ; µ = g I + BνJ(ext.) (22) dt µν ∂β dt µν ∂γ µ ν ν ν γ ?β γ β α µ µ µ µ µ − α β ∆ S(β , γ )β γ β γ β β γ γ0γ = γ0β γγ γ0 µ µ I µ µ µ µ µ µ µ µ µ µ µ µ µ µ µ γ β γ β µ µ µ µ B. Estimating the Error γγ 0 N γγγ γ 0 βγ = γ γγ βγγ It is this transitory deviation of γ from γ which contributes an unavoidable error to the 0 0 0 0 Onsager Machlup functional for the probability of a given relaxation to a steady state. βγβ = γ = 0 0 0 ∆ S = βaβ + γbβ + γcγ. (23) I ββ 1 ∂∆ S X = I = bβ + 2cγ. (24) ∂γ 1 −1 − γ = c 1bβ . (25) 2 1 γ˙γγ γβγβ − ∆ S = ∆ Sb + δ∆ S; ∆ Sb = βaβ; δ∆ S = βbc 1bβ. (26) I I I I I ∼ ∆ Sb?δ∆ Sγac b2acbβγ I I The Onsager-Machlup functional, restricted to the quantities β which have no external interactions, approx- imates the probability of a particular relation to a stationary state up to corrections which are suppressed by the square of those transport coeﬃcients which mix the quantities with and without external interactions. V. EXAMPLE: NONLINEAR DIFFUSION x = 0x = LxyxAAy ∂ 1 ∂ 1 X = X = (27) x ∂x T y ∂y T J J xy x y J = λ T2X J = λ LT3X2 + λ T2X . (28) x xx x y yx x yy y g = λ T2, g = 0g = λ LT3X , g = λ T2 (29) xx xx xy yx yx x yy yy λ yλ Tx yx yx − A X = . (30) x LT2 y A2λ J = yx + λ T2X . (31) y LT yy y yJ = 0 y − A2λ − 1 ∂T X = yx = (32) y LT3λ T2 ∂y yy y ∂T A2λ = yx . (33) ∂y L(cid:16)Tλ (cid:17) yy yx ∂T −∇ · ∂ Aλ − ∂ = J = xx 0 = 0 (34) ∂t ∂x L ∂y ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",23.54476508300013,593,False,False,0.5188335358444714,0.8075117370892019,0.7545454545454545,0.19483568075117372,0.30970149253731344,426,110,
+text,Black_Ink__2p0pct__100.tar_1408.1339.gz_Sorcia_14_ori,/kaggle/working/oprb_test/text/img/Black_Ink__2p0pct__100.tar_1408.1339.gz_Sorcia_14_ori.jpg,/kaggle/working/oprb_test/text/gt/Black_Ink__2p0pct__100.tar_1408.1339.gz_Sorcia_14_ori.txt,131829,Black_Ink,2p0pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"-15-
+F = F₀γ⁻αδ^(3+α) , (9)
+(see Dermer & Menon 2009) where δ = [Γj(1 - βcosΦ)]⁻¹ is the jet's Doppler factor,
+β = (1 - Γj⁻²)¹/₂ its global velocity in units of speed of light, Φ is the viewing angle, and α is the spectral index in the optical bands.
+The observed degree of polarization p depends on the rest-frame angle between the line of sight and the compression axis Ψ, the spectral index α, and the shock compression factor η, which is the ratio of densities of a plasma of relativistic electrons from the shocked to the unshocked region η = ηShock/ηUnshock (Hughes & Miller 1991):
+p ≈ (α + 1)(1 - η⁻²)sin²Ψ / (α + 5/3 2 - (1 - η⁻²)sin²Ψ) , (10)
+and
+Ψ = tan⁻¹{sinΦ / [Γj(cosΦ - √(1 - Γj⁻²))]}. (11)
+Following Acciari et al. (2009), we assumed a bulk Lorentz factor Γj = 20 for W Comae. We also used the value of α = 0.87, given by Tosti et al. (1998).
+From equation (9), we can estimate the Doppler factor as a function of time. The value of F₀ is determined by F₀ = Fmaxγ⁸/δD^(3+α), where Fmax is the maximum observed flux and δD is obtained from Φ₀, which is calculated from equations (10) and (11) for p = pvar,max this being the maximum value of the polarization degree of the variable component (see Table 4). From Hughes","– 15 – − F = F ν αδ(3+α) , (9) 0 − − (see Dermer & Menon 2009) where δ = [Γ (1 β cos Φ] 1 is the jet’s Doppler factor, j − − β = (1 Γ 2)1/2 its global velocity in units of speed of light, Φ is the viewing angle, and α is the j spectral index in the optical bands. The observed degree of polarization p depends on the rest–frame angle between the line of sight and the compression axis Ψ, the spectral index α, and the shock compression factor η, which is the ratio of densities of a plasma of relativistic electrons from the shocked to the unshocked region η = η /η (Hughes & Miller 1991): shock unshock − − ≈ α + 1 (1 η 2) sin2 Ψ p − − − , (10) α + 5/3 2 (1 η 2) sin2 Ψ and      (cid:113)  − sin Φ Ψ = tan 1 . (11) − − − Γ (cos Φ 1 Γ 2) j j Following Acciari et al. (2009), we assumed a bulk Lorentz factor Γ = 20 for W Comae. We j also used the value of α = 0.87, given by Tosti et al. (1998). From equation (9), we can estimate the Doppler factor as a function of time. The value of F is determined by F = F να/δ(3+α), where F is the maximum observed ﬂux and δ is 0 0 max D max D ≈ obtained from Φ , which is calculated from equations (10) and (11) for p pmax this being the 0 var maximum value of the polarization degree of the variable component (see Table 4). From Hughes ##LTLine## ##LTLine## ##LTLine## ##LTLine##",23.54476508300013,418,False,False,0.19047619047619047,0.336734693877551,0.8516949152542372,0.6836734693877551,0.7584905660377358,294,236,
+text,Through_Stamp__110.tar_1804.08268.gz_General_Harmonic_3_ori,/kaggle/working/oprb_test/text/img/Through_Stamp__110.tar_1804.08268.gz_General_Harmonic_3_ori.jpg,/kaggle/working/oprb_test/text/gt/Through_Stamp__110.tar_1804.08268.gz_General_Harmonic_3_ori.txt,131851,Through_Stamp,N/A,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"III. GENERALIZED HARMONIC CONFINEMENT
+
+Here we shall consider several magnetic field profiles for which all or some bound state solutions can be found only when the parameters of the model assume some specific values. To this end we choose the function f(r) to be of the form
+
+f(r) = λ/2 + g(r),
+
+where λ is a constant and the function g(r) will be determined later. Then the resulting magnetic field is given by
+
+Bz(r) = -λ - 2g(r) - rg'(r).
+
+Note that when g(r) = 0, the magnetic field becomes a homogeneous one and the effective potentials in Eqs.(9) and (10) are just those corresponding to a two dimensional oscillator. Now using (11) the effective potentials in Eqs.(9) and (10) can be found to be
+
+V1(r) = m² - 1/r² + r²λ²/4 - (m + 1)λ + [r²g² + λr²g - 2(m + 1)g - rg'],
+
+V2(r) = (m + 1)² - 1/r² + r²λ²/4 - mλ + [r²g² + λr²g - 2mg + rg'].
+
+We shall now identify V2(r) with the effective potential of a two dimensional harmonic oscillator (displaced in the energy scale) and this requires that the function g(r) satisfies the following Riccati equation:
+
+r²g² + λr²g - 2mg + rg' = μ,
+
+where μ is a constant. We now linearize Eq.(15) by putting g = u'/ru and obtain
+
+ru'' + (λr² - 2m - 1)u' - μru = 0.
+
+The solution of Eq.(16) is given by
+
+u(r) = c₁₁F₁(-μ/2λ; -m; -λr²/2) + c₂r^(2(m+1))F₁(1 + m - μ/2λ; m + 2; -λr²/2),","4 III. GENERALIZED HARMONIC CONFINEMENT Here we shall consider several magnetic ﬁeld proﬁles for which all or some bound state solutions can be found only when the parameters of the model assume some speciﬁc values. To this end we choose the function f(r) to be of the form λ f(r) = + g(r), (11) 2 where λ is a constant and the function g(r) will be determined later. Then the resulting magnetic ﬁeld is given by − − − (cid:48) B (r) = λ 2g(r) rg (r). (12) z Note that when g(r) = 0, the magnetic ﬁeld becomes a homogeneous one and the eﬀective potentials in Eqs.(9) and (10) are just those corresponding to a two dimensional oscillator. Now using (11) the eﬀective potentials in Eqs.(9) and (10) can be found to be (cid:2) (cid:3) − m2 1 r2λ2 − (cid:2) − (cid:3)− (cid:48) V (r)= 4 + (m + 1)λ + r2g2 + λr2g 2(m + 1)g rg , (13) 1 r2 4 − (m + 1)2 1 r2λ2 − − (cid:48) V (r)= 4 + mλ + r2g2 + λr2g 2mg + rg . (14) 2 r2 4 We shall now identify V (r) with the eﬀective potential of a two dimensional harmonic 2 oscillator (displaced in the energy scale) and this requires that the function g(r) satisﬁes the following Riccati equation : − (cid:48) r2g2 + λr2g 2mg + rg = µ, (15) (cid:48) (cid:0) (cid:1) u where µ is a constant. We now linearize Eq.(15) by putting g = and obtain ru (cid:48)(cid:48) − − (cid:48) − ru + λr2 2m 1 u µru = 0. (16) (cid:18) (cid:19) (cid:18) (cid:19) The solution of Eq.(16) is given by − µ − −λr2 − µ −λr2 u(r) = c F ; m; + c r2(m+1) F 1 + m ; m + 2; , (17) 1 1 1 2 1 1 2λ 2 2λ 2 ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",20.091030949000015,460,False,False,0.29726443768996963,0.39274924471299094,0.8313725490196079,0.6404833836858006,0.7235494880546075,331,255,
+text,Through_Dust__0p5pct__106.tar_1408.4917.gz_Es11165_2nd_3_ori,/kaggle/working/oprb_test/text/img/Through_Dust__0p5pct__106.tar_1408.4917.gz_Es11165_2nd_3_ori.jpg,/kaggle/working/oprb_test/text/gt/Through_Dust__0p5pct__106.tar_1408.4917.gz_Es11165_2nd_3_ori.txt,131911,Through_Dust,0p5pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"where k̅↑ and k̅↓ represent the transition rates from the excited to the ground level and vice versa, and they satisfy the requirement of detailed balance [49, 51]:
+
+k̅↑/k̅↓ = e^(-βΔε),
+
+Then these transition rates can be parameterized by [49]
+
+k̅↑ = γ(1 - σ), k̅↓ = γ(1 + σ),
+
+with σ = tanh(βΔε/2), where γ > 0 denotes a characteristic rate for these transitions and it will be identified as the heat conductivity in the following [below Eq. (13)].
+
+Now we turn to the discussion of the refrigerator model operating in finite time. The working substance of the quantum Otto refrigerator is a two-level atomic system with time-dependent energy unit ω(t), changing between ωa and ωb. The two-level system is alternatingly coupled to two heat baths at inverse temperatures βc and βh (< βc). The Otto cycle consists of four consecutive steps shown in Fig. 1 and it is described as follows:
+
+(1) Cold isochore 1 → 2. Initially at time t = 0, the system becomes coupled to a cold reservoir at inverse temperature βc and is decoupled from this reservoir until time t = τc, while the frequency is kept constant ωa. From Eq. (1), we obtain the probabilities p(t) at any instant of the isochore (0 ≤ t ≤ τc) as,
+
+p(t) = exp(Rct)p(0)
+
+where Rc = γc((-1 + σc)(1 - σc)) with σc = tanh(βcωa/2).
+
+(2) Adiabatic compression 2 → 3. The system is isolated in time τch while its frequency ω changes from ωa to ωb, with a slow speed to satisfy the quantum adiabatic condition. In the adiabatic process, the entropy is kept constant as","    − k↑ k↓ R = − , (2) k↑ k↓ where k↓ and k↑ represent the transition rates from the excited to the ground level and vice versa, and they satisfy the requirement of detailed balance [49, 51]: k↑ − = e β∆ε. (3) k↓ Then these transition rates can be parameterized by [49] − k↓ = γ(1 σ), k↑ = γ(1 + σ), (4) with σ = tanh(β∆ε/2), where γ > 0 denotes a characteristic rate for these transitions and it will be identiﬁed as the heat conductivity in the following [below Eq. (13)]. Now we turn to the discussion of the refrigerator model operating in ﬁnite time. The working substance of the quantum Otto refrigerator is a two-level atomic system with time- dependent energy unit ω(t), changing between ω and ω . The two level system is alternat- a b ingly coupled to two heat baths at inverse temperatures β and β (< β ). The Otto cycle c h c consists of four consecutive steps shown in Fig. 1 and it is described as follows: → (1) Cold isochore 1 2. Initially at time t = 0, the system becomes coupled to a cold reservoir at inverse temperature β and is decoupled from this reservoir until time t = τ , c c while the frequency is kept constant ω . From Eq. (1), we obtain the probabilities p(t) at a ≤ ≤ any instant of the isochore (0 t τ ) as, c  p(t) =exp(R t)p(0) (5) c   − − (1 + σ ) (1 σ ) c c where Rc = γc − − with σc = tanh(βcωa/2). (1 + σ ) (1 σ ) c c → (2 ) Adiabatic compression 2 3. The system is isolated in time τ while its frequency ch ω changes from ω to ω , with a slow speed to satisfy the quantum adiabatic condition. In a b the adiabatic process, the entropy is kept constant as 4 ##LTLine##",20.091030949000015,428,False,False,0.12430426716141002,0.3165680473372781,0.8970588235294118,0.7218934911242604,0.8,338,272,
+nontext,Through_Stamp__111.tar_1409.0291.gz_Algorithm-CHA_10_ori,/kaggle/working/oprb_test/nontext/img/Through_Stamp__111.tar_1409.0291.gz_Algorithm-CHA_10_ori.jpg,/kaggle/working/oprb_test/nontext/gt/Through_Stamp__111.tar_1409.0291.gz_Algorithm-CHA_10_ori.txt,131914,Through_Stamp,N/A,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"The method proposed in this paper has the following advantages:
+- The method applies to hyperbolic problems and Hamilton-Jacobi equations. It generates solutions at any arbitrary time and does not require a time-evolution. In particular, we can easily compute the solutions at an arbitrary large time and therefore determine the asymptotic regime of the solutions (such as the N-wave profile for convex hyperbolic equations).
+- The key observation made in this work is that the multivalued solutions contains all the ""information"" about the entropy dissipative solutions, so that the latter can be recovered from the former by our convex hull algorithm (CHA).
+- The jump discontinuities in solutions (shock waves) are sharply represented and described with finitely many points proportionally to the discontinuity strength. This is in contrast with methods based on finite difference schemes for which the numerical solutions contain only a few points within the shocks.
+- Especially in a multidimensional setting, the sampling Y := (Yn)n=1,...,N (cf. Section ) should be chosen to be equidistributed in A. Such a set can be computed by a random generator, but a better choice is an optimal quantizer of the ""uniform law"", which can be achieved when the initial condition is written as a discrete sum of convex and concave components.
+- Optimization strategies can be developed for the proposed algorithm. For instance, removing discrete points lying inside the convex hull and adding discretization points outside. Such a strategy allows for instance to keep the discretization error bounded uniformly in time.
+
+Acknowledgments
+
+The first author (PLF) was partially supported by the Centre National de la Recherche Scientifique (CNRS) and the Agence Nationale de la Recherche through the grants ANR 2006-2-134423 and SIMI-1-003-01.","(a) t=0 (b) t=3 (c) t=6 (d) t=106 · Figure 5.4: Convex hull transform S+(t, ) The method proposed in this paper has the following advantages: • The method applies to hyperbolic problems and Hamilton-Jacobi equations. It generates solutions at any arbitrary time and does not require a time-evolution. In particular, we can easily compute the solutions at an arbitrary large time and therefore determine the asymptotic regime of the solutions (such as the N-wave proﬁle for convex hyperbolic equations). • The key observation made in this work is that the multivalued solutions contains all the ”information” about the entropy dissipative solutions, so that the latter can be recovered from the former by our convex hull algorithm (CHA). • The jump discontinuities in solutions (shock waves) are sharply represented and described with ﬁnitely many points proportionally to the discontinuity strength. This is in contrast with methods based on ﬁnite diﬀerence schemes for which the numerical soluti(cid:0)ons(cid:1)contain only a few points within the shocks. • Especially in a multidimensional setting, the sampling Y := Y (cf. Section ) should be n n=1,...,N chosen to be equidistributed in Λ. Such a set can be computed by a random generator, but a better choice is an optimal quantizer of the ”uniform law”, which can be achieved when the initial condition is written as a discrete sum of convex and concave components. • Optimization strategies can be developed for the proposed algorithm. For instance, removing discrete points lying inside the convex hull and adding discretization points outside. Such a strategy allows for instance to keep the discretization error bounded uniformly in time. Acknowledgments The ﬁrst author (PLF) was partially supported by the Centre National de la Recherche Scientiﬁque (CNRS) and the Agence Nationale de la Recherche through the grants ANR 2006–2-134423 and SIMI-1- 003-01. 11 ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure##",42.60402885700023,383,False,False,0.09256449165402124,0.12459016393442623,0.950354609929078,0.8786885245901639,0.9131175468483816,305,282,
+text,Sim__110.tar_1507.04370.gz_final_accepted_PLB_10_ori,/kaggle/working/oprb_test/text/img/Sim__110.tar_1507.04370.gz_final_accepted_PLB_10_ori.jpg,/kaggle/working/oprb_test/text/gt/Sim__110.tar_1507.04370.gz_final_accepted_PLB_10_ori.txt,132070,Sim,N/A,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"We now regard $\nu^{(2)}$ as given by this relation: thus we focus on the computation of $\mu^{(2)}$ and $\psi^{(2)}$.
+
+For the next step, we consider a Legendre expansion of the angular derivative of the two remaining metric functions in terms of Legendre polynomials:
+
+\begin{equation}
+\begin{array}{c}
+\mu^{(2)}(r,\theta)=\mu^{(2,0)}(r)+\mu^{(2,1)}(r)\mathcal{P}_{1}(\cos\theta) +\mu^{(2,2)}(r)\mathcal{P}_{2}(\cos\theta)\ , \\
+\psi^{(2)}(r,\theta)=\psi^{(2,0)}(r)+\psi^{(2,1)}(r)\mathcal{P}_{1}(\cos\theta) +\psi^{(2,2)}(r)\mathcal{P}_{2}(\cos\theta)\ .
+\end{array}
+\tag{35}
+\end{equation}
+
+Observe that there is now a second number in the superscript, referring to the order of the expansion in Legendre polynomials. One can show that the first order terms in the angular expansion vanish:
+
+\begin{equation}
+\mu^{(2,1)}=0=\psi^{(2,1)}\ .
+\tag{36}
+\end{equation}
+
+Then, a direct computation leads to the remaining terms of the solution. The zeroth order terms in the angular expansion (35) are:
+
+\begin{equation}
+\mu^{(2,0)}=\frac{\psi^{(2,0)}}{N}+\frac{1}{rN}\int dr\left[\frac{2r^{3}}{ L^{2}}\frac{d\psi^{(2,0)}}{dr}+\frac{1}{6}\left(2R_{1}+rR_{1}^{\prime}\right)^{ 2}-\left(\frac{r^{2}}{3L^{2}N}+1\right)R_{1}^{2}\right]\ ,
+\tag{37}
+\end{equation}
+
+where $\psi^{(2,0)}$ is found by integrating the equation
+
+\begin{equation}
+\frac{d}{dr}(r\psi^{(2,0)})=-\frac{1}{2}+\frac{2}{\pi^{2}}\left(\frac{L^{2}}{ r^{2}}+\frac{2L}{r}\left[1-\frac{L^{2}}{r^{2}}\right]\arctan\left[\frac{r}{L}\right ]+(1+\frac{2L^{2}}{3r^{2}}+\frac{L^{4}}{r^{4}})\arctan^{2}\left[\frac{r}{L}\right ]\right).
+\tag{38}
+\end{equation}
+
+Although $\mu^{(2,0)}$, $\psi^{(2,0)}$ do not appear to have a simple expression in terms of elementary functions, one can evaluate them numerically. Also, an approximate expression can be found for $r\to 0$, with
+
+\begin{equation}
+\mu^{(2,0)}=\frac{16}{3\pi^{2}}-\frac{1}{2}-\frac{27\pi^{2}-272}{54\pi^{2}\pi ^{2}}\frac{r^{2}}{L^{2}}+\mathcal{O}(r^{4})\ ,\ \ \psi^{(2,0)}=\frac{16}{3\pi^{ 2}}-\frac{1}{2}-\frac{16}{675\pi^{2}}\frac{r^{4}}{L^{4}}+\mathcal{O}(r^{6})\ ,
+\tag{39}
+\end{equation}
+
+and for large $r$
+
+\begin{equation}
+\mu^{(2,0)}=-p_{1}\frac{L}{r}+\frac{2}{3}\frac{L^{2}}{r^{2}}+\mathcal{O}\left( \frac{1}{r^{3}}\right)\ ,\ \ \psi^{(2,0)}=p_{1}\frac{L}{r}-\frac{1}{3}\frac{L^{2}} {r^{2}}+\mathcal{O}\left(\frac{1}{r^{3}}\right)\ ,
+\tag{40}
+\end{equation}","We now regard ν(2) as given by this relation: thus we focus on the computation of µ(2) and ψ(2). For the next step, we consider a consistent expansion of the angular dependence of the two remaining metric functions in terms of Legendre polynomials: P P µ(2)(r, θ) = µ(2,0)(r) + µ(2,1)(r) (cos θ) + µ(2,2)(r) (cos θ) , (35) 1 2 P P ψ(2)(r, θ) = ψ(2,0)(r) + ψ(2,1)(r) (cos θ) + ψ(2,2)(r) (cos θ) . 1 2 Observe that there is now a second number in the superscript, referring to the order of the expansion in Legendre polynomials. One can show that the ﬁrst order terms in the angular expansion vanish: µ(2,1) = 0 = ψ(2,1) . (36) Then, a direct computation leads to the remaining terms of the solution. The zeroth order terms in the angular expansion (cid:34)(35) are: (cid:35) (cid:90) (cid:18) (cid:19) (cid:18) (cid:19) ψ(2,0) 1 2r3 dψ(2,0) 1 (cid:48) 2 − r2 µ(2,0) = + dr + 2R + rR + 1 R2 , (37) N rN L2 dr 6 1 1 3L2N 1 where ψ(2,0) is found(cid:18)by integrat(cid:20)ing the (cid:21)equation (cid:19) (cid:104) (cid:105) (cid:104) (cid:105) d −1 2 L2 2L − L2 r 2L2 L4 r (rψ(2,0)) = + + 1 arctan + (1 + + ) arctan2 . (38) dr 2 π2 r2 r r2 L 3r2 r4 L Although µ(2,0), ψ(2,0) do not appear to have a simple expression in terms of elementary functions, one can evaluate them numerically. Also, an approximate expression can be found → for r 0, with − 16 − 1 − 27π2 272 r2 O 16 − 1 − 16 r4 O µ(2,0) = + (r4) , ψ(2,0) = + (r6) , (39) 3π2 2 54π2π2 L2 3π2 2 675π2 L4 and for large r (cid:18) (cid:19) (cid:18) (cid:19) − L 2 L2 O 1 L − 1 L2 O 1 µ(2,0) = p + + , ψ(2,0) = p + , (40) 1 r 3 r2 r3 1 r 3 r2 r3 11 ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",42.60402885700023,1021,False,False,0.717357910906298,0.6467391304347826,0.6871794871794872,0.3641304347826087,0.47602131438721146,368,195,
+text,White_Burnt__1p0pct__102.tar_1507.00089.gz_bessel-yoshida_22_ori,/kaggle/working/oprb_test/text/img/White_Burnt__1p0pct__102.tar_1507.00089.gz_bessel-yoshida_22_ori.jpg,/kaggle/working/oprb_test/text/gt/White_Burnt__1p0pct__102.tar_1507.00089.gz_bessel-yoshida_22_ori.txt,132223,White_Burnt,1p0pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"her non-square element d ∈ F ×. Let K = F ( √ d ) and define a Hecke character K and χ index a unique Bessel period (see §). We impose the assumption, which is essentially the trivial central character assumption when considering χ as a representation of GSO(X).
+
+Assumption 5.2. Suppose that χ is unitary and satisfies χ | ΔF = 1.
+
+We shall consider vectors φ = θ(f, φ) for f ∈ Vσ and φ ∈ Vω such that φ = ⊗vφv is a pure tensor. The global map θ of (3.5) is linear in each variable and hence φ is a pure tensor when both f = ⊗vf and φ = ⊗vφ are pure tensors (as we have assumed). We fix the notation φv = θ(fv, φv) for the local components in the factorisation of θ(f, φ) (noting that this is necessary as each local map θ (3.3) is only unique up to a scalar constant).
+
+Our i local vectors fe ∈ Vσ (see (5.1)) and fe ∈ Vω give rise to the factors in φ by the uniqueness of (3.3) and (3.5), the choice of vectors φv = θ(fv, φv) and then applying [7, Proposition 5.5].
+
+Lemma 5.1. Define f(h) = f(θh). One has θ(f, φ) = θ(f′, ω(i)φ).
+
+Proof. We compute
+
+where h′ = th has λ(h′) = λ(g). Here we use the automorphy of f under i ∈ μ2(F) and rearrange the summation by x → ix. The Tamagawa measure dh is invariant under the transformation h → th.
+
+Since an arbitrary element f of Vσ is of the form f = f1 + f2 for some f1, f2 ∈ Vσ (by (4.6)), Lemma 5.1 implies
+
+There is then no loss in generality in restricting our choice of f ∈ Vσ to the following.","THE REFINED GAN–GROSS–PRASAD CONJECTURE FOR YOSHIDA LIFTS 23 √ ∈ × Fix another non-square element d F . Let K = F ( d ) and deﬁne a Hecke character ×\A× → C× § χ: K . Then K and χ index a unique Bessel period (see ). We impose the K following assumption, which is essentially the trivial central character assumption when considering χ as a representation of GSO(X). | Assumption 5.2. Suppose that χ is unitary and satisﬁes χ A× = 1. F ∈ V ∈ V ⊗ We shall consider vectors ϕ = θ(f, φ) for f and φ such that ϕ = ϕ is a σ ω v v pure tensor. The global map θ of (3.5) is linear in each variable and hence ϕ is a pure ⊗ ⊗ tensor when both f = f and φ = φ are pure tensors (as we have assumed). We v v v v ﬁx the notation ϕ = θ(f , φ ) for the local components in the factorisation of θ(f, φ) v v v (noting that this is necessary as each local map θ (3.3) is only unique up to a scalar constant). ∈ V ∈ V Our choice of local vectors f¯ (see (5.1)) and φ¯ give rise to the factors ⊗ v σ¯v v ω¯v in ϕ¯ = ϕ¯ in the sense that v v (5.3) ϕ¯ = θ(f , φ ) = θ(f¯ , φ¯ ) v v v v v by the uniqueness of (3.3) and (3.5), the choice of vectors ϕ = θ(f , φ ) and then v v v applying [7, Proposition 5.5]. Lemma 5.1. Deﬁne fι(h) = f(hι). One has θ(f, φ) = θ(fι, ω(ι)φ). (cid:90) (cid:88) Proof. We compute (cid:90) θ(fι, ω(ι)φ; g) = (cid:88) ω(g, hh ι)φ(x) f(ιhh ι) dh . H1(F)\H1(A) x∈X2(F) g g (cid:48) (cid:48) = ω(g, ιhιh )φ(ιx) f(ιhιh ) dh H1(F)\H1(A) ιx∈X2(F) g g = θ(f, φ; g) (cid:48) (cid:48) ∈ where h = ιh ι has λ(h ) = λ(g). Here we use the automorphy of f under ι µ (F ) g g g (cid:55)→ 2 and rearrange the summation by x ιx. The Tamagawa measure dh is invariant under (cid:55)→ (cid:3) the transformation h ιhι. V ∈ V Since an arbitrary element f of is of the form f = f + fι for some f , f 1 σ 1 2 1 2 σ,S (by (4.6)), Lemma 5.1 implies θ(f + fι, φ) = θ(f , φ) + θ(f , ω(ι)φ) . 1 2 1 2 ∈ V There is then no loss in generality in restricting our choice of f to the following. σ ##LTLine## ##LTLine##",19.97835674850012,457,False,False,0.34248627059410885,0.48034934497816595,0.8704318936877077,0.5720524017467249,0.6903820816864294,458,301,
+text,Through_Dust__2p0pct__108.tar_1408.5801.gz_paper_36_ori,/kaggle/working/oprb_test/text/img/Through_Dust__2p0pct__108.tar_1408.5801.gz_paper_36_ori.jpg,/kaggle/working/oprb_test/text/gt/Through_Dust__2p0pct__108.tar_1408.5801.gz_paper_36_ori.txt,132501,Through_Dust,2p0pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"by test error) with that of exact solutions. This suggests that they should be a point of study, even apart from their ability to approximate solution paths of convex problems, and a rigorous (theoretical) characterization of the statistical properties of stagewise estimates is an important direction to pursue in the future. There are many other potential topics for future work, as alluded to throughout the paper. It is our hope that other researchers will take an interest too, and that this paper marks the beginning of a deeper understanding of stagewise capabilities.
+
+Acknowledgements
+
+This work was motivated by an attempt to explain the intuitive connection between forward stagewise regression and the lasso, in preparing lectures for a graduate class on optimization at Carnegie Mellon University. We thank co-teacher Geoff Gordon and the students of this class for early inspiring conversations. We also thank Rob Tibshirani, Jerry Friedman, Jonathan Taylor, Jacob Bien, and Lester Mackey for their helpful feedback. We are grateful to Jacob Bien for his understanding and patience throughout our (unusually slow) writing process, and to Lester Mackey for enlightening discussion on the Frank-Wolfe connection. Lastly, we would like to thank the editors and referees who reviewed this paper, as they provided extremely helpful and constructive reports.","by test error) with that of exact solutions. This suggests that they should be a point of study, even apart from their ability to approximate solution paths of convex problems, and a rigorous (theoreti- cal) characterization of the statistical properties of stagewise estimates is an important direction to pursue in the future. There are many other potential topics for future work, as alluded to throughout the paper. It is our hope that other researchers will take an interest too, and that this paper marks the beginning of a deeper understanding of stagewise capabilities. Acknowledgements This work was motivated by an attempt to explain the intuitive connection between forward stagewise regression and the lasso, in preparing lectures for a graduate class on optimization at Carnegie Mellon University. We thank co-teacher Geoﬀ Gordon and the students of this class for early inspiring conversations. We also thank Rob Tibshirani, Jerry Friedman, Jonathan Taylor, Jacob Bien, and Lester Mackey for their helpful feedback. We are grateful to Jacob Bien for his understanding and patience throughout our (unusually slow) writing process, and to Lester Mackey for enlightening discussion on the Frank-Wolfe connection. Lastly, we would like to thank the editors and referees who reviewed this paper, as they provided extremely helpful and constructive reports. 37",19.97835674850012,254,False,False,0.003652300949598247,0.014285714285714285,0.9951923076923077,0.9857142857142858,0.9904306220095694,210,208,
+text,Sim__110.tar_1408.6873.gz_GrongThalmaierPart1_28_ori,/kaggle/working/oprb_test/text/img/Sim__110.tar_1408.6873.gz_GrongThalmaierPart1_28_ori.jpg,/kaggle/working/oprb_test/text/gt/Sim__110.tar_1408.6873.gz_GrongThalmaierPart1_28_ori.txt,132515,Sim,N/A,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"for any c > 0. However, by choosing V2 = ker π∗, with metric
+
+∥(A, 0)∥2V2 = 1/4ρ(A, A).
+
+we obtain a better result
+
+R((A, 2A), (B, 2B)) = −([A, B], 0), MΨV2 = 0,
+
+M = 1, ρH = 4ρ, MHΨ = 0, mR = 1/√2,
+
+so that
+
+Γh∗+ℓV2(f) ≥ 1/n(Δhf)2 + (4ρ−ℓ−1)Γb∗(f) + 1/4ΓV2(f).
+
+From Proposition 4.1 and Eq. (4.3), we know that if λ is any non-zero eigenvalue of Δh, then
+
+4n/(5n−1)ρ ≤ −λ.
+
+By contrast, we can not even obtain a spectral gap bound using inequality (4.2) unless ρ > 9/8, and even then, the result from using V∗2 will give the better bound.
+
+Consider Rn as the trivial Lie algebra. Let I : g → Rn be a bilinear map of vector spaces. Define h as a subspace of g × Rn by (A, I(A)), A ∈ g. Consider g × Rn as the Lie algebra of G × Rn, where Rn is considered as a Lie group under +. Define H by left translation of h. This is an Ehresmann connection relative to both projections
+
+π∗: G × Rn → G, π2: G × Rn → Rn.
+
+Give G the metric G̅ and give Rn a flat metric by the inner product ⟨I(∗), I(∗)⟩. Pulling back these metrics through respectively π1 and π2, we obtain the same sub-Riemannian metric h on H given by
+
+∥(A, I(A))∥2G̅ = ⟨A, A⟩,
+
+even though the geometry of G and Rn are very different. The sub-Laplacians with respect to V1 = ker π1 and V2 = ker π2 also coincide; it is given by
+
+Δh = ∑n i=1(AiI(A)i)2, Ai, A2, . . . , An an orthonormal basis of g.
+
+We will leave out most of the calculations, and only state that if we define vj on Vj = ker π∗j by
+
+∥(0, I(A))∥2vj = 1/4ρ⟨A, A⟩, ∥(A, 0)∥2vj = 1/4ρ⟨A, A⟩,
+
+then these metrics are appropriately normalized and we get inequalities
+
+Γh∗+ℓV1(f) ≥ 1/n(Δhf)2 + (ρ−1/c−1/ℓ)Γh∗(f) + (1/4−cρ)ΓV1(f),
+
+Γh∗+ℓV2(f) ≥ 1/n(Δhf)2 − (1/c+1/ℓ)Γh∗(f) + (1/4−cρ)ΓV2(f),
+
+that hold for any c > 0 and ℓ > 0.","CURVATURE-DIMENSION INEQUALITIES ON SR-MANIFOLDS, PART I 29 V for any c > 0. However, by choosing = ker π∗2, with metric 2 (cid:107) (cid:107) 1 (cid:104) (cid:105) (A, 0) 2 = A, A . v2 4ρ we obtain a better result R − ((A, 2A), (B, 2B)) = ([A, B], 0), M∇˚v∗ = 0, 2 √1 MR = 1, ρH = 4ρ, MHV = 0, mR = , 2 so that ∗ ∗ ≥ 1 − − ∗ 1 ∗ (4.3) Γh2 +(cid:96)v2(f) n(∆hf)2 + (4ρ (cid:96) 1)Γh (f) + 4Γv2(f). From Proposition 4.1 and Eq. (4.3), we know that if λ is any non-zero eigen- value of ∆ , then h 4n ≤ − − ρ λ. 5n 1 By contrast, we can not even obtain a spectral gap bound using inequality (4.2) ∗ unless ρ > 9/8, and even then, the result from using v will give the better 2 bound. R → R (b) Consider n as the trivial Lie algebra. Let I : g n be a bilinear map of × R ∈ vector spaces. Deﬁne h as a subspace of g n by (A, I(A)), A g. Consider × R × R R g n as the Lie algebra of G n, where n is considered as a Lie group H under + . Deﬁne by left translation of h. This is an Ehresmann connection relative to both projections q × R → × R → R π1 : G n G, π2 : G n n . R (cid:104) (cid:5) (cid:5) (cid:105) Give G the metric g and give n a ﬂat metric by the inner product I( ), I( ) . Pulling back these metrics through respectively π1 and π2, we obtain the same H sub-Riemannian metric h on given by (cid:107) (cid:107) (cid:104) (cid:105) (A, I(A)) 2 = A, A , h R even though the geometry of G and n are very diﬀerent. The sub-Laplacians (cid:88) V V with respect to 1 = ker π1 and 2 = ker π2 also coincide; it is given by n ∆ = (A, I(A))2, A , A , . . . , A an orthonormal basis of g. h 1 2 n i=1 We will leave out most of the calculations, and only state that if we deﬁne V v on j = ker π∗j by j (cid:107) (cid:107) 1 (cid:104) (cid:105) (cid:107) (cid:107) 1 (cid:104) (cid:105) (0, I(A)) 2 = A, A , (A, 0) 2 = A, A , v1 4ρ(cid:18) (cid:19) v2 (cid:18)4ρ (cid:19) then these metrics are appropriately normalized and we get inequalities ∗ ∗ ≥ 1 (cid:18) − 1 −(cid:19) 1 ∗ (cid:18) 1 −(cid:19) ∗ Γh2 +(cid:96)v1(f) n(∆hf)2 + ρ c (cid:96) Γh (f) + 4 cρ Γv1(f), ∗ ∗ ≥ 1 − 1 1 ∗ 1 − ∗ Γh2 +(cid:96)v2(f) n(∆hf)2 c + (cid:96) Γh (f) + 4 cρ Γv2(f), that hold for any c > 0 and (cid:96) > 0. ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",42.856659277999825,709,False,False,0.37447168216398985,0.48532289628180036,0.8108882521489972,0.5538160469667319,0.6581395348837209,511,349,
+text,Sim__110.tar_1606.03684.gz_Verigin-G2_10_ori,/kaggle/working/oprb_test/text/img/Sim__110.tar_1606.03684.gz_Verigin-G2_10_ori.jpg,/kaggle/working/oprb_test/text/gt/Sim__110.tar_1606.03684.gz_Verigin-G2_10_ori.txt,132555,Sim,N/A,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"Therefore, the analytical setting, maximal Lp-regularity, and also the local existence proof are the same as for the Stefan problem with surface tension!
+
+So the spaces for (π, h) are
+
+π ∈ H1,p,μ(J; Lp(Ω)) ∩ Lp,μ(J; H2,p(Ω \ Σ)),
+
+h ∈ W3/2−1/p,p,μLp(Σ)) ∩ W1−1/2p,p,μ(H2,p(Σ)) ∩ Lp,μ(J; W4−1/p(Σ)).
+
+Here μ ∈ [0, 1] indicates a time weight, cf. Prüss-Simonett [5].
+
+4.3 Local well-posedness
+
+We rewrite the Hanzawa-transformed problem as
+
+Lz = N(z),
+
+where z = (π, h) collects the system variables.
+
+Define the space of solutions E(a) on the time interval J = [0, a] by means of
+
+π ∈ H1,p(J; Lp(Ω; R)) ∩ Lp(J; H2,p(Ω \ Σ; R)) =: Ez(a),
+
+h ∈ W3/2−1/p,p(J; Lp(Σ)) ∩ W1−1/2p,p(J; Hp(Σ))
+
+∩ Lp(J; W4−1/p(Σ)) =: Eh(a),
+
+E(a) := Ez(a) × Eh(a).
+
+From maximal regularity we obtain that L : Ez → F(a) is an isomorphism, and N : Ez → F(a) is of class C1, provided p > n + 2. We skip here the precise description of the data space F(a) := LE(a). Note that the embeddings
+
+Ez(a) ⊂ C(J; W2−2/p,p(Ω \ Σ)) ⊂ C(J; BUC1+α(Ω \ Σ))n+1,
+
+Eh(a) ⊂ C1(J; W2−3/p,p(Σ)) ∩ C(J; W4−3/p,p(Σ))
+
+⊂ C1(J; C1+α(Σ)) ∩ C(J; C3+α−1/p(Σ)),
+
+with α = 1 − (n + 2)/p > 0 are valid. The nonlinearity N contains
+
+* lower order terms which can be made small by smallness of a > 0;
+
+* highest order terms carry ∇Σh which are small by smallness of h0.
+
+Therefore, we may apply the contraction mapping principle to obtain local well-posedness of the transformed problem. We refer to the monograph Prüss and Simonett [5], Chapter 9, for more details.
+
+5. STABILITY OF EQUILIBRIA
+
+Stability of the equilibria we have to study the spectrum of the linearization of the problems. We observe that these spectra only consist of a sequence of eigenvalues of finite multiplicity converging to infinity, due to compact embeddings, as Ω is bounded.","THE VERIGIN PROBLEM 11 Therefore, the analytical setting, maximal L -regularity, and also the local existence p proof are the same as for the Stefan problem with surface tension! So the spaces for (π, h) are ∈ ∩ \ π H1 (J; L (Ω)) L (J; H2(Ω Σ)), p,µ p p,µ p ∈ − ∩ − ∩ − h W3/2 1/2p(J; L (Σ)) W1 1/2p(J; H2(Σ)) L (J; W4 1/p(Σ)). p,µ p p,µ p p,µ p ∈ Here µ (1/p, 1] indicates a time weight, cf. Pru¨ss-Simonett [5]. 4.3 Local well-posedness We rewrite the Hanzawa-transformed problem as Lz = N(z), where z = (π, h) collects the system variables. E Deﬁne the space of solutions (a) on the time interval J = [0, a] by means of ∈ R ∩ \ R E π H1(J; L (Ω; )) L (J; H2(Ω Σ; ) =: (a), p p p p π ∈ − ∩ − h W3/2 1/2p(J; L (Σ)) W1 1/2p(J; H (Σ)) p p p p ∩ − E L (J; W4 1/p(Σ)) =: (a), p p h E E × E (a) := (a) (a). π h E → F From maximal regularity we obtain that L : (a) (a) is an isomorphism, and E → F N : (a) (a) is of class C1, provided p > n + 2. We skip here the precise F E description of the data space (a) := L (a). Note that the embeddings E → − \ → \ (a) (cid:44) C(J; W2 2/p(Ω Σ)) (cid:44) C(J; BUC1+α(Ω Σ))n+1, π p E → − ∩ − (a) (cid:44) C1(J; W2 3/p(Σ)) C(J; W4 3/p(Σ)) h p p → ∩ − (cid:44) C1(J; C1+α(Σ)) C(J; C3+α 1/p(Σ)), − with α = 1 (n + 2)/p > 0 are valid. The nonlinearity N contains * lower order terms which can be made small by smallness of a > 0; ∇ * highest order terms carry h which are small by smallness of h . Σ 0 Therefore, we may apply the contraction mapping principle to obtain local well- posedness of the transformed problem. We refer to the monograph Pru¨ss and Simonett [5], Chapter 9, for more details. 5. Stability of equilibria For stability of the equilibria we have to study the spectrum of the the lineariza- tion of the problems. We observe that these spectra only consist of a sequence of eigenvalues of ﬁnite multiplicity converging to inﬁnity, due to compact embeddings, as Ω is bounded.",42.856659277999825,648,False,False,0.18195956454121306,0.41586538461538464,0.8427672955974843,0.6442307692307693,0.7302452316076294,416,318,
