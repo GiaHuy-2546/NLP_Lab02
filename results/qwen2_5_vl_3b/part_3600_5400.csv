@@ -19283,3 +19283,861 @@ for some explicit constant $C_a\geq1$. In particular, the spectrum $\Sigma(\math
 We recall a result from [3] which establishes an exponential decay to equilibrium for the semigroup $S_{\mathcal{L}_\alpha}(t)$ in the small space $L^2(G_\alpha^{-1/2})$.
 
 Theorem 3.13. There exists a constant $a_0<0$ such that for any $\alpha\in(0,2)$,","22 S. MISCHLER AND I. TRISTANI To end the proof of Theorem 2.1, we have to enlarge the space in which the conclusions of the previous Proposition hold. To do that, we use an extension argument (see [4] or [7, Theorem 1.1]) and Lemmas 2.2, 2.3-2.4 and 2.6-2.7. Our “small” space is H3 and our “large” space is L1 (notice that r > r +d/2 r0 ⊂ r 0 implies the embedding H3 L1). r0 r 3. From fractional to classical Fokker-Planck equation (cid:40) − ∈ In this part, we denote α := 2 ε (0, 2] and we deal with the equations − − L ∈ ∂ f = ( ∆)α/2f + div(xf) = Λ − f =: f, α (0, 2) t 2 α α (3.22) L ∂ f = ∆f + div(xf) = Λ f =: f. t 0 2 We here recall that the fractional Laplacian ∆α/2f is deﬁned for a Schwartz function f through the integra(cid:90)l formula (1.2). Moreover, the constant c α in (1.2) is chosen such that c z2 α | | 1 = 1, 2 | |≤ z d+α z 1 ≈ − (cid:26) (cid:90) (cid:27) which implies that c (2 α). By duality, we can extend the deﬁnition of α the fractional Laplacian to the following class of functions: ∈ R | | (cid:104) (cid:105)− − ∞ f L1 ( d), f(x) x d α dx < . loc R d − In particular, one can deﬁne ( ∆)α/2m when q < α. L We recall that the equation ∂ f = f admits a unique equilibrium of mass t α 1 that we denote G (see [3] for the case α < 2). Moreover, if α < 2, one α ≈ (cid:104) (cid:105)− − can prove that G (x) x d α (see [12]) and for α = 2, we have an explicit α − −| | formula G (x) = (2π) d/2e x 2/2. The main result of this section reads: 2 ∈ Theorem 3.12. Assume α (0, 2) and q < α . There exists an explicit 0 ∈ 0 constant a < 0 such that for any α [α , 2], the semigroup SL (t) associated 0 0 α ∈ to the fractional Fokker-Planck equation (3.22) satisﬁes: for any f L1, any ∈ q a > a and any α [α , 2], 0 0 (cid:107) − (cid:104) (cid:105)(cid:107) ≤ (cid:107) − (cid:104) (cid:105)(cid:107) SL (t)f G f C eat f G f α α L1q a α L1q ≥ L L for some explicit constant C 1. In particular, the spectrum Σ( ) of a L ∩ { } ∈α α satisﬁes the separation property Σ( ) D = 0 in L1 for any α [α , 2]. α a0 q 0 We recall a result from [3] which establishes an exponential decay to equi- − librium for the semigroup SL (t) in the small space L2(G 1/2). α α ∈ Theorem 3.13. There exists a constant a < 0 such that for any α (0, 2), 0 ##LTLine## ##LTLine##",42.74145046650028,1014,False,False,0.5313734093900834,0.5369649805447471,0.7579617834394905,0.46303501945525294,0.5748792270531401,514,314,
+text,Through_Stamp__111.tar_1507.04871.gz_Filling_Invariants_of_stratified_Nilpotent_Lie_Groups_35_ori,/kaggle/working/oprb_test/text/img/Through_Stamp__111.tar_1507.04871.gz_Filling_Invariants_of_stratified_Nilpotent_Lie_Groups_35_ori.jpg,/kaggle/working/oprb_test/text/gt/Through_Stamp__111.tar_1507.04871.gz_Filling_Invariants_of_stratified_Nilpotent_Lie_Groups_35_ori.txt,171371,Through_Stamp,N/A,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"References
+
+[18] Earico Leuzinger. Optimal higher-dimensional Dehn functions for some CAT(0) lattices. Groups Geom. Dyn., 8(2):441–466, 2014.
+
+[19] Earico Leuzinger and Christophe Pittet. On quadratic Dehn functions. Math. Z., 248(4):725–755, 2004.
+
+[20] Valentino Magnani. Unrectifiability and rigidity in stratified groups. Arch. Math. (Basel), 83(6):568–576, 2004.
+
+[21] John Milnor. Curvatures of left invariant metrics on Lie groups. Advances in Math., 21(3):293–329, 1976.
+
+[22] John Mitchell. On Carnot-Carathéodory metrics. J. Differential Geom., 21(1):35–45, 1985.
+
+[23] Graham A. Niblo and Martin A. Roller, editors. Geometric group theory. Vol. 2, volume 182 of London Mathematical Society Lecture Note Series. Cambridge University Press, Cambridge, 1993.
+
+[24] Pierre Pansu. Croissance des boules et des géodésiques fermées dans les nilvariétés. Ergodic Theory Dynam. Systems, 3(3):415–445, 1983.
+
+[25] Christophe Pittet. Isoperimetric inequalities for homogeneous nilpotent groups. In Geometric group theory (Columbus, OH, 1992), volume 3 of Ohio State Univ. Math. Res. Inst. Publ., pages 159–164. de Gruyter, Berlin, 1995.
+
+[26] Christophe Pittet. Isoperimetric inequalities in nilpotent groups. J. London Math. Soc. (2), 55(3):588–600, 1997.
+
+[27] M. S. Raghunathan. Discrete subgroups of Lie groups. Springer-Verlag, New York-Heidelberg, 1972. Ergebnisse der Mathematik und ihrer Grenzgebiete, Band 68.
+
+[28] N. Th. Varopoulos, L. Saloff-Coste, and T. Coulhon. Analysis and geometry on groups, volume 100 of Cambridge Tracts in Mathematics. Cambridge University Press, Cambridge, 1992.
+
+[29] Stefan Wenger. Isoperimetric inequalities of Euclidean type in metric spaces. Geom. Funct. Anal., 15(2):534–554, 2005.
+
+[30] Stefan Wenger. Filling invariants at infinity and the Euclidean rank of Hadamard spaces. Int. Math. Res. Not., pages Art. ID 83090, 33, 2006.
+
+[31] Stefan Wenger. Nilpotent groups without exactly polynomial Dehn function. J. Topol., 4(1):141–160, 2011.
+
+[32] Joseph A. Wolf. Curvature in nilpotent Lie groups. Proc. Amer. Math. Soc., 15:271–274, 1964.
+
+[33] Robert Young. Homological and homotopical higher-order filling functions. Groups Geom. Dyn., 5(3):683–690, 2011.
+
+[34] Robert Young. Filling inequalities for nilpotent groups through approximations. Groups Geom. Dyn., 7(4):977–1011, 2013.
+
+[35] Robert Young. High-dimensional fillings in Heisenberg groups. J. Geom. Anal., 26(2):1596–1616, 2016.
+
+KARLSRUHE INSTITUTE OF TECHNOLOGY, KARLSRUHE, GERMANY
+
+E-mail address: moritz.gruber@kit.edu","References 36 [18] Enrico Leuzinger. Optimal higher-dimensional Dehn functions for some CAT(0) lattices. Groups Geom. Dyn., 8(2):441–466, 2014. [19] Enrico Leuzinger and Christophe Pittet. On quadratic Dehn functions. Math. Z., 248(4):725–755, 2004. [20] Valentino Magnani. Unrectiﬁability and rigidity in stratiﬁed groups. Arch. Math. (Basel), 83(6):568–576, 2004. [21] John Milnor. Curvatures of left invariant metrics on Lie groups. Advances in Math., 21(3):293– 329, 1976. [22] John Mitchell. On Carnot-Carath´eodory metrics. J. Diﬀerential Geom., 21(1):35–45, 1985. [23] Graham A. Niblo and Martin A. Roller, editors. Geometric group theory. Vol. 2, volume 182 of London Mathematical Society Lecture Note Series. Cambridge University Press, Cambridge, 1993. [24] Pierre Pansu. Croissance des boules et des g´eod´esiques ferm´ees dans les nilvari´et´es. Ergodic Theory Dynam. Systems, 3(3):415–445, 1983. [25] Christophe Pittet. Isoperimetric inequalities for homogeneous nilpotent groups. In Geometric group theory (Columbus, OH, 1992), volume 3 of Ohio State Univ. Math. Res. Inst. Publ., pages 159–164. de Gruyter, Berlin, 1995. [26] Christophe Pittet. Isoperimetric inequalities in nilpotent groups. J. London Math. Soc. (2), 55(3):588–600, 1997. [27] M. S. Raghunathan. Discrete subgroups of Lie groups. Springer-Verlag, New York-Heidelberg, 1972. Ergebnisse der Mathematik und ihrer Grenzgebiete, Band 68. [28] N. Th. Varopoulos, L. Saloﬀ-Coste, and T. Coulhon. Analysis and geometry on groups, volume 100 of Cambridge Tracts in Mathematics. Cambridge University Press, Cambridge, 1992. [29] Stefan Wenger. Isoperimetric inequalities of Euclidean type in metric spaces. Geom. Funct. Anal., 15(2):534–554, 2005. [30] Stefan Wenger. Filling invariants at inﬁnity and the Euclidean rank of Hadamard spaces. Int. Math. Res. Not., pages Art. ID 83090, 33, 2006. [31] Stefan Wenger. Nilpotent groups without exactly polynomial Dehn function. J. Topol., 4(1):141– 160, 2011. [32] Joseph A. Wolf. Curvature in nilpotent Lie groups. Proc. Amer. Math. Soc., 15:271–274, 1964. [33] Robert Young. Homological and homotopical higher-order ﬁlling functions. Groups Geom. Dyn., 5(3):683–690, 2011. [34] Robert Young. Filling inequalities for nilpotent groups through approximations. Groups Geom. Dyn., 7(4):977–1011, 2013. [35] Robert Young. High-dimensional ﬁllings in Heisenberg groups. J. Geom. Anal., 26(2):1596–1616, 2016. Karlsruhe Institute of Technology, Karlsruhe, Germany E-mail address: moritz.gruber@kit.edu ##LTLine## ##LTLine##",39.727878772499935,936,False,False,0.018438603373872108,0.055232558139534885,0.975975975975976,0.9447674418604651,0.9601181683899557,344,333,
+text,Sim__110.tar_1507.04399.gz_MeV_scalar_27_ori,/kaggle/working/oprb_test/text/img/Sim__110.tar_1507.04399.gz_MeV_scalar_27_ori.jpg,/kaggle/working/oprb_test/text/gt/Sim__110.tar_1507.04399.gz_MeV_scalar_27_ori.txt,171374,Sim,N/A,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"of G_E^2 and G_M^2. Although we do not obtain a simple analytic expression, it is easy to evaluate the cross section numerically, see figure 5. As an example in figure 6, one can measure G_B^2 and G_M^2 directly, and the angle resolution of the current facility is sufficient to perform the experiment. However, measuring the polarization of the outgoing muon could be challenging.
+
+Acknowledgment
+
+We thank Bridget Bertoni, Seyda Ipek, David McKeen, and Laurence G. Yaffe for valuable suggestions and discussions. The work of G. A. M. and Y.-S. L. were supported by the U. S. Department of Energy Office of Science, Office of Nuclear Physics under Award Number DE-FG02-97ER-41014.
+
+References
+
+[1] R. Pohl, A. Antognini, F. Nez, F. D. Amaro, F. Biraben, J. M. R. Cardoso, D. S. Covita and A. Dax et al., Nature 466, 213 (2010).
+
+[2] A. Antognini, F. Nez, K. Schulmann, F. D. Amaro, FrancoisBiraben, J. M. R. Cardoso, D. S. Covita and A. Dax et al., Science 339, 417 (2013).
+
+[3] P. J. Mohr, B. N. Taylor and D. B. Newell, Rev. Mod. Phys. 84, 1527 (2012) [arXiv:1203.5425 [physics.atom-ph]].
+
+[4] R. Pohl, R. Gilman, G. A. Miller and K. Pachucki, Ann. Rev. Nucl. Part. Sci. 63, 175 (2013) [arXiv:1301.0905 [physics.atom-ph]].
+
+[5] T. Blum, A. Denig, I. Logashenko, E. de Rafael, B. Lee Roberts, T. Teubner and G. Venanzoni, arXiv:1311.2198 [hep-ph].
+
+[6] M. Davier, A. Hoecker, B. Malaescu and Z. Zhang, Eur. Phys. J. C 71, 1515 (2011) [Eur. Phys. J. C 72, 1874 (2012)] [arXiv:1010.4180 [hep-ph]].
+
+[7] K. Hagiwara, R. Liao, A. D. Martin, D. Nomura and T. Teubner, J. Phys. G 38, 085003 (2011) [arXiv:1105.3149 [hep-ph]].
+
+[8] D. Tucker-Smith and I. Yavin, Phys. Rev. D 83, 101702 (2011) [arXiv:1011.4922 [hep-ph]].
+
+[9] E. Izaguirre, G. Krnjaic and M. Pospelov, arXiv:1405.4864 [hep-ph].","of G2 and G2 . Although we do not obtain a simple analytic expression, it E M is easy to evaluate the zeros of G2 and G2 terms of spin asymmetry part of E M the cross section numerically, see ﬁgure 5. As an example in ﬁgure 6, one can measure G2 and G2 directly, and the angle resolution of the current facility E M is suﬃcient to perform the experiment. However, measuring the polarization of the outgoing muon could be challenging. Acknowledgment We thank Bridget Bertoni, Seyda Ipek, David McKeen, and Laurence G. Yaﬀe for valuable suggestions and discussions. The work of G. A. M. and Y.-S. L. were supported by the U. S. Department of Energy Oﬃce of Science, Oﬃce of Nuclear Physics under Award Number DE-FG02-97ER-41014. References [1] R. Pohl, A. Antognini, F. Nez, F. D. Amaro, F. Biraben, J. M. R. Car- doso, D. S. Covita and A. Dax et al., Nature 466, 213 (2010). [2] A. Antognini, F. Nez, K. Schuhmann, F. D. Amaro, FrancoisBiraben, J. M. R. Cardoso, D. S. Covita and A. Dax et al., Science 339, 417 (2013). [3] P. J. Mohr, B. N. Taylor and D. B. Newell, Rev. Mod. Phys. 84, 1527 (2012) [arXiv:1203.5425 [physics.atom-ph]]. [4] R. Pohl, R. Gilman, G. A. Miller and K. Pachucki, Ann. Rev. Nucl. Part. Sci. 63, 175 (2013) [arXiv:1301.0905 [physics.atom-ph]]. [5] T. Blum, A. Denig, I. Logashenko, E. de Rafael, B. Lee Roberts, T. Teubner and G. Venanzoni, arXiv:1311.2198 [hep-ph]. [6] M. Davier, A. Hoecker, B. Malaescu and Z. Zhang, Eur. Phys. J. C 71, 1515 (2011) [Eur. Phys. J. C 72, 1874 (2012)] [arXiv:1010.4180 [hep-ph]]. [7] K. Hagiwara, R. Liao, A. D. Martin, D. Nomura and T. Teubner, J. Phys. G 38, 085003 (2011) [arXiv:1105.3149 [hep-ph]]. [8] D. Tucker-Smith and I. Yavin, Phys. Rev. D 83, 101702 (2011) [arXiv:1011.4922 [hep-ph]]. [9] E. Izaguirre, G. Krnjaic and M. Pospelov, arXiv:1405.4864 [hep-ph]. 28",39.727878772499935,771,False,False,0.046815459989112684,0.08490566037735849,0.9797979797979798,0.9150943396226415,0.9463414634146342,318,297,
+text,Through_Dust__2p0pct__107.tar_1606.02328.gz_QuasiConvex_6_ori,/kaggle/working/oprb_test/text/img/Through_Dust__2p0pct__107.tar_1606.02328.gz_QuasiConvex_6_ori.jpg,/kaggle/working/oprb_test/text/gt/Through_Dust__2p0pct__107.tar_1606.02328.gz_QuasiConvex_6_ori.txt,171387,Through_Dust,2p0pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"the first convex layer of X. Thus R1 = X1, and X1 has one or two points. This proves the lemma for j = 1.
+
+Any triangulation of Rj+1, has |Rj+1| - 2 triangles and each triangle has exactly one point of Xj in its interior; thus |Xj| = |Rj+1| - 2. In particular, if |X1| = 2 or |X1| = 1 then |X2| = 4 or |X2| = 3, respectively. This proves the lemma for j = 2.
+
+For the other cases, note that
+
+|Rj+1| = |Xj| + 2 = |Rj| + |Xj-1| + 2 = 2|Rj|.
+
+Now we define ψ' on a subset of nodes of T depending on whether X is of type 1 or type 2.
+
+• If X is of type 1: ψ' labels the two nodes in the 1-level of T1(k), with the two points in R1,
+
+• If X is of type 2: ψ' labels the node in the 1-level of T2(k), with the point in R1; ψ' labels the three nodes in the 1-level of T2(k), with the three points in R2 (such that, the left to right order of labels of the nodes in the 2-level of T, coincides with the counterclockwise order of the points in R2).
+
+To define ψ' on the other nodes of T, we use the following Lemma.
+
+Lemma 2.3. Let p0, …, pt be the set of points in Rj in counterclockwise order. Then, the points in Rj+1 can be listed in counterclockwise order as q0, q1, …, q2t+1, where the points q2i, q2i+1 are adoptable from pi for 0 ≤ i ≤ t.
+
+Proof. Let T be the set of triangles determined by three consecutive points of Rj+1 in counterclockwise order. We first show that:
+
+Claim 2.3.1. Each point of Rj is in exactly two consecutive triangles of T.
+
+Assume that j ≥ 2 (and note that Claim 2.3.1 holds for j = 1). Let ∆ be the interior of a triangle of T. By the almost convex set definition, there is one point of Xj in ∆. This point must be in Rj, since the convex hull of Rj+1 without ∆ (and its boundary) is convex. Thus, there is one point of Rj in the interior of each triangle of T. As the triangles of T are defined by consecutive points of Rj+1, each point of Rj is in at most two triangles of T. Thereby Claim 2.3.1 follows from |T| = |Rj+1| = 2|Rj|.
+
+The two triangles of T that contain p0, are defined by four consecutive points of Rj+1; let q0 be the second of these points. Let q0, q1, …, q2t+1 be the points of Rj+1 in counterclockwise order. Note that, for each pi, the middle two points of the four points that define the two triangles that contain pi, are q2i and q2i+1. Thus q2i and q2i+1 are adoptable from pi.
+
+Now we define ψ' on the other nodes of T recursively. For each labeled node u, ψ' labels u(l) and u(r) with the two points adoptable from the label of u. We do this so that, the left to right order of the labels of the nodes in the (j+1)-level of T, correspond to the counterclockwise order of the points in Rj+1. Note that ψ' is nested and adoptable. It remains to prove that ψ' is well laid. We prove this in Lemma 2.5.","X X X the ﬁrst convex layer of . Thus R = , and has one or two points. This 1 1 1 proves the lemma for j = 1. | | − Any triangulation of R , has R 2 triangles and each triangle has X j+1 j+1 |X | | | − exactly one point of in its interior; thus = R 2. In particular, if |X | |X | j |X | |X | j j+1 = 2 or = 1 then = 4 or = 3, respectively. This proves the 1 1 2 2 lemma for j = 2. For the other cases, note that | | |X | | | |X | | | R = + 2 = R + − + 2 = 2 R . j+1 j j j 1 j (cid:48) X Now we deﬁne ψ on a subset of nodes of T depending on whether is of type 1 or type 2. • X (cid:48) If is of type 1: ψ labels the two nodes in the 1-level of T (k), with the 1 two points in R . 1 • X (cid:48) If is of type 2: ψ labels the node in the 1-level of T (k), with the point (cid:48) 2 in R ; ψ labels the three nodes in the 1-level of T (k), with the three 1 2 points in R (such that, the left to right order of labels of the nodes in the 2 2-level of T, coincides to the counterclockwise order of the points in R ). 2 (cid:48) To deﬁne ψ on the other nodes of T, we use the following Lemma. Lemma 2.3. Let p , . . . p be the set of points in R in counterclockwise order. 0 t j Then, the points in R can be listed in counterclockwise order as q , q , . . . q , j+1 ≤ ≤ 0 1 2t+1 where the points q , q are adoptable from p for 0 i t. 2i 2i+1 i T Proof. Let be the set of triangles determined by three consecutive points of R in counterclockwise order. We ﬁrst show that: j+1 T Claim 2.3.1. Each point of R is in exactly two consecutive triangles of . j ≥ (cid:52) Assume that j 2 (and note that Claim 2.3.1 holds for j = 1). Let be T the interior of a triangle of . By the almost convex set deﬁnition, there is X (cid:52) one point of in . This point must be in R , since the convex hull of R (cid:52) j j j+1 without (and its boundary) is convex. Thus, there is one point of R in the T T j interior of each triangle of . As the triangles of are deﬁned by consecutive T points of R , each point of R is in at most two triangles of . Thereby j+1 |T | | j | | | Claim 2.3.1 follows from = R = 2 R . T j+1 j The two triangles of that contain p , are deﬁned by four consecutive points 0 of R ; let q be the second of these points. Let q , q , . . . q be the points of j+1 0 0 1 2t+1 R in counterclockwise order. Note that, for each p , the middle two points of j+1 i the four points that deﬁne the two triangles that contain p , are q and q . i 2i 2i+1 Thus q and q are adoptable from p . 2i 2i+1 i (cid:48) Now we deﬁne ψ on the other nodes of T recursively. For each labeled node (cid:48) u, ψ labels u(l) and u(r) with the two points adoptable from the label of u. We do this so that, the left to right order of the labels of the nodes in the (j+1)-level of T, correspond to the counterclockwise order of the points in R . Note that (cid:48) (cid:48) j+1 ψ is nested and adoptable. It remains to prove that ψ is well laid. We prove this in Lemma 2.5. 7 ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",37.07409064049989,878,False,False,0.2001314492277358,0.3611898016997167,0.8530973451327434,0.6827195467422096,0.7584579071597167,706,565,
+nontext,Through_Dust__1p0pct__107.tar_1507.02943.gz_vmd4_cgl_red_corr_42_ori,/kaggle/working/oprb_test/nontext/img/Through_Dust__1p0pct__107.tar_1507.02943.gz_vmd4_cgl_red_corr_42_ori.jpg,/kaggle/working/oprb_test/nontext/gt/Through_Dust__1p0pct__107.tar_1507.02943.gz_vmd4_cgl_red_corr_42_ori.txt,171436,Through_Dust,1p0pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"concerning scale uncertainties, as for the the τ dipion spectra [49, 50, 51].
+
+This makes interesting to examine configurations mixing samples of both kinds. In this paragraph, one summarizes the results obtained by running Nrep replicas of ensembles of 4 data sets where, as before, the scale error is σ = 5% and the statistical error η̅ = 3%, together with 1 data set with σ = 0% (no scale uncertainty) and η̅ = 6% (twice worse statistical precision). This (4,1) combination will be supplemented with a (3,2) combination with the same characteristics. The main results are shown in Figure 7. Here we do not report on iterating the fit procedure, as obviously the results will follow the pattern shown in Figure 6.
+
+FIT Probability Distributions II
+
+Probability distr. (A=m) 1 sample unscaled m = 0.513, σ = 0.291
+
+Probability distr. (A=m) 1 sample unscaled m = 0.545, σ = 0.311
+
+Probability distr. (A=m) 2 samples unscaled m = 0.517, σ = 0.291
+
+Probability distr. (A=m) 2 samples unscaled m = 0.513, σ = 0.309
+
+Figure 8: Probability distributions when fitting with A = Mtruth (left panels) or A = mE (right panels). The top panel plots correspond to the case when among the Nexp = 5 fitted spectra, one is systematically free from normalization uncertainty; in the downmost panels 2 of the 5 fitted spectra are free from normalization uncertainty.","concerning scale uncertainties, as for the the τ dipion spectra [49, 50, 51]. This makes interesting to examine conﬁgurations mixing samples of both kinds. In this paragraph, one summarizes the results obtained by running N replicas of ensembles of 4 rep data sets where, as before, the scale error is σ = 5% and the statistical error η = 3%, together with 1 data set with σ = 0% (no scale uncertainty) and η = 6% (twice worse statistical precision). This (4,1) combination will be supplemented with a (3,2) combination with the same characteristics. The main results are shown in Figure 7. Here we do not report on iterating the ﬁt procedure, as obviously the results will follow the pattern shown in Figure 6. Figure 8: Probability distributions when ﬁtting with A = M (left panels) or A = m truth E (right panels). The top panel plots correspond to the case when among the N = 5 ﬁtted exp spectra, one is systematically free from normalization uncertainty; in the downmost panels 2 of the 5 ﬁtted spectra are free from normalization uncertainty. 42 ##LTFigure## ##LTFigure## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",37.07409064049989,375,False,False,0.8767439039184762,0.8506571087216248,0.7575757575757576,0.20908004778972522,0.3277153558052434,837,231,
+nontext,Through_Stamp__110.tar_1705.08445.gz_us_28_ori,/kaggle/working/oprb_test/nontext/img/Through_Stamp__110.tar_1705.08445.gz_us_28_ori.jpg,/kaggle/working/oprb_test/nontext/gt/Through_Stamp__110.tar_1705.08445.gz_us_28_ori.txt,171541,Through_Stamp,N/A,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"STRATIFICATION OF MARKOV CHAIN MONTE CARLO
+
+29
+
+Gaussian mixtures corresponding to means of histogram bins. Mixtures one through three correspond to the labeled points on Figure 3. Mixture four corresponds to a distribution near a singularity of the posterior, with log10 λ1 = 4.34, log10 λ2 = 0.79. To be precise, the blue curve in each plot is the mixture distribution corresponding to the mean of a histogram bin centered at the point labeled in Figure 3. The green curves are the individual mixture components. The black histogram is the Hidalgo stamp data.
+
+equilibrated for 10000 Monte Carlo steps, and then data were collected for 100000 steps. The trajectories were then combined and binned to produce Figure 5. We observe that although there are approximately three times as many samples in the unbiased sample as in the biased sample, the unbiased sample still covers only a small neighborhood of mode 1.
+
+To compare EMUS and unbiased sampling, we computed the one-dimensional marginal density in log10 λ1 by both methods, using the two-dimensional EMUS calculation to compute the one-dimensional marginal. We then estimated the asymptotic variance of the marginal density for the unbiased calculation using ACOR [14]. We estimated the asymptotic variance of the EMUS estimate of the marginal density using ACOR and the method of [40], which is based on a version of Theorem 2. We present the results in Figure 6.
+
+We now discuss some problems that may arise when computing marginals by EMUS for the Hidalgo stamps test problem, computing the marginal in either λ1 or λ2 requires stratifying both variables, as stratifying only one leads to barriers","STRATIFICATION OF MARKOV CHAIN MONTE CARLO 29 1.0 1 2 0.8 0.6 0.4 0.2 0.0 1.0 3 4 0.8 0.6 0.4 0.2 0.0 6 8 10 12 6 8 10 12 Stamp Thickness (10 m) Figure 4. Gaussian mixtures corresponding to means of his- togram bins. Mixtures one through three correspond to the labeled points on Figure 3, mixture four corresponds to a distribution near a singularity of the posterior, with log λ = 4.34, log λ = 0.79. 10 1 10 2 To be precise, the blue curve in each plot is the mixture distri- bution corresponding to the mean of a histogram bin centered at the point labeled in Figure 3. The green curves are the individual mixture components. The black histogram is the Hidalgo stamp data. equilibrated for 10000 Monte Carlo steps, and then data were collected for 100000 steps. The trajectories were then combined and binned to produce Figure 5. We observe that although there are approximately three times as many samples in the unbiased sample as in the biased sample, the unbiased sample still covers only a small neighborhood of mode 1. To compare EMUS and unbiased sampling, we computed the one-dimensional marginal density in log λ by both methods, using the two-dimensional EMUS cal- 10 1 culation to compute the one-dimensional marginal. We then estimated the asymp- totic variance of the marginal density for the unbiased calculation using ACOR [14]. We estimated the asymptotic variance of the EMUS estimate of the marginal den- sity using ACOR and the method of [40], which is based on a version of Theorem 2. We present the results in Figure 6. We now discuss some problems that may arise when computing marginals by EMUS. For the Hidalgo stamps test problem, computing the marginal in either λ 1 or λ requires stratifying both variables, as stratifying only one leads to barriers 2 stnuoC ##LTFigure## ##LTFigure## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",38.378014014000655,369,False,False,0.3402020202020202,0.32180851063829785,0.9444444444444444,0.6781914893617021,0.7894736842105263,376,270,
+text,Through_Dust__1p0pct__107.tar_1408.5415.gz_free_multibracketed_lie_algebras_28_ori,/kaggle/working/oprb_test/text/img/Through_Dust__1p0pct__107.tar_1408.5415.gz_free_multibracketed_lie_algebras_28_ori.jpg,/kaggle/working/oprb_test/text/gt/Through_Dust__1p0pct__107.tar_1408.5415.gz_free_multibracketed_lie_algebras_28_ori.txt,171565,Through_Dust,1p0pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"By Theorem 4.2,
+\[
+\sum_{\mu \in \text{wcomp}_{n-1}} \dim \mathcal{L}ie(\mu) \mathbf{x}^{\mu} = \sum_{\mu \in \text{wcomp}_{n-1}} |\text{Lyn}_\mu| \mathbf{x}^{\mu}
+\]
+\[
+= \sum_{\Psi \in \text{Lyn}_n} \mathbf{x}^{\mu(\Psi)}
+\]
+\[
+= \sum_{\Upsilon \in \text{Nor}_n} \sum_{\substack{\Psi \in \text{Lyn}_n \\ \bar{\Psi} \subseteq \Upsilon}} \mathbf{x}^{\mu(\Psi)}
+\]
+\[
+= \sum_{\Upsilon \in \text{Nor}_n} e_{\lambda^{1:n}(\Upsilon)}(\mathbf{x}),
+\]
+with the last equation following from (4.1).
+
+A Stirling permutation on the set $[n]$ is a permutation of the multiset $\{1, 1, 2, 2, \cdots, n, n\}$ such that for all $m \in [n]$, all numbers between the two occurrences of $m$ are larger than $m$. The set of Stirling permutations on $[n]$ will be denoted by $\mathcal{Q}_n$. For example, the permutation 12332144 is in $\mathcal{Q}_n$ but 43341122 is not since 3 is between the two occurrences of 4. Stirling permutations were introduced by Stanley and Gessel in [17] and have been also studied by Bona, Park, Janson, Kuba, Panholzer and others (see [9], [31], [25], [22]). For an arbitrary subset $A := \{a_1, a_2, \ldots, a_n\}$ of positive integers, we denote by $\mathcal{Q}_A$, the set of Stirling permutations of $A$; that is, permutations of the multiset $\{a_1, a_1, a_2, a_2, \ldots, a_n, a_n\}$ satisfying the condition above.
+
+It is known that $|\mathcal{Q}_{n-1}| = (2n - 3)!$. So this set of Stirling permutations is equinumerous with the set $\textbf{Nor}_n$ of normalized binary trees with label set $[n]$. We will present an explicit bijection between these two sets. Moreover, this bijection has some nice properties that allow us to translate the previous results in this section to the language of Stirling permutations and to ultimately prove Theorem 1.6.
+
+A segment $u$ of a Stirling permutation $\theta = \theta_1 \theta_2 \cdots \theta_{2\ell}$ is a subword of $\theta$ of the form $u = \theta_i \theta_{i+1} \cdots \theta_{i+\ell}$, i.e., all the letters of $u$ are adjacent in $\theta$. A block in a Stirling permutation $\theta$ is a segment of $\theta$ that starts and ends with the same letter. For example, 455774 is a block of 12245577413366. We define $B_\theta(a)$ to be the block of $\theta$ that starts and ends with the letter $a$, and define $\tilde{B}_\theta(a)$ to be the segment obtained from $B_\theta(a)$ after removing the two occurrences of the letter $a$. For example, $B_\theta(1) = 1224557741$ in $\theta = 12245577413366$ and $\tilde{B}_\theta(1) = 22455774$.","MULTIBRACKETED LIE ALGEBRAS 29 (cid:88) (cid:88) By Theorem 4.2, L | | dim ie(µ) xµ = (cid:88) Lyn xµ µ ∈ ∈ µ wcomp − µ wcomp − n 1 n 1 (cid:88) (cid:88) = xµ(Ψ) ∈ Ψ Lyn n = xµ(Ψ) (cid:88) (cid:101) ∈ ∈ Υ Norn Ψ Lynn Ψ=Υ = e (x), λLyn(Υ) ∈ Υ Norn (cid:3) with the last equation following from (4.1). A Stirling permutation on the set [n] is a permutation of the mul- { · · · } ∈ tiset 1, 1, 2, 2, , n, n such that for all m [n], all numbers be- tween the two occurrences of m are larger than m. The set of Stirling Q permutations on [n] will be denoted by . For example, the permu- Q n tation 12332144 is in but 43341122 is not since 3 is between the n two ocurrences of 4. Stirling permutations were introduced by Stanley and Gessel in [17] and have been also studied by Bo´na, Park, Janson, Kuba, Panholzer and others (see [9, 31, 25, 22]). For an arbitrary sub- { } Q set A := a , a , . . . , a of positive integers, we denote by , the 1 2 n A set of Stirling permutations of A; that is, permutations of the multiset { } a , a , a , a , . . . , a , a , satisfying the condition above. 1 1 2 2 n|Qn | − It is known that − = (2n 3)!!. So this set of Stirling permu- n 1 tations is equinumerous with the set Nor of normalized binary trees n with label set [n]. We will present an explicit bijection between these two sets. Moreover, this bijection has some nice properties that allow us to translate the previous results in this section to the language of Stirling permutations and to ultimately prove Theorem 1.6. · · · A segment u of a Stirling permutation θ = θ θ θ is a subword · · · 1 2 2n of θ of the form u = θ θ θ , i.e., all the letters of u are adjacent i i+1 i+(cid:96) in θ. A block in a Stirling permutation θ is a segment of θ that starts and ends with the same letter. For example, 455774 is a block of 12245577413366. We deﬁne B (a) to be the block of θ that starts and θ ˚ ends with the letter a, and deﬁne B (a) to be the segment obtained from θ B (a) after removing the two occurrences of the letter a. For example, θ ˚ B (1) = 1224557741 in θ = 12245577413366 and B (1) = 22455774. θ θ",38.378014014000655,886,False,False,0.3961100569259962,0.42919389978213507,0.7127659574468085,0.5838779956427015,0.6419161676646706,459,376,
+text,Sim__11.tar_1801.04216.gz_Jan2018_5_ori,/kaggle/working/oprb_test/text/img/Sim__11.tar_1801.04216.gz_Jan2018_5_ori.jpg,/kaggle/working/oprb_test/text/gt/Sim__11.tar_1801.04216.gz_Jan2018_5_ori.txt,171648,Sim,N/A,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"equal to ε. An ε-discretization of M is an ε-separated subset G of M which is p- with respect to inclusion of sets. The maximality implies that
+
+(1.5)
+
+M = ∪ξ∈G B(ξ, ε),
+
+and ε is then called the covering radius of the discretization. The graph structure on G is defined by defining the neighbors of ξ ∈ G to be the set
+
+(1.6)
+
+N(ξ) = {G ∩ B(ξ, 2ε) \ {ξ}},
+
+The multiplicity M(G, ε) of the covering M = ∪ξ∈G B(ξ, ε) is defined by
+
+(1.7)
+
+M(G, R) = supξ∈G |N(ξ)|.
+
+In fact, this graph which we denote by X, carries a structure of a metric-measured space (X, ρ, μ): The distance ρ on X is the canonical combinatorial distance, and the measure μ is defined by
+
+(1.8)
+
+μ(x) = vol(B(x, ε)), for each x ∈ X.
+
+The following definition allows one to distinguish metric measure spaces with a special property of the measure.
+
+Definition 1.9. A metric measured space (X, ρ, μ) satisfies the local doubling condition, (DV)loc, if for all r > 0 there exists Cr such that for all x ∈ X
+
+(1.10)
+
+μ(B(x, 2r)) ≤ Crμ(B(x, r)),
+
+where the constant Cr depends on r but is independent of the point x.
+
+The following lemma, which will be used in the proof of Theorem 2.1, asserts that the assumption of local doubling implies uniform control on the size of the covering {B(x, 3ε)}x∈X. It was first proved by Kanai [13, Lemma 2.3] under a Ricci lower bound curvature assumption. However, it turns out that the main ingredient in Kanai's proof is the (DV)loc property (which is implied by the Ricci lower bound curvature assumption).
+
+Lemma 1.11 ([13, Lemma 2.3]). Let Mn be a complete Riemannian manifold which satisfies the local doubling condition (DV)loc. Then, there exists M = M(ε), depending only on ε, such that, for every X ⊂ Mn an ε-discretization of Mn, the multiplicity of the covering {B(x, 3ε)}x∈X satisfies M(X, 3ε) ≤ M.","6 GE´RARD BESSON, GILLES COURTOIS, AND SA’AR HERSONSKY G equal to (cid:15). An (cid:15)-discretization of M is an (cid:15)-separated subset of M which is maximal with (cid:91) respect to inclusion of sets. The maximality implies that (1.5) M = B(ξ, (cid:15)), ∈G ξ G and (cid:15) is then called the covering radius of the discretization. The graph structure on is ∈ G determined by deﬁning the neighbors of ξ to be the set {G ∩ } \ { } (1.6) N(ξ) = B(ξ,(cid:83)2(cid:15) ξ . M G The multiplicity ( , (cid:15)) of the covering M = ∈G B(ξ, (cid:15)) is deﬁned by ξ M G | | (1.7) ( , R) = sup ∈G N(ξ) . ξ In fact, this graph which we denote by X, carries a structure of a metric-measured space (X, ρ, µ): The distance ρ on X is the canonical combinatorial distance, and the measure µ is deﬁned by ∈ (1.8) µ(x) = vol(B(x, (cid:15))), for each x X. The following deﬁnition allows one to distinguish metric measure spaces with a special property of the measure. Deﬁnition 1.9. A metric measured space (X, ρ, µ) satisﬁes the local doubling condition, ∈ (DV ) , if for all r > 0 there exists C such that for all x X loc r ≤ (1.10) µ(B(x, 2r)) C µ(B(x, r)), r where the constant C depends on r but is independent of the point x. r The following lemma, which will be used in the proof of Theorem 2.1, asserts that the assumption of local doubling implies uniform control on the multiplicity of the covering { } B(x, 3(cid:15)) ∈ . It was ﬁrst proved by Kanai [13, Lemma 2.3] under a Ricci lower bound x X curvature assumption. However, it turns out that the main ingredient in Kanai’s proof is the (DV ) property (which is implied by the Ricci lower bound curvature assumption). loc Lemma 1.11 ([13, Lemma 2.3]). Let Mn be a complete Riemannian manifold which satisﬁes M M the local doubling condition (DV ) . Then, there exists = ((cid:15)), depending only on (cid:15), ⊂ loc such that, for every X Mn an (cid:15)-discretization of Mn, the multiplicity of the covering { } M ≤ M B(x, 3(cid:15)) ∈ satisﬁes (X, 3(cid:15)) . x X",59.096079581000595,542,False,False,0.17809570794277257,0.2924281984334204,0.8882175226586103,0.7676240208877284,0.8235294117647058,383,331,
+text,Through_Dust__2p0pct__107.tar_1507.03207.gz_DuongLamaczPeletierSharma_Revised_-Arxiv_27_ori,/kaggle/working/oprb_test/text/img/Through_Dust__2p0pct__107.tar_1507.03207.gz_DuongLamaczPeletierSharma_Revised_-Arxiv_27_ori.jpg,/kaggle/working/oprb_test/text/gt/Through_Dust__2p0pct__107.tar_1507.03207.gz_DuongLamaczPeletierSharma_Revised_-Arxiv_27_ori.txt,171816,Through_Dust,2p0pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"Next consider the term
+
+\[
+\int_{0}^{T}\int_{\Gamma}A(\gamma)g_{\delta}^{\prime\prime}(\gamma)\hat{p}_{t}(d\gamma)dt=\int_{0}^{T}\int_{\Gamma}\Big[g^{\prime\prime}(h,k)\zeta_{\delta}(h)+2\zeta_{\delta}^{\prime}(h)g^{\prime}(h,k)+\zeta_{\delta}^{\prime\prime}(h)\big[hg^{\prime}(0,k)+O(h^{2})\big]\Big]A(\gamma)\hat{p}_{t}(d\gamma)dt.
+\]
+
+Since the function $(\gamma,t)\mapsto A(\gamma)g^{\prime\prime}(\gamma)\in L^{\infty}(\hat{p}_{t})$ the first term in (68) again converges by dominated convergence :
+
+\[
+\int_{0}^{T}\int_{\Gamma}g_{\delta}^{\prime\prime}(h,k)\zeta_{\delta}(h)A(h,k)\hat{p}_{t}(d\gamma)dt\overset{\delta\to 0}{\longrightarrow}\int_{0}^{T}\int_{\Gamma}g_{\delta}^{\prime\prime}(h,k)A(h,k)\hat{p}_{t}(d\gamma)dt.
+\]
+
+Abbreviate $f_{1}(\gamma)TA(\gamma)$ as $a(\gamma)$; note that $a$ is continuous and bounded in a neighbourhood of $O$. Write the second term on the right-hand side in (68) as (suppressing the time integral for the moment)
+
+\begin{align*}
+2\int_{\Gamma}\zeta_{\delta}^{\prime}(h)g^{\prime}(h,k)a(h,k)dh &=2\int_{\Gamma}\zeta_{\delta}^{\prime}(h)g^{\prime}(h,k)\big(a(h,k)-a(0,k)\big)d\gamma+2\sum_{k}a(0,k)\int_{I_{k}}\zeta_{\delta}^{\prime}(h)\big(g^{\prime}(h,k)-g^{\prime}(0,k)\big)dh\\
+&+2\sum_{k}a(0,k)g^{\prime}(0,k)\int_{I_{k}}\zeta_{\delta}^{\prime}(h)dh\\
+&\underset{\delta\to 0}{\longrightarrow}0+0-2\sum_{k:I_{k}\sim O}\pm\zeta_{\delta}^{\prime}(0,k)a(0,k)=2\sum_{k:I_{k}\sim O}\pm_{kO}g^{\prime}(0,k)f(0,k)TA(0,k).
+\end{align*}
+
+The limit above holds because $-\zeta_{\delta}^{\prime}(\cdot,k)$ converges weakly to a signed Dirac, $\pm_{kO}\delta_{0}$, as $\delta\to 0$. Proceeding similarly with the remaining terms we have
+
+\begin{align*}
+\tilde{I}(\hat{p})&\geq\tilde{J}(\hat{p},g_{\delta})\overset{\frac{\delta-\alpha_{1}}{\delta}}{\underset{\delta\to 0}{\longrightarrow}}\int_{\Gamma}g_{\delta}^{\prime}d\hat{p}_{T}\cdot\hat{\gamma}_{1}\int_{\Gamma}\hat{p}_{T}d\hat{\gamma}_{0}-\int_{0}^{T}\int_{\Gamma}\big(\partial_{i}g_{i}+A(\gamma)g_{i}^{\prime\prime}(\gamma)+B(\gamma)g_{i}^{\prime}(\gamma)\big)\hat{p}_{t}(d\gamma)dt\\
+&\quad-\frac{\epsilon}{2}\int_{0}^{T}\int_{\Gamma}A(\gamma)g_{i}^{\prime}(\gamma)^{2}\hat{p}_{t}(d\gamma)dt-\int_{0}^{T}f_{1}(0,k)\bigg[\sum_{k:I_{k}\sim O}\pm_{kO}TA(0,k)g_{i}^{\prime}(0,k)\bigg]dt.
+\end{align*}
+
+Note that the final term vanishes by the requirement that $g\in\mathcal{A}$, and therefore the right-hand side above equals $\tilde{J}(\hat{p},g)$. This concludes the proof of the lemma.
+
+We still owe the reader the proof of Lemma 3.7.
+
+Proof of Lemma 3.7. We first prove part 1. For simplicity, assume first that $H$ has a single well, and therefore $\Gamma$ has only one edge, $k=1$. Since
+
+\[
+\operatorname{div}\left(\nabla_{p}H\right)=\Delta_{p}H,
+\]
+
+and remarking that the exterior normal to the set $H\leq h$ equals $\big(0,\nabla_{p}H/\lvert\nabla H\rvert\big)^{T}$, we calculate that
+
+\begin{equation}
+\int_{\{H\leq h\}}\Delta_{p}H=-\int_{\{H=h\}}\frac{\lvert\nabla_{p}H\rvert^{2}}{\lvert\nabla H\rvert}d\mathscr{H}^{1}=TA(h).
+\tag{69}
+\end{equation}
+
+By the smoothness of $H$, the derivative of the left-hand integral is well-defined for all $h$ such that $\nabla H\neq 0$ at that level. At such $h$ we then have
+
+\begin{equation}
+TB(h)=\int_{\{H=h\}}\frac{\Delta_{p}H}{\lvert\nabla H\rvert}d\mathscr{H}^{1}=\partial_{h}\int_{\{H\leq h\}}\Delta_{p}H=\partial_{h}TA(h).
+\end{equation}","N(cid:90)ex(cid:90)t consider the term (cid:90) (cid:90) (cid:20) (cid:21) (cid:2) (cid:3) T (cid:48)(cid:48) T (cid:48)(cid:48) (cid:48) (cid:48) (cid:48)(cid:48) (cid:48) A(γ)g (γ)ρˆ (dγ)dt = g (h, k)ζ (h) + 2ζ (h)g (h, k) + ζ (h) hg (0, k) + O(h2) A(γ)ρˆ (dγ)dt. δ t δ δ δ t 0 Γ 0 Γ (68) (cid:55)→ (cid:48)(cid:48) ∈ ∞ Since the function (γ, t) A(γ)g (γ) L (ρˆ ) the ﬁrst term in (68) again converges by dominated (cid:90) (cid:90) t t (cid:90) (cid:90) convergence : T (cid:48)(cid:48) −−→−→ T (cid:48)(cid:48) δ 0 g (h, k)ζ (h)A(h, k)ρˆ (dγ)dt g (h, k)A(h, k)ρˆ (dγ)dt. t δ t t t 0 Γ 0 Γ A(cid:90)bbreviate ft(γ)TA(γ) as a(γ)(cid:90); note that a is(cid:0)continuous and b(cid:1)ounded(cid:88)in a neigh(cid:90)bourhoo(cid:0)d of O. Write the(cid:1) second term on the right-hand side in (68) as (supressing the time integral for the moment) (cid:48) (cid:48) (cid:48) (cid:48) (cid:90) − (cid:48) (cid:48) − (cid:48) 2 ζ (h)g (h, k)a(h, k)dh = 2(cid:88)ζ (h)g (h, k) a(h, k) a(0, k) dγ + 2 a(0, k) ζ (h) g (h, k) g (0, k) dh δ δ δ Γ Γ k Ik (cid:48) (cid:88) (cid:48) (cid:88) + 2 a(0, k)g (0, k) ζ (h)dh δ k Γk −−→−→ − ± (cid:48) ± (cid:48) δ 0 0 + 0 2 g (0, k) a(0, k) = 2 g (0, k) f(0, k) TA(0, k). kO kO ∼ ∼ k:Ik O k:Ik O − (cid:48) · ± → The limit above holds since ζ ( , k) converges weakly to a signed Dirac, δ , as δ 0. Proceeding (cid:90) δ (cid:90) (cid:90) (cid:90) kO 0 similarly with the remaining terms we have (cid:0) (cid:1) ≥ J −−→−→ (cid:90) (cid:90) − − T (cid:90) (cid:48)(cid:48)(cid:20) (cid:48) (cid:21) Iˆ(ρˆ) ˆ(ρˆ, g ) δ 0 g dρˆ g dρˆ ∂ g + A(γ)g (γ(cid:88)) + B(γ)g (γ) ρˆ (dγ)dt δ T T 0 0 t t t t t Γ Γ 0 Γ − 1 T (cid:48) − T ± (cid:48) 2 A(γ)g (γ) ρˆ (dγ)dt f (0, k) TA(0, k)g (0, k) dt. 2 0 Γ t t 0 t k:Ik∼O kO t ∈ A Note that the ﬁnal term vanishes by the requirement that g , and therefore the right-hand side above J equals ˆ(ρˆ, g). This concludes the proof of the lemma. We still owe the reader the proof of Lemma 3.7. (cid:18) (cid:19) Proof of Lemma 3.7. We ﬁrst prove part 1. For simplicity, assume ﬁrst that H has a single well, and therefore Γ has only one edge, k = 1. Since 0 div ∇ = ∆ H, H p p (cid:90) (cid:90) ≤ ∇ |∇ | and remarking that the exterior normal n to the set H h equals (0, H/ H )T , we calculate that p ∇ ( H)2 ∆ H = |∇p | dH 1 = TA(h). (69) p H { ≤ } { } H h H=h ∇ (cid:54) By the smoothness of H, the deriv(cid:90)ative of the left-hand int(cid:90)egral is well-deﬁned for all h such that H = 0 at that level. At such h we then have ∆ H TB(h) = |∇p | dH 1 = ∂ ∆ H = ∂ TA(h). H h p h { } { ≤ } H=h H h 28 ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",59.096079581000595,1413,False,False,0.8474896187240468,0.7302158273381295,0.672566371681416,0.2733812949640288,0.3887468030690538,556,226,
+text,Through_Dust__2p0pct__108.tar_1408.6089.gz_Revision_0_ori,/kaggle/working/oprb_test/text/img/Through_Dust__2p0pct__108.tar_1408.6089.gz_Revision_0_ori.jpg,/kaggle/working/oprb_test/text/gt/Through_Dust__2p0pct__108.tar_1408.6089.gz_Revision_0_ori.txt,172277,Through_Dust,2p0pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"DIVERGENCE OF MORSE GEODESICS
+
+HUNG CONG TRAN
+
+ABSTRACT. Behrstock and Druţu raised a question about the existence of Morse geodesics in CAT(0) spaces with divergence function strictly greater than $r^n$ and strictly less than $r^{n+1}$, where $n$ is an integer greater than 1. In this paper, we answer the question of Behrstock and Druţu by showing that for each real number $s \geq 2$, there is a CAT(0) space $X$ with a proper and cocompact action of some finitely generated group such that $X$ contains a Morse bi-infinite geodesic with the divergence equivalent to $r^s$.
+
+1. INTRODUCTION
+
+The divergence of two geodesic rays $\alpha$ and $\beta$ with the same initial point $x_0$ in a geodesic space $X$, denoted $\mathrm{Div}_{\alpha,\beta}$, is the function $g:(0,\infty)\to(0,\infty]$ defined as follows. For each positive number $r$ the value $g(r)$ is $\infty$ if there is no path outside the open ball with radius $r$ about $x_0$ connecting $\alpha(r)$ and $\beta(r)$ or otherwise the value $g(r)$ is the infimum on the lengths of all paths outside the open ball with radius $r$ about $x_0$ connecting $\alpha(r)$ and $\beta(r)$. Consequently, the divergence of a bi-infinite geodesic $\gamma$, denoted $\mathrm{Div}_\gamma$, is the divergence of the two geodesic rays obtained from $\gamma$ with the initial point $\gamma(0)$. A (quasi-)geodesic $\gamma$ is Morse if for any constants $K>1$ and $L>0$, there is a constant $M=M(K,L)$ such that every $(K,L)$-quasi-geodesic $\sigma$ with endpoints on $\gamma$ lies in the $M$-neighborhood of $\gamma$. In [BD], Behrstock and Druţu asked a question:
+
+Question 1.1. (see Question 1.5, [BD]) Can the divergence function of a Morse geodesic in a CAT(0) space be greater than $r^{m-1}$ and less than $r^m$ for each $m\geq3$?
+
+The main theorem gives a positive answer to the above question as follows:
+
+Main Theorem. For each integer $m\geq2$, there is a CAT(0) space $Y_m$ with a proper, cocompact action of some finitely generated group such that for each $s\in[2,m]$ there is a Morse geodesic in $Y_m$ with the divergence function equivalent to $r^s$.
+
+In the above theorem, we refer the reader to Convention 3.1 for the concept of equivalence.","DIVERGENCE OF MORSE GEODESICS HUNG CONG TRAN Abstract. Behrstock and Dru¸tu raised a question about the existence of Morse geodesics in CAT(0) spaces with divergence function strictly greater than rn and strictly less than rn+1, where n is an integer greater than 1. In this paper, we answer the question of Behrstock and Dru¸tu ≥ by showing that for each real number s 2, there is a CAT(0) space X with a proper and cocompact action of some ﬁnitely generated group such that X contains a Morse bi-inﬁnite geodesic with the divergence equivalent to rs. 1. Introduction The divergence of two geodesic rays α and β with the same initial point ∞ → ∞ x in a geodesic space X, denoted Div , is the function g : (0, ) (0, ] 0 α,β ∞ deﬁned as follows. For each positive number r the value g(r) is if there is no path outside the open ball with radius r about x connecting α(r) 0 and β(r) or otherwise the value g(r) is the inﬁmum on the lengths of all paths outside the open ball with radius r about x connecting α(r) and 0 β(r). Consequently, the divergence of a bi-inﬁnite geodesic γ, denoted Div , γ is the divergence of the two geodesic rays obtained from γ with the initial point γ(0). A (quasi-)geodesic γ is Morse if for any constants K > 1 and L > 0, there is a constant M = M(K, L) such that every (K, L)–quasi- geodesic σ with endpoints on γ lies in the M–neighborhood of γ. In [BD], Behrstock and Dru¸tu asked a question: Question 1.1. (see Question 1.5, [BD]) Can the divergence function of a − Morse geodesic in a CAT(0) space be greater than rm 1 and less than rm ≥ for each m 3? The main theorem gives a positive answer to the above question as follows: ≥ Main Theorem. For each integer m 2, there is a CAT(0) space Y with m a proper, cocompact action of some ﬁnitely generated group such that for each s in [2, m] there is a Morse geodesic in Y with the divergence function m equivalent to rs. In the above theorem, we refer the reader to Convention 3.1 for the con- cept of equivalence. Date: May 26, 2020. 2000 Mathematics Subject Classiﬁcation. 20F67, 20F65. 1 ##LTLine##",28.229212584999914,645,False,False,0.18967988533205923,0.26448362720403024,0.8497109826589595,0.7405541561712846,0.791386271870794,397,346,
+nontext,White_Whitener__0p5pct__103.tar_1705.05421.gz_Theorems_on_symm_enforced_SPT_24_ori,/kaggle/working/oprb_test/nontext/img/White_Whitener__0p5pct__103.tar_1705.05421.gz_Theorems_on_symm_enforced_SPT_24_ori.jpg,/kaggle/working/oprb_test/nontext/gt/White_Whitener__0p5pct__103.tar_1705.05421.gz_Theorems_on_symm_enforced_SPT_24_ori.txt,172634,White_Whitener,0p5pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"[λa(g,x−ε)(d)·Wx]Wg=Wgξa(g,x−1)[d]−1= [λa(g,x−ε)(d)·Wx]Wg⋅[λa(g,x−1)][d]−1 = [λa(g,x−ε)(d)·Wx]Wg⋅[λa(g,x−1)][d]−1 = [λa(g,x−ε)(d)·Wx]Wg⋅[λa(g,x−1)][d]−1 = [λa(g,x−ε)(d)·Wx]Wg⋅[λa(g,x−1)][d]−1 = [λa(g,x−ε)(d)·Wx]Wg⋅[λa(g,x−1)][d]−1 = [λa(g,x−ε)(d)·Wx]Wg⋅[λa(g,x−1)][d]−1 = [λa(g,x−","25 FIG. 15: The revised tensor T˜(x, y) is invariant under the newly-deﬁned symmetry operation. The ﬁrst equality − comes from the commutation relation W Wx = Wxξ (g, x)W . In the second equality we have used the invariance a g g a a − of tensor under W as shown in Fig. 13 and the decomposition of ξ (g, x). In the third equality we have used the −a − − · a identity λa(g, x)(l) =Wgg [λa(g, x 1)](l) λa(g)(l). And we have also used the invariance of tensor under plaquette IGG as in Fig. 14 in the third and fourth equalities. − FIG. 16: Every site-tensor carries a projective representation characterized by [δω(a, b)] 1. We show this by acting − g W˜ aW˜ b(W˜ ab) 1 on both the physical legs and the virtual legs of tensor T˜(x,y), which should leave the tensor a b ab invariant without generating any phase. But from the calculation we ﬁnd that the action on vitrual legs will · − contribute a factor δω(a, b), therefore the representation on the physical legs are D(a) D(b) = [δω(a, b)] 1D(ab), g g i.e., they are projected onto the D (a) sector with projective representation. In the calculation above, we have used 2 Eq. (F5) in the ﬁrst equality. And we have used the invariance of the tensor under the plaquette IGG deﬁned in Fig. 14 in the second equality. Let’s denote the LHS of Eq. (F5) as f(x). From Eq. (C11) we have f(1) = δω(a, b), then we need to ﬁnd out the − · g relation between f(x) and f(x + 1). Using λ(g, x) =Wgg λ(g, x 1) λ(g), we can rewrite Eq. (F5) as − − · − · − · − [Wggλ (g, x 1)λ (g)]Waa[Wggλ (g, x 1) λ (g)]λ(a, b)[Wggλ (g, x 1) λ (g)] 1 (Wgg)x [λ(a, b) 1] a a b b ab ab − − · − · − − · − = [Wggλ (g, x 1)λ (g)]WaaWggλ (g, x 1) Waa λ (g)λ(a, b)λ (g) 1 [Wggλ (g, x 1)] 1 (Wgg)x [λ(a, b) 1] a a b b ab ab − − − − · − − · − =Wgg λ (g, x 1)[λ (g)ξ 1(g)]WggWaaλ (g, x 1)ξ (g)Waaλ (g)λ(a, b)λ (g) 1 Wgg [λ (g, x 1)] 1 (Wgg)x [λ(a, b) 1] a a a b a b ab ab − − − − · − − · − = δω(a, b)Wggλ (g, x 1)[λ (g)ξ 1(g)]WggWaaλ (g, x 1)[ξ (g)λ (g) 1]Wggλ(a, b) Wgg [λ (g, x 1)] 1 (Wgg)x [λ(a, b) 1] g a a a b a a ab − − · − − · − − = δω(a, b)Wgg[λ (g, x 1)Waaλ (g, x 1)λ(a, b) λ (g, x 1) 1 (Wgg)x 1 λ(a, b) 1]. g a b ab (F6) − The above derivation tells us that f(x) = δω(a, b)Wggf(x 1), therefore by induction we have f(x) = [δω(a, b)]x. g g ##LTFigure## ##LTFigure##",28.229212584999914,216,False,True,0.9181184668989547,0.9882121807465619,0.42857142857142855,0.011787819253438114,0.02294455066921606,509,14,
+text,Sim__110.tar_1705.08184.gz_arxiv_single_23_ori,/kaggle/working/oprb_test/text/img/Sim__110.tar_1705.08184.gz_arxiv_single_23_ori.jpg,/kaggle/working/oprb_test/text/gt/Sim__110.tar_1705.08184.gz_arxiv_single_23_ori.txt,172147,Sim,N/A,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"Hence, $\tilde{q}$ is too far from $y$ to be its anchor as claimed. Next, consider the case $|\tilde{x}\wedge y|>k$. By definition, both $y,\tilde{x}\in T(\tilde{x}\wedge y)$, and
+
+\begin{equation}
+\rho(y,\tilde{x})\leq \rho(y,\tilde{x}\wedge y)+\rho(\tilde{x}\wedge y,\tilde{x})\leq \rho(y,\tilde{x}\wedge y)+\gamma_{|\tilde{x}\wedge y|}\leq \rho(y,\tilde{x}\wedge y)+\gamma_{k+1}.
+\tag{27}
+\end{equation}
+
+On the other hand, since $\tilde{q}\notin\overline{T}(z_{1:k+1})$ and $z_{1:k}\prec\tilde{x}\wedge y\prec y$,
+
+\begin{equation}
+\rho(y,\tilde{q})=\rho(y,\tilde{x}\wedge y)+\rho(\tilde{x}\wedge y,\tilde{q}).
+\end{equation}
+
+By part (ii) of Lemma [13] (with $w=\tilde{x}\wedge y$ and $l=k+1$),
+
+\begin{equation}
+\rho(\tilde{x}\wedge y,\tilde{q})\geq\gamma_{k+1}+(\gamma_{k}-\gamma_{|\tilde{x}\wedge y|}).
+\end{equation}
+
+Applying the fact that $|\tilde{x}\wedge y|>k$, we thus get
+
+\begin{equation}
+\rho(y,\tilde{q})\geq\rho(y,\tilde{x}\wedge y)+\gamma_{k+1}+(\gamma_{k}-\gamma_{k+1}) =\rho(y,\tilde{x}\wedge y)+\gamma_{k}.
+\tag{28}
+\end{equation}
+
+Hence, by (27) and (28), $\rho(y,\tilde{q})-\rho(y,\tilde{x})\geq\gamma_{k}-\gamma_{k+1}=\gamma_{k+1}>0$. Thus $\tilde{q}$ is too far from $y$ to be its anchor in this case as well. It follows that $T(z_{1:k+1})\subseteq V$ as claimed.
+
+To show $V\subset\overline{T}(z_{1:k})$, note that by part (I), $\tilde{x}\in\overline{T}(z_{1:k+1})$ and thus $|\tilde{x}|\geq k$. For any $y\notin\overline{T}(z_{1:k})$, by part (ii) of Lemma [13] (with $w=\tilde{x}$ and $l=k$),
+
+\begin{equation}
+\rho(y,\tilde{x})\geq\gamma_{k}+(\gamma_{k-1}-\gamma_{|\tilde{x}|})\geq\gamma_{k-1}>\gamma_{k}.
+\end{equation}
+
+However, by the $\gamma_{k}$-net condition, for any $y\in V$ we must have $\rho(y,\tilde{x})\leq\gamma_{k}$, thus $y\notin V$.
+
+Part (B):
+
+Let $y\in V\setminus\overline{T}(z_{1:k+1})\neq\emptyset$ and assume, to get a contradiction, that $\tilde{x}\neq z_{1:k}$. By part (I) of this lemma, $\tilde{x}\in\overline{T}(z_{1:k+1})=T(z_{1:k+1})\cup\{z_{1:k}\}$, so it must be that $\tilde{x}\in T(z_{1:k+1})$ and $|\tilde{x}|\geq k+1$. On the other hand, by part (II), $V\subseteq\overline{T}(z_{1:k})=T(z_{1:k})\cup\{z_{1:k-1}\}$, so $y$ can be either $y=z_{1:k-1}$ or be in a different branch of $T(z_{1:k})$ which is not $T(z_{1:k+1})$, namely, $y$ is such that $z_{1:k}\prec y$, $z_{1:k+1}\nprec y$ and $|y|\geq k+1$. Consider the first case $y=z_{1:k-1}$. Then, $y\prec\tilde{x}$ and
+
+\begin{equation}
+\rho(y,\tilde{x})=\gamma_{|y|}-\gamma_{|\tilde{x}|}=\gamma_{k-1}-\gamma_{|\tilde{x}|}\geq\gamma_{k-1}-\gamma_{k+1}>\gamma_{k}.
+\end{equation}
+
+However, this contradicts the assumption that $\tilde{x}$ is the anchor of $y$, since by the $\gamma_{k}$-net condition any $y\in V$ must satisfy $\rho(y,\tilde{x})\leq\gamma_{k}$. So $y\neq z_{1:k-1}$.
+
+Next, we consider the other possible cases for $y$, that is, $z_{1:k}<y$, $z_{1:k+1}\nprec y$ and $|y|\geq k+1$. Since $\tilde{x}\in\overline{T}(z_{1:k+1})$, we have $|\tilde{x}\wedge y|=k$. However, if either $|y|\geq k+2$ or $|\tilde{x}|\geq k+2$, then
+
+\begin{equation}
+\rho(y,\tilde{x})=2\gamma_{|\tilde{x}\wedge y|}-\gamma_{|y|}-\gamma_{|\tilde{x}|}\geq 2\gamma_{k}-\gamma_{k+1}-\gamma_{k+2}=\gamma_{k}+\gamma_{k+2}>\gamma_{k}.
+\end{equation}
+
+So it must be that $\tilde{x}=z_{1:k+1}$, $|y|=k+1$, and $p$ is the single point in $T(y)$ that belongs to $V$. Let $w\in(T(y)\setminus\{y\})\cap C$, so $w\notin V$ and there must be another anchor $\tilde{q}\neq\tilde{x}$ such that $dist(w,\tilde{q})<\gamma_{k}$. Since $w\in C$, part (I) of this Lemma implies that $q\in\gamma_{k} Since $w\in T$, part (I) of this Lemma implies $\tilde{q}\in\overline{T}(w_{1:k+1})=\overline{T}(y)$. However, by part (iv) of Lemma [13] $T(y)=B_{k+1}(y)$ and thus $\tilde{q}\prec y\leq k+1$. On the other hand, $\rho(y,\tilde{x})=2\gamma_{k+1}$, which is in contradiction to the assumption that $\tilde{x}$ is the anchor of $y$. This exhausts all $\tilde{x}$ and thus $\tilde{x}=z_{1:k}$.
+
+We next show that $\tilde{x}=z_{1:k}$ implies $T(z_{1:k})\subseteq V$. Indeed, for any $y\in T(z_{1:k})$, $\rho(\tilde{x},\tilde{x})\leq\gamma_{k}$. So by the $\gamma_{k}$-net condition there is no other anchor in $T(z_{1:k})$ besides $\tilde{x}$. In addition, for any other anchor $\tilde{q}\neq\tilde{x}$, we have $|\tilde{x}\wedge\tilde{q}|\leq k-1$ and thus $\rho(\tilde{x},\tilde{q})>0$. Hence, $\rho(y,\tilde{q})=\rho(y,\tilde{x})+\rho(\tilde{x},\tilde{q})>\rho(y,\tilde{x})$, implying $y\in V$ as claimed.","| ∧ | Hence, q˜ is too far from y to be its anchor as claimed. Next, consider the case x˜ y > k. By deﬁnition, ∈ ∧ both y, x˜ T(x˜ y), and ≤ ∧ ∧ ≤ ∧ ≤ ∧ ρ(y, x˜) ρ(y, x˜ y) + ρ(x˜ y, x˜) ρ(y, x˜ y) + γ| ∧ | ρ(y, x˜ y) + γ . (27) x˜ y k+1 ∈ ≺ ∧ ≺ On the other hand, since q˜ / T(z ) and z x˜ y y, 1:k+1 1:k ∧ ∧ ρ(y, q˜) = ρ(y, x˜ y) + ρ(x˜ y, q˜). ∧ By part (ii) of Lemma 13 (with w = x˜ y and l = k + 1), ∧ ≥ − ρ(x˜ y, q˜) γ + (γ γ| ∧ |). k+1 k x˜ y | ∧ | Applying the fact that x˜ y > k, we thus get ≥ ∧ − ∧ ρ(y, q˜) ρ(y, x˜ y) + γ + (γ γ ) = ρ(y, x˜ y) + γ . (28) k+1 k k+1 k − ≥ − Hence, by (27) and (28), ρ(y, q˜) ρ(y, x˜) γ γ = γ > 0. Thus q˜ is too far from y to be its k ⊆k+1 k+1 anchor in this case as well. It follows that T(z ) V as claimed. ⊆ 1:k+1∈ | | ≥ ∈ To show V T(z ), note that by part (I), x˜ T(z ) and thus x˜ k. For any y / T(z ), by 1:k 1:k+1 1:k part (ii) of Lemma 13 (with w = x˜ and l = k), ≥ − ≥ ρ(y, x˜) γ + (γ − γ| |) γ − > γ . k k 1 x˜ k 1 k ∈ ≤ ∈ However, by the γ -net condition, for any y V we must have ρ(y, x˜) γ , thus y / V . k k ∈ \ (cid:54) ∅ (cid:54) Part (III). Let y V T(z ) = and assume, to get a contradiction, that x˜ = z . By part (I) of this ∈ 1:k+1 ∪ { } ∈ 1|:k| ≥ lemma, x˜ T(z ) = T(z ) z , so it must be that x˜ T(z ) and x˜ k + 1. On the 1:k+1 ⊆ 1:k+1 1:k ∪{ } 1:k+1 other hand, by part (II), V T(z ) = T(z ) z − , so y can be either y = z − or be in a different 1:k 1:k 1:k 1 ≺ 1:k(cid:54)≺1 | | ≥ branch of T(z ) which is not T(z ), namely, y is such that z y, z y and y k + 1. 1:k 1:k+1 ≺ 1:k 1:k+1 Consider ﬁrst the case y = z − . Then, y x˜ and 1:k 1 − − ≥ − ρ(y, x˜) = γ| | γ| | = γ − γ| | γ − γ > γ . y x˜ k 1 x˜ k 1 k+1 k ∈ However, this contradicts the assumption that x˜ is the anchor of y, since by the γ -net condition any y V ≤ (cid:54) k must satisfy ρ(y, x˜) γ . So y = z − . k 1:k 1 ≺ (cid:54)≺ | | ≥ Next, we consider the other possible cases for y, that is, z y, z y and y k + 1. Since ∈ | ∧ | | | ≥ 1:k | 1|:k≥+1 x˜ T(z ), we have x˜ y = k. However, if either y k + 2 or x˜ k + 2, then 1:k+1 − − ≥ − − ρ(y, x˜) = 2γ| ∧ | γ| | γ| | 2γ γ γ = γ + γ > γ . x˜ y y x˜ k k+1 k+2 k k+2 k | | So it must be that x˜ = z , y = k + 1, and y is the single point in T(y) that belongs to V . Let ∈ \ { } ∩ 1:k+∈1 (cid:54) w (T(y) y ) C, so w / V and there must be another anchor q˜ = x˜ such that ≤ ∈ ∈ dist(w, q˜) γ . Since w C, part (I) of this Lemma implies q˜ T(w ) = T(y). However, by part (iv) k ≤ 1:k+1 of Lemma 13, T(y) = B¯ (y) and thus ρ(y, q˜) γ . On the other hand, ρ(y, x˜) = 2γ , which is in γk+1 k+1 k+1 contradiction to the assumption that x˜ is the anchor of y. This exhausts all cases and thus x˜ = z . ⊆ ∈ ≤ 1:k We next show that x˜ = z implies T(z ) V . Indeed, for any y T(z ), ρ(y, x˜) γ . So by the 1:k 1:k 1:k k (cid:54) γ -net condition there is no other anchor in T(z ) besides x˜. In addition, for any other anchor q˜ = x˜, we k | ∧ | ≤ − 1:k ∈ have x˜ q˜ k 1 and thus ρ(x˜, q˜) > 0. Hence, ρ(y, q˜) = ρ(y, x˜) + ρ(x˜, q˜) > ρ(y, x˜), implying y V as claimed. 24 ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",88.01926988200012,1889,False,False,0.8504643962848297,0.7127659574468085,0.6143497757847534,0.29148936170212764,0.39538239538239534,940,446,
+nontext,Sim__110.tar_1507.04314.gz_main_6_ori,/kaggle/working/oprb_test/nontext/img/Sim__110.tar_1507.04314.gz_main_6_ori.jpg,/kaggle/working/oprb_test/nontext/gt/Sim__110.tar_1507.04314.gz_main_6_ori.txt,172175,Sim,N/A,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"Figure 9: Distributions of (a) indegree; (b) outdegree and (c) number of questions and answers (QA) of never flagged suspended users and fair users (for outdegree: D = 0.28 and Z = 27.40, p < 0.001, for indegree: D = 0.17 and Z = 15.86, p < 0.001 and for activity: D = 0.30 and Z = 40.30, p < 0.001).
+
+Figure 10: Probability of getting answers from h-hop followers. Local polynomial regression fitting with 95% confidence interval area is also shown.
+
+Figure 11: Percentage of the abuse reports received by users from different distances in the social network, for the observed case and a random case.
+
+Figure 12: Percentage of the abuse reports received by users from different distances in the activity network, for the observed case and a random case.
+
+To further quantify this phenomenon, we calculate the probability of being correctly flagged by users located at different social distance h in the social and the activity network. For a user u and a social distance h, the probability of being flagged by followers at distance h is the following:
+
+p_h = # of u's followers at distance h who flagged u / # of u's followers at distance h
+
+Figure 13 plots the geometric average of all probabilities at a given distance against the social distance for both networks. As expected, the probability decreases with social distance in both the social and the activity networks. The plot shows that users are likely to receive flags from others close to them in terms of social relationships interactions.
+
+These results confirm that the abuse reporting behavior is dominated by social relationships and interactions: users are reported for content abuse from their more distant social or activity neighborhoods than from distant users. The underlying reason is likely content exposure: a user's comments (or answers) are disseminated to nearby followers, thus they get higher exposure to that content compared to more distant users in the social graph. Similarly, users who interact frequently with a user are more probable to view her contents and to report the inappropriate ones.
+
+6.2 Birds of a Feather Flock Together",")elacs gol( FDCC stroper fo egatnecreP )gol( rewsna fo ytilibaborP )elacs gol( FDCC stroper fo egatnecreP )elacs gol( FDCC 0 0 0 −2 −2 −2 −4 −4 −4 Fair Fair Fair −6 Suspended, not flagged −6 Suspended, not flagged −6 Suspended, not flagged 0 1 2 3 0 1 2 3 0 1 2 3 4 5 Indegree (log scale) Outdegree (log scale) QA (log scale) (a) (b) (c) Figure 9: Distributions of (a) indegree; (b) outdegree and (c) number of questions and answers (QA) of never ﬂagged suspended users and fair users (for outdegree: D = 0.28 and Z = 27.40, p < 0.001, for indegree: D = 0.17 and Z = 15.86, p < 0.001 and for activity: D = 0.30 and Z = 40.30, p < 0.001). model has only about 10% of reports applied from within 3 hops. 40 Activity l Random −2 30 l 20 l −4 l l 10 −6 l l l l l l l l l l l l l 0 2 4 6 8 5 10 15 Social distance Social distance Figure 12: Percentage of the abuse reports received by users from diﬀerent distances in the activity net- Figure 10: Probability of getting answers from h- work, for the observed case and a random case. hop followers. Local polynomial regression ﬁtting with 95% conﬁdence interval area is also shown. To further quantify this phenomenon, we calculate the probability of being correctly ﬂagged by users located at diﬀerent network distances in the social and the activity network. For a user u and a social distance h, the probability of being ﬂagged by followers at distance h is the following: # of u’s followers at distance h who ﬂagged u p = (4) h # of u’s followers at distance h Figure 13 plots the geometric average of all probabilities 25 at a given distance against the social distance for both net- Random 20 Social works. As expected, the probability decreases with social distance in both the social and the activity networks. The 15 plot shows that users are likely to receive ﬂags from others 10 close to them in terms of social relationships and interac- tions. 5 These results conﬁrm that the abuse reporting behavior 0 is dominated by social relationships and interactions: users 2 4 6 8 Social distance are reported for content abuse more from their close social or activity neighborhoods than from distant users. The un- derlying reason is likely content exposure: a user’s contents Figure 11: Percentage of the abuse reports received (questions/answers) are disseminated to nearby followers, by users from diﬀerent distances in the social net- thus they get higher exposure to that content compared to work, for the observed case and a random case. more distant users in the social graph. Similarly, users who interact frequently with a user are more probable to view her contents and to report the inappropriate ones. 6.2 Birds of a Feather Flock Together ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",88.01926988200012,468,False,False,0.5984780662488809,0.55895865237366,0.9576271186440678,0.5191424196018377,0.6732869910625621,653,354,
+nontext,White_Burnt__2p0pct__102.tar_1606.00168.gz_Testing_dark_energy_models_with_OHD_data_4_ori,/kaggle/working/oprb_test/nontext/img/White_Burnt__2p0pct__102.tar_1606.00168.gz_Testing_dark_energy_models_with_OHD_data_4_ori.jpg,/kaggle/working/oprb_test/nontext/gt/White_Burnt__2p0pct__102.tar_1606.00168.gz_Testing_dark_energy_models_with_OHD_data_4_ori.txt,172646,White_Burnt,2p0pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"could be discriminated in principle. However, the distinguishing criterion is absent in previous works. Theoretically, this criterion should depend on the observational precision. On the other hand, it should be independent of the cosmological model. Actually, the reconstruction of Om(z) here satisfies the two points. In Fig. 2, the Om(z) with 1σ and 2σ confidence are given. If Om(z) of any models go beyond this region, they can be distinguished. The Om(z) is sensitive to EoS of dark energy, namely, a positive slope of Om(z) indicates a phase of phantom (w < -1) while a negative slope represents quintessence (w > -1). Therefore, we could calculate the differentiated ranges of EoS. As shown in Fig. 2, Om(z) can identify the ranges of w > -0.8 and w < -1.1 at 2σ confidence level in low redshift range. However, such differentiated range is still large. It needs the improvement of observational precision.
+
+Fig. 3 shows the reconstruction of Lm(1)(z). As we see, the uncertainty of Lm(1)(z) is smaller in low redshift range, which means it can present a stronger distinguishing capability. The Lm(1)(z) curves of w = -0.8 and w = -1.1 are far beyond the 2σ of Lm(1)(z) in low redshift range. The Lm(1)(z) is expected to discriminate the authenticity of various models.
+
+3 Dark energy models
+
+As mentioned before, more and more dark energy models have been proposed. We could use the above reconstructions to discriminate some models and test their authenticity. Here, we will focus on some popular models, such as ΛCDM, GCG, CPL and JBP models. These models and their discriminations by Statefinder hierarchy have been discussed in detail in Refs. [35, 36]. As follows, we adopt a spatial flat FRW universe and just consider the contribution of dark energy and matter.
+
+(1) The ΛCDM model is the most robust model. For a flat space, it only has one free parameter Ωm0. Its normalized Hubble parameter is:
+
+E(z) = H(z)/H0 = [Ωm0(1 + z)3 + (1 − Ωm0)]1/2 .","     w=−0.8 w=−1.1                                                            z Figure 2. The Om(z) reconstructed from H(z) data. The blue dashed line is the best ﬁt recon- struction. Dark and light shaded areas stand for 1σ and 2σ conﬁdence limits of the reconstructed − − function, respectively. The red and green line represents the trajectories of w = 0.8 and w = 1.1, respectively. could be discriminated in principle. However, the distinguishing criterion is absent in previous works. Theoretically, this criterion should depend on the observational precision. On the other hand, it should be independent of the cosmological model. Actually, the reconstruction of Om(z) here satisﬁes the two points. In Fig. 2, the Om(z) with 1σ and 2σ conﬁdence are given. If Om(z) of any models go beyond this region, they can be distinguished. The Om(z) is sensitive to EoS of dark energy, namely, a positive slope of Om(z) indicates a phase of − − phantom (w < 1) while a negative slope represents quintessence (w > 1). Therefore, we could calculate the diﬀerentiated ranges of EoS. As shown in Fig. 2, Om(z) can identify the − − ranges of w > 0.8 and w < 1.1 at 2σ conﬁdence level in low redshift range. However, such diﬀerentiated range is still large. It needs the improvement of observational precision. L L Fig. 3 shows the reconstruction of (1)(z). As we see, the uncertainty of (1)(z) is m m smaller in low redshift range, which means it can present a stronger distinguishing capability. L − − The (1)(z) curves of w = 0.8 and w = 1.1 are far beyond the 2σ of reconstruction of m L L (1)(z) in low redshift range. The (1)(z) is expected to discriminate models and estimate m m the authenticity of various models. 3 Dark energy models As mentioned before, more and more dark energy models have been proposed. We could use the above reconstructions to discriminate some models and test their authenticity. Here, we will focus on some popular models, such as ΛCDM, GCG, CPL and JBP models. These models and their discriminations by Stateﬁnder hierarchy have be discussed in detail in Refs. [35, 36]. As follows, we adopt a spatial ﬂat FRW universe and just consider the contribution of dark energy and matter. (1) The ΛCDM model is the most robust model. For a ﬂat space, it only has one free parameter Ω . Its normalized Hubble parameter is m0 (cid:2) (cid:3) H(z) − E(z) = = Ω (1 + z)3 + (1 Ω ) 1/2 . (3.1) m0 m0 H 0 – 4 – )z(mO ##LTFigure## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",44.27688854349981,506,False,False,0.44981197570147524,0.4071969696969697,0.9487951807228916,0.5965909090909091,0.7325581395348838,528,332,
+text,Black_Ink__2p0pct__100.tar_1506.08386.gz_adjoints5_3_ori,/kaggle/working/oprb_test/text/img/Black_Ink__2p0pct__100.tar_1506.08386.gz_adjoints5_3_ori.jpg,/kaggle/working/oprb_test/text/gt/Black_Ink__2p0pct__100.tar_1506.08386.gz_adjoints5_3_ori.txt,172843,Black_Ink,2p0pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"Voir th. 5.6, prop. 5.7 et prop. 5.8. En se restreignant aux motifs effectifs de poids 1, on retrouve la $K/k$-trace et la $K/k$-image des vars abéliens (où pr. ex. 5.9.
+
+Théorème 2. — Soit $p=1$ ou un nombre premier, et soit $\mathcal{M}=S_b^{-1}\text{Sm},\text{ Chow}^{\text{eff}}(-,\mathbf{Z}[1/p])$ ou $\text{DM}_{\text{gm}}^{\text{a}}$, la thèse des variétés lisses birationnelles [25], des motifs de Chow birationnels efficients $\mathbf{Z}[1/p]$ [26] ou des motifs triangulaires birationnels [27]. Alors, pour toute extension de type fini stable $K/k$ de corps d'exposant caractéristique $p$, le foncteur
+
+$\mathcal{M}(k)\to\mathcal{M}(K)$
+
+admet un adjoint uché.
+
+Voir th. 6.1, 6.6 et 6.9.
+
+Une application de ces liens a été donnée par prop. 5.1.4. Pour le corollaire suivant, on dit qu'une $k$-variété propre $X$ est universellement $R$-triviale (resp. universellement $CH_0\otimes A$-triviale) si $X(E)/R$ est un point pour toute extension $E/k$, où $R$ est la $R$-valuation (resp. si $CH_0(X_E)\otimes A\simeq A$ pour toute extension $E/k$, où $A$ est un anneau commutatif). Soit $p=1$ ou un nombre premier.
+
+Corollaire 1. — Soit $\pi:X\to Y$ une application rationnelle dominante de $k$-variétés propres, lisses et connexes, dont la restriction ouverte de duion est propre. Supposons que la fibre grecque $X$ de $\pi$ soit universellement $R$-triviale (resp. universellement $CH_0\otimes A$-triviale), où $A$ est une $\mathbf{Z}[1/p]$-algèbre. Alors $\pi$ induit un isomorphisme $X(L)/R\simeq Y(L)/R$ (resp. $CH_0(X)\otimes A\simeq CH_0(Y)\otimes A$) pour toute extension $L/k$ de corps d'exposant caractéristique $p$.
+
+Voir cor. 6.3 et 6.8. En particulier, si $X$ et $Y$ sont universellement $R$-triviales, il en est de même de $X$; c'est une variante d'un théorème de Graber, Harris et Starr [11, cor. 1.3], mais ici le corps de base est quelconque. Tandis que le prit contexte catégorique n'est pas trop difficile à traiter le cas de $CH_0$, en utilisant le lemme de dacement pour les 0-cycles [41], cela semble moins dent dans le cas des classes de $R$-valuation.
+
+Le théorème qui suit construit un ""motif de Tate-Safarevič"", introduit dans [20] de manière différente (voir remarque 9.4). Notons $\text{Chow}^{\text{eff}}$ (resp. $\text{Mot}^{\text{eff}}$) la thèse des motifs de Chow effectifs (resp. celle des motifs effectifs modulo l'valuation homologique relative e cohomologie de Weil $H$).","4 BRUNO KAHN Voir th. 5.6, prop. 5.7 et prop. 5.8. En se restreignant aux motifs eﬀectifs de poids , on retrouve la -trace et la -image des vars 1 K/k K/k abennes (oge pr: ex. 5.9. M − Théorème 2. — Soit p = 1 ou un nombre premier, et soit = S 1 Sm, − b Chowo( , Z[1/p]) ou DMo la thie des varis lisses birationnelles [25], gm des motifs de Chow birationnels eﬃcients Z[1/p] [26] ou des motifs trian- guliques birationnels [27]. Alors, pour toute extension de type ﬁni srable de corps d’exposant caractstique , le foncteur K/k p M → M (k) (K) admet un adjoint uche. Voir th. 6.1, 6.6 et 6.9. Une application de ces rltats a d donnans [26, prop. 5.1.4]. Pour le corollaire suivant, on dit qu’une -vari propre est universellement - k X R ⊗ triviale (resp. universellement -triviale) si est rit point CH A X(E)/R 0 ⊗ −→∼ pour toute extension , o est la -ivalence (resp. si E/k R R CH (X ) A 0 E pour toute extension , o est un anneau commutatif). Soit A E/k A p = 1 ou un nombre premier. X (cid:57)(cid:57)(cid:75) Corollaire 1. — Soit π : Y une application rationnelle domi- nante de -varis propres, lisses et connexes, dont la restriction ouvert k de dnition est propre. Supposons que la ﬁbre grique de soit uni- X π ⊗ versellement -triviale (resp. universellement -triviale, o est R CH A A 0 X −→∼ une -alge). Alors induit un isomorphisme Z[1/p] π (L)/R Y (L)/R X ⊗ −→∼ ⊗ (resp. ) pour toute extension de corps CH ( ) A CH (Y ) A L/k 0 0 d’exposant caractstique . p Voir cor. 6.3 et 6.8. En particulier, si et sont universellement - X Y R X triviales, il en est de m de : c’est une variante d’un cbre th de Graber, Harris et Starr [11, cor. 1.3], mais ici le corps de base est quelconque. Tandis que le prnt contexte catrique n’est pas trop diﬃcile iter pour traiter le cas de , en utilisant le lemme de dacement pour les -cycles CH 0 0 [41], cela semble moins dent dans le cas des classes de R-ivalence. Le th qui suit construit un “motif de Tate-Šafarevič”, introduit dans [20] de mani diﬀnte (voir remarque 9.4). Notons Choweﬀ (resp. Moteﬀ) H la thie des motifs de Chow eﬀectifs (resp. celle des motifs eﬀectifs modulo l’ivalence homologique relative e cohomologie de Weil ). H",44.27688854349981,878,False,False,0.3188868613138686,0.44655581947743467,0.7180232558139535,0.5866983372921615,0.645751633986928,421,344,
+text,White_Burnt__1p0pct__101.tar_1705.04420.gz_CD_accepted_18_ori,/kaggle/working/oprb_test/text/img/White_Burnt__1p0pct__101.tar_1705.04420.gz_CD_accepted_18_ori.jpg,/kaggle/working/oprb_test/text/gt/White_Burnt__1p0pct__101.tar_1705.04420.gz_CD_accepted_18_ori.txt,173097,White_Burnt,1p0pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"When $\|u(t)\|_{L^\infty}\leq c_0|t|^{-1/q}$ (and we use the corresponding time-independent test function $\sigma=\phi_r=\phi$ from Section 1.3), we may estimate the second term of (45) as follows:
+
+\begin{align*}
+\int_{t_0}^t\int|u|^2\Delta\phi\,\mathrm{d}x\,\mathrm{d}\tau &\leq \left[\int_{t_0}^t\int_{B_r}|u|^3\,\mathrm{d}x\,\mathrm{d}\tau\right]^{\frac{2}{3}}\cdot\frac{C}{r^2}\cdot\left[|t_0|r^3\right]^{\frac{1}{3}}\\
+&\leq \left(\frac{|t_0|}{r}\right)^{\frac{1}{3}}\left[\frac{C}{r}\int_{t_0}^tf(\tau)E(\tau,2r)\,\mathrm{d}\tau\right]^{\frac{2}{3}}\\
+&\leq C|t_0|r^{-1}+\frac{C}{r}\int_{t_0}^tf(\tau)E(\tau,2r)\,\mathrm{d}\tau.
+\end{align*}
+
+The second term can be absorbed into a term already existing in our energy estimates. We claim that running the first term through the iteration scheme yields a quantity which can be bounded above by $C|t_0|r^{-1}e^{C_1}$, which is of the same order as $r^{q'-1}$. Note that this is at least the required order $r^{3-\frac{2q'}{q'}}$ whenever $q\leq 2$, therefore Proposition 3.2 holds for the Navier-Stokes equations when $n=3$ and $5/3\leq q\leq 2$. On the other hand, the conclusion is trivial whenever $q>2$, by the Prodi-Serrin criterion.
+
+We now sketch the argument needed to substantiate our claim regarding the term $C|t_0|r^{-1}$. By making straightforward adjustments to the proof of Lemma 3.6, we can write
+
+\begin{equation}
+E(t,r)\leq r^3f(s)^2+\frac{C|s|}{r}+\frac{C_0}{r}\int_s^tf(\tau)\sum_{j\in\mathbb{N}}2^{-j}E_j(\tau,r)\,\mathrm{d}\tau,\quad -1\leq s\leq t<0,
+\tag{46}
+\end{equation}
+
+together with its rescaled version
+
+\begin{equation}
+E_k(t,r)\leq r^3f(s)^2+\frac{C|s|}{2^{k(n+1)}r}+\frac{C_0}{r}\int_s^tf(\tau)\sum_{j\in\mathbb{N}}2^{-j}E_j(\tau,r)\,\mathrm{d}\tau,\quad -1\leq s\leq t<0,
+\tag{47}
+\end{equation}
+
+the analog of (39). Setting $s=t_0$, we have the analogs of (40) and (41):
+
+\begin{equation}
+E_0(t,r)=E_0(t,r)\leq r^3f(t_0)^2+\frac{C|t_0|}{r}+\frac{C_0}{r}\int_{t_0}^tf(t_1)\sum_{k_1\in\mathbb{N}}2^{-k_1}E_{k_1}(t_1,r)\,\mathrm{d}t_1,
+\tag{48}
+\end{equation}
+
+\begin{equation}
+E_{k_1}(t_1,r)\leq r^3f(t_0)^2+\frac{C|t_0|}{r}+\frac{C_0}{r}\int_{t_0}^{t_1}f(t_1)\int_{t_0}^{t_1}f(t_2)\sum_{k_2\in\mathbb{N}}2^{-k_2}E_{k_2}(t_2,r)\,\mathrm{d}t_2.
+\tag{49}
+\end{equation}
+
+So our second iterative step becomes
+
+\begin{equation}
+E(t,r)\leq\left[r^3f(t_0)^2+\frac{C|t_0|}{r}\right]\left[1+C_1\right]+\frac{C_0^2}{r^2}\int_{t_0}^tf(t_1)\int_{t_0}^{t_1}f(t_2)\sum_{k_1,k_2\in\mathbb{N}}2^{-(k_1+k_2)}E_{k_2}(t_2,r)\,\mathrm{d}t_2\,\mathrm{d}t_1,
+\end{equation}
+
+whereas our $M$th step yields
+
+\begin{align*}
+E(t,r)&\leq\left[r^3f(t_0)^2+\frac{C|t_0|}{r}\right]\sum_{j=0}^{M-1}\frac{C_j^l}{j!}\\
+&\quad+\frac{C_0^M}{r^M}\int_{t_0}^{t_{M-1}}f(t_1)\cdots\int_{t_0}^{t_{M-1}}f(t_M)\sum_{k_1,\ldots,k_M\in\mathbb{N}}\frac{E_{k_M}(t_M,r)}{2^{k_1+\cdots+k_M}}\,\mathrm{d}t_M\cdots\,\mathrm{d}t_1.
+\end{align*}","THE ENERGY MEASURE FOR THE EULER AND NAVIER-STOKES EQUATIONS 19 (cid:107) (cid:107) ≤ | |− When u(t) ∞ c(cid:90) t (cid:90)1/q (and we use the(cid:20)c(cid:90)orre(cid:90)sponding tim(cid:21)e-independent test function σ = φ = φ L 0 r from Section 1.3), we may estimate the second term of (45) as follows: 2 t |u|2∆φ dx dτ ≤ (cid:18) t (cid:19) |(cid:20)u|3 d(cid:90)x dτ 3 · C · [|t |r3(cid:21)]1 r2 0 3 t0 t0 Br | | ≤ t 13 C (cid:90)t 23 0 f(τ)E(τ, 2r) dτ r r t0 ≤ | | − C t C t r 1 + f(τ)E(τ, 2r) dτ. 0 r t0 The second term can be absorbed into a term already existing in our energy estimates. We claim that running the ﬁrst term through the iteration scheme yields a quantity which can be bounded above by C|t0|r−1eC1, ≤which is of the same order as rq(cid:48)−1. Note that this is at least the required order r3−2qq(cid:48) whenever q 2, therefore Proposition 3.2 holds for the Navier-Stokes equations when n = 3 and ≤ ≤ 5/3 q 2. On the other hand, the conclusion is trivial whenever q > 2, by the Prodi-Serrin criterion. | | − We now sketch the argument needed to substantiate our claim regarding the term C t r 1. By making 0 straightforward adjustments to the proof of(cid:90)Lemma (cid:88)3.6, we can write | | ≤ C s C t − − ≤ ≤ (46) E(t, r) r3f(s)2 + + 0 f(τ) 2 jE (τ, r) dτ, 1 s t < 0, j r r s ∈N j together with its rescaled version (cid:90) (cid:88) | | ≤ C s C t − − ≤ ≤ (47) E (t, r) r3f(s)2 + + 0 f(τ) 2 jE (τ, r) dτ, 1 s t < 0, k 2k(n+1)r r j s ∈N j the analog of (39). Setting s = t , we have the analogs o(cid:90)f (40) and(cid:88)(41): 0 | | ≤ C t C t − (48) E(t, r) = E (t, r) r3f(t )2 + 0 + 0 f(t ) 2 k1E (t , r) dt , 0 0 r r 1 k1 1 1 (cid:90) t0 k1∈N (cid:88) | | ≤ C t C t1 − (49) E (t , r) r3f(t )2 + 0 + 0 f(t ) 2 k2E (t , r) dt . k1 1 0 r r 2 k2 2 2 (cid:20) (cid:21) (cid:90) t0 (cid:90) k2∈N (cid:88) So our second iterative step becomes | | ≤ C t C2 t t1 − E(t, r) r3f(t )2 + 0 [1 + C ] + 0 f(t ) f(t ) 2 (k1+k2)E (t , r) dt dt , 0 r 1 r2 1 2 k2 2 2 1 (cid:20) (cid:21) t0 t0 k1,k2∈N (cid:88) whereas our Mth step yields | | − ≤ C t M 1 Cj E(t, r) r3f(t )2 +(cid:90) 0 (cid:90) 1 (cid:88) 0 r j! j=0 CM t · · · tM−1 E (t , r) · · · + rM0 t0 f(t1) t0 f(tM) k1,...,kM∈N 2kkM1+···M+kM dtM dt1. ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",54.960625517500375,1343,False,False,0.7582861762328214,0.7421150278293135,0.6842105263157895,0.2653061224489796,0.3823529411764706,539,209,
+text,Sim__110.tar_1606.03844.gz_llda_arxiv_v3_10_ori,/kaggle/working/oprb_test/text/img/Sim__110.tar_1606.03844.gz_llda_arxiv_v3_10_ori.jpg,/kaggle/working/oprb_test/text/gt/Sim__110.tar_1606.03844.gz_llda_arxiv_v3_10_ori.txt,173168,Sim,N/A,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"Simple calculations and Theorem 4.2 lead to
+
+Theorem 4.3 Under Assumptions A.1–A.7,
+
+\[
+\left\|\hat{\Omega}_{B}-\Omega_{B}\right\|^{2}=O\left(\Delta_{n}\right) \text{ a.s., and }
+\]
+\[
+\left\|\hat{\Omega}_{W}-\Omega_{W}\right\|^{2}=O\left(\Delta_{n}\right) \text{ a.s.}
+\]
+
+The asymptotic properties of \(\left\{\hat{\beta}_{j}\right\}_{j=1}^{\prime}\) and \(\left\{\hat{\beta}_{j}\right\}_{j=c^{\prime}+c^{\prime\prime}}^{\prime\prime}\) can be obtained by applying perturbation theory to Theorems 4.1 and 4.3, respectively. Thus, the corollary follows.
+
+Corollary 4.1 Under Assumptions A.1–A.7 and that nonzero \(\eta_{j}\)'s are distinct, for \(1 \leq j \leq (c^{\prime}+c^{\prime\prime})\),
+
+\[
+\sup_{t \in T}\left|\hat{\beta}_{j}(t)-\beta_{j}(t)\right|=O\left(\sqrt{\Delta_{n}}\right) \text{ a.s.}
+\]
+
+Under different sampling schemes, for \(1 \leq j \leq (c^{\prime}+c^{\prime\prime})\),
+
+- longitudinal data (i.e., \(m_{k,i}<\infty\)),
+
+\[
+\sup_{t \in T}\left|\hat{\beta}_{j}(t)-\beta_{j}(t)\right|=O\left(L^{a_{1}+3/2}\left\{h^{2}+\left(\frac{\log n}{nh}\right)^{1/2}+h_{W}^{2}+\left(\frac{\log n}{nh_{W}}\right)^{1/2}\right\}+L^{-(\alpha-1/2)}\right) \text{ a.s.}
+\]
+
+- functional data (i.e., \(m_{k,i} \geqslant \frac{1}{h} \rightarrow \infty\)),
+
+\[
+\sup_{t \in T}\left|\hat{\beta}_{j}(t)-\beta_{j}(t)\right|=O\left(L^{a_{1}+3/2}\left\{h^{2}+h_{W}^{2}+\left(\frac{\log n}{n}\right)^{1/2}\right\}+L^{-(\alpha-1/2)}\right) \text{ a.s.}
+\]
+
+4.2 Asymptotically Perfect Discrimination
+
+To show the asymptotically perfect classification property, we consider the case where \(c^{\prime\prime}=0\), i.e., all \(\beta_{i}\)'s are in \(\mathcal{P}_{W}^{\perp}\left(\mathcal{S}_{B}\right)\), for illustration purposes as Delage and Pill (2012) has shown that when \(\mathcal{S}_{B} \subset \mathcal{S}_{W}\), asymptotically perfect classification can be achieved for binary problems under certain conditions. Suppose the function \(Y\) to be classified is observed at \((t_{1}, \ldots, t_{m})\) with unknown class label \(z\) and \(Y\) is further contaminated with measurement error. Specifically, \(Y(t_{i})=X_{\kappa}(t_{i})+\epsilon\) for \(i=1, \ldots, m\), and \(\epsilon\) is i.i.d. measurement error with mean zero and finite variance \(\sigma^{2}\). Denote \(\boldsymbol{\nu}_{k}=\left(\left(\beta_{1}, \mu_{k}\right), \ldots,\left(\beta_{c^{\prime}}, \mu_{k}\right)\right)^{T}\) for \(1 \leq k \leq c\) and \(\boldsymbol{\tilde{\nu}}=\left(\left(\beta_{1}, Y\right), \ldots,\left(\beta_{c^{\prime}}, Y\right)\right)^{T}\).
+
+Theorem 4.4 Under conditions listed in Theorem 4.1, we have
+
+\[
+\left\|\boldsymbol{\tilde{\nu}}-\boldsymbol{\nu}_{\kappa}\right\|^{2}=O\left(\Delta_{n}+\frac{\log m}{m}\right) \text{ a.s.},
+\]
+
+and if further \(\min _{1 \leq i \leq c, i \neq \kappa}\left\|\boldsymbol{\nu}_{\kappa}-\boldsymbol{\nu}_{i}\right\|^{2}>C\left(\Delta_{n}+\frac{\log m}{m}\right)\) for some \(C>0\),
+
+\[
+\kappa=\arg \min _{1 \leq i \leq c}\left\|\boldsymbol{\tilde{\nu}}-\boldsymbol{\nu}_{i}\right\| \text{ a.s.}
+\]
+
+Theorem 4.4 indicates that when all \(\beta_{i}\)'s are in \(\mathcal{P}_{W}^{\perp}\left(\mathcal{S}_{B}\right)\), the projection of \(Y\), \(\boldsymbol{\tilde{\nu}}\), will converge to \(\boldsymbol{\nu}_{\kappa}\) when \(n\) and \(m\) are large enough. Moreover, if \(\boldsymbol{\nu}_{\kappa}\) and the other \(\boldsymbol{\nu}_{i}\)'s are not very close, the class label of \(Y\) can be correctly classified by employing any nearest centroid based classifier.","Theorem 4.3 Under Assumptions A.1–A.7, (cid:107) − (cid:107) Ωˆ Ω 2 = O (∆ ) a.s., and B B n (cid:107) − (cid:107) Ωˆ Ω 2 = O (∆ ) a.s.. W W n { } (cid:48) { } (cid:48) (cid:48)(cid:48) The asymptotic properties of βˆ c and βˆ c +c(cid:48) can be obtained by applying per- j j=1 j j=c +1 turbation theory to Theorems ?? and ??, respectively. Thus, the corollary follows. ≤ Corollary 4.1 Under Assumptions A.1–A.7 and that nonzero η ’s are distinct, for 1 ≤ (cid:48) (cid:48)(cid:48) (cid:112) j j (c + c ), | − | ˆ sup β (t) β (t) = O( ∆ ) a.s.. (4.4) ∈T j j n t ≤ ≤ (cid:48) (cid:48)(cid:48) Under diﬀerent sampling schemes, for 1 j (c + c ), • ∞ longitudinal data (i.e., m < ), | − | k,i { } − − sup ∈T βˆ (t) β (t) = O(La1+3/2 h2 + (log n)1/2 + h2 + ( log n )1/2 + L (α 1/2)) a.s. t j j nh W nhW • (cid:39) → ∞ functional data (i.e., m 1 ), | − | k,i h { } − − sup ∈T βˆ (t) β (t) = O(La1+3/2 h2 + h2 + (log n)1/2 + L (α 1/2)) a.s.. t j j W n 4.2 Asymptotically Perfect Discrimination To show the asymptotically perfect classiﬁcation property, we consider the case where (cid:48)(cid:48) P⊥ S c = 0, i.e., all β ’s are in ( ), for illustration purposes as ? has shown that when S ⊂ S i W B , asymptotically perfect classiﬁcation can be achieved for binary problems under B W certain conditions. Suppose the function Y to be classiﬁed is observed at (t , . . . , t ) with 1 m unknown class label κ and Y is further contaminated with measurement error. Speciﬁcally, Y (t ) = X (t ) + (cid:15) for i = 1, . . . , m, and (cid:15) is i.i.d. measurement error with mean zero i κ i (cid:104) (cid:105) (cid:104) (cid:105) ≤ ≤ and ﬁnite variance σ2. Denote ν = ( β , µ , . . . , β (cid:48), µ )T for 1 k c and νˆ = (cid:104) (cid:105) (cid:104) (cid:105) k 1 k c k ( βˆ , Y , . . . , βˆ (cid:48), Y )T . (cid:18) (cid:19) 1 c Theorem 4.4 Under conditions listed in Theorem ??, we have (cid:107) − (cid:107) log m νˆ ν 2 = O (cid:0) ∆ + (cid:1) a.s., κ n m (cid:107) − (cid:107) and if further min ≤ ≤ (cid:54) ν ν 2 > C ∆ + log m for some C > 0, 1 i c;i=κ κ i n m (cid:107) − (cid:107) κ = arg min νˆ ν a.s.. (4.5) ≤ ≤ i 1 i c P⊥ S Theorem ?? indicates that when all β ’s are in ( ), the projection of Y , νˆ, will converge i W B to ν when n and m are large enough. Moreover, if ν and the other ν ’s are not very close, κ κ i the class label of Y can be correctly classiﬁed by employing any nearest centroid based classiﬁer. 11 ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",54.960625517500375,1326,False,False,0.8344635021938572,0.6870503597122302,0.584375,0.3363309352517986,0.4269406392694064,556,320,
+nontext,Sim__110.tar_1408.6767.gz_QM14_2_ori,/kaggle/working/oprb_test/nontext/img/Sim__110.tar_1408.6767.gz_QM14_2_ori.jpg,/kaggle/working/oprb_test/nontext/gt/Sim__110.tar_1408.6767.gz_QM14_2_ori.txt,173312,Sim,N/A,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"D. Sexty / Nuclear Physics A 00 (2020) 1–4
+
+3
+
+Figure 2. Comparison of the Polyakov loops (left) and fermion density (right) in HDQCD and full QCD using 1 flavor of Wilson fermion.
+
+are presented, using the fermion matrix
+
+M(x,y)=1−∑4ν=1κν(1−γν)exp(δν;μ)Uν(x)δν,x+ην+(1+γν)exp(−δν;μ)Uν−1(y)δν,x−ην),
+
+with the hopping parameters κν (the spatial hopping κs = κ1 = κ2 = κ3) and Euclidean Gamma-matrices γν. The contribution of the fermions to the drift term is calculated using a noisy estimator [12] to the staggered case, where the numerical cost is one conjugate gradient solution per update.
+
+The response of the lattice system to the chemical potential is demonstrated on Fig. 1. The fermionic density rises to a large value, until all the available states on the lattice are filled, and the system is saturated. The Polyakov loops signal deconfinement, but decay again when lattice effects of the saturation become important, their peaks being close to the point of half filling, when every other fermionic state is filled on the average.
+
+On Fig. 2 we compare the HDQCD approximation to the full QCD using one flavor of Wilson fermion. One observes that the γ-expansion behavior is very similar, both theories exhibit the phenomenon of saturation.
+
+We define the κ-expansion by rewriting the fermionic determinant
+
+det M = det(1 − κQ) = exp ∑∞n=1−κnTr Qn,
+
+where Q is the hopping part of the matrix, and the κs-expansion by first pulling out the temporal hopping terms R
+
+det M = det(1 − R − κsS) = det(1 − R) ∠1−1RκsS∠ = det(1 − R) exp ∑∞n=1−κnTr ∠1−K∠Sn,
+
+leaving an expansion in terms of the spatial hopping matrix S. These expansions can be conveniently implemented in the complex Langevin dynamics using noisy estimators [12]. On Fig. 3 the performance of these expansions is demonstrated. The κ-expansion is slightly cheaper to calculate, but converges only at small chemical potentials, as the expansion includes terms which are proportional to eμ. In contrast, in the κs-expansion the μ dependent terms are pulled out to be dealt with analytically, so it has better convergence properties at large μ, but it is more expensive, as the (analytic) calculation of the inverse of the matrix (1 − R)−1 is needed.
+
+3. Conclusions
+
+The complex Lαmethod presents a way to evade the sign problem in theories with complex actions. Promising recent developments have shown that it gives very sensible results for QCD-like theories and even for full QCD.","D. Sexty / Nuclear Physics A 00 (2020) 1–4 3 0.5 1 0.4 HDQCD Polyakov 0.8 HDQCD inv. Pol. full QCD Polyakov 0.3 full QCD inv. Pol. 0.6 at HDQCD 83*6 lattice n/ns full QCD 0.2 β=5.9 0.4 κ=0.12 83*6 lattice NF=1 Wilson ferm. β=5.9 0.2 κ=0.12 0.1 N =1 Wilson ferm. F 0 0 0 0.5 1 1.5 2 2.5 3 3.5 4 0 0.5 1 1.5 2 2.5 µ µ Figure 2. Comparison of the Polyakov loops (left) and fermion density (right) in HDQCD and full QCD using 1 ﬂavor of Wilson fermion. are presented, using the fer(cid:88)mion(cid:16)matrix (cid:17) − 4 − − − M(x, y) = 1 κν (1 γν) exp(δν4µ)Uν(x)δy,x+aν + (1 + γν) exp( δν4µ)Uν 1(y)δy,x−aν , (2) ν=1 with the hopping parameters κν (the spatial hopping κs = κ1 = κ2 = κ3) and Euclidean Gamma-matrices γν. The contribution of the fermions to the drift term is calculated using a noisy estimator similarly to the staggered case, where the numerical cost is one conjugate gradient solution per update. The response of the lattice system to the chemical potential is demonstrated on Fig. 1. The fermionic density rises to a large value, until all the available states on the lattice are ﬁlled, and the system is saturated. The Polyakov loops signal deconﬁnement, but decay again when lattice eﬀects of the saturation become important, their peaks being close to the point of half ﬁlling, when every other fermionic state is ﬁlled on the average. On Fig. 2 we compare the HDQCD approximation to the full QCD using one ﬂavor of Wilson fermion. One observes that the qualitative behavior is very similar, both theories exhibit the phenomenon of saturation. (cid:88) We deﬁne the κ-expansion by rewriting the fermionic determinant ∞ − −κn det M = det(1 κQ) = exp Tr Qn, (3) n n=1 (cid:32) (cid:33) (cid:32) (cid:33) (cid:88) where Q is the hopping part of the matrix, and the κs-expansion by ﬁrst pulling out the temporal hopping terms R ∞ − − − − 1 − −κn 1 n det M = det(1 R κsS ) = det(1 R) 1 1 − RκsS = det(1 R) exp ns Tr 1 − RS , (4) n=1 leaving an expansion in terms of the spatial hopping matrix S . These expansions can be conveniently implemented in the complex Langevin dynamics using noisy estimators [12]. On Fig. 3 the performance of these expansions is demonstrated. The κ-expansion is slightly cheaper to calculate, but converges only at small chemical potentials, as the expansion includes terms which are proportional to eµ. In contrast, in the κs-expansion the µ dependent terms are pulled out to be dealt with analytically, so it has better convergence properties at large µ, but it is more expensive, as − − the (analytic) calculation of the inverse of the matrix (1 R) 1 is needed. 3. Conclusions The complex Langevin method presents a way to evade the sign problem in theories with complex actions. Promis- ing recent developments have shown that it delivers very sensible results for QCD-like theories and even for full QCD. 3 ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",34.17004068699953,648,False,False,0.5212071778140294,0.465149359886202,0.9625935162094763,0.5490753911806543,0.6992753623188405,703,401,
+text,Through_Dust__0p5pct__106.tar_1606.01673.gz_On_the_equivalence_of_standard_and_nonstandard_homology_theories_of_uniform_spaces_20_ori,/kaggle/working/oprb_test/text/img/Through_Dust__0p5pct__106.tar_1606.01673.gz_On_the_equivalence_of_standard_and_nonstandard_homology_theories_of_uniform_spaces_20_ori.jpg,/kaggle/working/oprb_test/text/gt/Through_Dust__0p5pct__106.tar_1606.01673.gz_On_the_equivalence_of_standard_and_nonstandard_homology_theories_of_uniform_spaces_20_ori.txt,173438,Through_Dust,0p5pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"ON THE EQUIVALENCE OF STANDARD AND NONSTANDARD HOMOLOGY THEORIES OF UNIFORM SPACES
+
+Let F: CRPair → UPair be the left adjoint functor of the forgetful (topologization) functor U: UPair → CRPair. The underlying set of FX is the same as X. The uniformity of FX is the finest uniformity compatible with the topology of X. A uniform space Y is said to be fine if Y = FUY.
+
+Lemma 4.1. Let X be a completely regular space. For any x, y ∈ *X, x ≈X y if and only if x ≈FX y.
+
+Proof. Suppose that x ≈X y. Let U be an entourage of FX. Fix a symmetric open entourage V of FX such that V ∩ V ⊆ U. By [6, Theorem 20], V = {V[z] | z ∈ *X} is a normal cover of X. By transfer, *V = {*V[z] | z ∈ *X}. Since x ≈X y, there exists a z ∈ *X with x, y ∈ *V[z]. We have that (x, z) ∈ *V, (z, y) ∈ *V so (x, y) ∈ *U. Hence x ≈FX y.
+
+Conversely, suppose that x ≈FX y. Let U be a normal cover. By [6, Theorem 20], U is a uniform cover of FX. There exists an entourage U of FX such that U ⊆ {U[z] | z ∈ *X}. Since x ≈FX y, we have that (x, y) ∈ *U and therefore y ∈ *U[x]. By transfer, there exists a V ∈ *U with x, y ∈ *U[x] ⊆ V. Hence x ≈X y.
+
+Note that for a topological pair (X, A), it is possible that x ≈X y but x ≈A y (see [8, Remark 8]). A is said to be normally embedded if in X for every normal cover V of A, there exists a normal cover U of X such that V ⊆ {U ∩ A | U ∈ U}. If A is normally embedded in X, then ≈A agrees with ≈X on *A ([8, Lemma 9]).
+
+Theorem 4.2. Let G be an internal abelian group. For any completely regular space X and any normally embedded subspace A of X, we have that H^K_*(F(X, A); G) = H^K_*(FX, FA; G).
+
+Theorem 4.3. Let G be an internal abelian group. For any fine uniform space X and any fine subspace A of X, we have that H^K_*(X, A; G) = H^K_*(U(X, A); G) = H^K_*(UX, UA; G).
+
+We can say that μ-homology is a generalisation of Korppi homology from fine uniform spaces. μ-homology inherits many nice properties from Korppi homology (see e.g., Theorem 4.9). Korppi proved that Čech homology with standard coefficients can be naturally embedded into Korppi homology with nonstandard coefficients ([8, Theorem 76]). The analogue holds between uniform Vietoris homology and μ-homology.
+
+Theorem 4.4. Let G be an abelian group. There exists a natural monomorphism from H^n_*(·; G) to H^n_*(·; G).
+
+Proof. The proof is completely analogous to the proof of [8, Theorem 76].","ON THE EQUIVALENCE OF STANDARD AND NONSTANDARD HOMOLOGY THEORIES OF UNIFORM SPACE2S1 → Let F : CRPair UPair be the left adjoint functor of the forgetful (topologi- → sation) functor U : UPair CRPair. The underlying set of FX is the same as X. The uniformity of FX is the ﬁnest uniformity compatible with the topology of X. A uniform space Y is said to be ﬁne if Y = FUY . ∈ ∗ ∼ Lemma 4.1. Let X be a completely regular space. For any x, y X, x y if ≈ X and only if x y. FX ∼ Proof. Suppose that x y. Let U be an entourage of FX. Fix a symmetric open X ◦ ⊆ V { | ∈ } entourage V of FX with V V U. By [6, Theorem 20], = V [z] z X is a ∗V { ∗ | ∈ ∗ } ∼ normal cover of X. By transfer, = V [z] z X . Since x y, there exists ∈ ∗ ∈ ∗ ∈ ∗ ∈ ∗ X ∈ ∗ a z X with x, y V [z]. We have that (x, z) V , (z, y) V so (x, y) U. ≈ Hence x y. FX ≈ U Conversely, suppose that x y. Let be a normal cover. By [6, Theorem U FX 20], is a uniform cover of FX. There exists an entourage U of FX such that U (cid:22) { | ∈ } ≈ ∈ ∗ U [z] z X . Since x y, we have that (x, y) U and therefore ∈ ∗ FX ∈ ∗U ∈ ∗ ⊆ y U [x]. By transfer, there exists a V with x, y U [x] V . Hence ∼ (cid:3) x y. X Note that for a topological pair (X, A), it is possible that x ∼ y but x (cid:28) y X A (see [8, Remark 8]). A is said to be normally embedded if in X for every normal V U V (cid:22) { ∩ | ∈ U } cover of A, there exists a normal cover of X such that U A U . ∼ ∼ ∗ If A is normally embedded in X, then agrees with on A ([8, Lemma 9]). A X Theorem 4.2. Let G be an internal abelian group. For any completely regular space X and any normally embedded subspace A of X, we have that H•K (X, A; G) = H•µ (F (X, A) ; G) = H•µ (FX, FA; G). Theorem 4.3. Let G be an internal abelian group. For any ﬁne uniform space X and any ﬁne subspace A of X, we have that H•µ (X, A; G) = H•K (U (X, A) ; G) = H•K (UX, UA; G). We can say that µ-homology is a generalisation of Korppi homology from ﬁne uni- form spaces to arbitrary uniform spaces. µ-homology inherits many nice properties from Korppi homology (see e.g. Theorem 4.9). Korppi proved that Čech homology with standard coeﬃcients can be naturally embedded into Korppi homology with nonstandard coeﬃcients ([8, Theorem 76]). The analogue holds between uniform Vietoris homology and µ-homology. Theorem 4.4. Let G be an abelian group. There exists a natural monomorphism · · ∗ from Hˇ•u ( ; G) to H•µ ( ; G). (cid:3) Proof. The proof is completely analogous to the proof of [8, Theorem 76].",34.17004068699953,791,False,False,0.1568,0.32978723404255317,0.8938775510204081,0.776595744680851,0.8311195445920303,564,490,
+text,White_Burnt__2p0pct__103.tar_1408.3427.gz_Flows9_26_ori,/kaggle/working/oprb_test/text/img/White_Burnt__2p0pct__103.tar_1408.3427.gz_Flows9_26_ori.jpg,/kaggle/working/oprb_test/text/gt/White_Burnt__2p0pct__103.tar_1408.3427.gz_Flows9_26_ori.txt,173502,White_Burnt,2p0pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"distΛ(f(y), Σ) ≥ e−2ε(ε−1 − 3)(pμ ∧ p∗), because
+
+distΛ(f(y), Σ) ≥ distΛ(z, Σ) − distΛ(z, f(y))
+
+≥ ε−1Qε(z) − 2√2Qε(z) · · · : f(y) ∈ Ψz([−Qε(z), Qε(z)]2) , Lip(Ψz) ≤ 2
+
+≥ (ε−1 − 3)(rμ ∧ r∗) ≥ e−2ε(ε−1 − 3)(pμ ∧ p∗).
+
+distΛ(f−1(y), Σ) ≥ e−2ε(ε−1 − 3)(pμ ∧ p∗), for similar reasons.
+
+So D(y) := distΛ({y, f(y), f−1(y)}, Σ) ≥ t := e−2ε(ε−1 − 3)(pμ ∧ p∗).
+
+By the discreteness of A (and assuming ε < 1/3), #v ∈ A: u → v < ∞. The finiteness of the ingoing degree is proved in the same way.
+□
+
+THE MARKOV EXTENSION: Let Σ(G) denote the set of two-sided paths on G:
+
+Σ(G) := {v ∈ A∞: vi → vi+1 for all i ∈ Z}.
+
+We equip Σ(G) with the metric d(u, v) = exp[−min{|n|: un ≠ vn}], and with the action of the left shift map σ: Σ(G) → Σ(G), σ: {vi}i∈Z → {vi+1}i∈Z. Σ(G) is exactly the collection of gpos belonging to A∞, therefore π: Σ(G) → Λ given by
+
+π(v) := unique point whose f- orbit is shadowed by v
+
+is well-defined. Necessarily f o π = π o σ, so σ: Σ(G) → Σ(G) is an extension of f: Λ → Λ (at least on a subset of full measure, by Prop. 4.4).
+
+It is easy to see, using the finite degree of the vertices of G, that (Σ(G), d) is a locally compact, complete and separable metric space. The left shift map is a bi-Lipschitz homeomorphism. The subset of regular gpos
+
+Σ̅(G) := {u ∈ Σ(G): {vi}i≤0, {vi}i≥0 contain constant subsequences}
+
+has full measure w.r.t. every σ-invariant Borel probability measure.
+
+As we saw in the proof of the shadowing theorem (Thm. 4.2), π[u] is the unique intersection of V+(u−) and V+(u+) where y± are the half gpos determined by u. The proof shows that the following holds for all ε small enough:
+
+(1) Hölder continuity: π is Hölder continuous (because F̃u, F̃k are contractions, see [Sar13, Thm 4.16(2)]),
+
+(2) Almost surjectivity: μΛ(Λ \ π[Σ̅(G)]) = 0 (Prop. 4.4),
+
+(3) Inverse Property: for all x ∈ Λ, i ∈ Z, #vi : v ∈ Σ̅(G), π(v) = x < ∞,
+
+(Theorem 4.5 and the discreteness of A.)
+
+The inverse property does not imply that π is finite-to-one or even countable-to-one. The following steps will lead us to an a.e. finite-to-one Markov extension.
+
+Given v ∈ A, let 0[v] := {v ∈ Σ(G): v0 = v}. This is a partition of Σ(G). The projection to Λ
+
+Z := {Z(v) : v ∈ A}, where Z(v) := {π(u) : u ∈ Σ̅(G), v0 = v}
+
+is not a partition. It could even be the case that Z(v) = Z(u) for u ≠ v (in this case, we agree to think of Z(v), Z(u) as different elements of Z). Here are some important properties of Z.
+
+Covering property: Z covers a set of full μΛ-measure.
+
+Proof. Z covers NUH̃Λ(f).","SYMBOLIC DYNAMICS FOR FLOWS 27 ◦ ≥ − − − ∧ dist (f(y), S) e 2ε(ε 1 3)(pu ps), because Λ ≥ − distΛ(f(y), S) distΛ(√z, S) distΛ(z, f(y)) ≥ − − ∵ ∈ − ≤ ε 1Q (z) 2 2Q (z) f(y) Ψ ([ Q (z), Q (z)]2) , Lip(Ψ ) 2 ε ε z ε ε z ≥ − − ∧ ≥ − − − ∧ (ε 1 3)(ru rs) e 2ε(ε 1 3)(pu ps). ◦ − ≥ − − − ∧ dist (f 1(y), S) e 2ε(ε 1 3)(pu ps), for similar reasons. Λ { − } ≥ − − − ∧ So D(y) := dist ( y, f(y), f 1(y) , S) t := e 2ε(ε 1 3)(pu ps). Λ { ∈ −→ } ∞ By the discreteness of A (and assuming ε < 1), # v A : u ε v < . The 3 (cid:3) ﬁniteness of the ingoing degree is proved in the same way. The Markov Extension: Let Σ(G ) denote the set of two-sided paths on G : Σ(G ) := {v ∈ A Z : v −→ε v for all i ∈ Z}. i i+1 − {| | (cid:54) } We equip Σ(G ) with the metric d(u, v) = exp[ min n : u = v ], and with the → { } n(cid:55)→ {n } action of the left shift map σ : Σ(G ) Σ(G ), σ : v ∈Z v ∈Z. Σ(G ) is Z i i i+→1 i exactly the collection of gpos belonging to A , therefore π : Σ(G ) Λ given by π(v) := unique point whose f–orbit is shadowed by v ◦ ◦ → is well-deﬁned. Necessarily f π = π σ, so σ : Σ(G ) Σ(G ) is an extension of → f : Λ Λ (at least on a subset of full measure, by Prop. 4.4). It is easy to see, using the ﬁnite degree of the vertices of G , that (Σ(G ), d) is a locally compact, complete and separable metric space. The left shift map is a bi-Lipschitz homeomorphism. The subset of regular gpos { ∈ { } { } } Σ#(G ) := v Σ(G ) : v ≤ , v ≥ contain constant subsequences i i 0 i i 0 has full measure w.r.t. every σ–invariant Borel probability measure. As we saw in the proof of the shadowing theorem (Thm. 4.2), π[v] is the unique − ± intersection of V u(v ) and V s(v+) where v are the half gpos determined by v. The proof shows that the following holds for all ε small enough: (1) Ho¨lder continuity: π is H¨older continuous (because Fu, Fs are contrac- tions, see [Sar13, Thm 4.16(2)]). \ (2) Almost surjectivity: µ (Λ π[Σ#(G )]) = 0 (Prop. 4.4). Λ ∈ ∈ Z { ∈ } ∞ (3) Inverse Property: for all x Λ, i , # v : v Σ#(G ), π(v) = x < . i (Thm 4.5 and the discreteness of A .) The inverse property does not imply that π is ﬁnite-to-one or even countable-to- one. The following steps will lead us to an a.e. ﬁnite-to-one Markov extension. ∈ { ∈ } Given v A , let [v] := v Σ(G ) : v = v . This is a partition of Σ(G ). The 0 0 projection to Λ { ∈ } { ∈ } Z := Z(v) : v A , where Z(v) := π(v) : v Σ#(G ), v = v 0 (cid:54) is not a partition. It could even be the case that Z(v) = Z(u) for u = v (in this case, we agree to think of Z(v), Z(u) as diﬀerent elements of Z ). Here are some important properties of Z . Covering property: Z covers a set of full µ –measure. Λ Proof. Z covers NUH#(f). χ ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",40.06800453350024,954,False,False,0.25380359612724757,0.488822652757079,0.7586206896551724,0.5573770491803278,0.6426116838487972,671,493,
+text,Sim__110.tar_1408.7010.gz_Wishart_20140828_30_ori,/kaggle/working/oprb_test/text/img/Sim__110.tar_1408.7010.gz_Wishart_20140828_30_ori.jpg,/kaggle/working/oprb_test/text/gt/Sim__110.tar_1408.7010.gz_Wishart_20140828_30_ori.txt,173634,Sim,N/A,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"Proof of Theorem 3.10. Under Assumptions of Theorem 3.10, Statement 2.7 i) is proved in [43, Theorems 2.11 and 3.9]. Note that ∇h = ∇v - ∇̂v, part ii) follows from ∇h(T, ·) → 0 in part i) and the form of π in (2.15).
+
+To prove part iii), let us collect two facts from [43]. First, [43, Proposition 2.3 i)] implies that P̅, as the solution to the martingale problem for L̅, is a well-defined probability measure. Therefore discussion after (A.3) proves that P̅ is equivalent to Px on F_t for any t ≥ 0. Second,
+
+(C.1)
+lim T→∞ E[P̅] x [∫0t∑dij,k=1D(ij)h̄A(ij),(kl)D(kl)h(T−u,Xu)du] = 0.
+
+Indeed, since the integrand in (C.1) is independent of the Brownian motion W, (C.1) is proved in [43, Theorems 2.9 and 3.9].
+
+Let us use the previous two facts to prove (2.25) first. To this end, using (2.15), we obtain in either cases m ≥ n or m < n,
+(π(T − t, x; v) − π(x; ̂v))′Σ(x)(π(T − t, x; v) − π(x; ̂v)),
+= 1/(1 − p)2[(∑dij,k,l=1D(ij)hρ(aij)′C′ΘCa′klρD(kl)h)(T − t),
+≤ 1/(1 − p)2[(∑dij,k,l=1D(ij)hTr(aijakl)′D(kl)h)(T − t,x),
+≤ 1/(1 − p)2[(∑dij,k,l=1D(ij)h̄A(ij),(kl)D(kl)h)(T − t,x),
+where the first inequality follows from (A.10) and the second inequality follows from the first inequality in (A.5). Then (C.1) yields
+
+lim T→∞ E[P̅] x [∫0t(πuT − ̂πu)′Σ(Xu)(πuT − ̂πu)du] = 0.
+
+This implies the convergence in probability P̅, hence in Px, since P̅ is equivalent to Px on F_t.
+
+To prove (2.24), apply the first identity of (A.7), where we choose φ = v from Proposition 3.7 and π = πT from (2.21). Taking difference of this identity when t = t and t = 0 respectively yields
+
+(ωT/w)p = ZTν,Teν(T − t,Xt).
+
+On the other hand, apply the first identity of (A.7) again, but choose π = ̂π from (2.23) and φ(t, x) = ̂λt + ̂v(x), where (̂λ, ̂v) comes from Proposition 3.9 and the current value of φ satisfies ̂φt = ̂F[φ] due to (2.22). Taking difference of this identity when t = t and t = 0 respectively, we obtain
+
+(WL/w)p = ZL̂êλT+̂v(x)−̂λ(T − t)−̂v(Xt).
+
+Therefore, the difference between the previous two identities reads","LONG TERM OPTIMAL INVESTMENT IN MATRIX VALUED FACTOR MODELS 31 Proof of Theorem 3.10. Under Assumptions of Theorem 3.10, Statement 2.7 part i) is proved in ∇ ∇ − ∇ ∇ · → [43, Theorems 2.11 and 3.9]. Note that h = v vˆ, part ii) follows from h(T, ) 0 in part i) and the form of π in (2.15). P To prove part iii), let us collect two facts from [43]. First [43, Proposition 2.3 i)] implies that vˆ,x, L as the solution to the martingale problem for vˆ, is a well deﬁned probability measure. Therefore P P F ≥ discussion after (A.3) provesthat vˆ,x is equivalent to x on for any t 0. Second, (cid:90) t (cid:88)   (C.1) lim EPvˆ,x t d D hA¯ D h(T − u, X ) du = 0. →∞ (ij) (ij),(kl) (kl) u T 0 i,j,k,l=1 Indeed, since the integrand in (C.1) is independent of the Brownian motion W , (C.1) is proved in [43, Theorems 2.9 and 3.9]. Let us use the previous two facts to prove (2.25) ﬁrst. To this end, using (2.15), we obtain in ≥ either cases m n or m < n,   − − (cid:48) − − (cid:88) (π(T t, x; v) π(x; vˆ)) Σ(x) (π(T t, x; v) π(x; vˆ)) ,   d 1 (cid:48) (cid:48) (cid:48) − = −  D hρ (aij) C ΘCaklρD h (T t, x), (1 p)2 (cid:88) (ij) (cid:16) (cid:17) (kl) i,j,k,l=1  d ≤ 1 (cid:48) − −  D hTr aij(akl) D h (T t, x), (1 p)2 (cid:88) (ij) (kl) i,j,k,l=1  d ≤ 1 − − D hA¯ D h (T t, x), κ(1 p)2 (ij) (ij),(kl) (kl) i,j,k,l=1 where the ﬁrst inequality follows(cid:20)(cid:90)from (A.10) and the second ineq(cid:21)uality follows from the ﬁrst (cid:0) (cid:1) (cid:0) (cid:1) inequality in (A.5). Then (C.1) yields lim EPvˆ,x t πT − πˆ (cid:48) Σ(X ) πT − πˆ du = 0. →∞ u u u u u T 0 P P P P F This implies the convergence in probability vˆ,x, hence in x, since vˆ,x is equivalent to x on . t To prove (2.24), apply the ﬁrst identity of (A.7), where we choose φ = v from Proposition 3.7 (cid:18) (cid:19) and π = πT from (2.21). Taking diﬀerence of this identity when t = t and t = 0 respectively yields W T p − − t = Zv,T ev(T,x) v(T t,Xt). w t On the other hand, apply the ﬁrst identity of (A.7) again, but choose π = πˆ from (2.23) and φ(t, x) = λˆt + vˆ(x), where (λˆ, vˆ) comes from Proposition 3.9 and the current choice of φ satisﬁes (cid:32) (cid:33) φ = F[φ] due to (2.22). Taking diﬀerence of this identity when t = t and t = 0 respectively, we t obtain W p ˆ − − − t = ZvˆeλˆT+vˆ(x) λˆ(T t) vˆ(Xt). w t Therefore, the ratio between the previous two identities reads ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",40.06800453350024,835,False,False,0.31339031339031337,0.4566929133858268,0.8375350140056023,0.5885826771653543,0.6913294797687861,508,357,
+text,White_Whitener__0p5pct__103.tar_1705.05436.gz_text_9_ori,/kaggle/working/oprb_test/text/img/White_Whitener__0p5pct__103.tar_1705.05436.gz_text_9_ori.jpg,/kaggle/working/oprb_test/text/gt/White_Whitener__0p5pct__103.tar_1705.05436.gz_text_9_ori.txt,173710,White_Whitener,0p5pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"The Skyrme energy functional (1) has the kinetic-energy, Skyrme, Coulomb and pairing parts [26, 29] with (q = n, p)
+
+\[
+\mathcal{E}_{\mathrm{kin}}=\int \mathrm{d} \vec{r} \sum_{q} \frac{\hbar^{2}}{2 m_{q}} \tau_{q}(\vec{r}),
+\]
+
+\begin{equation}
+\mathcal{E}_{\mathrm{Sk}}=\int \mathrm{d} \vec{r}\left[\frac{\tilde{b}_{0}}{2} \rho^{2}-\frac{\tilde{b}_{1}}{2} \sum_{q} \rho_{q}^{2}+\frac{\tilde{b}_{2}}{2}(\nabla \rho)^{2}\right.
+\end{equation}
+
+\begin{equation}
+-\frac{\tilde{b}_{2}}{2} \sum_{q}(\vec{\nabla} \rho_{q})^{2}+\tilde{b}_{1}(p r-\vec{j}^{2})-\tilde{b}_{1}^{\prime} \sum_{q}\left(\rho_{q} \tau_{q}-\vec{j}_{q}^{2}\right)
+\end{equation}
+
+\begin{equation}
++\tilde{b}_{1}\left(\vec{s} \cdot \vec{T}-\mathbf{J}^{2}\right)+\tilde{b}_{1}^{\prime} \sum_{q}\left(\vec{e}_{q} \cdot \vec{T}_{q}-\mathbf{J}_{q}^{2}\right)
+\end{equation}
+
+\begin{equation}
++\frac{\tilde{b}_{3}}{3} \rho^{\alpha+2}-\frac{\tilde{b}_{3}^{\prime}}{3} \rho^{\alpha} \sum_{q} \rho_{q}^{2}-\tilde{b}_{4}\left[\rho \vec{\nabla} \cdot \hat{j} \cdot \vec{s} \cdot (\vec{\nabla} \times \vec{j})\right]
+\end{equation}
+
+\begin{equation}
+-\tilde{b}_{4}^{\prime} \sum_{q}\left[\rho_{q} \vec{\nabla} \cdot \vec{J}_{q}+\vec{s}_{q} \cdot (\vec{\nabla} \times \vec{j}_{q})\right]
+\end{equation}
+
+\begin{equation}
++\frac{\tilde{b}_{5}}{2} s^{2}-\frac{\tilde{b}_{6}}{2} \sum_{q} z_{q}^{2}+\frac{\tilde{b}_{2}}{2} \sum_{ij}(\nabla_{i} s_{j})^{2}
+\end{equation}
+
+\begin{equation}
+-\frac{\tilde{b}_{2}}{2} \sum_{q} \sum_{ij}(\nabla_{i} s_{j})^{2}+\frac{\tilde{b}_{5}}{3} \rho^{\alpha} s^{2}-\frac{\tilde{b}_{3}^{\prime}}{3} \rho^{\alpha} \sum_{q} z_{q}^{2},
+\end{equation}
+
+\begin{equation}
+\mathcal{E}_{\mathrm{Coul}}=\frac{1}{2} e^{2} \int \mathrm{d} \vec{r} \int \mathrm{d} \vec{r}^{\prime} \frac{\rho_{p}(\vec{r}) \rho_{p}(\vec{r}^{\prime})}{|\vec{r}-\vec{r}^{\prime}|}
+\end{equation}
+
+\begin{equation}
+-\frac{3}{4}\left(\frac{3}{\pi}\right)^{\frac{1}{2}} e^{2} \int \mathrm{d} \vec{r} \rho_{p}(\vec{r})^{\frac{3}{2}},
+\end{equation}
+
+The pairing part is given in Eq. (3) of Section 2.2. The functional depends on time-even ($\rho$, $\tau$, $\mathbf{J}$, $\tilde{\rho}$) and time-odd ($\tilde{J}$, $\vec{s}$, $\vec{T}$) local densities and currents. The total densities are sums of the proton and neutron parts, e.g., $\rho=\rho_{n}+\rho_{p}$. In HF+BCS approach, the densities of our main interest, nucleon $\rho$ and pairing $\tilde{\rho}$, have the form (6) and (7). The relation of the Skyrme parameters $b_{i}$ with the standard ones $t_{i}$, $x_{i}$ can be found in [14, 26, 29].
+
+Appendix B: HF+BCS equations
+
+The zero-range monopole pairing is defined by Eqs. (3)-(5). It results in the BCS equations:
+
+\begin{equation}
+|u_{i}^{\eta}|^{2}=\frac{1}{2}\left\{1+\frac{\epsilon_{i}^{\eta}-\lambda_{q}}{\sqrt{[\epsilon_{i}^{\eta}-\lambda_{q}]^{2}+[\Delta_{i}^{\eta}]^{2}}}\right\},
+\end{equation}
+
+\begin{equation}
+|v_{i}^{\eta}|^{2}=\frac{1}{2}\left\{1-\frac{\epsilon_{i}^{\eta}-\lambda_{q}}{\sqrt{[\epsilon_{i}^{\eta}-\lambda_{q}]^{2}+[\Delta_{i}^{\eta}]^{2}}}\right\},
+\end{equation}
+
+\begin{equation}
+\Delta_{i}^{\eta}=-\sum_{j \in q}^{K>0} f_{j}^{\eta} V_{i j}^{\mathrm{(pair,q)}} v_{j}^{\eta} u_{j}^{\eta},
+\end{equation}
+
+\begin{equation}
+N_{i}=\sum_{i \in q}^{K>0} f_{i}^{\eta}\left\{1-\frac{i \lambda_{q}}{\sqrt{[\epsilon_{i}^{\eta}-\lambda_{q}]^{2}+[\Delta_{i}^{\eta}]^{2}}}\right\},
+\end{equation}
+
+where $\epsilon_{i}^{\eta}$ is the s-p energy, $u_{i}^{\eta}, v_{i}^{\eta}$ are Bogoliubov coefficients, $\lambda_{q}$ is the chemical potential, $f_{i}^{\eta}$ is the cut-off function (2), $N_{p}=Z$ and $N_{n}=N$ are proton and neutron numbers, and $V_{i j}^{\mathrm{(pair,q)}}=(ii)V_{i j}^{\eta}(\vec{r},\vec{r}^{\prime})[jj]$ is the pairing matrix element.
+
+The total HF+BCS Hamiltonians consists from the local pairing and HF parts:
+
+\begin{equation}
+\hat{H}_{\mathrm{HF+BCS}}^{\eta}(\rho,\tilde{\rho})=\hat{h}_{\mathrm{pair}}^{\eta}(\rho,\tilde{\rho})+\hat{h}_{\mathrm{HF}}^{\eta}(\rho,\tau,\mathbf{J},\tilde{\rho}),
+\end{equation}
+
+The pairing part
+
+\begin{equation}
+\hat{h}_{\mathrm{pair}}^{\eta}(\rho,\tilde{\rho})(\vec{r})=\frac{\delta \mathcal{E}_{\mathrm{pair}}}{\delta \tilde{\rho}_{q}(\vec{r})}=\frac{1}{2} \tilde{\rho}_{q}(\vec{r}) G_{q}(\vec{r})
+\end{equation}
+
+depends on the pairing density $\tilde{\rho}$ and, in SP case, on total nuclear density $\rho$ (through the factor $G_{q}(\vec{r})$).
+
+The mean-field part
+
+\begin{equation}
+\hat{h}_{\mathrm{HF}}^{\eta}(\rho,\tau,\mathbf{J},\tilde{\rho})(\vec{r})=\frac{\delta \mathcal{E}}{\delta \rho_{q}(\vec{r})}+\frac{\delta \mathcal{E}}{\delta \tau_{q}(\vec{r})}+\frac{\delta \mathcal{E}}{\delta \mathbf{J}_{q}(\vec{r})}
+\end{equation}","10 tical TDR. To search the TDR, the lower excitation en- densities are sums of the proton and neutron parts, e.g. ergies should be experimentally inspected. ρ = ρ + ρ . In HF+BCS approach, the densities of our n p 5)The nuclear ﬂow in the PDR energy region is basically main interest, nucleon ρ and pairing ρ˜, have the form (6) toroidal. The deformation structure of PDR can be re- and (7). The relation of the Skyrme parameters b with i lated to K branches in TDR and CDR. the standard ones t , x can be found in [14, 26, 29] i i Appendix B: HF+BCS equations The work was partly supported by Votruba-Blokhincev (Czech Republic-BLTP JINR) and Heisenberg-Landau The zero-range monopole pairing is deﬁned by Eqs. (Germany - BLTP JINR) grants. The support of the (3)-(5). It results in the BCS equations:  Czech Scinece Foundation Grant Agency (project P203-   13-07117S) is appreciated. A.R. is grateful for support (cid:113) from Slovak Research and Development Agency under  −  Contract No. APVV-15-0225. [uq]2 = 1 1 + eqi λq , (B.1) Appendix A: Skyrme functional i 2 [eq − λ ]2 + [∆q]2 i q i   The Skyrme energy functional (1) has the kinetic-   energy, Skyrme, Coulomb and pairing parts [26, 29] with (cid:113) (q = n, p) (cid:90) (cid:88) 1  − eq − λ  [vq]2 = 1 i q , (B.2) E (cid:126)2 i 2 [eqi − λq]2 + [∆qi ]2 = d(cid:126)r τ ((cid:126)r), (A.1) kin 2m q q q (cid:88) (cid:90) (cid:26) (cid:88) − K>0 (cid:48) ∆q = fqV (pair,q) vquq, (B.3) E =(cid:88) d(cid:126)r b0 ρ2 − b0 ρ2 + b2(cid:88)(∇(cid:126) ρ)2 (A.2) i j∈q j i¯ij¯j j j Sk 2 2 q 2   q (cid:48) (cid:88)   −b2(cid:16) (∇(cid:126) ρ )2(cid:17)+ b (ρ(cid:88)τ −(cid:126)(cid:16)j 2) − b(cid:48) ((cid:17)ρ τ −(cid:126)j 2) (cid:113) 2 q 1 1 q q q  −  q q K>0 − eq λ · − (cid:48) · − N = fq 1 i q , (B.4) +˜b1 (cid:126)s T(cid:126) J2 +(cid:88)˜b1 (cid:126)sq(cid:2) T(cid:126)q J2q (cid:3) q i∈q i [eqi − λq]2 + [∆qi ]2 q (cid:48) b − b − ∇ · · ∇ × + 3 ρα+2 3 ρα ρ2 b ρ(cid:126) J(cid:126) + (cid:126)s ((cid:126) (cid:126)j) where eq is the s-p energy, uq, vq are Bogoliubov coef- 3 3 q q 4 ﬁcients, ∆iqi is the pairing gapi, λiq is the chemical po- (cid:88) (cid:2) (cid:3) tential, fiq is the cut-oﬀ function (2), Np = Z and N = N are proton and neutron numbers, and V (pair,q) = (cid:104) n| (cid:48) | (cid:105) i¯ij¯j − (cid:48) ∇ · · ∇ × i¯i V q ((cid:126)r,(cid:126)r ) j¯j is the pairing matrix element. b4 ρq (cid:126)(cid:88)J(cid:126)q + (cid:126)sq ((cid:88)(cid:126) (cid:126)jq) Thpeaitrotal HF+BCS Hamiltonians consists from the lo- q cal pairing and HF parts: (cid:48) ˜b − ˜b ˜b ∇ + 20(cid:126)s(cid:88)2 (cid:88)20 (cid:126)sq2 + 22 ( isj)2 (cid:88) (cid:27) q ij hˆq (ρ, ρ˜) = hˆq (ρ, ρ˜) + hˆq (ρ, τ, J, ρ˜). (B.5) (cid:48) (cid:48) HF+BCS pair HF −˜b ∇ ˜b − ˜b 2 ( s )2 + 3 ρα(cid:126)s2 3 ρα (cid:126)s2 , 2 i j q 3 3 q q ij q The pairing part (cid:90) (cid:90) E δ 1 (cid:48) hˆq (ρ, ρ˜)((cid:126)r) = pair = ρ˜ ((cid:126)r)G ((cid:126)r) (B.6) ECoul = 12e2 d(cid:126)r(cid:16) d(cid:17)(cid:126)r(cid:48) ρp|(cid:90)((cid:126)r(cid:126)r)−ρp(cid:126)r((cid:48)(cid:126)r| ) (A.3) pair δρ˜q((cid:126)r) 2 q q −3 3 1 depends on the pairing density ρ˜ and, in SP case, on 4 π 3 e2 d(cid:126)rρp((cid:126)r)43 . total nucleon density ρ (through the factor Gq((cid:126)r)). The mean-ﬁeld part The pairing part is given in Eq. (3) of Section 2.2. E E E The functional depends on time-even (ρ, τ, J, ρ˜) and δ δ δ hˆq (ρ, τ, J, ρ˜)((cid:126)r) = + + (B.7) time-odd ((cid:126)j, (cid:126)s, T(cid:126)) local densities and currents. The total HF δρ ((cid:126)r) δτ ((cid:126)r) δJ ((cid:126)r) q q q ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",82.98312713900032,2012,False,False,1.0012575452716297,0.9085872576177285,0.4808259587020649,0.2257617728531856,0.3072573044297832,722,339,
+text,Black_Ink__2p0pct__100.tar_1605.09363.gz_parametric_19_ori,/kaggle/working/oprb_test/text/img/Black_Ink__2p0pct__100.tar_1605.09363.gz_parametric_19_ori.jpg,/kaggle/working/oprb_test/text/gt/Black_Ink__2p0pct__100.tar_1605.09363.gz_parametric_19_ori.txt,173848,Black_Ink,2p0pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"20
+PIERRE DÉBES
+
+(b-1) rT0 ≥ (r - ε - 2)N + 2 if r ≥ 0
+(b-2) rT0 ≥ (r - 4)N + 4 if r ≥ 4
+
+(c) The inertia canonical invariant CT0 of FT0/ℂ(U) consists of conjugacy classes in GT0 of powers ga (α ∈ ℕ) of elements of C1 ∪ . . . ∪ Cr.
+
+(d) The genus gT0 satisfies gT0 ≤ N(g + d - 1), and, if GT0 = G,
+gT0 - g ≥ d/4(N - 1)(r - 4)
+
+Remark 3.2: The lower and upper bounds for gT0 in (d) are better than those that can be deduced from inequalities (b-1) or (b-2) by combining them with the usual ones given by Riemann-Hurwitz:
+
+r/2 + 1 - n ≤ g ≤ rn/2 + 1 - n - r/2
+
+Proof. (a) The first part of (a) is standard.
+
+Assume that there is a subfield L ⊂ F, L ≠ ℂ(T) with a trivial specialization: LT0 = ℂ(U). Then we have
+
+dT0 = [FT0 : LT0] [LT0 : ℂ(U)] ≤ [F : L] < d.
+
+For the converse, assume that dT0 < d. A standard argument (e.g., [FJ04, lemma 13.1.2]) from the theory of Hilbertian fields (applied here to the field ℂ(U)) shows that there exists θ ∈ F \ ℂ(T) such that ℂ(T, θ)T0 = ℂ(U): if P(T, Y) is an affine equation of F/ℂ(T), θ is a coefficient in ℂ̅(T̅) of a factorisation P(T, Y) in ℂ̅(T̅)[Y]. The field L = ℂ(T, θ) is the desired field.
+
+That L is of genus 0 follows from LT0 = ℂ(U). Indeed, if Q(T, Y) is an affine equation for L/ℂ(T), LT0 = ℂ(U) means that there exists Y0(U) ∈ ℂ(U) such that Q(T0(U), Y0(U)) = 0, which is a rational parametrization of the curve of equation Q(T, Y). Hence its function field L is of genus 0.
+
+(b) A first point of the proof is that
+
+(*) if u ∈ ℙ¹(ℂ) is a branch point of FT0/ℂ(U), there exists a branch point ti of F/ℂ(T) such that T0(u) = ti and, conversely, if T0(u) = ti, the associated inertia group is generated by a power ga (α ∈ ℕ) of an element gi ∈ Ci.
+
+This statement, which in particular yields conclusion (c), follows from the Specialization Inertia Theorem (SIT) recalled in §. More specifically, we use it in the situation that the Dedekind domain is A = ℂ[U]","20 PIERRE DE`BES − − ≥ (r ε 2)N + 2 ≥ (b-1) r − if r 0 T0 1 (1/e∞) ≥ − ≥ (b-2) r (r 4)N + 4 if r 4 T0 C (c) The inertia canonical invariant C of F / (U) consists of conju- ∈TN0 T0 ∪ ∪ gacy classes in G of powers gα (α ) of elements of C . . . C . T0 1 r ≤ − (d) The genus g satisﬁes g N(g + d 1), and, if G = G, T0 T0 T0 − ≥ d − − g g (N 1)(r 4) T0 4 Remark 3.2. The lower and upper bounds for g in (d) are better than T0 those that can be deduced from inequalities (b-1) or (b-2) by combining them with the usual ones given by Riemann-Hurwitz: r − ≤ ≤ rn − − r + 1 n g + 1 n 2 2 2 Proof. (a) The ﬁrst part of (a) is standard. ⊂ (cid:54) C Assume that there is a subﬁeld L F , L = (T ) with a trivial C specialization: L = (U). Then we have T0 C ≤ d = [F : L ] [L : (U)] [F : L] < d. T0 T0 T0 T0 For the converse, assume that d < d. A standard argument (e.g. T0 [FJ04, lemma 13.1.2]) from the theory of hilbertian ﬁelds (applied here C ∈ \ C to the ﬁeld (U)) shows that there exists θ F (T ) such that C C C (T, θ) = (U): if P (T, Y ) is an aﬃne equation of F/ (T ), θ is a T0 C C coeﬃcient in (T ) of a factorisation P (T, Y ) in (T )[Y ]. The ﬁeld C L = (T, θ) is the desired ﬁeld. C That L is of genus 0 follows from L = (U). Indeed, if Q(T, Y ) C T0C is an aﬃne equation for L/ (T ), L = (U) means that there exists ∈ C T0 Y (U) (U) such that Q(T (U), Y (U)) = 0, which is a rational 0 0 0 parametrization of the curve of equation Q(T, Y ). Hence its function ﬁeld L is of genus 0. (b) A ﬁrst point of the proof is that ∈ P C C (*) if u 1( ) is a branch point of F / (U), there exists a branch C T0 point t of F/ (T ) such that T (u) = t and, conversely, if T (u) = t , i 0 i 0 ∈ N i the associated inertia group is generated by some power gα (α ) of ∈ i an element g C . i i This statement, which in particular yields conclusion (c), follows from § the Specialization Inertia Theorem (SIT) recalled in . More speciﬁ- C cally, we use it in the situation that the Dedekind domain is A = [U] ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",82.98312713900032,696,False,False,0.2027804410354746,0.43984220907297833,0.7915632754342432,0.6291913214990138,0.701098901098901,507,403,
+text,Through_Stamp__111.tar_1409.0233.gz_Born_infeld_JBJ_LH_GO_2_9_ori,/kaggle/working/oprb_test/text/img/Through_Stamp__111.tar_1409.0233.gz_Born_infeld_JBJ_LH_GO_2_9_ori.jpg,/kaggle/working/oprb_test/text/gt/Through_Stamp__111.tar_1409.0233.gz_Born_infeld_JBJ_LH_GO_2_9_ori.txt,173968,Through_Stamp,N/A,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"The fourth symmetric polynomial is nothing but the determinant $e_4(\hat{M}) = \det \hat{M}$ and is precisely the one appearing in the original Born-Infeld inspired gravity theory. These symmetric polynomials are invariant under any transformation $\hat{R}^{-1}\hat{M}\hat{R}$ whose inverse exists $\hat{R}^{-1}\hat{R} = \mathbb{I}$. We can also write them in terms of the Levi-Civita tensors
+
+\begin{equation}
+\begin{aligned}
+e_0 &= -\frac{1}{4!}\varepsilon_{\mu\nu\alpha\beta}\varepsilon^{\mu\nu\alpha\beta}\\
+e_1 &= -\frac{1}{3!}\varepsilon_{\mu\nu\alpha\beta}\varepsilon^{\mu\nu\alpha\beta}M^\mu_\rho\\
+e_2 &= -\frac{1}{2!2!}\varepsilon_{\mu\nu\alpha\beta}\varepsilon^{\rho\sigma\alpha\beta}M^\mu_\rho M^\nu_\sigma\\
+e_3 &= -\frac{1}{3!}\varepsilon_{\mu\nu\alpha\beta}\varepsilon^{\rho\sigma\delta\gamma}M^\mu_\rho M^\nu_\sigma M^\kappa_\delta\\
+e_4 &= -\frac{1}{4!}\varepsilon_{\mu\nu\alpha\beta}\varepsilon^{\rho\sigma\delta\gamma}M^\mu_\rho M^\nu_\sigma M^\alpha_\delta M^\beta_\gamma
+\end{aligned}
+\tag{2.14}
+\end{equation}
+
+with $M^\mu_\nu = \sqrt{\delta^\nu_\mu + \lambda^{-2}g^{\mu\alpha}R_{\alpha\nu}(\Gamma)} = \sqrt{g^{\mu\alpha}q_{\alpha\nu}}$.
+
+As commented above, one of the motivations to consider this extension of the Born-Infeld inspired action comes from the realization of ghost-free theories of massive (bi-)gravity. Indeed, there one has non-trivial interactions of a similar form [21, 23]
+
+\begin{equation}
+\mathcal{S}_{MG} = \int d^4x\sqrt{-g}\sum_{n=0}^{4}\frac{\beta_n}{n!(4-n)!}e_n(\sqrt{g^{-1}f})
+\tag{2.15}
+\end{equation}
+
+where $f_{\mu\nu}$ is the reference metric, which is also dynamical in the case of bigravity. The square root structure of the interactions in massive gravity plays a very crucial role: it guarantees the absence of ghostly degrees of freedom. This striking similarity motivates us to consider the full set of invariant symmetric polynomials also in the case of the Born-Infeld inspired theories. Actually, not only in massive (bi-)gravity, but also in some given interesting subgroups of Horndeski interactions, like the Galileon interactions, we find this form of a deformed determinant $\det(\delta_{\mu\nu} + a\partial_\mu\partial_\nu\pi + b\partial_\mu\pi\partial_\nu\pi)$.
+
+\subsubsection{Low curvature limit}
+
+As it happens with the original Born-Infeld gravity theory, the low curvature limit of our generalized version successfully recovers General Relativity. This can be easily checked by expanding the elementary symmetric polynomials to the corresponding IR limit, namely $|g^{\mu\alpha}R_{\alpha\nu}| \ll \lambda^2$. In such a limit, we have that $\hat{M}^n \simeq \mathbb{I} + \frac{n}{2}\lambda^{-2}\hat{P}$ (with $\hat{P} = \hat{g}^{-1}\hat{R}(\Gamma)$) and the action becomes:
+
+\begin{equation}
+\mathcal{S}_{IR} = \int d^4x\sqrt{-\hat{g}}\left[\frac{1}{2}\hat{P}^{ij}\hat{P}_{ij} + \frac{1}{2}\hat{P}^{ij}\hat{P}_{ij} + \frac{1}{2}\hat{P}^{ij}\hat{P}_{ij} + \frac{1}{2}\hat{P}^{ij}\hat{P}_{ij}\right]
+\end{equation}
+
+This is the well-known Einstein-Hilbert action for General Relativity.","As commented above, one of the motivations to consider this extension of the Born- Infeld inspired action comes from the realization of ghost-free theories of massive (bi-)gravity. (cid:90) Indeed, there one has non-trivial interaction(cid:88)s of a similar for(cid:112)m [? ? ] √ S − 4 β − = d4x g −n e ( g 1f) (2.15) MG n n!(4 n)! n=0 where f is the reference metric, which is also dynamical in the case of bigravity. The µν square root structure of the interactions in massive gravity plays a very crucial role: it guar- antees the absence of ghostly degrees of freedom. This striking similarity motivates us to consider the full set of invariant symmetric polynomials also in the case of the Born-Infeld inspired theories. Actually, not only in massive (bi-)gravity, but also in some given interest- ing subgroups of Horndeski interactions, like the Galileon interactions, we ﬁnd this form of a deformed determinant det (δ + a∂ ∂ π + b∂ π∂ π). µν µ ν µ ν 2.3.1 Low curvature limit As it happens with the original Born-Infeld gravity theory, the low curvature limit of our generalized version successfully recovers General Relativity. This can be easily checked by expanding the elementary symmetric polynomials to the corresponding IR limit, namely | | (cid:28) (cid:39) − − gµαR λ2. In such a limit, we have that Mˆ n 1 + nλ 2Pˆ (with Pˆ = gˆ 1Rˆ(Γ)) and the αν 2 action bec(cid:90)omes: (cid:20) (cid:21) √ S (cid:39) − 1 λ˜4 d4x g (β + 4β + 6β + 4β + β ) + (β + 3β + 3β + β ) gµνR (Γ) 0 1 2 3 4 2λ2 1 2 3 4 µν (2.16) which coincides with the Einstein-Hilbert action in the Palatini formalism supplemented with a cosmological constant term (which can be cancelled by tuning the parameter β ). As it 0 is well-known, the Palatini formulation of the Einstein-Hilbert action is not exactly GR because → there is a projective invariance with Γα Γα + δαξ for an arbitrary ξ . This symmetry µν µν ν µ µ of the Einstein-Hilbert action leaves four components of the connection undetermined that must be ﬁxed by additional conditions, like the vanishing of the torsion vector or the trace of the non-metricity tensor. This can actually be implemented in the action itself by the inclusion of suitable lagrange multipliers. In the case of the pure Einstein-Hilbert action, this symmetry is exact, but in our generalized Born-Infeld gravity (and also in its original version), the projective invariance only appears as an approximate low curvature symmetry that will be broken by higher order contributions and, thus, the necessary conditions to recover GR must be imposed by hand. – 8 – ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",40.1857783534997,1025,False,False,0.9158807996982271,0.7918454935622318,0.6495176848874598,0.4334763948497854,0.51994851994852,466,311,
+text,Sim__110.tar_1408.6697.gz_GKP-14_rev_arxiv_8_ori,/kaggle/working/oprb_test/text/img/Sim__110.tar_1408.6697.gz_GKP-14_rev_arxiv_8_ori.jpg,/kaggle/working/oprb_test/text/gt/Sim__110.tar_1408.6697.gz_GKP-14_rev_arxiv_8_ori.txt,173970,Sim,N/A,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"Expressions (17) and (18) for Molen functions indicate that the set fundamental homogeneous polynomials for $\mathbb{C}[x]^{\mathrm{SU}(3)}$ consists of three polynomials of degree 1, 2 and 3, while there are five SU(2) × U(1)-invariant homogeneous polynomials forming the integrity basis for he ring $\mathbb{C}[x]^{\mathrm{SU}(2) \times \mathrm{U}(1)}$. The latter basis includes one polynomial of degree 1, two polynomials of degree 2 and one polynomial of degree 3.
+
+As the integrity basis for the ring $\mathbb{C}[x]^{\mathrm{SU}(3)}$ can be composed either of the trace invariants $t_{k}=\operatorname{tr}\left(q^{k}\right), k=1,2,3$ or of the SU(3) Casimir invariants constructed via correspondence with the elements of the center universal enveloping algebra $\Omega(\mathfrak{su}(3))$.
+
+• Casimir invariants • According to the Bloch parametrization for the qutrit's density matrix (2), the first order Casimir is fixed, $\operatorname{tr}_{\mathcal{G}}=0$, while the quadratic and cubic Casimir invariants are the following polynomials
+
+$\begin{aligned} \mathfrak{c}_{2} & =\quad \xi_{i} \xi_{i}, \\ \mathfrak{c}_{3} & =\sqrt{3} d_{i j k} \xi_{i} \xi_{j} \xi_{k}, \end{aligned}$
+
+• SU(2) × U(1)-invariants • The graded structure of the ring of invariants allows to construct its basis using homogeneous polynomials of certain degrees. These homogeneous G-invariant polynomials of a given degree are defined as solution the system of linear homogeneous equations (12). Actually those equations are reduced to their infinitesimal version of the following form [4]
+
+$\begin{aligned} e_{i} f & =0, \quad i=1, \ldots, m, \\ g_{j} f & =f, \quad i=1, \ldots, s, \end{aligned}$
+
+where $e_{1}, \ldots, e_{m}$ form the basis of Borel subgroup $B \subset G$ and $g_{1}, \ldots, g_{s}$ is a system of representatives of conjugated classes for the group $G$ with respect to its connected subgroup $G^{q}$. Applying this generic scheme one can derive the following set of SU(2) × U(1)-invariants:
+
+$\begin{aligned} f_{1} & =\quad \xi_{8}, \\ f_{2} & =\quad \xi_{1}^{2}+\xi_{2}^{2}+\xi_{3}^{2}, \\ f_{3} & =\quad \xi_{4}^{2}+\xi_{5}^{2}+\xi_{6}^{2}+\xi_{7}^{2}, \\ f_{4} & =\quad 2(-\xi_{1}\left(\xi_{4} \xi_{6}+\xi_{5} \xi_{7}\right)+\xi_{2}\left(\xi_{4} \xi_{7}-\xi_{5} \xi_{6}\right))+\xi_{3}\left(-\xi_{4}^{2}-\xi_{5}^{2}+\xi_{6}^{2}+\xi_{7}^{2}\right). \end{aligned}$
+
+5 Orbit spaces of qutrit
+
+Before applying the above mentioned method by Processi and Schwarz [1, 2] to the orbit space construction let us reformulate the semi-algebraic definition of the qutrit state space","Expressions (17) and (18) for Molien functions indicate that the set fundamental homo- C geneous polynomials for rings [x]SU(3) consists of three polynomials of degree 1, 2 and 3, × while there are ﬁve SU(2) U(1)-invariant homogeneous polynomials forming the integrity C × basis for he ring [x]SU(2) U(1) . The latter basis includes one polynomial of degree 1, two (cid:0) (cid:1) polynomials of degree 2 and one polynomial of degree 3. C As the integrity basis for the ring [x]SU(3) can be composed either of the trace invariants t = tr (cid:37)k , k = 1, 2, 3 or of the SU(3) Casimir invariants constructed via correspondence k with the elements of the center universal enveloping algebra U(su(3)). • • Casimir invariants Accordingly to the Bloch parametrization for the qutrit’s density matrix (2), the ﬁrst order Casimir is ﬁxed, tr(cid:37) = 0, while the quadratic and qubic Casimir invariants are the following polynomials C = ξ√ξ , (19) 2 i i C = 3 d ξ ξ ξ , (20) 3 ijk i j k • × • SU(2) U(1)-invariants The graded structure of the ring of invariants allows to construct its basis using homogeneous polynomials of certain degrees. These homogeneous G -invariant polynomials of a given degree are deﬁned as solution the system of linear homogeneous equations (12). Actually those equations are reduced to their inﬁnitesimal version of the following form [4] e f = 0 , i = 1, . . . , m , i g f = f , i = 1, . . . , s , j ⊂ where e , . . . , e form the basis of Borel subgroup B G and g , . . . , g is a system of 1 m 1 s representatives of conjugated classes for the group G with respect to its connected subgroup × G0 . Applying this generic scheme one can derive the following set of SU(2) U(1)-invariants: f = ξ , (21) 1 8 f = ξ2 + ξ2 + ξ2 , (22) 2 1 2 3 f = ξ2 + ξ2 + ξ2 + ξ2 , (23) 3 4− 5 6 7 − − − f = 2( ξ (ξ ξ + ξ ξ ) + ξ (ξ ξ ξ ξ )) + ξ ( ξ2 ξ2 + ξ2 + ξ2) . (24) 4 1 4 6 5 7 2 4 7 5 6 3 4 5 6 7 5 Orbit spaces of qutrit Before applying the above mentioned method by Processi and Schwarz [1, 2] to the orbit space construction let us reformulate the semi-algebraic description of the qutrit state space 9 ##LTLine##",40.1857783534997,838,False,False,0.38443506797937177,0.4651685393258427,0.7470238095238095,0.5640449438202247,0.6427656850192061,445,336,
+text,White_Burnt__0p5pct__101.tar_1605.09694.gz_paper_3_ori,/kaggle/working/oprb_test/text/img/White_Burnt__0p5pct__101.tar_1605.09694.gz_paper_3_ori.jpg,/kaggle/working/oprb_test/text/gt/White_Burnt__0p5pct__101.tar_1605.09694.gz_paper_3_ori.txt,173907,White_Burnt,0p5pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"TABLE II. Afterburning modification factors determined by means of UrQMD (see text for explanation). The input decoupling temperatures and chemical potentials are reported in table V
+
+| Particle | √sNN = 4.75 GeV | √sNN = 7.6 GeV | √sNN = 8.7 GeV | √sNN = 17.3 GeV | √sNN = 2760 GeV |
+|---------|-----------------|----------------|----------------|------------------|------------------|
+| π+      | 1.01            | 0.998          | 1.01            | 1.03              | 1.05              |
+| π−      | 0.980           | 0.980          | 0.997           | 1.03              | 1.05              |
+| K+      | 0.947           | 0.927          | 0.918           | 0.928             | 0.918             |
+| K−      | 0.890           | 0.901          | 0.868           | 0.891             | 0.919             |
+| p        | 0.975           | 0.978          | 0.979           | 0.956             | 0.758             |
+| p̅       | 0.341           | 0.369          | 0.340           | 0.533             | 0.754             |
+| Λ        | 0.981           | 0.935          | 0.932           | 0.927             | 0.816             |
+| Λ̅       | 0.432           | 0.478          | 0.422           | 0.601             | 0.821             |
+| Ζ−      | 1.01            | 0.979          | 0.977           | 0.970             | 0.886             |
+| Ξ+      | 0.573           | 0.575          | 0.531           | 0.698             | 0.876             |
+| Ω        | 0.888           | 0.882          | 0.808           | 0.873             | 0.789             |
+| Ω̅       | 0.596           | 0.573          | 0.566           | 0.706             | 0.778             |
+| φ        | -               | -              | -               | -                 | 0.75               |
+
+TABLE III. Particle multiplicities measured at various centre-of-mass energies employed in our analysis. The data are 4π multiplicities except at √sNN = 2760 GeV where they are midrapidity densities.
+
+| Particle | √sNN = 4.75 GeV | √sNN = 7.6 GeV | √sNN = 8.7 GeV | √sNN = 17.3 GeV | √sNN = 2760 GeV |
+|---------|-----------------|----------------|----------------|------------------|------------------|
+| π+      | 133.7±9.9 [36]  | 241±12 [44]    | 293±15.3 [44]  | 619±35.4 [44]   | 733±54 [45]     |
+| π−      | -               | 274±14 [44]   | 322±16.3 [44] | 639±35.4 [44]   | 732±52 [45]     |
+| K+      | 23.7±2.86 [37]  | 52.9±3.6 [44]  | 59.1±3.55 [44] | 103±7.1 [44]    | 109±9 [45]      |
+| K−      | 3.76±0.47 [37]  | 16±0.45 [44]  | 19.2±1.12 [44] | 51.9±3.55 [44]  | 109±9 [45]      |
+| p        | 1.23±0.13 [38]  | -              | -               | -                 | 34±3 [45]        |
+| p̅       | -               | 0.26±0.04 [44] | -               | 4.23±0.35 [45]  | -                 |
+| Λ        | 18.1±1.9 [39]  | 36.9±3.3 [44]  | 43.1±2.42 [44] | 48.5±8.6 [44]   | 26.1±2.8 [46]   |
+| Λ̅       | 0.017±0.005 [40]| 0.39±0.045 [44]| 0.68±0.076 [44]| 3.32±0.34 [44]  | -                 |
+| Ζ−      | -               | 2.42±0.345 [44]| 2.96±0.04 [44] | 4.40±0.64 [44]  | 3.57±0.27 [47]  |
+| Ξ+      | -               | 0.120±0.036 [44]| 0.13±0.022 [44]| 0.71±0.01 [44]  | 3.47±0.26 [47]  |
+| Ω        | -               | -               | 0.14±0.05 [44] | 0.59±0.11 [44]  | 1.26±0.22 [47]  |
+| Ω̅       | -               | -               | -               | 0.260±0.067 [44]| -                 |
+| φ        | -               | 1.84±0.36 [44] | 2.55±0.25 [44] | 8.46±0.50 [44]  | 13.8±1.77 [48]  |
+| B̄        | 363±10 [37]   | 349±5.1 [44]  | 349±5.1 [44]  | 362±8 [44]      | -                 |
+
+a This is the ratio p/π+
+
+b Our extrapolation [9] based on measurements in ref. [49]
+
+c Our extrapolation [9] of spectra measured in ref. [50]. The NA94 data compilation [44] quotes 4.25±0.28 by M. Utvic.
+
+d Ω + Ω̅
+
+e Interpolation to 0.5% centrality quoted in ref. [11]
+
+f Number of participants = net baryon number of the fireball
+
+TABLE IV. Measured vs fitted K+ multiplicities at √sNN = 7.6 and 8.7 GeV, in the so-called horn region, with corresponding deviations in units of σ within round brackets.
+
+| √sNN (GeV) | Measured | Plain fit | Modified fit |
+|-------------|----------|-----------|--------------|
+| 7.6         | 52.9±3.6 | 47.1 (-1.6)| 45.3 (-2.1)  |
+| 8.7         | 59.1±3.6 | 51.4 (-2.2)| 49.6 (-2.7)  |","4 TABLE II. Afterburning modiﬁcation factors determined by means of UrQMD (see text for explanation). The input decoupling temperatures and chemical potentials are reported in table V √ √ √ √ √ Particle s = 4.75 GeV s = 7.6 GeV s = 8.7 GeV s = 17.3 GeV s = 2760 GeV NN NN NN NN NN π+ 1.01 0.998 1.01 1.03 1.05 − π 0.980 0.980 0.997 1.03 1.05 K+ 0.947 0.927 0.918 0.928 0.918 − K 0.890 0.901 0.868 0.891 0.919 p 0.975 0.978 0.979 0.956 0.758 p¯ 0.341 0.369 0.340 0.533 0.754 Λ 0.981 0.935 0.932 0.927 0.816 Λ¯ 0.432 0.478 0.422 0.601 0.821 − Ξ 1.01 0.979 0.977 0.970 0.886 Ξ¯+ 0.573 0.575 0.531 0.698 0.876 Ω 0.888 0.882 0.808 0.873 0.789 Ω¯ 0.596 0.573 0.566 0.706 0.778 φ - - - - 0.75 TABLE III. Particle mu√ltiplicities measured at various centre-of-mass energies employed in our analysis. The data are 4π multiplicities except at s = 2760 GeV where they are midrapidity densities. NN √ √ √ √ √ Particle s = 4.75 GeV s = 7.6 GeV s = 8.7 GeV s = 17.3 GeV s = 2760 GeV NN ± NN ± NN± NN ± NN ± π+ 133.7 9.9 [36] 241 12 [44] 293 15.3 [44] 619 35.4 [44] 733 54 [45] − ± ± ± ± π - 274 14 [44] 322 16.3 [44] 639 35.4 [44] 732 52 [45] ± ± ± ± ± K+ 23.7 2.86 [37] 52.9 3.6 [44] 59.1 3.55 [44] 103 7.1 [44] 109 9 [45] − ± ± ± ± ± K 3.76 0.47 [37] 16 0.45 [44] 19.2 1.12 [44] 51.9 3.55 [44] 109 9 [45] ± ± p 1.23 0.13a[38] - - - 34 3 [45] ± ± ± p¯ - 0.26 0.04b - 4.23 0.35c 33 3 [45] ± ± ± ± ± Λ 18.1 1.9 [39] 36.9 3.3 [44] 43.1 4.32 [44] 48.5 8.6 [44] 26.1 2.8 [46] ± ± ± ± Λ¯ 0.017 0.005 [40] 0.39 0.045 [44] 0.68 0.076 [44] 3.32 0.34 [44] - − ± ± ± ± Ξ - 2.42 0.345 [44] 2.96 0.04 [44] 4.40 0.64 [44] 3.57 0.27c [47] ± ± ± ± Ξ¯+ - 0.120 0.036 [44] 0.13 0.022 [44] 0.71 0.1 [44] 3.47 0.26c [47] ± ± ± Ω - - 0.14 0.05b[44] 0.59 0.11 [44] 1.26 0.22d,e [47] ± Ω¯ - - - 0.260 0.067 [44] - ± ± ± ± φ - 1.84 0.36 [44] 2.55 0.25[44] 8.46 0.50 [44] 13.8 1.77 [48] ± ± ± ± Bf 363 10 [37] 349 5.1 [44] 349 5.1 [44] 362 8 [44] - a This is the ratio p/π+ b Our extrapolation [9] based on measurements in ref. [49] ± c Our extrapolation [9] of spectra measured in ref. [50]. The NA49 data compilation [44] quotes 4.25 0.28 by M. Utvic. d Ω + Ω¯ e Interpolation to 0-5% centrality quoted in ref. [11] f Number of participants = net baryon number of the ﬁreball √ TABLE IV. Measured vs ﬁtted K+ multiplicities at s = 7.6 and 8.7 GeV, in the so-called horn region, with corresponding NN deviations in units of σ within round brackets. √ s (GeV) Measured Plain ﬁt Modiﬁed ﬁt NN ± 7.6 52.9 3.6 47.1 (-1.6) 45.3 (-2.1) ± 8.7 59.1 3.6 51.4 (-2.2) 49.6 (-2.7) ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",84.22279743199942,1976,False,False,0.6194748358862144,0.729693741677763,0.508716323296355,0.4274300932090546,0.46454413892908825,751,631,
+text,White_Burnt__1p0pct__102.tar_1507.00433.gz_ejs_revision-final_26_ori,/kaggle/working/oprb_test/text/img/White_Burnt__1p0pct__102.tar_1507.00433.gz_ejs_revision-final_26_ori.jpg,/kaggle/working/oprb_test/text/gt/White_Burnt__1p0pct__102.tar_1507.00433.gz_ejs_revision-final_26_ori.txt,173945,White_Burnt,1p0pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"and the regularization parameter is
+
+\[
+\lambda>\frac{3(2-\alpha)}{\alpha}\max\{c_{\mathbf{K}^*,1}\}\sqrt{\frac{c^{*s}(\log m^{\tau_2}+\log 2)^8}{n}},
+\]
+
+then the following statements hold with probability $1-\frac{1}{m^{\tau_2}-\alpha}$:
+
+(a) The rSME $\hat{\mathbf{K}}_+$ based on penalizing (2.96) with $\lambda\|\mathbf{K}\|_{1,\infty}$ is unique, has its support included in the true support ($\hat{S}\subseteq S$), and satisfies
+
+\[
+\|\hat{\mathbf{K}}_+-\mathbf{K}^*\|_\infty<\frac{c\Gamma^*}{2-\alpha}\lambda.
+\]
+
+(b) If
+
+\[
+\min_{1\leq j<k\leq m}|k_{jk}^*|>\frac{c\Gamma^*}{2-\alpha}\lambda,
+\]
+
+then $\hat{S}=S$ and $\text{sign}((\hat{\mathbf{K}}_+)_ {jk})=\text{sign}(k_{jk}^*)$ for all $(j,k)\in S$.
+
+The proof of the corollary, which is given in Section , uses general tail bounds that apply to log-concave measures. The lower bound for $n$ given in (6.10) could well be suboptimal and a lower power of $\log m$ may be sufficient for sparsity. However, the experiments in Appendix suggest that the exponent for $\log m$ cannot be taken too much smaller than 8.
+
+We also compared the lower bound we obtained for the non-negative Gaussian case to a result implied by the work of Yang et al. (2013) who treat consistency of neighborhood selection in a general framework that allows node-wise conditional distributions to arise from exponential families. Interestingly, when working out what their general theorem would say about the above non-negative Gaussian model we found that the sample size $n$ would also be required to be at least $\Omega(d^2(\log m)^8)$. Our result from Corollary 2 is thus at least comparable to existing results in the literature.
+
+7. Proofs
+
+7.1. Proof of Theorem 1
+
+First, we note that claim (b) is an immediate consequence of claim (a). To show (a), we apply the primal-dual witness method (PDW) from Wainwright (2009). As explained in detail below, PDW entails construction of a pair $(\tilde{\theta},\tilde{z})$, with $\tilde{\theta}\in\mathbb{R}^{m^2}$ and $\tilde{z}\in\partial\|\tilde{\theta}\|_1$, that satisfies the KKT optimality conditions from (6.5) and has the support of $\tilde{\theta}$ included in $S$. If the construction is successful then it ensures that the rSME problem admits a unique solution such that the rSME $\hat{\theta}$ is equal to $\tilde{\theta}$ and inherits all the properties the latter has by definition. These properties include the $\ell_\infty$ estimation error in addition to the claim about the support.
+
+Replacing $\Gamma$ by $\Gamma^*$ and $g$ by $g^*$ in the empirical (basic or non-negative) score matching loss recovers the population loss which, in the present exponential family context, is quadratic and minimized when $\theta=\theta^*$. (Recall that the score matching loss is consistent.) It follows that $r_3$ from (6.4) is zero as it is the gradient of the population loss. In block form, (6.5) becomes
+
+\begin{equation}
+\begin{bmatrix}
+\Gamma^*_{SS} & \Gamma^*_{Sc^*}\\
+\Gamma^*_{S^cS} & \Gamma^*_{S^cS^c}
+\end{bmatrix}
+\begin{bmatrix}
+\hat{\theta}_S-\theta_S^*\\
+\hat{\theta}_{S^c}-\theta_{S^c}^*
+\end{bmatrix}
++
+\begin{bmatrix}
+\mathbf{R}_{1,SS} & \mathbf{R}_{1,SS^c}\\
+\mathbf{R}_{1,S^cS} & \mathbf{R}_{1,S^cS^c}
+\end{bmatrix}
+\begin{bmatrix}
+\hat{z}_S\\
+\hat{z}_{S^c}
+\end{bmatrix}
++
+\lambda\begin{bmatrix}
+r_{2,S}\\
+r_{2,S^c}
+\end{bmatrix}
+=
+\begin{bmatrix}
+0\\
+0
+\end{bmatrix}.
+\tag{7.1}
+\end{equation}","(cid:114) and the regularization parameter is − ∗∗ 3(2 α) { } c (log mτ2 + log 2)8 λ > max c ∗, 1 , (6.11) α K n − then the following statements hold with probability 1 1− : mτ2 3 (cid:107) (cid:107) (a) The rSME Kˆ based on penalizing (2.26) with λ K is unique, has its support included + ⊆ 1,oﬀ in the true support (Sˆ S), and satisﬁes (cid:107) − ∗(cid:107) c ∗ Kˆ K ∞ < −Γ λ. + 2 α (b) If | ∗ | c ∗ min κ > −Γ λ, 1≤j<k≤m jk 2 α ∗ ∈ then Sˆ = S and sign((Kˆ ) ) = sign(κ ) for all (j, k) S. + jk jk The proof of the corollary, which is given in Section , uses general tail bounds that apply to log-concave measures. The lower bound for n given in (6.10) could well be suboptimal and a lower power of log m may be suﬃcient for sparsistency. However, the experiments in Appendix suggest that the exponent for log m cannot be taken too much smaller than 8. We also compared the lower bound we obtained for the non-negative Gaussian case to a result implied by the work of Yang et al. (2013) who treat consistency of neighborhood selection in a general framework that allows node-wise conditional distributions to arise from exponential families. Interestingly, when working out what their general theorem would say about the above non-negative Gaussian model we found that the sample size n would also be required to be at least Ω(d2(log m)8). Our result from Corollary 2 is thus at least comparable to existing results in the literature. 7. Proofs 7.1. Proof of Theorem 1 First, we note that claim (b) is an immediate consequence of claim (a). To show (a), we apply the primal-dual witness method (PDW) from Wainwright (2009). As explained in detail below, PDW entails construction of a pair (θ˜, z˜), with θ˜ ∈ Rm2 and z˜ ∈ ∂(cid:107)θ˜(cid:107) , that satisﬁes 1 the KKT optimality conditions from (6.5) and has the support of θ˜ included in S. If the construction is successful then it ensures that the rSME problem admits a unique solution such that the rSME θˆ is equal to θ˜ and inherits all the properties the latter has by deﬁnition. These properties include the (cid:96)∞ bound on estimation error in addition to the claim about the support. ∗ ∗ Replacing Γ by Γ and g by g in the empirical (basic or non-negative) score matching loss recovers the population loss which, in the present exponential family context, is quadratic and ∗ minimized when θ = θ . (Recall that the score matching loss is consistent.) It follows that r 3 from(cid:20) (6.4) is zero(cid:21)a(cid:20)s it is the (cid:21)grad(cid:20)ient of the popula(cid:21)ti(cid:20)on lo(cid:21)ss. (cid:20)In blo(cid:21)ck for(cid:20)m, (6(cid:21).5) (cid:20)be(cid:21)comes ∗ ∗ − ∗ Γ Γ θˆ θ R R θˆ r zˆ 0 ∗SS ∗SSc S − S∗ + 1,SS 1,SSc S + 2,S + λ S = . (7.1) ΓScS ΓScSc θˆSc θSc R1,ScS R1,ScSc θˆSc r2,Sc zˆSc 0 27 ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",84.22279743199942,1093,False,False,0.41229909154437455,0.3559322033898305,0.7894736842105263,0.6497175141242938,0.7128099173553719,531,437,
