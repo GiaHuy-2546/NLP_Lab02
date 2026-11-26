@@ -111,3 +111,453 @@ Email address: rwoodroffe@math.msstate.edu
 URL: http://rwoodroffe.math.msstate.edu/
 
 Email address: gjergjiz@gmail.com","FRANKL’S CONJECTURE FOR SUBGROUP LATTICES 9 School of Mathematics, Institute for Research in Fundamental Sciences (IPM), P.O. Box 19395-5746, Tehran, Iran Email address: a.abdollahi@math.ui.ac.ir URL: http://sci.ui.ac.ir/~a.abdollahi Department of Mathematics & Statistics, Mississippi State University, MS 39762 Email address: rwoodroofe@math.msstate.edu URL: http://rwoodroofe.math.msstate.edu/ Email address: gjergjiz@gmail.com",6.583905312500008,150,False,False,0.02558139534883721,0.13636363636363635,0.8837209302325582,0.8636363636363636,0.8735632183908046,44,43,
+text,Sim__11.tar_1801.04607.gz_algopoly_45_ori,/kaggle/working/oprb_test/text/img/Sim__11.tar_1801.04607.gz_algopoly_45_ori.jpg,/kaggle/working/oprb_test/text/gt/Sim__11.tar_1801.04607.gz_algopoly_45_ori.txt,60174,Sim,N/A,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"Using the lower bounds in (4.39) and (4.40), we obtain
+
+\[
+|p(t)q(t)| \leqslant \exp \left(-\frac{(2k-k)/6k}{1-(k/6k)} \cdot d\right) \sum_{i=0}^{k} \prod_{\substack{j=0 \\ j \neq i}}^{2k} \frac{1-(j/6k)}{|i-j|/6k}
+\]
+
+\[
+= \exp \left(-\frac{d}{5}\right) \sum_{i=0}^{k} \prod_{\substack{j=0 \\ j \neq i}}^{2k} \frac{6k-j}{|i-j|}
+\]
+
+\[
+\leqslant \exp \left(-\frac{d}{5}\right) \sum_{i=0}^{k} \frac{(6k)!}{i!(2k-i)!}
+\]
+
+\[
+= \exp \left(-\frac{d}{5}\right) \sum_{i=0}^{k} \frac{(6k)!}{(4k)!} \binom{2k}{i}
+\]
+
+\[
+\leqslant \exp \left(-\frac{d}{5}\right) \binom{6k}{4k} 2^{2k}
+\]
+
+\[
+\leqslant \exp \left(-\frac{d}{5}\right) \frac{2^{2k}}{k!}
+\]
+
+\[
+\leqslant \epsilon,
+\]
+
+where the last step follows from the definition of \(d\) in (4.11). Hence, \(|p(t_i)q(t_i)| - |f(1^n)| \leqslant \epsilon\).
+
+Proof of Claim 4.10. Recall from (4.38) that \(k < n/4\). As a result,
+
+\[
+\min_{i=0,1,\ldots,k} |p(t_i)| = |p(t_k)|
+\]
+
+\[
+= |1-t_k|^d \prod_{i=n-k}^n |t_k - t_i|
+\]
+
+\[
+\geqslant |1-t_k|^d \cdot |t_k - t_{2k}|^{k+1}
+\]
+
+\[
+\geqslant \frac{1}{2^d \cdot 6^{k+1}},
+\]","46 ALEXANDER A. SHERSTOV Using the lower bounds(cid:18)in (4.39) and (4.40(cid:19)), we obtain (cid:88) (cid:89) − − | | (cid:54) −(2k k)/6k · k 2k 1 (j/6k) p(t)q(t) exp − d | − | (cid:18) 1(cid:19) (k/6k) i j /6k (cid:88) (cid:89) i=0 j=(cid:54) 0 j=i − −d k 2k 6k j = exp | − | (cid:18) 5(cid:19) i j (cid:88) i=0 j=(cid:54) 0 j=i (cid:54) −d k (6k)!/(4k)! exp (cid:18) (cid:19) (cid:88) (cid:18) (cid:19)(cid:18)− (cid:19) 5 i! (2k i)! i=0 (cid:18)−d(cid:19) (cid:18)k (cid:19)6k 2k = exp 5 4k i i=0 (cid:54) (cid:18)−d(cid:19) 6k · exp 22k 5 4k (cid:54) −d · exp 28k 5 (cid:54) (cid:15), | − where the last step follows from the deﬁnition of d in (4.41). Hence, p(t )q(t ) − | | | (cid:54) (cid:62) i i f(1i0n i) = p(t )q(t ) (cid:15) for i 2k. i i Proof of Claim 4.10. Recall from (4.38) that k < n/4. As a result, | | | | (cid:89) min p(t ) = p(t ) i k i=0,1,...,k | − | n | − | = 1 t d t t k k i − i=n k (cid:62) | − | · | − | 1 t d t t k+1 k k 2k (cid:62) 1 · , (4.43) 2d 6k+1 ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",23.73519502299996,546,False,False,0.7848990342405618,0.8484848484848485,0.27906976744186046,0.15584415584415584,0.19999999999999998,231,129,
+nontext,Through_Stamp__111.tar_1409.0048.gz_4bp090114_6_ori,/kaggle/working/oprb_test/nontext/img/Through_Stamp__111.tar_1409.0048.gz_4bp090114_6_ori.jpg,/kaggle/working/oprb_test/nontext/gt/Through_Stamp__111.tar_1409.0048.gz_4bp090114_6_ori.txt,60278,Through_Stamp,N/A,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"Noncollision singularities in a planar four-body problem
+
+We refer to our set of variables as $\mathcal{V} = \left(V_3; V_1; V_4\right) = \left(L_3, \ell_3, G_3, g_3; x_1, v_1; G_4, g_4\right)$.
+
+We denote the Cartesian variables as $\mathcal{X} := \left(X_3; X_1; X_4\right) = \left(x_3, v_3; x_1, v_1; x_4, v_4\right)$.
+
+In the following, when we use Cartesian coordinates such as $x, v$, each letter has two components. We will use the subscript $\parallel$ to denote the horizontal coordinate and subscript $\perp$ to denote the vertical coordinate. So we write $x = (x_\parallel, x_\perp)$ and $v = (v_\parallel, v_\perp)$, etc.
+
+Figure 1. Angular momentum transfer
+
+Figure 2. Energy transfer","NONCOLLISION SINGULARITIES IN A PLANAR FOUR-BODY PROBLEM 7 • V V V V We refer to our set of variables as = ( ; ; ) = (L , (cid:96) , G , g ; x , v ; G , g ). • X 3 X1 X4 X 3 3 3 3 1 1 4 4 We denote the Cartesian variables as := ( ; ; ) = (x , v ; x , v ; x , v ). • 3 1 4 3 3 1 1 4 4 In the following, when we use Cartesian coordinates such as x, v, each letter (cid:107) has two components. We will use the subscript to denote the horizontal ⊥ coordinate and subscript to denote the vertical coordinate. So we write x = (x(cid:107), x⊥) and v = (v(cid:107), v⊥), etc. Figure 1. Angular momentum transfer Figure 2. Energy transfer ##LTFigure## ##LTFigure##",23.73519502299996,235,False,False,0.38871951219512196,0.543046357615894,0.6952380952380952,0.48344370860927155,0.5703125,151,105,
+nontext,White_Whitener__0p5pct__103.tar_1804.05314.gz_smallMethod-review_55_ori,/kaggle/working/oprb_test/nontext/img/White_Whitener__0p5pct__103.tar_1804.05314.gz_smallMethod-review_55_ori.jpg,/kaggle/working/oprb_test/nontext/gt/White_Whitener__0p5pct__103.tar_1804.05314.gz_smallMethod-review_55_ori.txt,61801,White_Whitener,0p5pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"Figure 10: Basic idea of the generation of a pure valley current in valley caloritronic devices. (a) Under a temperature bias, electrons of different valleys move in opposite directions if their Seebeck voltages ΔV^T = G_sS_jΔT have different signs. (b) Under a voltage bias, electrons within the energy window [μ_R, μ_L] of both valleys move in the same direction. Reproduced with permission.[26] Copyright 2015, American Physical Society.","(a) (b) Figure 10: Basic idea of the generation of a pure valley current in valley caloritronic devices. (a) Under a temperature bias, electrons of diﬀerent val- leys move in opposite directions if their Seebeck voltages ∆V η = G S ∆T have T η η diﬀerent signs. (b) Under a voltage bias, electrons within the energy window [µ ,µ ] of both valleys move in the same direction. Reproduced with permis- R L sion.[26] Copyright 2015, American Physical Society. 56 ##LTFigure## ##LTFigure## ##LTFigure##",13.7688033485,107,False,False,0.15430861723446893,0.27380952380952384,0.9104477611940298,0.7261904761904762,0.8079470198675497,84,67,
+nontext,Sim__110.tar_1606.03740.gz_fluctuationalQED_0_ori,/kaggle/working/oprb_test/nontext/img/Sim__110.tar_1606.03740.gz_fluctuationalQED_0_ori.jpg,/kaggle/working/oprb_test/nontext/gt/Sim__110.tar_1606.03740.gz_fluctuationalQED_0_ori.txt,62708,Sim,N/A,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"Non-equilibrium
+Fluctuational Quantum
+Electrodynamics:
+Heat Radiation, Heat
+Transfer, and Force
+
+G. Bimonte,¹ T. Emig,²,³ M. Kardar,⁴ and
+M. Krüger⁵
+
+¹Dipartimento di Fisica E. Pancini, Università di Napoli Federico II, Complesso Universitario MSA, Via Cintia, I-80126 Napoli, Italy and INFN Sezione di Napoli, I-80126 Napoli, Italy
+
+²Multi-Scale Materials Science for Energy and Environment, UMI 3466, The joint CNRS-MIT Laboratory, Massachusetts Institute of Technology, Cambridge, Massachusetts 02139, USA
+
+³LPPTMS, CNRS, Université Paris-Saclay, 91405 Orsay, France
+
+⁴Massachusetts Institute of Technology, Department of Physics, Cambridge, Massachusetts 02139, USA
+
+⁵4th Institute for Theoretical Physics, Universität Stuttgart, Germany and Max Planck Institute for Intelligent Systems, 70590 Stuttgart, Germany","Non-equilibrium Fluctuational Quantum Electrodynamics: Heat Radiation, Heat Transfer, and Force G. Bimonte,1 T. Emig,2,3 M. Kardar,4 and M. Kru¨ger5 1Dipartimento di Fisica E. Pancini, Universit`a di Napoli Federico II, Complesso Universitario MSA, Via Cintia, I-80126 Napoli, Italy and INFN Sezione di Napoli, I-80126 Napoli, Italy 2Multi-Scale Materials Science for Energy and Environment, UMI 3466, The joint CNRS-MIT Laboratory, Massachusetts Institute of Technology, Cambridge, Massachusetts 02139, USA 3LPTMS, CNRS, Universit´e Paris-Saclay, 91405 Orsay, France 4Massachusetts Institute of Technology, Department of Physics, Cambridge, Massachusetts 02139, USA 54th Institute for Theoretical Physics, Universit¨at Stuttgart, Germany and Max Planck Institute for Intelligent Systems, 70569 Stuttgart, Germany 1 ##LTFigure##",13.7688033485,248,False,False,0.03489771359807461,0.102803738317757,0.9411764705882353,0.897196261682243,0.9186602870813397,107,102,
+nontext,White_Burnt__1p0pct__102.tar_1408.2594.gz_He+Ion_16_ori,/kaggle/working/oprb_test/nontext/img/White_Burnt__1p0pct__102.tar_1408.2594.gz_He+Ion_16_ori.jpg,/kaggle/working/oprb_test/nontext/gt/White_Burnt__1p0pct__102.tar_1408.2594.gz_He+Ion_16_ori.txt,62712,White_Burnt,1p0pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"Figure 3: The energy (in Hartrees) of ground state vs Pseudomomentum K. (a) E vs K for magnetic fields B = 0.01, 0.1, 1. (b) E vs K for magnetic fields B = 10, 100 a.u.; magnetic field B and Pseudomomentum K in effective atomic units, B0 = 3.7598 x 10^10 G. (c.f. [13] Fig. 2)","B=0.01 B=0.1 10 B=1 5 s) e e artr H E ( 0 -5 0 200 400 600 800 1000 K (a) 1000 B=10 B=100 800 s) 600 e e artr H E ( 400 200 0 0 200 400 600 800 1000 K (b) Figure 3: The energy (in Hartrees) of ground state vs Pseudomomentum K. (a) E vs K for magnetic ﬁelds B = 0.01, 0.1, 1. (b) E vs K for magnetic ﬁelds B = 10, 100 a.u.; magnetic ﬁeld × B and Pseudomomentum K in eﬀective atomic units, B = 3.7598 1010 G. (c.f. [13] Fig. 2) 0 17 ##LTFigure## ##LTFigure## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",6.1717802280000456,114,False,False,0.7607142857142857,0.6848484848484848,0.9464285714285714,0.3212121212121212,0.4796380090497737,165,56,
+text,White_Burnt__1p0pct__102.tar_1507.00289.gz_MaxTimes-v5_30_ori,/kaggle/working/oprb_test/text/img/White_Burnt__1p0pct__102.tar_1507.00289.gz_MaxTimes-v5_30_ori.jpg,/kaggle/working/oprb_test/text/gt/White_Burnt__1p0pct__102.tar_1507.00289.gz_MaxTimes-v5_30_ori.txt,64445,White_Burnt,1p0pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"Acknowledgments: The authors would like to acknowledge partial financial support received from the São Paulo State Research Agency (FAPESP) and the Goiás State Research Agency (FAPEG).
+
+In Memoriam: With very sad feelings, we regret to report the passing away of our dear colleague Aurea Rossas Vasconcellos, a genuine, devoted and extremely competent Teacher and Researcher with fervent dedication to Theoretical Physics, the Condensed Matter area. She had a very important contribution to this paper, particularly in what refers to the ""quantum"" fluids of phonons and electrons in semiconductors.","Acknowledgments: The authors would like to acknowledge partial ﬁnancial support received from the S˜ao Paulo State Research Agency (FAPESP) and the Goia´s State Research Agency (FAPEG). In Memoriam: With very sad feelings, we regret to report the passing away of our dear ´ colleague Aurea Rosas Vasconcellos, a genuine, devoted and extremely competent Teacher and Researcher with fervent dedication to Theoretical Physics in the Condensed Matter area. She had a very important contribution to this paper, particularly in what refers to the “quantum” ﬂuids of phonons and electrons in semiconductors. 31",6.1717802280000456,124,False,False,0.02800658978583196,0.10752688172043011,0.9431818181818182,0.8924731182795699,0.9171270718232044,93,88,
+text,Through_Stamp__111.tar_1409.0453.gz_Multiplicative_Invariants_of_Root_Lattices_Paper_35_ori,/kaggle/working/oprb_test/text/img/Through_Stamp__111.tar_1409.0453.gz_Multiplicative_Invariants_of_Root_Lattices_Paper_35_ori.jpg,/kaggle/working/oprb_test/text/gt/Through_Stamp__111.tar_1409.0453.gz_Multiplicative_Invariants_of_Root_Lattices_Paper_35_ori.txt,57887,Through_Stamp,N/A,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"36
+JESSICA HAMM
+CERTIFIED
+ORIGINAL",36 JESSICA HAMM,50.64124748950002,14,False,False,1.2666666666666666,0.6666666666666666,0.6,1.0,0.7499999999999999,3,5,
+text,White_Burnt__1p0pct__102.tar_1507.00236.gz_Saghai-Li_arXiv_8_ori,/kaggle/working/oprb_test/text/img/White_Burnt__1p0pct__102.tar_1507.00236.gz_Saghai-Li_arXiv_8_ori.jpg,/kaggle/working/oprb_test/text/gt/White_Burnt__1p0pct__102.tar_1507.00236.gz_Saghai-Li_arXiv_8_ori.txt,60136,White_Burnt,1p0pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"\begin{equation}
+\sum_{m}\left(\frac{3}{2},\frac{1}{2}|1,m,\frac{1}{2}-m|\chi^{\lambda}|\sigma_{3}|\chi^{S}\right)\bullet\langle\psi^{S}|\mathbf{p}_{3}e^{iq.r_{3}}|\psi^{\lambda}\rangle=
+\end{equation}
+
+\begin{equation}
+\frac{2\sqrt{2}}{3\sqrt{15}}\Big{(}\langle\psi^{S}|\mathbf{p}_{3}^{0}e^{iq.r_{3}}|\psi^{\lambda}_{1,0}\rangle+\sqrt{2}\langle\psi^{S}|\mathbf{p}_{3}^{-}e^{iq.r_{3}}|\psi^{\lambda}_{1,1}\rangle\Big{)}.
+\tag{36}
+\end{equation}
+
+Notice that
+
+\begin{equation}
+\langle\psi^{S}|\mathbf{p}_{3}^{-}e^{iq.r_{3}}|\psi^{\lambda}_{1,1}\rangle=\langle\psi^{S}|\mathbf{p}_{3}^{+}e^{iq.r_{3}}|\psi^{\lambda}_{1,-1}\rangle,
+\tag{37}
+\end{equation}
+
+where $p^{\mp}$ is $\mp ip^{\prime}$.
+
+Similarly,
+
+\begin{equation}
+\sum_{m}\left(J,\frac{1}{2}|1,m,\frac{1}{2}-m|\chi^{\lambda}|\sigma_{3}|\chi^{\lambda}\right)\bullet\langle\psi^{S}|\mathbf{p}_{3}e^{iq.r_{3}}|\psi^{\lambda}\rangle=
+\end{equation}
+
+\begin{equation}
+\langle J,\frac{1}{2}|1,0,\frac{1}{2}-\frac{1}{2}|\chi^{\lambda}|\sigma_{3}^{0}|\chi^{\lambda}\rangle\langle\psi^{S}|\mathbf{p}_{3}^{0}e^{iq.r_{3}}|\psi^{\lambda}_{1,0}\rangle+
+\end{equation}
+
+\begin{equation}
+\langle J,\frac{1}{2}|1,1,\frac{1}{2}-\frac{1}{2}|\chi^{\lambda}|\sigma_{3}^{+}|\chi^{\lambda}_{-\frac{1}{2}}\rangle\langle\psi^{S}|\mathbf{p}_{3}^{-}e^{iq.r_{3}}|\psi^{\lambda}_{1,1}\rangle.
+\tag{38}
+\end{equation}
+
+For J=1/2:
+
+\begin{equation}
+\sum_{m}\left(J,\frac{1}{2}|1,m,\frac{1}{2}-m|\chi^{\lambda}|\sigma_{3}|\chi^{\lambda}\right)\bullet\langle\psi^{S}|\mathbf{p}_{3}e^{iq.r_{3}}|\psi^{\lambda}\rangle=
+\end{equation{J}{2}|1,m,\frac{1}{2}-m}\chi^{\lambda}chi^{\lambda}\chi^{\lambda}\lambda}\right)\bullet\langle\psi^{S}|\mathbf{p}_{3}e^{iq.r_{3}}|\psi^{\lambda}=rangle=
+\end{equation}
+
+\begin{equation}
+\frac{1}{3\sqrt{3}}\Big{(}\langle\psi^{S}|\mathbf{p}_{3}^{0}e^{iq.r_{3}}|\psi^{\lambda}_{1,0}\rangle-\sqrt{2}\langle\psi^{S}|\mathbf{p}_{3}^{-}e^{iq.r_{3}}|\psi^{\lambda}_{1,1}\rangle\Big{)}.
+\tag{39}
+\end{equation}
+
+For J=3/2:
+
+\begin{equation}
+\sum_{m}\left(\frac{3}{2},\frac{1}{2}|1,m,\frac{1}{2}-m|\chi^{\lambda}|\sigma_{3}|\chi^{\lambda}\right)\bullet\langle\psi^{S}|\mathbf{p}_{3}e^{iq.r_{3}}|\psi^{\lambda}\rangle=
+\end{equation}
+
+\begin{equation}
+-\frac{\sqrt{2}}{3\sqrt{3}}\Big{(}\langle\psi^{S}|\mathbf{p}_{3}^{0}e^{iq.r_{3}}|\psi^{\lambda}_{1,0}\rangle+\frac{1}{\sqrt{2}}\langle\psi^{S}|\mathbf{p}_{3}^{-}e^{iq.r_{3}}|\psi^{\lambda}_{1,1}\rangle\Big{)}.
+\tag{40}
+\end{equation}
+
+Now, the constant R can be calculated for J=1/}\mathbf{p}_{3}^{-}e^{iq.r_{3}}|\psi^{\lambda}_{1,1}\rangle).
+\end{","9 (cid:88) (cid:104)3 1| 3 1 − (cid:105)(cid:104) | | (cid:105) • (cid:104) | | (cid:105) , 1, m(cid:0), , m χλ σ χS ψS p eiq.r3 ψλ =(cid:1) 2 2 2 2 3 3 m √ 2√ 2 (cid:104) | | (cid:105) √1 (cid:104) | − | (cid:105) ψS p0eiq.r3 ψλ + ψS p eiq.r3 ψλ . (36) 3 1,0 3 1,1 3 15 2 Notice that (cid:104) | − | (cid:105) (cid:104) | | (cid:105) ψS p eiq.r3 ψλ = ψS p+eiq.r3 ψλ− , (37) 3 1,1 3 1, 1 ± ± where p = px ipy. Similarly,(cid:88) (cid:104) 1| 1 1 − (cid:105)(cid:104) | | (cid:105) • (cid:104) | | (cid:105) J, 1, m, , m χλ σ χλ ψS p eiq.r3 ψλ = 2 2 2 3 3 m (cid:104) 1| 1 1(cid:105)(cid:104) | | (cid:105)(cid:104) | | (cid:105) J, 1, 0, , χλ σ0 χλ ψS p0eiq.r3 ψλ + 2 2 2 12 3 12 3 1,0 (cid:104) 1| 1 −1(cid:105)(cid:104) | | (cid:105)(cid:104) | − | (cid:105) J, 1, 1, , χλ σ+ χS− ψS p eiq.r3 ψλ . (38) 2 2 2 12 3 12 3 1,1 For J=1/2(cid:88): (cid:104)J, 1|1, m(cid:0), 1, 1 − m(cid:105)(cid:104)χλ|σ |χλ(cid:105) • (cid:104)ψS|p eiq.r3|ψλ(cid:105) =(cid:1) 2 2 2 3 3 m √ √1 (cid:104) | | (cid:105) − (cid:104) | − | (cid:105) ψS p0eiq.r3 ψλ 2 ψS p eiq.r3 ψλ . (39) 3 1,0 3 1,1 3 3 For J=3/2(cid:88): (cid:104)3 1| 1 1 − (cid:105)(cid:104) | | (cid:105) • (cid:104) | | (cid:105) , 1, m(cid:0) , , m χλ σ χλ ψS p eiq.r3 ψλ =(cid:1) 2 2 2 2 3 3 m √ − √2 (cid:104) | | (cid:105) √1 (cid:104) | − | (cid:105) ψS p0eiq.r3 ψλ + ψS p eiq.r3 ψλ . (40) 3 1,0 3 1,1 3 3 2 R Now, the constant can be calculated for J=1/2: √ 2√2 √ RS = fR 3√13 = 2 2fR, (41) 3 3 and for J=3/2: ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",50.64124748950002,1154,False,False,1.1372448979591836,0.9709762532981531,0.25,0.0395778364116095,0.0683371298405467,379,60,
+nontext,White_Burnt__0p5pct__101.tar_1408.2076.gz_LatticeSpectreRevised_9_ori,/kaggle/working/oprb_test/nontext/img/White_Burnt__0p5pct__101.tar_1408.2076.gz_LatticeSpectreRevised_9_ori.jpg,/kaggle/working/oprb_test/nontext/gt/White_Burnt__0p5pct__101.tar_1408.2076.gz_LatticeSpectreRevised_9_ori.txt,66390,White_Burnt,0p5pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"10 KAZUNORI ANDO, HIROSHI ISOZAKI, AND HISASHI MORIOKA
+
+(3.3) MΛ = {x ∈ Td; p(x, λ) = 0},
+
+(3.4) MΛC = {z ∈ TCd; p(z, λ) = 0},
+
+(3.5) MΛreg = {z ∈ MΛC; ∇zp(z, λ) ≠ 0},
+
+(3.6) MΛsing = {z ∈ MΛC; ∇zp(z, λ) = 0},
+
+(3.7) T̃ = {λ ∈ σ(H0); MΛsing ∩ Td ≠ ∅}.
+
+In this section, we drop the subscript 0 from V0 and L0 for the notational convenience.
+
+[Figure 1: Square lattice]
+
+Let
+V = {v(n): n ∈ Zd}, v1 = (1, 0, …, 0), …, vd = (0, …, 0, 1),
+Nn = {b ∈ V; |b − a| = 1} = {a ± v1, …, a ± vd}, a ∈ V.","10 KAZUNORI ANDO, HIROSHI ISOZAKI, AND HISASHI MORIOKA { ∈ } (3.3) M = x Td ; p(x, λ) = 0 , λ { ∈ } (3.4) MC = z Td ; p(z, λ) = 0 . λ C { ∈ ∇ (cid:54) } (3.5) MC = z MC ; p(z, λ) = 0 . λ,reg λ z { ∈ ∇ } (3.6) MC = z MC ; p(z, λ) = 0 . λ,sng λ z (cid:101) T { ∈ ∩ (cid:54) ∅} (3.7) = λ σ(H ) ; MC Td = . 0 λ,sng V L In this section, we drop the subscript 0 from and for the notational con- 0 0 venience. Figure 1. Square lattice (cid:8) (cid:0) (cid:1) (cid:0) (cid:1) Let V ∈ } · · · · · · · · · = v(n) ; n Zd , v = 1, 0, , 0 , , v = 0, , 0, 1 . 1 d N { ∈ V | − | } { ± · · · ± } ∈ V = b ; b a = 1 = a v , , a v , a . a 1 d ##LTFigure##",11.984599378999974,262,False,False,0.4889937106918239,0.7309644670050761,0.5583333333333333,0.3401015228426396,0.42271293375394325,197,120,
+text,White_Whitener__2p0pct__105.tar_1705.06271.gz_paper_10_ori,/kaggle/working/oprb_test/text/img/White_Whitener__2p0pct__105.tar_1705.06271.gz_paper_10_ori.jpg,/kaggle/working/oprb_test/text/gt/White_Whitener__2p0pct__105.tar_1705.06271.gz_paper_10_ori.txt,66632,White_Whitener,2p0pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"@volatile var snapCount = 0
+
+val (busyWrite, busyRead) = lockPair
+
+def snapshot: HeapNode[E] = {
+    busyWrite.lock; snapCount += 1; busyWrite.unlock; this
+}
+
+def unsnapHelper: HeapNode[E] = {
+    if (snapCount > 0) {
+        val nV = v_
+        val nL = s_
+        val nR = snapshotNotNull(right)
+        snapCount -= 1; val ret = new HeapNode(nV, nL, nR)
+        ret.busyWrite.lock; busyWrite.unlock; ret
+    } else { this }
+}
+
+def unsnap: HeapNode[E] = {
+    throughLock[HeapNode[E], HeapNode[E]](_.busyRead)(_.unsnapHelper)
+}
+
+private[BraunHeap] def dfs: Stream[E] = {
+    busyRead.unlock; ((value ::: dfsIfNotNull(left)) ::: dfsIfNotNull(right))
+}
+
+Listing 3: The concurrent HeapNode is augmented with a COW-based snapshot functionality.","@volatile var snapCount = 0 val (busyWrite, busyRead) = lockPair def snapshot:HeapNode[E] = { busyWrite.lock; snapCount += 1; busyWrite.unlock; this } def unsnapHelper:HeapNode[E] = { if(snapCount > 0){ val nV = value val nL = snapshotIfNotNull(left) val nR = snapshotIfNotNull(right) snapCount -= 1; val ret = new HeapNode(nV, nL, nR) ret.busyWrite.lock; busyWrite.unlock; ret } else { this } } def unsnap:HeapNode[E] = { throughLock[HeapNode[E],HeapNode[E]](_.busyRead)(_.unsnapHelper)(this) } private[BraunHeap] def dfs:Stream[E] = { busyRead.unlock; ((value #:: dfsIfNotNull(left)) #::: dfsIfNotNull(right)) } Listing 3: The concurrent HeapNode is augmented with a COW-based snapshot functionality. 11",11.984599378999974,220,False,False,0.06524822695035461,0.2222222222222222,0.8020833333333334,0.8555555555555555,0.8279569892473118,90,96,
+text,White_Whitener__1p0pct__104.tar_1705.05965.gz_DirectionalityPaper_12_ori,/kaggle/working/oprb_test/text/img/White_Whitener__1p0pct__104.tar_1705.05965.gz_DirectionalityPaper_12_ori.jpg,/kaggle/working/oprb_test/text/gt/White_Whitener__1p0pct__104.tar_1705.05965.gz_DirectionalityPaper_12_ori.txt,64475,White_Whitener,1p0pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"[15] F. James et al., , Inkler, MINUIT User Guide (2004).
+[16] J. Lopez, Ph.D. thesis, Massachusetts Institute of Technology (2013).
+[17] O. Guillaudin et al., EAS Publ. Ser. 53, 119 (2012), 1110.2042.
+[18] ISO 8529-1: Reference neutron radiations – Part I: Characteristics and methods of production (2001).
+[19] S. Agostinelli et al., NIM A 506, 250 (2003), ISSN 0108-9002, URL http://www.sciencedirect.com/science/article/pii/S0168900203013588.
+[20] R. A. Fisher, Statistical Methods for Research Workers (Oliver & Boyd, 1932).
+[21] W. Eadie, D. Drijard, F. James, M. Roos, and B. Sadolet, Statistical Methods in Experimental Physics (North-Holland, 1982).
+[22] C. McCabe, Phys. Rev. D82, 023530 (2010).
+[23] R. Catena and P. Ullio, JCAP 1008, 004 (2010).
+[24] L. Roszkowski, R. Ruiz de Austri, and R. Trotta, JHEP 0707, 075 (2007).
+[25] D. Tovey, R. Gaitskell, P. Gondolo, Y. Ramachers, and L. Roszkowski, Phys. Lett. B488, 17 (2000).
+[26] J. Lopez et al., Nucl. Instr. Meth. A696, 121 (2012).
+[27] S. Wang, J. Forand, and J. McConkey, Can. J. Phys. 67, 699 (1989).","13 [15] F. James and M. Winkler, Minuit User Guide (2004). B. Sadoulet, Statistical Methods in Experimental Physics [16] J. Lopez, Ph.D. thesis, Massachusetts Institute of Tech- (North-Holland, 1982). nology (2013). [22] C. McCabe, Phys. Rev. D82, 023530 (2010). [17] O. Guillaudin et al., EAS Publ. Ser. 53, 119 (2012), [23] R. Catena and P. Ullio, JCAP 1008, 004 (2010). 1110.2042. [24] L. Roszkowski, R. Ruiz de Austri, and R. Trotta, JHEP [18] ISO 8529-1: Reference neutron radiations – Part 1: 0707, 075 (2007). Characteristics and methods of production (2001). [25] D. Tovey, R. Gaitskell, P. Gondolo, Y. Ramachers, and [19] S. Agostinelli et al., NIM A A506, 250 (2003), L. Roszkowski, Phys. Lett. B488, 17 (2000). ISSN 0168-9002, URL http://www.sciencedirect.com/ [26] J. Lopez et al., Nucl. Instr. Meth. A696, 121 (2012). science/article/pii/S0168900203013688. [27] S. Wang, J. Forand, and J. McConkey, Can. J. Phys. 67, [20] R. A. Fisher, Statistical Methods for Research Workers 699 (1989). (Oliver and Boyd, 1925). [21] W. Eadie, D. Drijard, F. James, M. Roos, and",24.45722394500001,505,False,False,0.7527881040892194,0.8647058823529412,0.9285714285714286,0.9176470588235294,0.923076923076923,170,168,
+text,White_Whitener__1p0pct__104.tar_1606.00966.gz_2017.02.23_38_ori,/kaggle/working/oprb_test/text/img/White_Whitener__1p0pct__104.tar_1606.00966.gz_2017.02.23_38_ori.jpg,/kaggle/working/oprb_test/text/gt/White_Whitener__1p0pct__104.tar_1606.00966.gz_2017.02.23_38_ori.txt,66014,White_Whitener,1p0pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"I. M. Musson. Lie superalgebras and enveloping algebras. Graduate Studies in Mathematics, 131. American Mathematical Society, Providence, RI, 2012.
+
+A. M. Polyakov. Gauge transformations and diffeomorphisms. Internat. J. Modern Phys., A5(5):833–842, 1990.
+
+W. Wang. Nilpotent orbits and W-algebras. Geometric representation theory and extended affine Lie algebras, 71–105. Fields Inst. Commun., 59, Amer. Math. Soc., Providence, RI, 2011.
+
+G. M. T. Watts. WBN symmetry, Hamiltonian reduction and B(0,n) Toda theory. Nuclear Phys., B 361(1):311–336, 1991.
+
+A. B. Zamolodchikov. Infinite extra symmetries in two-dimensional conformal quantum field theory. Theoret. Mat. Fiz., 65(3):347–359, 1985.
+
+Y. Zhu. Modular invariance of characters of vertex operator algebras. J. Amer. Math. Soc., 9(1):237–302, 1996.
+
+Research Institute for Mathematical Sciences, Kyoto University, Kyoto 606-8502 Japan
+
+Email address: gar@kurims.kyoto-u.ac.jp","W SCREENING OPERATORS FOR -ALGEBRAS 39 [M] I. M. Musson. Lie superalgebras and enveloping algebras. Graduate Studies in Mathe- matics, 131. American Mathematical Society, Providence, RI, 2012. [P] A. M. Polyakov. Gauge transformations and diﬀeomorphisms. Internat. J. Modern Phys., A5(5):833–842, 1990. [Wang] W. Wang. Nilpotent orbits and W-algebras. Geometric representation theory and ex- tended aﬃne Lie algebras, 71–105, Fields Inst. Commun., 59, Amer. Math. Soc., Prov- idence, RI, 2011. [Watts] G. M. T. Watts. WBn symmetry, Hamiltonian reduction and B(0,n) Toda theory. Nuclear Phys., B 361(1):311–336, 1991. [Za] A. B. Zamolodchikov. Inﬁnite extra symmetries in two-dimensional conformal quantum ﬁeld theory. Teoret. Mat. Fiz., 65(3):347–359, 1985. [Zhu] Y. Zhu. Modular invariance of characters of vertex operator algebras. J. Amer. Math. Soc., 9(1):237–302, 1996. Research Institute for Mathematical Sciences, Kyoto University, Kyoto 606-8502 JAPAN Email address: gnr@kurims.kyoto-u.ac.jp",24.45722394500001,326,False,False,0.08167330677290836,0.15555555555555556,0.95,0.8444444444444444,0.8941176470588236,135,120,
+text,Through_Dust__2p0pct__107.tar_1705.06958.gz_main_42_ori,/kaggle/working/oprb_test/text/img/Through_Dust__2p0pct__107.tar_1705.06958.gz_main_42_ori.jpg,/kaggle/working/oprb_test/text/gt/Through_Dust__2p0pct__107.tar_1705.06958.gz_main_42_ori.txt,67061,Through_Dust,2p0pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"ON SKEW BRACES
+43",ON SKEW BRACES 43,10.538209055500033,9,False,False,0.0,0.0,1.0,1.0,1.0,4,4,
+nontext,White_Whitener__1p0pct__104.tar_1804.05952.gz_ESO_arXiv_15_ori,/kaggle/working/oprb_test/nontext/img/White_Whitener__1p0pct__104.tar_1804.05952.gz_ESO_arXiv_15_ori.jpg,/kaggle/working/oprb_test/nontext/gt/White_Whitener__1p0pct__104.tar_1804.05952.gz_ESO_arXiv_15_ori.txt,69158,White_Whitener,1p0pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"Appendix
+
+Example 1
+
+Now we give an example of how a game of \( A_{m,3} \) might proceed when player A uses the f-Middling strategy mode, with \( f = (3,2,1,0,0,0,\ldots) \). In the figures that follow, the labels of each point indicate their order in which they were played.
+
+Until player B deviates from S, we have t = 0 and the points look something as follows:
+
+\[
+\begin{array}{c}
+t=0 \\
+\begin{array}{ccc}
+ & & \\
+ & & \\
+ & & \\
+ & & \\
+ & & \\
+ & & \\
+ & & \\
+ & & \\
+ & & \\
+ & & \\
+ & & \\
+ & & \\
+ & & \\
+ & & \\
+ & & \\
+ & & \\
+ & & \\
+ & & \\
+ & & \\
+ & & \\
+ & & \\
+ & & \\
+ & & \\
+ & & \\
+ & & \\
+ &","Appendix Example 1 Now we give an example of how a game of A might proceed when player A uses the m,3 f-Middling strategy mode, with f = (3, 2, 1, 0, 0, 0, . . . ). In the ﬁgures that follow, the labels of each point indicate the order in which they were played. S Until player B deviates from , we have t = 0 and the points look something as follows: t = 0 2 3 6 8 9 7 5 4 1 × × S { } At this point we have (a , b ) (a , b ) = (0, 1) (0, 1), = 1, 2, 3, 4, 5, 6, 7, 8, 9 , and N W ∅ x x y y = = . S Suppose that on the next turn, player B deviates from to form the point 10: 16 ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure##",10.538209055500033,200,False,True,0.45611510791366905,0.6392405063291139,0.40268456375838924,0.379746835443038,0.39087947882736157,158,149,
+text,Through_Dust__0p5pct__106.tar_1408.4854.gz_continuum_11_ori,/kaggle/working/oprb_test/text/img/Through_Dust__0p5pct__106.tar_1408.4854.gz_continuum_11_ori.jpg,/kaggle/working/oprb_test/text/gt/Through_Dust__0p5pct__106.tar_1408.4854.gz_continuum_11_ori.txt,72170,Through_Dust,0p5pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"[43] D. N. Page, ""Finite Canonical Measure for Nonsingular Cosmologies,"" JCAP 1106, 038 (2011) [arXiv:1103.3699 [hep-th]]
+
+[44] A. De Simone, A. H. Guth, M. P. Salem and A. Vilenkin, ""Predicting the cosmological constant with the scale-factor cutoff measure,"" Phys. Rev. D 78, 063520 (2008), [arXiv:0805.2173 [hep-th]]
+
+[45] A. De Simone, A. H. Guth, A. D. Linde, M. Noorbala, M. P. Salem and A. Vilenkin, ""Boltzmann brains and the scale-factor cutoff measure of the multiverse,"" Phys. Rev. D 82, 063520 (2010), [arXiv:0808.3778 [hep-th]]
+
+[46] R. Bousso, ""Complementarity in the Multiverse,"" Phys. Rev. D79, 123524 (2009), [arXiv:0901.4806 [hep-th]]
+
+[47] R. Bousso, B. Freivogel, S. Leichenauer, V. Rosenhaus, Phys. Rev. D82, 125032 (2010), [arXiv:1005.2783 [hep-th]]","[43] D. N. Page, “Finite Canonical Measure for Nonsingular Cosmologies,” JCAP 1106, 038 (2011) [arXiv:1103.3699 [hep-th]] [44] A. De Simone, A. H. Guth, M. P. Salem and A. Vilenkin, “Predicting the cosmological constant with the scale-factor cutoﬀ measure,” Phys. Rev. D 78, 063520 (2008), [arXiv:0805.2173 [hep-th]]; [45] A. De Simone, A. H. Guth, A. D. Linde, M. Noorbala, M. P. Salem and A. Vilenkin, “Boltzmann brains and the scale-factor cutoﬀ measure of the multiverse,” Phys. Rev. D 82, 063520 (2010), [arXiv:0808.3778 [hep-th]] [46] R. Bousso, “Complementarity in the Multiverse,” Phys. Rev. D79, 123524 (2009), [arXiv:0901.4806 [hep-th]]. [47] R. Bousso, B. Freivogel, S. Leichenauer, V. Rosenhaus, Phys. Rev. D82, 125032 (2010). [arXiv:1005.2783 [hep-th]]. – 11 –",16.78390187450003,366,False,False,0.024516129032258065,0.13043478260869565,0.8928571428571429,0.8695652173913043,0.8810572687224669,115,112,
+text,Black_Ink__1p0pct__1.tar_1801.00488.gz_AUBIN-FRANKOWSKI_Feynman_Aronszajn_14_ori,/kaggle/working/oprb_test/text/img/Black_Ink__1p0pct__1.tar_1801.00488.gz_AUBIN-FRANKOWSKI_Feynman_Aronszajn_14_ori.jpg,/kaggle/working/oprb_test/text/gt/Black_Ink__1p0pct__1.tar_1801.00488.gz_AUBIN-FRANKOWSKI_Feynman_Aronszajn_14_ori.txt,73799,Black_Ink,1p0pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"References
+
+[1] N. Aronszajn, Theory of Reproducing Kernels Transactions of the American Mathematical Society, 68, No. 3 (1950), pp.337-404
+
+[2] L. Schwartz, Sous-spaces hilbertiens d'espaces vectoriels topologiques et noyaux associés (noyaux reproduisants), J. Analyse Math., 13 (1964), p. 115-256.
+
+[3] S. Saitoh and Y. Sawano, Theory of Reproducing Kernels and Applications, Springer, Developments in Mathematics, 2016
+
+[4] J-L. Basdevant, Les principes variationnels en physique, Vuibert, 2014
+
+[5] D. Renard, Groupes et représentations, Ecole polytechnique, 2009
+
+[6] S. Weinberg, The Quantum Theory of Fields, Vol 1 Foundations, Cambridge University Press, 1995","References [1] N. Aronszajn, Theory of Reproducing Kernels Transactions of the American Mathematical Society, 68, No. 3 (1950), pp.337-404 [2] L. Schwartz, Sous-espaces hilbertiens d’espaces vectoriels topologiques et noyaux associés (noyaux reproduisants), J. Analyse Math., 13 (1964), p. 115-256. [3] S. Saitoh et Y. Sawano, Theory of Reproducing Kernels and Applications, Springer, Developments in Mathematics, 2016 [4] J-L. Basdevant, Les principes variationnels en physique, Vuibert, 2014 [5] D. Renard, Groupes et représentations, Ecole polytechnique, 2009 [6] S. Weinberg, The Quantum Theory of Fields, Vol 1 Foundations, Cambridge University Press, 1995 15",16.78390187450003,231,False,False,0.012048192771084338,0.04395604395604396,0.9666666666666667,0.9560439560439561,0.9613259668508287,91,90,
+text,Through_Dust__1p0pct__107.tar_1507.02849.gz_paper_6_ori,/kaggle/working/oprb_test/text/img/Through_Dust__1p0pct__107.tar_1507.02849.gz_paper_6_ori.jpg,/kaggle/working/oprb_test/text/gt/Through_Dust__1p0pct__107.tar_1507.02849.gz_paper_6_ori.txt,69823,Through_Dust,1p0pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"[40] I. Bouras, E. Mohar, H. Niemi, Z. Xu, A. El, O. Fochler, C. Greiner and D. H. Rischke, Phys. Rev. C 82, 024910 (2010).
+
+[41] R. Denicol, H. Niemi, I. Bouras, E. Mohar, Z. Xu, D. H. Rischke and C. Greiner, Phys. Rev. D 89, 074005 (2014).
+
+[42] R. Vogt, Ultrarelativistic Heavy-Ion Collisions, (North-Holland, Amsterdam, 2007).
+
+[43] J. L. Anderson and H. R. Witting, Physics 74, 466 (1974).
+
+[44] S. I. Finazzo, R. Rougemont, H. Marrochio and J. Noronha, JHEP 1502, 051 (2015).
+
+[45] D. T. Son and A. G. Starinets, JHEP 0603, 052 (2006).
+
+[46] L. P. Pitaevskii and V. M. Lifshitz, Physical kinetics, (Pergamon Press, Oxford, 1981).
+
+[47] S. Jain, JHEP 1003, 101 (2010); JHEP 1006, 023 (2010).","7 [40] I. Bouras, E. Molnar, H. Niemi, Z. Xu, A. El, O. Fochler, [43] J. L. Anderson and H. R. Witting Physica 74, 466 (1974). C. Greiner and D. H. Rischke, Phys. Rev. C 82, 024910 [44] S. I. Finazzo, R. Rougemont, H. Marrochio and (2010). J. Noronha, JHEP 1502, 051 (2015). [41] G. S. Denicol, H. Niemi, I. Bouras, E. Molnar, Z. Xu, [45] D. T. Son and A. O. Starinets, JHEP 0603, 052 (2006). D. H. Rischke and C. Greiner, Phys. Rev. D 89, 074005 [46] L. P. Pitaevskii and E. M. Lifshitz, Physical kinetics, (2014). (Pergamon Press, Oxford, 1981). [42] R. Vogt, Ultrarelativistic Heavy-Ion Collisions, (North- [47] S. Jain, JHEP 1003, 101 (2010); JHEP 1006, 023 (2010). Holland, Amsterdam, 2007).",19.28409670650001,366,False,False,0.6020114942528736,0.717741935483871,0.9421487603305785,0.9193548387096774,0.9306122448979591,124,121,
+text,Through_Dust__0p5pct__105.tar_1804.06277.gz_main_5_ori,/kaggle/working/oprb_test/text/img/Through_Dust__0p5pct__105.tar_1804.06277.gz_main_5_ori.jpg,/kaggle/working/oprb_test/text/gt/Through_Dust__0p5pct__105.tar_1804.06277.gz_main_5_ori.txt,70167,Through_Dust,0p5pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"[18] G. Frangipane, D. Dell'Arciprete, S. Petracchini, C. Maggi, E5SAGjiblbiMrBinnck, SkrNttes/CzAMggl, BehnrdHuglisi, Physical and R. Di Leonardo, arXiv preprint arXiv:1802.01156 (2018)[26] R. E. Goldstein, Physical review letters 77, 775 (1996).
+[19] C. Lozano, B. Ten Hagen, H. Loven, and C. Bechinger, Nature 426, 673 (2003)[20] J. Stenhammar, R. Wittkowski, D. Marenduzzo, and M. E. Patrialski, Science & Business Media, 2 (2016)[21] A. Geisler, P. Hänggi, F. Marchesoni, C. Mulheran, and S. Söre, PhysRPhysicalsRevMeE8, 9W, 051604(2016)[22] B. Yellen and L. N. Virgin, Physical Review E 80, 011402 (2009)[23] P. Tierney and A. V. Straube, The European Physical Journal 39, 336(2016)[24] M. B. Marconi, N. Gnan, and R. Di Leonardo, Scientific Reports 6, 32957(2016)[25] C. Sándor, A. Libál, C. Reichhardt, and C. O. Reichhardt, Physica, 95 (2017) Pradhan, and S. Manna, Physical","6 [18] G. Frangipane, D. Dell’Arciprete, S. Petracchini, C. Maggi, [F2.5]SaUg.liMmb. eBn.i,MSa.rBcoianni,cAhi., SGa.rrVaiczisnnoy,iCcz.aMi, aMgg. iL, .aBnedrnAa.rdPiungi,lisi, Physical Review E 96, 032601 (2017). and R. Di Leonardo, arXiv preprint arXiv:1802.01156 (2018[)2.6] R. E. Goldstein, Physical review letters 77, 775 (1996). [19] C. Lozano, B. Ten Hagen, H. L¨owen, and C. Bechinger, Nat[u2r7e] cNo.mKmouunmicaaktiiso,nCs .7M, 1a2g8g2i,8 (a2n0d16R).. Di Leonardo, Soft matter 10, 5695 (2014). [20] J. Stenhammar, R. Wittkowski, D. Marenduzzo, and M. E. [C28a]teHs,.SCc.ieBnecrega,dEv.ancocleisin2,Me1o5t0io1n85(0Sp(2ri0n1g6e)r. Science & Business Media, 2008). [21] A. Geiseler, P. Ha¨nggi, F. Marchesoni, C. Mulhern, and S. S[a2v9e]l’Pe.vR, PomhyasniccazlukR,eMvi.ewBa¨Er,9W4,. 0E1b2e6l1in3g(,2B0.1L6)in. dner, and L. Schimansky-Geier, The European Physical Journal Special Topics [22] B. B. Yellen and L. N. Virgin, Physical Review E 80, 011402 (200290)2., 1 (2012). [23] P. Tierno and A. V. Straube, The European Physical Journa[l3E0] 3C9.,M54ag(g2i0,1U6)..M. B. Marconi, N. Gnan, and R. Di Leonardo, Scientiﬁc reports 5, 10742 (2015). [24] C. Sa´ndor, A. Lib´al, C. Reichhardt, and C. O. Reichhardt, P[3h1y]sRica. lCRheavttieewrjeEe,9S5.,C0h1a2t6t0e7rje(2e,01P7.)P. radhan, and S. Manna, Physical Review E 89, 022138 (2014).",19.28409670650001,424,False,False,0.40208488458674607,0.45614035087719296,0.7461538461538462,0.5672514619883041,0.6445182724252492,171,130,
+nontext,Black_Ink__2p0pct__10.tar_1801.04078.gz_E1SpinFlip_sub_33_ori,/kaggle/working/oprb_test/nontext/img/Black_Ink__2p0pct__10.tar_1801.04078.gz_E1SpinFlip_sub_33_ori.jpg,/kaggle/working/oprb_test/nontext/gt/Black_Ink__2p0pct__10.tar_1801.04078.gz_E1SpinFlip_sub_33_ori.txt,75074,Black_Ink,2p0pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"FIG. 1: First-order exchange energy for the singlet and triplet states of the Li::H complex, computed within the ROHF-based approach of this work (points) and the FCI-based SAPT of Ref. [38] (lines). The singlet-triplet splitting from the FCI calculations is shown for comparison.
+Exch(singlet)
+E(10)exch(inplet)
+E(10)exch(singlet)
+E(10)exch(triplet)
+FCI
+Exchange energy [cm^-1]
+-300 -200 -100 0 10 12 14 16 18 R [bohr]","· · · FIG. 1: First-order exchange energy for the singlet and triplet states of the Li H complex, computed within the ROHF-based approach of this work (points) and the FCI-based SAPT of Ref. [38] (lines). The singlet-triplet splitting from the FCI calculations is shown for comparison. 300 E(1)exch(singlet) E(1)exch(triplet) E(10)exch(singlet) 200 E(10)exch(triplet) FCI 100 0 -100 -200 -300 8 10 12 14 16 18 R [bohr] 34 ]1-mc[ ygrene egnahcxE ##LTFigure## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",25.907491787499964,152,False,False,0.582392776523702,0.5315315315315315,0.9032258064516129,0.5045045045045045,0.6473988439306358,111,62,
+text,Sim__110.tar_1408.6944.gz_cours_cascades_19_ori,/kaggle/working/oprb_test/text/img/Sim__110.tar_1408.6944.gz_cours_cascades_19_ori.jpg,/kaggle/working/oprb_test/text/gt/Sim__110.tar_1408.6944.gz_cours_cascades_19_ori.txt,79608,Sim,N/A,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"E[ℓ^qY_n^q] ≥ ∑_{j=0}^{ℓ-1} E[(W_jY_∞(j))^q] = ℓE[W^q]E[Y_∞^q]
+
+and the equality case is not possible. In particular, ℓ^q < ℓ^{q-1}.
+
+1. => 2. This is the difficult part of the theorem. Let us begin with the easier case 1 < q ≤ 2. Recall once again the fundamental equation
+
+ℓY_{n+1} = ∑_{j=0}^{ℓ-1} W_jY_n(j).
+
+The function x → x^{q/2} is sub additive so that
+
+(ℓY_{n+1})^q ≤ (ℓ∑_{j=0}^{ℓ-1}(W_jY_n(j))^{q/2})^2
+= ∑_{j=0}^{ℓ-1}(W_jY_n(j))^q + ∑_{j≠j}(W_jY_n(i))^{q/2}(W_jY_n(j))^{q/2}
+
+Taking the expectation, and using that (Y_n^q) is a submartingale, we get
+
+ℓ^qE[Y_{n+1}^q] ≤ (E[Y_n^q]E[W^q] + ℓ(ℓ-1)E[W^{q/2}]^2E[Y_n^{q/2}])^2
+≤ ℓE[Y_n^q]E[W^q] + ℓ(ℓ-1)E[W^q]E[Y_n^q]
+= ℓE[Y_{n+1}^q]E[W^q] + ℓ(ℓ-1)
+
+Finally,
+
+E[Y_{n+1}^q] ≤ (ℓ-1)/(ℓq-1 - E[W^q])
+
+Suppose now that k < q ≤ k+1 where k ≥ 2 is an integer and write
+
+(ℓY_{n+1})^q ≤ (ℓ∑_{j=0}^{ℓ-1}(W_jY_n(j))^{q/(k+1)})^{k+1} = ∑_{j=0}^{ℓ-1}(W_jY_n(j))^q + T
+
+where the quantity T is a sum of ℓ^{k+1}-ℓ terms of the form
+
+(W_jY_n(j))^{α_1q/(k+1)} × ⋯ × (W_jY_n(j))^{α_pq/(k+1)}
+
+with p ≥ 2 and α_1 + ⋯ + α_p = k+1. The expectation of such a term","20 Yanick Heurteaux − E[(cid:96)qY∞q] ≥ (cid:96)∑1E [(WjY∞(j))q] = (cid:96)E[Wq]E[Y∞q] j=0 − and the equality case is not possible. In particular, E[Wq] < (cid:96)q 1. ⇒ 1. 2. This is the difﬁcult part of the theorem. Let us begin with the easier case ≤ 1 < q 2. Recall once again the fundamental equation − (cid:96) 1 ∑ (cid:96)Yn+1 = WjYn(j). j=0 (cid:55)→ The function x xq/2 is sub additive so that (cid:32) (cid:33) − 2 ((cid:96)Yn+1)q ≤ (cid:96)∑1(WjYn(j))q/2 j=0 − (cid:96) 1 = ∑(WjYn(j))q + ∑(WiYn(i))q/2(WjYn(j))q/2 (cid:54) j=0 i=j Taking the exp(cid:2)ectat(cid:3)ion, and using that (Ynq) is a submartinga(cid:104)le, we(cid:105)get (cid:96)qE Ynq+1 ≤ (cid:96)E [(cid:2)Ynq]E(cid:3)[Wq]+(cid:96)((cid:96)−1)E[Wq/2]2E Ynq/2 2 ≤ − (cid:96)E [Ynq]E [Wq]+(cid:96)((cid:96) 1)E[W]qE[Yn]q − = (cid:96)E Yq E [Wq]+(cid:96)((cid:96) 1) n+1 Finally, − E[Yq ] ≤ − (cid:96)− 1 . (11) n+1 (cid:96)q 1 E[Wq] (cid:32) ≤ ≥(cid:33) Suppose now that k < q k +1 where k 2 is an integer and write ((cid:96)Yn+1)q ≤ (cid:96)∑−1(WjYn(j))q/(k+1) k+1 = (cid:96)∑−1(WjYn(j))q +T j=0 j=0 − where the quantity T is a sum of (cid:96)k+1 (cid:96) terms of the form ×···× (Wj1Yn(j1))α1q/(k+1) (WjpYn(jp))αpq/(k+1) ≥ ··· with p 2 and α1 + +αp = k +1. The expectation of such a term satisﬁes ##LTLine##",25.907491787499964,578,False,False,0.4793774319066148,0.5198019801980198,0.6729559748427673,0.5297029702970297,0.592797783933518,202,159,
+text,White_Whitener__1p0pct__104.tar_1705.06048.gz_minimization1111111123_26_ori,/kaggle/working/oprb_test/text/img/White_Whitener__1p0pct__104.tar_1705.06048.gz_minimization1111111123_26_ori.jpg,/kaggle/working/oprb_test/text/gt/White_Whitener__1p0pct__104.tar_1705.06048.gz_minimization1111111123_26_ori.txt,74223,White_Whitener,1p0pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"Since $|z_i^*| > 0$, $i = 1, 2, \cdots, k$, $g$ is continuously differentiable at $z^*$, Moreover, in a neighborhood of $x^*$.
+
+\begin{align}
+g(z^*) &= f(x^*) \leq \min\{f(x) | x_i = 0, i = k+1, \cdots, n\} \\
+&= \min\{g(z) | z \in \mathcal{R}^k\},
+\end{align}
+
+which implies that $z^*$ is a local minimizer of the function $g$. Hence, the first order necessary condition for
+
+\[
+\min_{z \in \mathcal{R}^k} g(z)
+\]
+
+at $z^*$ gives
+
+\[
+2B^T(Bz^*-b)+\text{diag}(\text{sgn}(z))\frac{\lambda a}{(1+a|z^*|)^2}=0,
+\]
+
+where $\text{sgn}(\cdot)$ is the sign function. Multiplying by $z^{*T}$ both sides of equality above yield
+
+\[
+2z^{*T}B^TBz^*-2z^{*T}B^Tb+z^{*T}\text{diag}(\text{sgn}(z))\frac{\lambda a}{(1+a|z^*|)^2}=0.
+\]
+
+Because the columns of $B$ are linearly independent, $B^TB$ is positive definite, and hence
+
+\[
+-2z^{*T}B^Tb+z^{*T}\text{diag}(\text{sgn}(z^*))\frac{\lambda a}{(1+a|z^*|)^2}<0.
+\]
+
+equivalently,
+
+\begin{equation}
+\sum_{i=1}^k(\frac{\lambda a|z_i^*|}{(1+a|z_i^*|)^2}-2(B^Tb)_iz_i^*)<0
+\tag{42}
+\end{equation}
+
+Since
+
+\[
+\lambda \geq \|b\|_2^2+\frac{\sqrt{\|A^Tb\|_\infty+2a\|b\|_2^2}\|A^Tb\|_\infty}{a},
+\]
+
+we obtain
+
+\begin{equation}
+a\lambda^2-2(a\|b\|_2^2+\|A^Tb\|_\infty)\lambda+a\|b\|_2^4\geq 0,
+\tag{43}
+\end{equation}
+
+which implies that
+
+\begin{equation}
+\frac{a(\lambda-\|b\|_2^2)^2}{\lambda}\geq 2\|A^Tb\|_\infty.
+\tag{44}
+\end{equation}
+
+Together with
+
+\begin{equation}
+\frac{\lambda a}{(1+a|z_i^*|)^2}\geq \frac{a(\lambda-\|b\|_2^2)^2}{\lambda}.
+\end{equation}","27 | ∗| · · · ∗ Since z > 0, i = 1, 2, , k, g is continuously diﬀerentiable at z . Moreover, i ∗ in a neighborhood of x . ∗ ∗ ≤ { | · · · } g(z ) = f(x ) min f(x) x = 0, i = k + 1, , n i { | ∈ R } = min g(z) z k , ∗ which implies that z is a local minimizer of the function g. Hence, the ﬁrst order necessary condition for min g(z) ∈R z k ∗ at z gives ∗ − λa 2BT (Bz b) + diag(sgn(z)) | | = 0, (1 + a z )2 · ∗ where sgn( ) is the sign function. Multiplying by z T both sides of equality above yield ∗ ∗ − ∗ ∗ λa 2z T BT Bz 2z T BT b + z T diag(sgn(z)) | | = 0. (1 + a z )2 Because the columns of B are linearly independent, BT B is positive deﬁ- nite, and hence − ∗ ∗ ∗ λa 2z T BT b + z T diag(sgn(z )) | ∗| < 0. (1 + a z )2 equivalently, (cid:88) | ∗| k λa z − ∗ ( |i∗| 2(BT b) z ) < 0 (42) i=1 (1 +(cid:112)a zi )2 i i Since (cid:107) (cid:107) (cid:107) (cid:107) (cid:107) (cid:107) ≥ (cid:107) (cid:107) AT b ∞ + 2a b 2 AT b ∞ λ b 2 + 2 , 2 a we obtain − (cid:107) (cid:107) (cid:107) (cid:107) (cid:107) (cid:107) ≥ aλ2 2(a b 2 + AT b ∞)λ + a b 4 0, (43) 2 2 which implies that − (cid:107) (cid:107) a(λ b 2)2 ≥ (cid:107) (cid:107) 2 2 AT b ∞. (44) λ Together with − (cid:107) (cid:107) λa ≥ a(λ b 2)2 | ∗| 2 (1 + a z )2 λ i ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",31.233575285500024,705,False,False,0.6820551005212211,0.7787878787878788,0.5067567567567568,0.22727272727272727,0.3138075313807531,330,148,
+text,White_Whitener__0p5pct__103.tar_1507.00881.gz_paper_4_ori,/kaggle/working/oprb_test/text/img/White_Whitener__0p5pct__103.tar_1507.00881.gz_paper_4_ori.jpg,/kaggle/working/oprb_test/text/gt/White_Whitener__0p5pct__103.tar_1507.00881.gz_paper_4_ori.txt,74951,White_Whitener,0p5pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"The strong metric dimension of some generalized Petersen graphs
+
+5
+
+Table 1: Shortest paths in Lemma [1]
+
+| Case | vertices | rev. by | condition |
+|------|----------|---------|-----------|
+| 1    | (u_i, u_j), | u_i-1 | j - i = 2 |
+|      | 3| odd, | 4 ≤ j - i ≤ 2k |
+|      | (u_i, v_j), | v_2k-1 | j - i = odd, even |
+|      | 4j ≥ 2k + 1 | u_i and u_{j+1} | j - i = odd, j odd |
+|      | v_2k-1 | v_2k | j > 3, j odd |
+|      | v_2k-1 | u_i-1 | j odd, j - i ≥ 2k + 2 |
+|      | v_2k-1 | u_{i+1} | j - i = 1 |
+|      | u_{j-2} | u_j | j even, 2k - 3 ≤ j - i < 4k - 1 |
+|      | v_1 | v_j | j even, j = t = 4k - 1 |
+
+Table 2: Shortest paths in Lemma [1]
+
+| Case | vertices | rev. by | condition |
+|------|----------|---------|-----------|
+| 1    | (u_i, u_j), | u_i-1 | j - i = 2 |
+|      | 3| odd, | 4 ≤ j - i ≤ 2k |
+|      | (u_i, v_j), | v_2k-1 | j - i = odd, even |
+|      | 4j ≥ 2k + 1 | u_i and u_{j+1} | j - i = odd, j odd |
+|      | v_2k-1 | v_2k | j > 3, j odd |
+|      | v_2k-1 | u_i-1 | j odd, j - i ≥ 2k + 2 |
+|      | v_2k-1 | u_{i+1} | j - i = 1 |
+|      | u_{j-2} | u_j | j even, 2k - 3 ≤ j - i < 4k - 1 |
+|      | v_1 | v_j | j even, j = t = 4k - 1 |","1 ammeL ni shtap tsetrohS :1 .baT htap tsetrohs noitidnoc yb .ser secitrev esaC − u = u , u , u , − u 2 = i j − u , ) u , u( 1 j 2+i 1+i i 1 i ≤ − ≤ 1 i j i u , v ,... , v , v , u , − u k2 i j 4 − u ddo j,i j j 2+i i i 1 i − 1 i u , u , v ,... , v , v neve i j u dna u ,) v , v( 2 1+j j j 2+i i − 1+j j j≥ i v ,... , v , v , u , u , v ,... , v , v neve i ,ddo i j v 1 + k2 j ,i j 3+i 1+i 1+i i i 2+k2 k2 − k2 v ,... , v , v , u , u , v ,... , v , − v ddo i ,ddo i j − v j 3+i 1+i 1+i i i 1+k2 1 k2 ≥ 1 k2 u , u , v ,... , v , v ,... , v , v ddo j ,j i u ,) v , u( 3 1+i i i 2+j j 2+j j 1+i ≥ j i u , v ,... , v , v , u , u , v ,... , v , v neve j ,j > i v 1 + k2 j ,ddo i i i 3+j 1+j 1+j j j 2+k2 k2 ≤ − k2 v ,... , v , v , u , − u k2 i j < 0,ddo j − u j 2+i i i 1 i ≥ − 1 i u , u , v ,.... , v , v 2 + k2 i j,ddo j u 1+i i i 2+j j − 1+i v = v , u , u , v ,... , v , − v 1 = i j − v j 1+i 1+i i i 1+k2 1 k2 − 1 k2 u , v , v = v , v , u , u 3 = i j u = u 2+j 2+j j 3+i 1+i 1+i i ≤ − ≤ 5+i 2+j u , v ,... , v , v , u , u 1 + k2 i j 5 ,neve j u j j 3+i 1+i 1+i i − − ≤ j u , − u , − v ,... , v , v , u 1 k4 < i j 3 + k2 ,neve j u i 1 i 1 i 2+j j j − − j v , u = u , u , v = v , v = v 1 k4 = i j ,neve j v 1 i 1 0 0 2+j k4 j 1 The strong metric dimension of some generalized Petersen graphs 5 ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",31.233575285500024,553,False,False,0.8152593227603944,0.9301533219761499,0.296875,0.16183986371379896,0.20948180815876513,587,320,
+text,Black_Ink__2p0pct__100.tar_1408.1157.gz_HotDesert_21_ori,/kaggle/working/oprb_test/text/img/Black_Ink__2p0pct__100.tar_1408.1157.gz_HotDesert_21_ori.jpg,/kaggle/working/oprb_test/text/gt/Black_Ink__2p0pct__100.tar_1408.1157.gz_HotDesert_21_ori.txt,79609,Black_Ink,2p0pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"integrating l times by part and canceling the l! we find that I(l) = 2^-l ∫_0^1 (x+1)^l (1-x)^l ≤ 2^-l. Finally, we have a_l(k) ≤ (k^2/(μ^2))^l and σ_l(k) ≤ (k^2/μ^2)^2l.
+
+An example from hadron physics is the ρ resonance at 760MeV (playing the role of R) in the ππ channel, the analogs of the XX particles here. While the 160MeV broad resonance dominates ππ scattering for W = 600 - 900MeV the annihilation into the light e+e− pair has a branching of ≈ 10^-5 due to the weak em coupling and the need to exchange a virtual photon in the s channel which is off shell by m(ρ)^2.
+
+one example among many is an X particle with M(X) ≈ 5PeV and lifetime of 10^28s the decays of which generate the Ice-Cube PeV neutrinos. [11-13]
+
+The conflict between confinement and S matrix has been particularly emphasized by the late G. Preparata
+
+This intuitive picture was pointed out to me by G. Stermann","22 (cid:82) − − ≤ − integrating l times by part and canceling the l! we ﬁnd that I(l) = 2 l −1 (x+1)l(1 x)l 2 l. Finally, 1 ≤ ≤ we have a (k) (k2/(µ2)l and σ (k) (k2/µ2)2l. l l [27] An example from hadron physics is the ρ resonance at 760MeV (playing the role of R) in the ππ channel, the analogs of the X¯X particles here. While the 160MeV broad resonance dominates ππ − − ∼ − scattering for W = 600 900MeV the annihilation into the light e+e pair has a branching of 10 5 due to the weak em coupling and the need to exchange a virtual photon in the s channel which is oﬀ shell by m(ρ)2. ∼ [28] one example among many is an X particle with M(X) 5PeV and lifetime of 1028s the decays of which generate the Ice-Cube PeV neutrinos. [11–13] [29] The conﬂict between conﬁnement and S matrix has been particularly emphasized by the late G. Preparata [30] This intuitive picture was pointed out to me by G. Stermann",12.821555275500032,285,False,False,0.11281489594742607,0.23756906077348067,0.8881987577639752,0.7900552486187845,0.8362573099415205,181,161,
+nontext,Through_Dust__0p5pct__105.tar_1804.06301.gz_article_18_dies_v3_30_ori,/kaggle/working/oprb_test/nontext/img/Through_Dust__0p5pct__105.tar_1804.06301.gz_article_18_dies_v3_30_ori.jpg,/kaggle/working/oprb_test/nontext/gt/Through_Dust__0p5pct__105.tar_1804.06301.gz_article_18_dies_v3_30_ori.txt,79782,Through_Dust,0p5pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"CORRECT STATEMENT, ANALYSIS AND NUMERICAL SOLUTION ...
+
+31
+
+Fig.6a
+
+The curves ψ5/12(x,y)=const (dotted lines), the profiles of the horizontal velocity component u̅5/12(y)=u5/12(x,y)|x=const (Fig.6a) and the profiles of the vertical velocity component v̅5/12(y)=v5/12(x,y)|x=const (Fig.6b).
+
+Fig.7a","CORRECT STATEMENT, ANALYSIS AND NUMERICAL SOLUTION ... 31 Fig.6a Fig.6b (cid:101) The curves ψ (x, y(cid:101)) =const (dotted lines), the proﬁles of the horizontal velocity 5/12 | component u (y) = u (x, y) (Fig.6a) and the proﬁles of the vertical 5/12 5/12 x=const| velocity component v (y) = v (x, y) (Fig.6b). 5/12 5/12 x=const Fig.7a ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure##",12.821555275500032,109,False,False,0.4412470023980815,0.5079365079365079,0.9117647058823529,0.49206349206349204,0.6391752577319587,63,34,
