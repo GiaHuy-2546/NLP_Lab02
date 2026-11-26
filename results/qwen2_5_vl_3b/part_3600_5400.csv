@@ -6679,3 +6679,652 @@ Lévy processes are stochastic processes with independent and stationary increme
 text,White_Whitener__2p0pct__105.tar_1804.06076.gz_arxiv_2018_SLee_39_ori,/kaggle/working/oprb_test/text/img/White_Whitener__2p0pct__105.tar_1804.06076.gz_arxiv_2018_SLee_39_ori.jpg,/kaggle/working/oprb_test/text/gt/White_Whitener__2p0pct__105.tar_1804.06076.gz_arxiv_2018_SLee_39_ori.txt,124845,White_Whitener,2p0pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"Comparison between the predicted and ground truth flow fields at test data (ReD = 3000) using a generator model (GM20 and N64) associated with unsupervised feature extraction: (a-d) are the input sets of flow fields, where (e) and (f) are the predicted and ground truth flow fields. v/U∞, v/U∞, and w/U∞ are ranged from -0.5 to 1.0, -0.7 to 0.7, and -0.5 to 0.5. 20 contours for p/ρU2∞ are ranged from -1.0 to 0.4. Solid line --- and dotted line --- indicate positive and negative levels, respectively. The time-step interval between flow fields is δt = 0.01.
 
 Comparison between the recursively predicted flow fields and ground truth flow fields of flow variables at ReD = 3000 using a generator model (GM20 and N64) associated with unsupervised feature extraction: (a) u/U∞, (b) v/U∞, (c) w/U∞, (d) p/ρU2∞. The first and second rows show the recursively predicted and ground truth flow fields after δt, 5δt, 10δt (from left to right). 15 contours for u/U∞, v/U∞, and w/U∞ are ranged from -0.5 to 1.0, -0.7 to 0.7, and -0.5 to 0.5. 20 contours for p/ρU2∞ are ranged from -1.0 to 0.4. Solid line --- and dotted line --- indicate positive and negative levels, respectively. The time-step interval between input flow fields is δt = 0.01.","18 Comparison between the predicted and ground truth ﬂow ﬁelds at test data (Re = 3000) using a generator model (GM D 20 and N ) associated with unsupervised feature extraction: (a- 64 d) are the input sets of ﬂow ﬁelds, where (e) and (f) are the predicted and ground truth ﬂow ﬁelds. 15 contours for u/U∞, v/U∞, and w/U∞ are ranged from -0.5 to 1.0, -0.7 to 0.7, and -0.5 to 0.5. 20 contours for p/ρU∞2 are ranged from -1.0 to 0.4. Solid line — and dotted line −− indicate positive and negative levels, respectively. The time-step interval between ﬂow ﬁelds is δt = 0.01. . . . . . . . . . . . . . . . . . . . . . . 61 19 Comparison between the recursively predicted ﬂow ﬁelds and ground truth ﬂow ﬁelds of ﬂow variables at Re = 3000 using D a generator model (GM and N ) associated with unsuper- 20 64 vised feature extraction: (a) u/U∞, (b) v/U∞, (c) w/U∞, (d) p/ρU∞2 . The ﬁrst and second rows show the recursively pre- dicted and ground truth ﬂow ﬁelds after δt, 5δt, 10δt (from left to right). 15 contours for u/U∞, v/U∞, and w/U∞ are ranged from -0.5 to 1.0, -0.7 to 0.7, and -0.5 to 0.5. 20 contours for p/ρU∞2 are ranged from -1.0 to 0.4. Solid line — and dot- ted line −− indicate positive and negative levels, respectively. The time-step interval between input ﬂow ﬁelds is δt = 0.01. . 62 40",17.593204499999956,392,False,False,0.09462528387585163,0.2421875,0.9150943396226415,0.7578125,0.8290598290598291,256,212,
+text,Through_Stamp__111.tar_1409.0170.gz_abelian-networks-III-critical-arxiv-final_21_ori,/kaggle/working/oprb_test/text/img/Through_Stamp__111.tar_1409.0170.gz_abelian-networks-III-critical-arxiv-final_21_ori.jpg,/kaggle/working/oprb_test/text/gt/Through_Stamp__111.tar_1409.0170.gz_abelian-networks-III-critical-arxiv-final_21_ori.txt,125010,Through_Stamp,N/A,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"Proof. Let x = (I - P)k ∈ N^A. By Theorem 3.11, if k ∈ K then x ∈ ker φ. The conclusion now follows from Lemma 3.8.
+
+Remark. Recalling that I - P is injective (Theorem 2.9) and that the matrix of (I - P)^{-1} has nonnegative entries (Theorem 3.7), we see that the condition Pk ≤ k in the above lemma implies k ≥ 0.
+
+For u ∈ Z^A write ||u||_∞ = max_a ∈ A |u_a|.
+
+Theorem 4.2. (Time To Halt) Let N be an irreducible finite abelian network that halts on all inputs. There is a constant C depending only on N, such that for all x ∈ N^A and all q ∈ Q,
+\[ \left\| [x,q] - (I-P)^{-1}x \right\|_\infty \leq C. \]
+
+Proof. Since (I - P)K has full rank in Z^A, there is a constant c such that for any x ∈ N^A there exists y = (I - P)k in (I - P)K such that 0 ≤ y - x ≤ c1. Since (I - P)^{-1} has nonnegative entries,
+\[ 0 \leq k - (I-P)^{-1}x \leq (I-P)^{-1}c1. \]
+Therefore it suffices to bound ||[x,q] - k||_∞.
+
+To do this, fix z ∈ N^A with τ(z) = ε. We will show
+
+\[ \left\| [x,eq] - k \right\|_\infty \leq C_1 \]
+
+and
+
+\[ \left\| [x,eq] - [x,q] \right\|_\infty \leq C_2 \]
+
+where C_1 = max_q' ∈ Q ||[c1,q']||_∞ and C_2 = max_q' ∈ Q ||[z,q']||_∞.
+
+Since y ≥ 0, we have Pk ≤ k, so y ▷ e q = eq by Lemma 4.1. Hence by Lemmas 3.10 and 2.2
+
+\[ k = [y,eq] = [x,eq] + [(y-x). (x ▷ e q)] \]
+
+which shows (15). Two more applications of Lemma 2.2 give
+
+\[ [z,q] + [x,eq] = [(x+z). q] = [x,q] + [z.(x ▷ q)] \]
+
+which shows (16).
+
+By Theorem 4.2 and the triangle inequality,
+
+\[ \left\| [x,q] - [x,r] \right\|_\infty \leq 2C \]
+
+for all x ∈ N^A and all q, r ∈ Q. We will use this bound in the next section.","22 BENJAMIN BOND AND LIONEL LEVINE − ∈ N ∈ ∈ Proof. Let x = (I P )k A. By Theorem 3.11, if k K then x ker φ. The (cid:3) conclusion now follows from Lemma 3.8. − Remark. Recalling that I P is injective (Theorem 2.9) and that the matrix of − − ≤ (I P ) 1 has nonnegative entries (Theorem 3.7), we see that the condition P k k ≥ in the above lemma implies k 0. ∈ Z (cid:107) (cid:107) | | For u A write u ∞ = max ∈ u . a A a Theorem 4.2. (Time To Halt) Let N be an irreducible ﬁnite abelian network that ha∈ltsNon all inputs∈. There(cid:13)(cid:13)is a constant C depe(cid:13)(cid:13)nding only on N, such that for all x A and all q Q, − − − ≤ [x.q] (I P ) 1x ∞ C. − Z Proof. Since (I P )K has full rank in A, there is a constant c such that for any ∈ N − ∈ − ≤ − ≤ x A there exists y = (I P )k (I P )K such that 0 y x c1. Since − − (I P ) 1 has nonnegative entries, ≤ − − − ≤ − − 0 k (I P ) 1x (I P ) 1c1. (cid:107) − (cid:107) Therefore it suﬃces to bound [x.q] k ∞. ∈ N To do this, ﬁx z A with τ(z) = e. We will show (cid:107) − (cid:107) ≤ [x.eq] k ∞ C (15) 1 and (cid:107) − (cid:107) ≤ [x.eq] [x.q] ∞ C (16) 2 (cid:107) (cid:48) (cid:107) (cid:107) (cid:48) (cid:107) where C = max (cid:48)∈ [c1.q ] ∞ and C = max (cid:48)∈ [z.q ] ∞. 1≥ q Q ≤ 2 q Q Since y 0, we have P k k, so y (cid:46)(cid:46) eq = eq by Lemma 4.1. Hence by Lemmas 3.10 and 2.2 − k = [y.eq] = [x.eq] + [(y x).(x (cid:46)(cid:46) eq)] which shows (15). Two more applications of Lemma 2.2 give [z.q] + [x.eq] = [(x + z).q] = [x.q] + [z.(x (cid:46)(cid:46) q)] (cid:3) which shows (16). By Theorem 4.2 and the triangle inequality, (cid:107) − (cid:107) ≤ [x.q] [x.r] ∞ 2C ∈ N ∈ for all x A and all q, r Q. We will use this bound in the next section.",26.660158808000233,652,False,False,0.35962877030162416,0.5038167938931297,0.6882352941176471,0.5954198473282443,0.6384720327421555,393,340,
+text,White_Burnt__0p5pct__100.tar_1705.04125.gz_so10_26_ori,/kaggle/working/oprb_test/text/img/White_Burnt__0p5pct__100.tar_1705.04125.gz_so10_26_ori.jpg,/kaggle/working/oprb_test/text/gt/White_Burnt__0p5pct__100.tar_1705.04125.gz_so10_26_ori.txt,125025,White_Burnt,0p5pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"Oscillation Parameters 3σ range 3σ range 3σ range (Schwetz et al.[142]) (Fogli et al.[143]) (Gonzalez-Garcia et al.[144])
+Δm21[10−5eV2] 7.00-8.09 6.99-8.18 7.02 - 8.09 Δm23(NH)[10−3eV2] 2.27-2.69 2.19-2.62 2.317 - 2.607 |Δm23(IH)|[10−3eV2] 2.24-2.65 2.17-2.61 2.307 - 2.590 sin2θc 0.27-0.34 0.259-0.359 0.270 - 0.344 sin2θa 0.34-0.67 0.331-0.637 0.382 - 0.643 sin2θx 0.016-0.030 0.017-0.031 0.0186 - 0.0250
+
+Table 5. The mass squared differences and mixing angles with their allowed 3σ range. However we have taken the values given in Ref.[144] for our numerical computation.
+
+In this work where the light neutrino mass is governed by type-II seesaw dominance, the heavy neutrino mass eigenvalues are related to light neutrino mass eigenvalues as follows:
+
+For NH pattern
+
+M1 = M1 = m1 / m3 M3, M2 = M2 = m2 / m3,
+
+where M3 being the largest mass eigenvalue for right-handed Majorana neutrinos.
+
+For IH pattern
+
+M1 = M1 = m1 / m2 M2, M3 = M3 = m3 / m2 M2,
+
+M2 being largest mass eigenvalue of right-handed neutrinos. We have fixed M3(M2) as 5 TeV for NH (IH) pattern.
+
+The expression for inverse half-life for a given isotope for these contributions due to exchange of light neutrinos, heavy right-handed neutrinos and heavy sterile neutrinos is given by
+
+[T1/2]−1 = G01 (|Mνην|2 + |MN(ηN + ηS)|2),
+
+where G01 represents standard 0νβ̅β phase space factor, Mi as the corresponding nuclear matrix elements for the different exchange processes and ηi are dimensionless particle physics parameters.","Oscillation Parameters 3 range 3 range 3 range σ σ σ (Schwetz et al.[142]) (Fogli et al.[143]) (Gonzalez-Garcia et al [144]) − ∆m2 [10 5eV2] 7.00-8.09 6.99-8.18 7.02 - 8.09 21 − |∆m2 (NH)|[10 3eV2] 2.27-2.69 2.19-2.62 2.317 - 2.607 31 − |∆m2 (IH)|[10 3eV2] 2.24-2.65 2.17-2.61 2.307 - 2.590 31 sin2 θ 0.27-0.34 0.259-0.359 0.270 - 0.344 s sin2 θ 0.34-0.67 0.331-0.637 0.382 - 0.643 a sin2 θ 0.016-0.030 0.017-0.031 0.0186 - 0.0250 r Table 5. The mass squared diﬀerences and mixing angles with their allowed 3σ range. However we have taken the values given in Ref.[144] for our numerical computation. In this work where the light neutrino mass is governed by type-II seesaw dominance, the heavy neutrino mass eigenvalues are related to light neutrino mass eigenvalues as follows: For NH pattern m m M = M = 1 M , M = M = 2 M . (5.22) N1 1 m 3 N2 2 m 3 3 3 where being the largest mass eigenvalue for right-handed Majorana neutrinos. M 3 For IH pattern m m M = M = 1 M , M = M = 3 M . (5.23) N1 1 m 2 N3 3 m 2 2 2 M being largest mass eigenvalue of right-handed neutrinos. We have ﬁxed M (M ) 2 3 2 as 5 TeV for NH (IH) pattern. The expression for inverse half-life for a given isotope for these contributions due to exchange of light neutrinos, heavy right-handed neutrinos and heavy sterile neutrinos is given by (cid:0) (cid:1) − [T 0ν ] 1 =G |M η |2 + |M (η + η ) |2 , (5.24) 1/2 01 ν ν N N S where G represents standard 0νββ phase space factor, M as the corresponding nu- 01 i clear matrix elements for the diﬀerent exchange processes and are dimensionless particle η i physics parameters. – 26 – ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",26.660158808000233,611,False,False,0.18400940623162845,0.4228395061728395,0.8025210084033614,0.5895061728395061,0.6797153024911032,324,238,
+nontext,White_Whitener__1p0pct__104.tar_1507.01610.gz_OU_current3__16_ori,/kaggle/working/oprb_test/nontext/img/White_Whitener__1p0pct__104.tar_1507.01610.gz_OU_current3__16_ori.jpg,/kaggle/working/oprb_test/nontext/gt/White_Whitener__1p0pct__104.tar_1507.01610.gz_OU_current3__16_ori.txt,125102,White_Whitener,1p0pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"basis),
+As initial visual analysis shows, before 2014 schemes seem to be in good correspondence with each other, and also the years to be certain match with the tendency of the actual returns.
+From 2014, however, the discrepancy between the mean values obtained using two schemes becomes very large. The estimate that comes from scheme that uses the whole history, at least, seems to predict the significant decline in the expected values around the first half of 2014, which in reality would be a considerable warning sign for a user of the strategy, whereas the estimate coming from the parameters' updating scheme that uses 22 recent weeks of data only, appears to completely fail predicting the behavior of actual returns throughout the 2014 crisis.
+Towards the start of 2015, both schemes seem to converge again and revert to a better prediction of actual returns dynamics (although the ""prediction"" still seems to be questionable in 2015, probably due to the continuing volatile and rough behavior of the market).
+Comparison of the calculated probability of the Profit Call with its actual frequency
+Finally, we look at the behavior of such crucial indicator as the probability",")lautca sv detcepxe( l&P ylkeew 051 001 05 0 05- aaccttuuaall eexxppeecctteedd ((rreecceenntt hhiissttoorryy uusseedd)) eexxppeecctteedd ((AALLLL hhiissttoorryy uusseedd)) 2012 2013 2014 2015 Figure 10: Dynamics of actual weekly returns against the calculated expected value for the entire time interval. basis). As initial visual analysis shows, before 2014, both schemes seem to be in good correspondence with each other, and also there appears to be certain match with the tendency of the actual returns. From 2014, however, the discrepancy between the mean values obtained using two schemes, becomes very large. The estimate that comes from scheme that uses the whole history, at least, seems to predict the signiﬁcant decline in the expected values around the ﬁrst half of 2014, which in reality would be a considerable warning sign for a user of the strategy, whereas the estimate coming from the parameters’ updating scheme that uses 22 recent weeks of data only, appears to completely fail predicting the behavior of actual returns throughout the 2014 crisis. Towards the start of 2015, both schemes seem to converge again and revert to a better prediction of actual returns dynamics (although the ”prediction” still seems to be questionable in 2015, probably due to the continuing volatile and rough behavior of the market). Comparison of the calculated probability of the Proﬁt Call with its actual frequency Finally, we look at the behavior of such crucial indicator as the probability 17 ##LTFigure## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",21.20542661149966,241,False,False,0.3123175715119673,0.2677165354330709,0.9740932642487047,0.7401574803149606,0.8411633109619688,254,193,
+text,White_Whitener__2p0pct__105.tar_1705.06339.gz_Quadrics_TR_5_ori,/kaggle/working/oprb_test/text/img/White_Whitener__2p0pct__105.tar_1705.06339.gz_Quadrics_TR_5_ori.jpg,/kaggle/working/oprb_test/text/gt/White_Whitener__2p0pct__105.tar_1705.06339.gz_Quadrics_TR_5_ori.txt,125120,White_Whitener,2p0pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"basis=numpy.array(basis)
+genBin=[]
+for i in range(len(basis)):
+    for j in range(i+1,len(basis)):
+        if basis[i,0]+basis[i,2]==basis[j,0]+basis[j,2] and basis[i,1]+basis[i,3]==basis[j,1]+basis[j,3]:
+            row=numpy.zeros(len(basis), dtype=numpy.int)
+            row[i]=1
+            row[j]=-1
+            genBin.append(row)
+genBin=numpy.transpose(numpy.array(genBin))
+return (basis, genBin)
+
+The fourth one, findIndepCol, performs a Gauss elimination on a matrix and finds a basis of its column space by collecting the non-zero columns of the row echelon form of it.
+
+from scipy.linalg import lu
+def findIndepCol(A):
+    U=lu(A,permute_l=True)[1]
+    indepCol=[]
+    for i in range(len(U)):
+        for j in range(len(U[i])):
+            if U[i,j]!=0:
+                indepCol.append(j)
+                break
+    return (indepCol)
+
+Finally, the fifth subroutine, findBinom, uses the matrix given by genBinom and the list of C-linearly independent columns found by findIndepCol to produce a set of C-linearly independent generating polynomials of the ideal I_A_p.
+
+def findBinom(basis, genBin, indepCol):
+    binom=[]
+    for i in indepCol:
+        j1=-1
+        j2=-1
+        for j in range(len(genBin)):
+            if genBin[j,i]==1:
+                j1=j
+            elif genBin[j,i]==-1:
+                j2=j
+            if j1!=-1 and j2!=-1:
+                break
+        binomial=""z.{{{{(i),(j)}}}}z.{{{{(i),(j)}}}}-z.{{{((i),(j)))}}z.{{{((i),(j)))}}"".format(basis[j1][0], basis[j1][1], basis[j1][2], basis[j1][3], basis[j2][0], basis[j2][1], basis[j2][2], basis[j2][3])
+        binom.append(binomial)
+    return (binom)","6 D.I. DAIS AND I. MARKAKIS basis=numpy. array ( basis ) genBin =[] for i in range ( len ( basis ) ) : for j in range ( i +1, len ( basis ) ) : i f basis [ i ,0]+ basis [ i ,2]== basis [ j ,0]+ basis [ j , 2 ] and basis [ i ,1]+ basis [ i ,3]== basis [ j ,1]+ basis [ j , 3 ] : row=numpy. zeros ( len ( basis ) , dtype=numpy. int ) row [ i]+=1 − row [ j] =1 genBin . append(row) genBin=numpy. transpose (numpy. array ( genBin ) ) return ( basis , genBin ) The fourth one, findIndepCol, performs a Gauss elimination on a matrix and ﬁnds a basis of its column space by collecting the non-zero columns of the row echelon form of it. from scipy . linalg import lu def findIndepCol (A) : U=lu (A, permute l=True) [ 1 ] indepCol =[] for i in range ( len (U) ) : for j in range ( len (U[ i ] ) ) : i f U[ i , j ]!=0: indepCol . append( j ) break return ( indepCol ) Finally, the ﬁfth subroutine, findBinom, uses the matrix given by genBinom and C the list of -linearly independent columns found by findIndepCol to produce a C set of -linearly independent generating binomials of the ideal IA . P def findBinom ( basis , genBin , indepCol ) : binom=[] for i in indepCol : − j1= 1 − j2= 1 for j in range ( len ( genBin ) ) : i f genBin [ j , i ]==1: j1=j − e l i f genBin [ j , i ]== 1: j2=j − − i f j1!= 1 and j2 != 1: break {{ {} {} }} {{ {} {} }}− binomial=” z ( , ) z ( , ) z {{ {} {} }} {{ {} {} }} ( , ) z ( , ) ” . format ( basis [ j1 ] [ 0 ] , basis [ j1 ] [ 1 ] , basis [ j1 ] [ 2 ] , basis [ j1 ] [ 3 ] , basis [ j2 ] [ 0 ] , basis [ j2 ] [ 1 ] , basis [ j2 ] [ 2 ] , basis [ j2 ] [ 3 ] ) binom . append( binomial ) return (binom) ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",21.20542661149966,484,False,False,0.2411137440758294,0.7727272727272727,0.6462585034013606,0.22727272727272727,0.33628318584070793,418,147,
+nontext,Through_Dust__2p0pct__107.tar_1804.06892.gz_gem_15_ori,/kaggle/working/oprb_test/nontext/img/Through_Dust__2p0pct__107.tar_1804.06892.gz_gem_15_ori.jpg,/kaggle/working/oprb_test/nontext/gt/Through_Dust__2p0pct__107.tar_1804.06892.gz_gem_15_ori.txt,125187,Through_Dust,2p0pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"Variables : C : center of the circle r : radius of the circle M̅i : move vectors ε : array of distance between points and circle
+1 C = weighted_barycenter(P, τ);
+2 repeat
+3 d = ∑n i=1 ||P̅C||;
+4 for i ∈ 1..n do
+5 M̅i = P̅C / ||P̅C|| ∑n j=1 τj(d - ||P̅C||) / ∑n j=1 τj;
+6 C = C + ∑n i=1 M̅i;
+7 until center stable;
+8 r = ∑n i=1 τi||P̅C||;
+9 for i ∈ 1..n do
+10 εi = d(Pi, C) - r;
+11 return (C, r), ε;
+Algorithm 6: Φ_circle algorithm
+
+Of course, the algorithm MFit is naturally compatible with the new version and can fit an arbitrary number of circles at the same time without any modification. Figure 16 shows such a double fit with mixed or separate circle tracks.
+
+Figure 16: Adaptive circular fit on two circles, separated or entangled, with the MFit and Φ_circle algorithms.
+
+10 Combined fits
+
+Now that we have two kinds of shape for our fit, we would like to combine them. Indeed, in MFit, there are no difference between Φ_line and Φ_circle and we can imagine to use them at the same time. The only difficulty is to find the good mixture to fit optimally the data.","Variables : : center of the circle C r−→: radius of the circle : move vectors M i : array of distance between points and circle ε = P _ ( ); 1 C weighted barycenter P, τ repeat 2 −−→ 3 d¯= ni=1 ||PiC||;X 4 for i ∈ 1..nn−−d→o P −−→ −→ n ( ¯− || ||) 5 Mi = P||P−P−ii→CC|−|→i=1 τi d ni=1PτiiC ; 6 CP= C + ni=1 Mi; until cePnter stable; 7 −−→ 8 r = ni=1 τi||CPi||; for ∈ 1 ni=1dτoi 9 i ..n − = ( ) ; 10 ε d P , C r i i return ( ) ; 11 C, r , ε Algorithm 6: Φ algorithm circle Of course, the algorithm MFit is naturally compatible with the new version and can ﬁt an arbitrary number of circles at the same time without any modiﬁcation. Figure 16 shows such a double ﬁt with mixed or separate circle tracks. Figure 16: Adaptive circular ﬁt on two circles, separated or entangled, with the MFit and Φ algo- circle rithms. 10 Combined ﬁts Now that we have two kinds of shape for our ﬁt, we would like to combine them. Indeed, in MFit, there are no diﬀerence between Φ and Φ and we can imagine to use them at the same time. The only line circle diﬃculty is to ﬁnd the good mixture to ﬁt optimally the data. 16 ##LTFigure## ##LTFigure## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",15.852585801500027,340,False,False,0.2966432474629196,0.4103585657370518,0.7850467289719626,0.6693227091633466,0.7225806451612904,251,214,
+nontext,Through_Stamp__110.tar_1804.08310.gz_DM_polarization180420_6_ori,/kaggle/working/oprb_test/nontext/img/Through_Stamp__110.tar_1804.08310.gz_DM_polarization180420_6_ori.jpg,/kaggle/working/oprb_test/nontext/gt/Through_Stamp__110.tar_1804.08310.gz_DM_polarization180420_6_ori.txt,125193,Through_Stamp,N/A,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"The Galactic coordinate used in this work, where the sun lies on the x-axis and the DM polarization S is characterized by the polar and azimuthal angles, θ and φ, respectively.
+
+should be independent of the DM velocity, i.e., s-wave (total angular momentum of the DM system is zero, L = 0). For χ(1,2)χ(1,2) → γ → f̅f̅, only one term in Eq. [5], √ψ1γμψ2, has a component of L = 0 with a total spin S = 1 [26]. By contrast, terms involving γ5 do have a s-wave component but with S = 0, so there is no preferred direction for outgoing photon polarizations in this case. All in all, we consider only the dominant process χ1χ2 → f̅f̅ induced by the operator √ψ1γμψ2. That is the reason why two Majorana DM χ1 and χ2 are required to create the polarized photon. As mentioned above, a Dirac DM candidate will not work as a particle will be polarized in an opposite direction to an antiparticle and thus there is no favored direction in particle-antiparticle annihilation.
+
+Employing the Feynman rules for two-component Weyl spinors [25], on the DM side the amplitude of χ1 − χ2 annihilation into a SM fermion pair with a prompt photon emission is, in the limit of zero DM velocity,
+
+iM1(√ψ1γμψ2) = ig/Λ32mχ(0, −cosθ cosφ + i sinφ, −cosθ sinφ − i cosφ, sinθ)q2,","∧ zˆ θ ⃗ S > yˆ GC φ γ-ray ⊙ Sun xˆ FIG. 1: The Galactic coordinate used in this work, where the sun lies on the x-axis and the DM polarization S(cid:126) is characterized by the polar and azimuthal angles, θ and φ, respectively. should be independent of the DM velocity, i.e, s-wave (total angular momentum of the DM system is zero, L = 0). For χ χ → γ → f¯f, only one term in Eq. (3), ψ¯ γµψ , has a (1,2) (1,2) 1 2 component of L = 0 with a total spin S = 1 [26]. By contrast, terms involving γ5 do have a s- wave component but with S = 0, and so there is no preferred direction for outgoing photon polarizations in this case. All in all, we consider only the dominant process χ χ → f¯f 1 2 induced by the operator ψ¯ γµψ . That is the reason why two Majorana DM χ and χ are 1 2 1 2 required to create the polarized photon. As mentioned above, a Dirac DM candidate will not work as a particle will be polarized in an opposite direction to an antiparticle and thus there is no favored direction in particle-antiparticle annihilation. Employing the Feynman rules for two-component Weyl spinors [25], on the DM side the amplitude of χ − χ annihilation into a SM fermion pair with a prompt photon emission 1 2 is, in the limit of zero DM velocity, (cid:0) (cid:1) ig iMµ ψ¯ γµψ = 2m (0, − cos θ cos φ + i sin φ, − cos θ sin φ − i cos φ, sin θ) q2, (6) 1 1 2 Λ2 χ 3 7 ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",15.852585801500027,373,False,False,0.23369916074887023,0.3322475570032573,0.9035087719298246,0.6710097719869706,0.7700934579439253,307,228,
+text,Through_Dust__0p5pct__105.tar_1804.06187.gz_mainforarxiv_8_ori,/kaggle/working/oprb_test/text/img/Through_Dust__0p5pct__105.tar_1804.06187.gz_mainforarxiv_8_ori.jpg,/kaggle/working/oprb_test/text/gt/Through_Dust__0p5pct__105.tar_1804.06187.gz_mainforarxiv_8_ori.txt,125221,Through_Dust,0p5pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"In particular, when x = 0, it holds that
+
+(B|K)(A|H) = {1, if AHBK is true,
+            0, if AHBK is true,
+            y, if AHBK is true,
+            μ, if HBK is true,
+            μ, if AHBK is true,
+            μ, if AHBK is true,
+            μ, if AHBK is true,
+            μ, if AHBK is true,
+            μ, if AHBK is true,
+            μ, if AHBK is true,
+            μ, if AHBK","Probabilistic entailment and iterated conditionals 9  In particular, when x = 0, it holds that  1, if AHBK is true, (B|K)|(A|H) = 0y,, iiff AAHHBKKisitsrutreu,e, = 10,, iiff AAHHBBKK iiss ttrruuee,, µ, if HBK is true, y, if AHK is true, ∨ µ, if HBK is true, µ, if AH H is true. ∨ µ, if AH HK is true. | | | As we can see, in order that the prevision assessment µ on (B K) (A H) be coherent, µ must belong to the convex hull of the values 0, y, 1; that is, (also ∈ when x = 0) it must be that µ [0, 1]. | | Proposition 1. Given two conditional events A H and B K, it holds that | ⊆ | ⇒ | ∧ | | A H B K = (A H) (B K) = A H . (6) | | P | ∧ | | ⊆ Proof. We set P(A H) = x, P(B K) = y, and [(A H) (B K)] = z. As A H | ∅ B K, it holds that AHBK = AHK = HBK = and AHBK = AH (Gilio & Sanﬁlippo, 2013d, Remark 3). Then, | ∧ | (A H) (B K) = AHBK + xHBK + yKAH + zHK = AH + xHBK + zHK. Moreover, | A H = AH + xH = AH + xHBK + xHK. | ∧ | | ∨ We notice that (A H) (B K) and A H coincide when H K is true. Then, | ∧ | | (cid:116)(cid:117) z = x follows from Theorem 3. Therefore, (A H) (B K) = A H. | The following theorem shows that a conditional A H p-entails another con- | ditional B K if and only if the unique coherent prevision assessment for the | | | corresponding iterated conditonal (B K) (A H) is equal to one. | | Theorem 4. Given two (p-consistent) conditional events A H and B K, it holds that, | ⇒ | ⇐⇒ | | | A H B K (B K) (A H) = 1. (7) p ⇒ | ⊆ | ⊆ Proof. ( ). We distinguish two cases: (i) A H B K; (ii) K B. Case (i). We | ⊆ | | ≤ | | ≤ | remark that if A H B K, then A H B K and P(A H) P(B K); moreover, | ∧ | | P | | | | (A H) (B K) = A H. Then, by deﬁning ((B K) (A H)) = µ, P(A H) = x, we obtain   1, if AH is true, | | | | ∧ | | | | (B K) (A H) = (A H) (B K)+µA H = A H+µA H = µ, if AH is true, − x + µ(1 x), if H is true. ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",14.42100647899997,128,False,True,0.8881818181818182,0.9182879377431906,0.78125,0.09727626459143969,0.17301038062283738,514,64,
+text,Through_Dust__2p0pct__107.tar_1705.07164.gz_paper_21_ori,/kaggle/working/oprb_test/text/img/Through_Dust__2p0pct__107.tar_1705.07164.gz_paper_21_ori.jpg,/kaggle/working/oprb_test/text/gt/Through_Dust__2p0pct__107.tar_1705.07164.gz_paper_21_ori.txt,125432,Through_Dust,2p0pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"[34] T. Tieleman and G. Hinton. Lecture 6.5-RMSProp: divide the gradient by a running average of its recent magnitude. COURSERA: Neural Networks for Machine Learning, 4(2), 2012.
+
+[35] C. Villani. Optimal Transport: Old and New, volume 338. Springer Science & Business Media, 2008.
+
+[36] C. Vondrick, H. Pirsiavash, and A. Torralba. Generating videos with scene dynamics. NIPS, pages 613–621, 2016.
+
+[37] R. Yeh, C. Chen, T. Y. Lim, M. Hasegawa-Johnson, and M. N. Do. Semantic image inpainting with perceptual and contextual losses. ArXiv Preprint: 1607.07539, 2016.
+
+[38] J. Zhao, M. Mathieu, and Y. LeCun. Energy-based generative adversarial network. ArXiv Preprint: 1609.03426, 2016.
+
+[39] J.-Y. Zhu, P. Krähenbühl, E. Shechtman, and A. A. Efros. Generative visual manipulation on the natural image manifold. In ECCV, pages 597–613, 2016.","[34] T. Tieleman and G. Hinton. Lecture 6.5-RMSProp: divide the gradient by a running average of its recent magnitude. COURSERA: Neural Networks for Machine Learning, 4(2), 2012. [35] C. Villani. Optimal Transport: Old and New, volume 338. Springer Science & Business Media, 2008. [36] C. Vondrick, H. Pirsiavash, and A. Torralba. Generating videos with scene dynamics. NIPS, pages 613–621, 2016. [37] R. Yeh, C. Chen, T. Y. Lim, M. Hasegawa-Johnson, and M. N. Do. Semantic image inpainting with perceptual and contextual losses. ArXiv Preprint: 1607.07539, 2016. [38] J. Zhao, M. Mathieu, and Y. LeCun. Energy-based generative adversarial network. ArXiv Preprint: 1609.03126, 2016. [39] J.-Y. Zhu, P. Krähenbühl, E. Shechtman, and A. A. Efros. Generative visual manipulation on the natural image manifold. In ECCV, pages 597–613, 2016. 22",14.42100647899997,326,False,False,0.004767580452920143,0.015748031496062992,0.9920634920634921,0.984251968503937,0.9881422924901185,127,126,
+text,Black_Ink__0p5pct__1.tar_1501.00300.gz_df_6_ori,/kaggle/working/oprb_test/text/img/Black_Ink__0p5pct__1.tar_1501.00300.gz_df_6_ori.jpg,/kaggle/working/oprb_test/text/gt/Black_Ink__0p5pct__1.tar_1501.00300.gz_df_6_ori.txt,125831,Black_Ink,0p5pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"ALMOST FLAT MANIFOLDS
+
+Figure 1. M × I with M = S¹ and τ(z) = z̅. The disks are the tubular neighborhood N.
+
+of dim M,
+
+wJ(TM)[M] = wJ(πP∗TM|F)[P(ν ⊕ 1)]
+
+= (πP∗wJ(TM|F))[P(ν ⊕ 1)]
+
+= 0
+
+since wJ(TM|F) = 0 because |J| = dim M > dim F. Thus all Stiefel-Whitney numbers of M vanish, so Thom's theorem M bounds.
+
+Remark 2.6. One wonders if there could be a direct proof of Lemma 2.5 which avoids the use of Thom's Theorem.
+
+Note that any involution τ : M → M induces the involution dτ : TM → TM, but this involution does not restrict to the identity on TM|F.
+
+Theorem 2.7. An almost flat manifold bounds provided that the 2-sylow subgroup of the holonomy group is cyclic or generalized quaternionic.
+
+Proof. Let M = Γ\L ≈ G/G be an infranilmanifold with the 2-sylow subgroup of G cyclic or generalized quaternionic. By Lemma 2.2(i), we can pass to odd degree cover and assume that G is a 2-group. Then there is a unique element g ∈ G of order 2. (In fact, according to a theorem of Burnside, a 2-group has a unique element of order 2 if and only if it is cyclic or generalized quaternionic.) Since the center of a p-group is nontrivial, g is central.
+
+By Lemma 2.2(ii), there is a central involution τ ∈ Z(N)\Z(L). Since it is G-invariant, it induces a nontrivial involution τ : M → M. By Remark 2.3, applied with X = N\L, H = G, and K = ⟨τ⟩, the fixed set of τ is
+
+F = {x ∈ M | x ∈ L, τx = gx}.","ALMOST FLAT MANIFOLDS 7 × Figure 1. M I with M = S1 and τ(z) = z. The disks are the tubular neighborhood N. of dim M, ∗ | ⊕ w (T M)[M] = w (π T M )[P (ν 1)] J J P F ∗ | ⊕ = (π w (T M ))[P (ν 1)] P J F = 0 | | | since w (T M ) = 0 because J = dim M > dim F . Thus all Stiefel- J F Whitney numbers of M vanish, so by Thom’s theorem M bounds. q.e.d. Remark 2.6. One wonders if there could be a direct proof of Lemma 2.5 which avoids the use of Thom’s Theorem. → Note that any involution τ : M M induces the involution dτ : → T M T M, but this involution does not restrict to the identity on | T M . F Theorem 2.7. An almost ﬂat manifold bounds provided that the 2- sylow subgroup of the holonomy group is cyclic or generalized quater- nionic. \ (cid:111) Proof. Let M = Γ L G/G be an infranilmanifold with the 2-sylow subgroup of G cyclic or generalized quaternionic. By Lemma 2.2(i), we can pass to odd degree cover and assume that G is a 2-group. Then ∈ there is a unique element g G of order 2. (In fact, according to a theorem of Burnside, a 2-group has a unique element of order 2 if and only if it is cyclic or generalized quaternionic.) Since the center of a p-group is nontrivial, g is central. ∈ \ By Lemma 2.2(ii), there is a central involution τ Z(N) Z(L). Since → it is G-invariant, it induces a nontrivial involution τ : M M. By \ (cid:104) (cid:105) Remark 2.3, applied with X = N L, H = G, and K = τ , the ﬁxed set of τ is { ∈ | ∈ \ } F = [x] M x N L, τx = gx . ##LTLine## ##LTLine## ##LTLine##",30.923689091999677,451,False,False,0.13793103448275862,0.29673590504451036,0.9202898550724637,0.7537091988130564,0.828711256117455,337,276,
+text,White_Burnt__2p0pct__102.tar_1705.05262.gz_osreflection_32_ori,/kaggle/working/oprb_test/text/img/White_Burnt__2p0pct__102.tar_1705.05262.gz_osreflection_32_ori.jpg,/kaggle/working/oprb_test/text/gt/White_Burnt__2p0pct__102.tar_1705.05262.gz_osreflection_32_ori.txt,125893,White_Burnt,2p0pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"Indeed, this is immediate from the equivalences in Definition 2.3.
+
+Let $\{\psi_t\}_{t\in\mathbb{R}}$ be a random process in the given probability space $(\Omega,\mathcal{F},\mathbb{P})$. For $t\in\mathbb{R}$, set $\mathscr{F}_t:=\sigma(\subseteq\mathcal{F})$ generated by the random variable $\psi_s$, $s\leq t$. When $t$ is fixed, we set $\mathscr{B}_t:=\sigma$-algebra generated by the random variable $\psi_t$. We say that $\{\psi_t\}_{t\in\mathbb{R}}$ is a Markov-process iff (Def.), for every $t>s$, and every measurable function $f$, we have
+
+$\mathbb{E}\left(f\circ\psi_t\mid\mathscr{F}_s\right)=\mathbb{E}\left(f\circ\psi_t\mid\mathscr{B}_s\right)$
+
+where $\mathbb{E}(\cdot\mid\mathscr{F}_s)$, and $\mathbb{E}(\cdot\mid\mathscr{B}_s)$, refer to the corresponding conditional expectations. It is well known that the Markov property is equivalent to the following semigroup property:
+
+Set
+
+$(S_tf)(x):=\mathbb{E}\left(f\circ\psi_t\mid\psi_0=x\right),$
+
+then, for all $t,s\geq0$, we have
+
+$S_{t+s}=S_tS_s.$
+
+So the semigroup law (7.12) holds if and only if the Markov property (7.10) holds.
+
+In order to make a direct comparison with the present Markov property from Corollary 3.17, it is convenient to restrict attention to stationary processes; and we now turn to the details of that below.
+
+Now let $V$ be a real vector space; and assume that it is also a LCTVS, locally convex topological vector space. Let $G$ be a Lie group, $U$ a unitary representation of $G$; and let $\{\psi_{v,g}\}_{(v,g)\in V\times G}$ be a real valued stochastic process s.t. $\psi_{v,g}\in\mathscr{H}=L^2(\Omega,\mathcal{F},\mathbb{P})$, and
+
+$\mathbb{E}\left(\psi_{v,g}\right)=0,\ (v,g)\in V\times G.$
+
+We further assume that a reflection $\theta$ is given, and that
+
+$\theta\left(\psi_{v,g}\right)=\psi_{v,g^{-1}},\ (v,g)\in V\times G.$
+
+Let $(v_i,g_i)$, $i=1,2$, be given, and set
+
+$\mathbb{E}\left(\psi_{v_1,g_1}\psi_{v_2,g_2}\right)=\langle v_1,r(g_1,g_2)v_2\rangle$
+
+is a fixed positive definite Hermitian inner product on $V$. Hence (7.15) determines a function $r$ on $G\times G$; it is operator valued, taking values in operators in $V$. This function is called the covariance operator.","33 E (E (ψ | G ) | G ) = E (ψ | G ) . (7.9) 2 1 1 Indeed, this is immediate from the equivalences in Deﬁnition 2.3. Let {ψ } ∈R be a random process in the given probability space (Ω, F, P). For t ∈ R, set t t ⊆ { ≤ } F := the σ-algebra ( F) generated by the random variables ψ ; s t . When t is ﬁxed, t s { } we set B := the σ-algebra generated by the random variable ψ . We say that ψ ∈R is a t t t t Markov-process iﬀ (Def.), for every t > s, and every measurable function f, we have E (f ◦ ψ | F ) = E (f ◦ ψ | B ) (7.10) t s t s where E (· | F ), and E (· | B ), refer to the corresponding conditional expectations. It is s s well known that the Markov property is equivalent to the following semigroup property: Set (S f) (x) := E (f ◦ ψ | ψ = x) , (7.11) t t 0 ≥ then, for all t, s 0, we have S = S S . (7.12) t+s t s So the semigroup law (7.12) holds if and only if the Markov property (7.10) holds. In order to make a direct comparison with the present Markov property from Corollary 3.17, it is convenient to restrict attention to stationary processes; and we now turn to the details of that below. Now let V be a real vector space; and assume that it is also a LCTVS, locally convex topological vector space. Let G be a Lie group, U a unitary representation of G; and let {ψ } ∈ × be a real valued stochastic process s.t. ψ ∈ H = L2 (Ω, F, P), and v,g (v,g) V G v,g E (ψ ) = 0, (v, g) ∈ V × G. (7.13) v,g We further assume that a reﬂection θ is given, and that ∈ × θ (ψ ) = ψ − , (v, g) V G. (7.14) v,g v,g 1 Let (v , g ), i = 1, 2, be given, and set i i E (ψ ψ ) = (cid:104)v , r (g , g ) v (cid:105) (7.15) v1,g1 v2,g2 1 1 2 2 (cid:104)· ·(cid:105) where , is a ﬁxed positive deﬁnite Hermitian inner product on V . Hence (7.15) determines × a function r on G G; it is operator valued, taking values in operators in V . This function is called the covariance operator.",30.923689091999677,739,False,False,0.43448275862068964,0.5124716553287982,0.8237547892720306,0.4875283446712018,0.6125356125356125,441,261,
+text,Through_Dust__1p0pct__107.tar_1507.03133.gz_subset_BKM_arxiv_45_ori,/kaggle/working/oprb_test/text/img/Through_Dust__1p0pct__107.tar_1507.03133.gz_subset_BKM_arxiv_45_ori.jpg,/kaggle/working/oprb_test/text/gt/Through_Dust__1p0pct__107.tar_1507.03133.gz_subset_BKM_arxiv_45_ori.txt,125899,Through_Dust,1p0pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"[56] C.-H. Zhang and T. Zhang. A general theory of concave regularization for high-dimensional sparse estimation problems. Statistical Science, 27(4):576–593, 2012.
+
+[57] T. Zhang. Analysis of multi-stage convex relaxation for sparse regularization. The Journal of Machine Learning Research, 11:1081–1107, 2010.
+
+[58] Y. Zhang, M. Wainwright, and M. I. Jordan. Lower bounds on the performance of polynomial-time algorithms for sparse linear regression. arXiv preprint arXiv:1402.1918, 2014.
+
+[59] P. Zhao and B. Yu. On model selection consistency of lasso. Journal of Machine Learning Research, 7:2541–2563, 2006.
+
+[60] Z. Zheng, Y. Fan, and J. Lv. High dimensional thresholded regression and shrinkage effect. Journal of the Royal Statistical Society: Series B (Statistical Methodology), 76(3):627–649, 2014. ISSN 1467-9868.
+
+[61] H. Zou. The adaptive lasso and its oracle properties. Journal of the American Statistical Association, 101:1418–1429, 2006.
+
+[62] H. Zou and R. Li. One-step sparse estimates in nonconcave penalized likelihood problems. The Annals of Statistics, 36(4):1509–1533, 2008.","[56] C.-H. Zhang and T. Zhang. A general theory of concave regularization for high- dimensional sparse estimation problems. Statistical Science, 27(4):576–593, 2012. [57] T. Zhang. Analysis of multi-stage convex relaxation for sparse regularization. The Journal of Machine Learning Research, 11:1081–1107, 2010. [58] Y. Zhang, M. Wainwright, and M. I. Jordan. Lower bounds on the perfor- mance of polynomial-time algorithms for sparse linear regression. arXiv preprint arXiv:1402.1918, 2014. [59] P. Zhao and B. Yu. On model selection consistency of lasso. Journal of Machine Learning Research, 7:2541–2563, 2006. [60] Z. Zheng, Y. Fan, and J. Lv. High dimensional thresholded regression and shrinkage eﬀect. Journal of the Royal Statistical Society: Series B (Statistical Methodology), 76(3):627–649, 2014. ISSN 1467-9868. [61] H. Zou. The adaptive lasso and its oracle properties. Journal of the American Statistical Association, 101:1418–1429, 2006. [62] H. Zou and R. Li. One - step sparse estimates in nonconcave penalized likelihood problems. The Annals of Statistics, 36(4):1509–1533, 2008. 46",24.493613838500096,375,False,False,0.007266121707538601,0.05128205128205128,0.9801324503311258,0.9487179487179487,0.964169381107492,156,151,
+text,White_Whitener__0p5pct__103.tar_1705.05454.gz_berele_21_ori,/kaggle/working/oprb_test/text/img/White_Whitener__0p5pct__103.tar_1705.05454.gz_berele_21_ori.jpg,/kaggle/working/oprb_test/text/gt/White_Whitener__0p5pct__103.tar_1705.05454.gz_berele_21_ori.txt,126044,White_Whitener,0p5pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"We summarise the results of this section to the following theorem which generalises Theorem [7.1] for q ∈ (0, 1).
+
+Theorem 7.1. When applying the q-version of the Berele insertion algorithm to a random word w1, w2, ..., where each wi is chosen independently at random from [n, n̅] with distribution ρ defined in [3], the sequence of tableaux {Z(m), m ≥ 0} obtained evolves as a Markov chain on Z2n with transition kernel
+
+M(Z, Ŷ) = ∑I∈[n,n̅] ρ(I)I(Z, Ŷ).
+
+The sequence of shapes fm = z2n(m) evolves as a Markov chain on Λn with transition kernel
+
+Π(µ, λ) = 1/∑i=1n (ai + ai−1) P(n)(a; q)P(n)(a; q)Ln(µ, λ).
+
+The conditional law of Z(m), given {f1, ..., fm; fm = λ} is
+
+P(Z(m) = Z|f1, ..., fm; λ) = Kλ(λ, Z)/Pλ(n)(a; q).
+
+The distribution of fm is given by
+
+ν(λ) := P(fm = λ) = 1/(∑i=1n (ai + ai−1))mPλ(n)(a; q)Qλm(n; q).
+
+Remark 7.2. The quantity ν(λ) defines a probability measure on Λn, therefore we obtain the following identity for the function Pλ(n)(·; q)
+
+∑λ∈Λn Pλ(n)(a; q)Qλm(n; q) = (∑i=1n (ai + ai−1))m.
+
+Proof of intertwining relation
+
+In this section we will prove the intertwining relation of Theorem [6.2]. Let us consider the set Tn = {(x, y, z) ∈ λn−1 × Λn × Λn : x ≤ y ≤ z} and define the kernel K: Λn × Tn → R≥0 as follows
+
+K(z, (x, y, z)) = an2[y − |x| + |z|]K̂n(x, y, z)Iz=z,
+
+where
+
+K̂n(x, y, z) = ∏i=1n (zi − zi+1)q(yi − yi+1)q(yi − xi)q(zi − yn)q.
+
+We moreover consider the kernel M̂n: Tn × Tn → R≥0 given as follows","We summarise the results of this section to the following theorem which ∈ generalises Theorem 7.1 for q (0, 1). Theorem 7.1. When applying the q-version of the Berele insertion algo- rithm to a random word w , w , ..., where each w is chosen independently 1 2 i at random from [n, n¯] with distribution ρ deﬁned in (3), the sequence of { ≥ } (cid:88) K tableaux Z(m), m 0 obtained evolves as a Markov chain on 2n with transition kernel M(Z, Z˜) = ρ(l)I (Z, Z˜). l ∈ l [n,n¯] The sequence of shapes fm = z2n(m) evolves as a Markov chain on Λ with n transition kernel (cid:80) (n) 1 P (a; q) Π(µ, λ) = − λ L (µ, λ). ni=1(ai + ai 1) Pµ(n)(a; q) n { } The conditional law of Z(m), given f1, ..., fm; fm = λ is P(Z(m) = Z|f1, ..., fm; fm = λ) = Kn(λ, Z) . (n) P (a; q) λ The distribution of fm is given(cid:80)by ν(λ) := P(fm = λ) = 1 − P (n)(a; q)Qλ (n; q). ( n (a + a 1))m λ m i=1 i i Remark 7.2. The quantity ν(λ) deﬁnes a probability measure on Λ , there- (cid:88) (cid:16) (cid:88) (cid:17) · n (n) fore we obtain the following identity for the function P ( ; q) λ n − m P (n)(a; q)Qλ (n; q) = (a + a 1) . λ m i i ∈ λ Λn i=1 8 Proof of intertwining relation In this section we will prove the intertwining relation of Theorem 6.2. { ∈ × × (cid:22) (cid:22) } Let us consider the set T = (x, y, z) Λ − Λ Λ : x y z and ×n (cid:55)→ R n 1 n n deﬁne the kernel Kˆ : Λ T ≥ as follows n n 0 | |−| |−| | Kˆn(z˜, (x, y,(cid:18)z)) = a2ny(cid:19) x(cid:18) z κˆn(x, y(cid:19), z(cid:18))1z=z˜ (cid:19) (cid:89) where − − − n 1 z z y y z κˆ (x, y, z) = i − i+1 i − i+1 −n . n z y y x z y i=1 i i q i i q n n q × (cid:55)→ R We moreover consider the kernel Mˆ : T T ≥ given as follows n n n 0 22 ##LTLine## ##LTLine## ##LTLine## ##LTLine##",24.493613838500096,569,False,False,0.3317972350230415,0.572139303482587,0.7205882352941176,0.48756218905472637,0.5816023738872403,402,272,
+text,Sim__110.tar_1408.6722.gz_articolo_12_ori,/kaggle/working/oprb_test/text/img/Sim__110.tar_1408.6722.gz_articolo_12_ori.jpg,/kaggle/working/oprb_test/text/gt/Sim__110.tar_1408.6722.gz_articolo_12_ori.txt,126102,Sim,N/A,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"3 A lower bound
+
+In this section and in the next we present the proof of Theorem 1.1. We begin by giving an estimate from below of inf H^1(Σ). As before we consider uε satisfying (10), (11), (12), and (13). Again we will focus on the case α < 0 since the computation for α = 0 is equivalent to the one in [15]. We consider normal coordinates in a small ball Bε(p) and assume that Gp has the expansion (16) in Bε(p). Let tε be defined as in (15), then ∀ R > 0 we shall consider the decomposition
+
+∫Σ|∇guε|^2dvg = ∫Σ\Bε(p)|∇guε|^2dvg + ∫Bε\Bε(p)|∇guε|^2dvg + ∫Bε(p)|∇guε|^2dvg.
+
+On Σ\Bε(p) we can use lemma 2.1 and an integration by parts to obtain:
+
+∫Σ\Bε(p)|∇guε|^2dvg = −ρ^2∫Σ\Bε(p)|∇gGp|^2dvg + oε(1) = −ρ^2∫Σ\Bε(p)Gpdvg − ρ^2∫∂BεGpdn dσg + oε(1) = −ρ^2∫∂BεGpdσg + oε(1) + oδ(1).
+
+On Bε(p) the convergence result for the scaling (15) stated in lemma 2.3 yields
+
+∫Bε|∇guε|^2dvg = ∫Bε(0)|∇φ0|^2dx + oε(1) = 2̅ρ( log(1 + πc(p)/(1 + α))R^(2(1+α)) − 1) + oε(1) + oκ(1).
+
+For the remaining term we can use (11) and lemma 2.1 to obtain
+
+∫Bε\Bεε|∇guε|^2dvg = ρε∫Bε\Bεεheμuεdvg − ∂Σρε∫Bε\Bεεuεdvg + ∫∂Bεuεdn dσg − ∫∂Bεεuεdn dσg = ρε∫Bε\Bεεheμuεdvg − ∂Σρε∫Bε\Bεεuεdvg + ∫Bε\Bεεuεdn dσg − ∫∂Bεεuεdn dσg + ρε∫∂BεGpdn dσg + oε(1).
+
+By lemma 2.4 and (12) we get","3 A lower bound In this section and in the next one we present the proof of theorem 1.1. We begin by giving an estimate from below of inf J. As before we consider u satisfying (10), (11), (12), and ε H1(Σ) (13). Again we will focus on the case α < 0 since the computation for α = 0 is equivalent to the one in [15]. We consider normal coordinates in a small ball∀Bδ(p) and assume that Gp has the ex(cid:90)pansion (16) in(cid:90)B (p). Let t be deﬁ(cid:90)ned as in (15), then (cid:90) R > 0 we shall consider δ ε the decomposition |∇ | |∇ | |∇ | |∇ | u 2dv = u 2dv + u 2dv + u 2dv . g ε g \ g ε g \ g ε g g ε g \ Σ Σ Bδ(p) Bδ Brε(p) Brε(p) On Σ B (p) (cid:90)we can use lemma 2.1 a(cid:90)nd an integration by parts to obtain: δ |∇ | (cid:90) |∇ | (cid:90) u 2dv = ρ2 G 2dv + o (1) = \ g ε g \ g p g ε Σ Bδ Σ Bδ − ρ2(cid:90) − ∂G = | | G dv ρ2 G p dσ + o (1) = Σ \ p g p ∂n g ε Σ Bδ ∂Bδ − ∂G = ρ2 G p dσ + o (1) + o (1). (17) p ∂n g ε δ ∂Bδ O(cid:90)n B (p) the conv(cid:90)ergence result for the scali(cid:32)ng ((cid:32)15) stated in lemm(cid:33) a 2(cid:33).3 yields rε |∇ | |∇ | π c(p) − u 2dv = ϕ 2dx + o (1) = 2ρ log 1 + R2(1+α) 1 + o (1) + o (1). (18) g ε g 0 ε 1 + α ε R Brε BR(0) F(cid:90)or the remaining term(cid:90)we can use (11) and(cid:90)lemma 2.1 to(cid:90)obtain (cid:90) |∇ | (cid:90) − ρ (cid:90) (cid:90) ∂u − (cid:90) ∂u u 2dv = ρ heuεu dv | ε| u dv + u ε dσ u ε dσ = \ g ε g ε \ ε g Σ \ ε g ε ∂n g ε ∂n g Bδ Brε Bδ Brε Bδ Brε ∂Bδ ∂Brε (cid:90) − ρ ∂u − ∂u = ρ heuεu dv | ε| u dv + u ε dσ u ε dσ + ε \ ε g Σ \ ε g ε ∂n g ε ∂n g Bδ Brε Bδ Brε ∂Bδ ∂Brε ∂G +ρ2 G p dσ + o (1). (19) p ∂n g ε ∂Bδ By lemma 2.4 and (12) we get 13 ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",25.847821855999882,615,False,False,0.5008130081300813,0.6808988764044944,0.6912442396313364,0.33707865168539325,0.4531722054380664,445,217,
+text,Through_Stamp__110.tar_1705.08410.gz_main-honnappa-JAP17-final_8_ori,/kaggle/working/oprb_test/text/img/Through_Stamp__110.tar_1705.08410.gz_main-honnappa-JAP17-final_8_ori.jpg,/kaggle/working/oprb_test/text/gt/Through_Stamp__110.tar_1705.08410.gz_main-honnappa-JAP17-final_8_ori.txt,126138,Through_Stamp,N/A,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"Rare Events of Transitory Queues
+
+9
+
+offered load process (X^n(s), 0 ≤ s ≤ t), for each fixed t ∈ [0,1]. Finally, we prove an LDP for the workload process by applying the contraction principle to the LDP for the sample path (X^n(s), 0 ≤ s ≤ t), transformed through the Skorokhod regulator map Γ(·).
+
+3. An LDP for the offered load
+
+3.1. LDP for the ordered statistics process
+
+As a precursor to the LDP for the offered load process we prove one for the ordered statistics process (T^n(t), t ∈ [0,1]) := (T_i([nI]), t ∈ [0,1]) by leveraging the following well-known relation between the order statistics of uniform random variables and partial sums of unit mean exponential random variables:
+
+Proposition 3.1. Let 0 < T_(1) < T_(2) < … < T_(n) < 1 be the ordered statistics of independent and uniformly distributed random variables, and {ξ_j, 1 ≤ j ≤ n + 1} independent mean one exponential random variables. Then,
+
+{T_(j), 1 ≤ j ≤ n} ∼ {Z_j / Z_(n+1), 1 ≤ j ≤ n},
+
+where Z_j := Σ^(j)_(i=1) ξ_i.
+
+Proofs of this result can be found in [10, Lemma 8.9.1]. Now, consider the convex, continuous function I_t : [0,1] → R indexed by t ∈ [0,1],
+
+I_t(x) = t log(t/x) + (1-t) log((1-t)/(1-x)).
+
+Figure 1 depicts (3.2) for different index values t ∈ [0,1]. In Theorem 3.1 below we show that I_t is the good rate function of the LDP satisfied by the ordered statistics process. It is interesting to note that this function is also the rate function satisfied by a sequence of i.i.d. Bernoulli random variables with parameter t; see the citations in [8].
+
+Theorem 3.1. (LDP for the Ordered Statistics Process.) Fix t ∈ [0,1]. The ordered statistics process T_n(t) satisfies the LDP with good rate function (3.2).","Rare Events of Transitory Queues 9 ≤ ≤ ∈ oﬀered load process (Xn(s), 0 s t), for each ﬁxed t [0, 1]. Finally, we prove an LDP for the workload process by applying the contraction principle to the LDP for the ≤ ≤ sample path (Xn(s), 0 s t), transformed through the Skorokhod regulator map · Γ( ). 3. An LDP for the oﬀered load 3.1. LDP for the ordered statistics process As a precursor to the LDP for the oﬀered load process we prove one for the ordered ∈ ∈ statistics process (Tn(t), t [0, 1]) := (T (cid:98) (cid:99) , t [0, 1]) by leveraging the following ( nt ) well-known relation between the order statistics of uniform random variables and partial sums of unit mean exponential random variables: · · · Proposition 3.1. Let 0 < T < T < < T < 1 be the ordered statistics of (1) (2) (n) { ≤ ≤ } independent and uniformly distributed random variables, and ξ , 1 j n + 1 j independent mean one exponential random(cid:26)variables. Then, (cid:27) { ≤ ≤ } Z ≤ ≤ T , 1 j n =D j , 1 j n , (3.1) (j) Z (cid:80) n+1 where Z := j ξ . j i=1 i Proofs of this result can be found in [10, Lemma 8.9.1]. Now, consider the convex, → R ∈ continuous function I : [0, 1] i(cid:18)nde(cid:19)xed by t [0, 1(cid:18)], (cid:19) t − t − 1 t I (x) = t log + (1 t) log − . (3.2) t x 1 x ∈ Figure 1 depicts (3.2) for diﬀerent index values t [0, 1]. In Theorem 3.1 below we show that I is the good rate function of the LDP satisﬁed by the ordered statistics t process. It is interesting to note that this function is also the rate function satisﬁed by a sequence of i.i.d. Bernoulli random variables with parameter t; see the citations in [8]. ∈ Theorem 3.1. (LDP for the Ordered Statistics Process.) Fix t [0, 1]. The ordered statistics process T (t) satisﬁes the LDP with good rate function (3.2). n ##LTLine## ##LTLine## ##LTLine##",25.847821855999882,498,False,False,0.1720725673446949,0.3453038674033149,0.8745874587458746,0.7320441988950276,0.7969924812030074,362,303,
+nontext,Black_Ink__2p0pct__10.tar_1801.04078.gz_E1SpinFlip_sub_39_ori,/kaggle/working/oprb_test/nontext/img/Black_Ink__2p0pct__10.tar_1801.04078.gz_E1SpinFlip_sub_39_ori.jpg,/kaggle/working/oprb_test/nontext/gt/Black_Ink__2p0pct__10.tar_1801.04078.gz_E1SpinFlip_sub_39_ori.txt,126413,Black_Ink,2p0pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"FIG. 7: First-order exchange energy for the Mn·Mn complex: (a) diagonal and spin-flip contributions to the exchange energies compared with the high-spin exchange energy; the extremely small contribution of spin-flip exchange is evident; (b) the quality of the S2 approximation for the high-spin (undecaplet) Mn·Mn state; (c) comparison of the Heisenberg JAB parameters derived from SF-SAPT with existing theoretical and experimental data; note that only in the study of Buchachenko et al. [72] the JAB parameter is available as a function of R, whereas other data are provided for the respective equilibrium distances. For the experimental value of distance at which JAB is marked corresponds to the CCSD(T) 1Σ+ minimum obtained in Ref. [72].","· · · FIG. 7: First-order exchange energy for the Mn Mn complex: (a) diagonal and spin-ﬂip contributions to the exchange energies compared with the high-spin exchange energy; the extremely small contribution of spin-ﬂip exchange is evident; (b) the quality of the S2 · · · approximation for the high-spin (undecaplet) Mn Mn state; (c) comparison of the Heisenberg J parameters derived from SF-SAPT with existing theoretical and AB experimental data; note that only in the study of Buchachenko et al. [72] the J AB parameter is available as a function of R, whereas other data are provided for the respective equilibrium distances. For the experimental value, the distance at which J is AB marked corresponds to the CCSD(T) 1Σ+ minimum obtained in Ref. [72]. g 100000 E(10) E(10)exch,diag exch,1flip 10000 1000 100 (a) 1.1 1 (b) 0.9 0.8 0.7 5 0 −5 MCQDPT2 [65] ACPF [67] −10 experiment [70] −15 (c) −20 CASPT2 [66] SF−SAPT MRCI [69] −25 5 6 7 8 9 10 R [bohr] 40 ]1−mc[ ygrenE hcxe)01(E /)2S(hcxe)01(E ]1−mc[ J ##LTFigure## ##LTLine## ##LTLine##",25.884045740000147,172,False,False,0.3014354066985646,0.3954802259887006,0.9385964912280702,0.6045197740112994,0.7353951890034366,177,114,
+text,Black_Ink__2p0pct__100.tar_1408.1238.gz_Articolo_5.1.2_14_ori,/kaggle/working/oprb_test/text/img/Black_Ink__2p0pct__100.tar_1408.1238.gz_Articolo_5.1.2_14_ori.jpg,/kaggle/working/oprb_test/text/gt/Black_Ink__2p0pct__100.tar_1408.1238.gz_Articolo_5.1.2_14_ori.txt,126423,Black_Ink,2p0pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"Therefore, the dynamical system is now endowed with a ground state, corresponding to the minimum energy eigenvalue, and one can assume the Universe to dynamically relax into such a state. Furthermore, the minimum eigenvalue is negative and the dual dust field energy density is positive; thus it behaves as an ordinary dust field contribution.
+
+Let us now estimate the additional term in (51). By performing the Fourier transform of Mathieu functions it is possible to describe the eigenfunctions (57) and (58) in the coordinate representation. We consider only the Mathieu sine periodic functions, since the same estimate can be repeated for the cosine, and with odd index, since nothing changes for an even one. Hence, se2n+1 can be expanded as follows
+
+se2n+1(u,g)=∑∞m=0B2n+12m+1(g)sin[(2m+1)u],
+
+where B2n+12m+1(g) are Fourier coefficients for which
+
+∑∞m=0|B2n+12m+1|2=1,
+
+The normalized energy eigenstates |E2n+1⟩, for which ⟨μ|E2n+1⟩=˜λ˜2n+1, can thus be expanded in terms of |ρ⟩=eipρe/h|ρ⟩ as follows:
+
+|E2n+1⟩=1√2∑∞m=−∞(−)mB2n+12m+1|(2m+1)λ⟩.
+
+Higher powers of ρ can be regularized in polymer representation using the expression [39]
+
+sgn(ρ)√ρ+λ∗−√ρ−λ∗λ∗,
+
+which provides for 1/ρ2
+
+1ρ2→1λ∗4(√|ρ+λ∗|−√|ρ−λ∗|)4.
+
+Hence, the expectation value of the additional term in (51) on energy eigenstates reads
+
+k2φ2|1ρ2|E2n+1=∑∞m=0|B2n+12m+1|2(√|2m+2|−√|2m|)4≤k2φ2λ∗4∑∞m=0(√|2m+2|−√|2m|)4,
+
+where we used the condition (66). Let us note that
+
+(√n+1−√n−1)4<2n2∀n>1,
+
+and thus
+
+∑∞m=0(√|2m+2|−√|2m|)4<4+∑∞m=12(2m+1)2=2+∑∞m=02(2m+1)2=2+π24,
+
+such that for the expression (70) is","15 Therefore, the dynamical system is now endowed with a ground state, corresponding to the minimum energy eigenvalue, and one can assume the Universe to dynamically relax into such a state. Furthermore, the minimum eigenvalue is negative and the dual dust ﬁeld energy density is positive; thus it behaves as an ordinary dust ﬁeld contribution. Let us now estimate the additional term in (51). By performing the Fourier transform of Mathieu functions it is possible to describe the eigenfunctions (57) and (58) in the coordinate representation. We consider only the Mathieu sine periodic functions, since the same estimate can be repeated for the cosine, and with odd index, since nothing changes for an even one. Hence, se can be expanded as follows X 2n+1 ∞ se2n+1 (u, g) = B22mn++11 (g) sin[(2m + 1)u], , (65) m=0 where B22mn++11 (g) are Fourier coeﬃcients fXor which ∞ |B22mn++11|2 = 1. (66) m=0 The normalized energy eigenstates | i, for which h | i = ˜ , can thus be expanded in terms of |ρi = eiρpρ/(cid:126)|pρi as follows: E2n+1 pρ E2n+1 ζ2pnol+1 X 1 +∞ |E2n+1i = √2 m=−∞(−)m B|22nm++11| |(2m + 1)λ?i. (67) Inverse powers of can be regularized in polymer representation using the expression [39] ρ (cid:16)p p (cid:17) p (cid:92) sgn ( ) 1 ρ → | + | − | − | (68) | | ρ λ ρ λ , ρ λ? ? ? which provides for 1 2 /ρ c (cid:16)p p (cid:17) 1 → 1 | | − | − | 4 + (69) ρ λ ρ λ . ρ2 λ4 ? ? ? H*ence, th(cid:12)e ex(cid:12)pectati+on value of the additional term in (51) on energy eigenstates reads (cid:12)c(cid:12) X (cid:16)p p (cid:17) X (cid:16)p p (cid:17) (cid:12) (cid:12) (cid:12) (cid:12) kφ2 E2n+1 (cid:12)ρ12 (cid:12) E2n+1 = kλφ22 ∞ |B22mn++11|2 |2m + 2| − |2m| 4 ≤ kλφ22 ∞ |2m + 2| − |2m| 4 , ? m=0 ? m=0 (70) where we used the condition (66). Let us note that (cid:0) (cid:1) √ √ 2 + 1 − − 1 4 ∀ 1 (71) n n < n > , 2 n and thus X (cid:16)p p (cid:17) X X ∞ ∞ ∞ |2 + 2| − |2 | 4 4 + 2 = 2 + 2 = 2 + π2 (72) m m < (2 + 1)2 (2 + 1)2 4 , m m m=0 m=1 m=0 such that for the expression (70) one has ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",25.884045740000147,600,False,False,0.4098432055749129,0.5821917808219178,0.8985507246376812,0.4246575342465753,0.5767441860465116,438,207,
+text,Through_Stamp__111.tar_1409.0391.gz_estimaing_the_mixed_effects_state_space_model_12_ori,/kaggle/working/oprb_test/text/img/Through_Stamp__111.tar_1409.0391.gz_estimaing_the_mixed_effects_state_space_model_12_ori.jpg,/kaggle/working/oprb_test/text/gt/Through_Stamp__111.tar_1409.0391.gz_estimaing_the_mixed_effects_state_space_model_12_ori.txt,126768,Through_Stamp,N/A,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"Consequently we have
+
+\begin{equation}
+\left.\frac{\partial \log L(\Delta|y_{1:T})}{\partial \Delta}\right|_{\Delta=\Delta^{*}} = \left.\frac{\partial}{\partial \Delta} \tilde{E}\left[\log f(\boldsymbol{\theta},x_{1:T},y_{1:T}|\Delta)\right]\right|_{\Delta=\Delta^{*}}.
+\tag{29}
+\end{equation}
+
+Note the expectation in the right-hand side has the same form as the intermediate quantity of EM algorithm in the previous section. And so substituting (20) into (29) we get
+
+\begin{align}
+\left.\frac{\partial \log L(\Delta|y_{1:T})}{\partial a}\right|_{\Delta=\Delta^{*}} &= \sum_{i=1}^{m} \psi_i^T D(\delta^*)^{-1} b_{i:T}, \\
+\left.\frac{\partial \log L(\Delta|y_{1:T})}{\partial \delta_j}\right|_{\Delta=\Delta^{*}} &= -\frac{1}{2} \sum_{i=1}^{m} \text{tr}\left[D(\delta^*)^{-1} \frac{\partial D(\delta^*)}{\partial \delta_j}\right. \\
+&\quad - D(\delta^*)^{-1} \left\{b_{j:T} b_{i:T}^T + \text{Var}(b_i|y_{1:T},\Delta^*)\right\} D(\delta^*)^{-1} \frac{\partial D(\delta^*)}{\partial \delta_j} \Bigg] \\
+&\quad + \frac{1}{2} \sum_{i=1}^{T} \text{tr}\left[\tilde{E}\left(e_i(\boldsymbol{\theta}) e_i(\boldsymbol{\theta})^T - D_i(\boldsymbol{\theta})\right) \frac{\partial \tilde{K}(\delta^*)}{\partial \delta_j}\right] \\
+&\quad + \frac{1}{2} \sum_{i=1}^{T} \text{tr}\left[\tilde{E}\left(r_{i-1}(\boldsymbol{\theta}) r_{i-1}(\boldsymbol{\theta})^T - \tilde{N}_{i-1}(\boldsymbol{\theta})\right) \frac{\partial \tilde{Q}(\delta^*)}{\partial \delta_j}\right]
+\end{align}
+
+Inspection of the score vector (30)~(31) shows that in order to evaluate the score vector in present value $\Delta^*$, we need (1) a single pass of Kalman filter and smoother, (2) to run an MCMC algorithm to get the random samples $\boldsymbol{\theta}_j^{(j)} (j=1,\cdots,M)$ from $f(\boldsymbol{\theta}|y_{1:T},\Delta^*)$. These calculations can be carried out readily. It is interesting to compare this result with the existed results for the fixed-effects state space models. Engle and Watson (1981) had constructed a set of filters for computing the score vector analytically. However, as pointed out by Koopman and Shephard (1992), this approach is cumbersome, difficult to program and typically much more expensive to use than numerically differentiating the likelihood. Koopman and Shephard (1992) and Koopman (1993) also obtained an analytical expression for the score vector. But those expressions are only feasible for the variance components and the scores for the parameters in observational matrix and state transition matrix should be computed by numerically differentiating. On the contrary, the exact expressions of score vectors given in (30)~(31) not only can be used to compute the scores for variance components but also can be used to compute the scores for fixed effects.","Consequently we have (cid:12) (cid:12) (cid:12) (cid:12) (cid:12) (cid:12) | ∂ logL∂(∆∆ y1:t) = ∂∂∆ E˜ [log f(θ,x1:T,y1:T|∆)] ∆=∆(cid:63) . (29) ∆=∆(cid:63) Note the expectation in the right-hand side has the same form as the intermediate quantity of EM algorithm in the previous section. And so substituting (20) into (29) we get (cid:12) (cid:12) (cid:12) (cid:12) | ∂ logL∂(a∆ y1:T)(cid:12)(cid:12)(cid:12) = ∑m ψiTD((cid:20)δ(cid:63))−1bi|T, (30) (cid:12)∆=∆(cid:63) i=1 | ∂ logL(∆ y1:T) = −1 ∑m tr D(cid:110)(δ(cid:63))−1 ∂D(δ(cid:63)) (cid:111) (cid:21)(31) ∂δ 2 ∂δ j ∆=∆(cid:63) i=1 j − −(cid:20) | (cid:21) − ∂D(δ(cid:63)) D(δ(cid:63)) 1 (cid:8)bi|TbTi|T +Var(bi y1:T,(cid:9)∆(cid:63)) D(δ(cid:63)) 1 ∂δ j +12 ∑T tr(cid:20)E˜ (cid:8)et(θ)et(θ)T −Dt(θ) ∂R∂˜(δδ(cid:9)(cid:63)) (cid:21) t=1 j +12 ∑T tr E˜ rt−1(θ)rt−1(θ)T −Nt−1(θ) ∂Q∂˜(δδ(cid:63)) t=1 j ∼ Inspection of the score vector (30) (31) shows that in order to evaluate the score vector in present value ∆(cid:63), we need (1) a single pass of Kalman ﬁlter and smoother, (2) to run a MCMC algorithm to get the random samples θt(j)(j = 1,··· ,M) from f(θ|y1:t,∆(cid:63)). These calculation can be carried out readily. It is interesting to compare this result with the existed results for the ﬁxed-effects state space models. Engle and Watson (1981) had constructed a set of ﬁlter for computing the score vector analytically. However, as pointed out by Koopman and Shephard (1992), this approach is cumbersome, difﬁcult to program and typically much more expensive to use than numerically differentiating the likelihood. Koopman and Shephard (1992) and Koopman (1993) also obtained an analytical expression for the score vector. But those expressions are only feasible for the variance components and the scores for the parameters in observational matrix and state transition matrix should be computed by numerically differentiating. On the contrary ∼ the exact expressions of score vectors given in (30) (31) not only can be used to compute the scores for variance components but also can be used to compute the scores for ﬁxed effects 13 ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",38.918531962499856,885,False,False,0.5709807433945365,0.3522388059701492,0.725752508361204,0.6477611940298508,0.6845425867507887,335,299,
+text,"Sim__110.tar_1507.04765.gz_Pentram_map_in_G_n,mn_June23_24_ori","/kaggle/working/oprb_test/text/img/Sim__110.tar_1507.04765.gz_Pentram_map_in_G_n,mn_June23_24_ori.jpg","/kaggle/working/oprb_test/text/gt/Sim__110.tar_1507.04765.gz_Pentram_map_in_G_n,mn_June23_24_ori.txt",126842,Sim,N/A,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"previous case, the factors $d_k$ are determined by the normalization of $B_k=\Pi_m(e_k^0)$ as in (7), and since $c_k^0$ are invariant under the scaling, so will $d_k$. 
+
+Since $q_k$, $q_{k-1}$ are uniquely determined by equations of the form (11) and (12) for $e_{k-m}^{m-1}$, and by their determinants. Since $e_{k-j}^{m-1}=e_{k-m+1}^{m-1}e_{k-m+2}^{m-1}\ldots e_{N+k-m}^{m-1}$ is homogeneous, equations (11)(12) are scaling invariant. Furthermore, $\det q_k=\det d_k^{-1}\delta_k$ and both $\delta_k$ and $\det d_k$ are scaling invariant, so is $\det q_k$. Therefore, $q_k$ are scaling invariant and so are $\lambda_k$.
+
+As in the even dimensional case, this theorem allows us to define the Lax representation for the map $T:\mathcal{P}_N\to\mathcal{P}_N$. Indeed, if we define
+
+$$Q_k(\mu)=\begin{pmatrix}
+O_n&O_n&O_n&\ldots&O_n&O_n&a_k^0\\
+I_n&O_n&O_n&\ldots&O_n&O_n&\mu^{-1}a_k^2\\
+O_n&I_n&O_n&\ldots&O_n&O_n&\mu^{-1}a_k^4\\
+O_n&O_n&I_n&\ldots&O_n&O_n&\mu^{-1+\frac{1}{2}}a_k^6\\
+\vdots&\ddots&\ddots&\vdots&\vdots&\vdots&\vdots\\
+O_n&O_n&\ldots&O_n&I_n&O_n&\mu^{-1+\frac{1}{2}}a_k^{2s-1}\\
+O_n&O_n&\ldots&O_n&O_n&I_n&\mu a_k^{2s}
+\end{pmatrix},$$
+
+then we can define
+
+$$N_k(\mu)=(\mathbf{r}_k(\mu),R_k(\mu)\mathbf{r}_{k+1},R_{k+1}(\mu)\mathbf{r}_{k+2}(\mu),\ldots,R_{k+m-2}(\mu)\mathbf{r}_{k+m-1}(\mu)),$$
+
+where
+
+$$\mathbf{r}_k(\mu)=\begin{pmatrix}
+a_k^0\\
+O_n\\
+\mu^{\frac{1}{2}}a_k^2\\
+O_n\\
+\mu^{\frac{3}{2}}a_k^4\\
+\vdots\\
+O_n\\
+\mu a_k^{2s}
+\end{pmatrix},$$
+
+and $R_{k+r}(\mu)=Q_k(\mu)Q_{k+1}(\mu)\ldots Q_{k+r}(\mu)$. The compatibility condition of the system
+
+$$\rho_{k+1}=\rho_kQ_k(\mu),\quad T(\rho_k)=\rho_kN_k(\mu),$$
+
+will be given by
+
+$$T(Q_k(\mu))=N_k(\mu)^{-1}\Lambda_k^{-1}Q_k(\mu)\Lambda_nN_k(\mu).$$
+
+Equation (52) is independent from $\mu$ since $T$ is defined by its last column, and it is preserved by the scaling, while the rest of the entries are zero or $I_n$, and hence independent from $\mu$. Hence, this system is a standard Lax representation for the Pentagram map on Grassmannian in the case $m=2s+1$, which can also be used as usual to generate invariants of the map. With new scaling, theorem 8 is also true in the case when $m$ is odd.
+
+Acknowledgements: This paper is supported by Marí Beffa's NSF grant DMS #1405722, by Felipe's CONACYT grant #222870, and by the hospitality of the University of Wisconsin-Madison during Felipe's sabbatical year. R. Felipe was also supported by the Sistema de ayudas a proyectos de investigación en el extranjero, CONACyT primera convocatoria 2014.","previous case, the factors d are determined by the normalization of B = Π (c0) as k k m k in (7), and since c0 are invariant under the scaling, so will d . k k Finally, q are uniquely determined by equations of the form (11) and (12) for − k − − − cm 1, and by their determinants. Since ck = cm− 1 cm− 1 . . . cm 1− is homo- k i,j k m+1 k m+1 N+k m − geneous, equations (11)-(12) are scaling invariant. Furthermore, det q = det d 1δ k k k and both δ and det d are scaling invariant, so is det q . Therefore, q are scaling k k k k invariant and so are λ . k As in the even dimensional case, this theorem allows us to deﬁne the Lax repre-  P → P  sentation for the map T : . Indeed, if we deﬁne N N     O O O . . . O O a0   n n n n n −k   I O O . . . O O µ 1a1   n n n n n k  On In On . . . On On −µ1s a2k  Qk(µ) = On On In . . . On On µ 1+1s a3k  , ... ... ... ... ... ... ... − − − On On . . . On In On µ 1+ss1 a2ks 1 O O . . . O O I µa2s n n n n n k then we can deﬁne Nk(µ) = (rk(µ), Rk(µ)rk+1, Rk+1(µ)rk+2(µ), . . . , Rk+m−2(µ)rk+m−1(µ)), where      a0   r   O   n  µ1s a2r  O   n  rk(µ) = µ2s a4r , . . . O n µas k and R (µ) = Q (µ)Q (µ) . . . Q (µ). The compatibility condition of the system k+r k k+1 k+r ρ = ρ Q (µ), T(ρ ) = ρ N (µ), k+1 k k k k k will be given by − − T(Q (µ)) = N (µ) 1Λ 1Q (µ)Λ N (µ). (52) k k k k n k Equation (52) must be independent from µ since T is deﬁned by its last column, and it is preserved by the scaling, while the rest of the entries are zero or I , and n hence independent from µ. Hence, this system is a standard Lax representation for the Pentagram map on Grassmannian in the case m = 2s + 1, which can also be used as usual to generate invariants of the map. With this new scaling, theorem 8 is also true in the case when m is odd. Acknowledgements: This paper is supported by Mar´ı Beﬀa’s NSF grant DMS #1405722, by Felipe’s CONACYT grant #222870, and by the hospitality of the Uni- versity of Wisconsin-Madison during Felipe’s sabbatical year. R. Felipe was also supported by the Sistema de ayudas para an˜os sab´aticos en el extranjero, CONACYT primera convocatoria 2014. 25 ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",38.918531962499856,1002,False,False,0.47977132805628847,0.599250936329588,0.7615658362989324,0.40074906367041196,0.5251533742331289,534,281,
+text,Black_Ink__1p0pct__10.tar_1401.6535.gz_Singular-like_II_9_ori,/kaggle/working/oprb_test/text/img/Black_Ink__1p0pct__10.tar_1401.6535.gz_Singular-like_II_9_ori.jpg,/kaggle/working/oprb_test/text/gt/Black_Ink__1p0pct__10.tar_1401.6535.gz_Singular-like_II_9_ori.txt,126844,Black_Ink,1p0pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"10
+SHAHRAM MOHSENIPOUR
+
+(14)
+\[
+\prod_{1 \leq i \leq e'}\left[Y_i\right]^r \times\left[F(\bigcup_{1 \leq i < \theta}Y_{e'+i})\right]^{r,f'} \subset S,
+\]
+
+where \(f' = s - e'\).
+
+Our strategy to define \(Y_i\) will be as follows: we first define sets \(Y_i^*\) such that they satisfy the relations \(\underline{11}\), \(\underline{12}\), \(\underline{13}\). Then by the support of Lemma 3.3 we will find \(Y_i \in (Y_i^*)^\bullet\) which satisfies \(\underline{14}\). Obviously \(Y_i\) will automatically satisfy \(\underline{11}\), \(\underline{12}\), \(\underline{13}\), \(\underline{14}\).
+
+For \(1 \leq i \leq e\), let \(Y_i^* = X_i\) and for \(e < i < d\), let \(Y_i^* = X_{k_{i-e}}\). Also for \(i < \theta\), let \(Y_{e+i}^* = Z_{g(h(i))}\). The corresponding relations \(\underline{12}\), \(\underline{11}\) hold for \(Y_i^*\) because
+
+\begin{align*}
+Y_i^* &= X_i \in [F^{-1}(\gamma_i)]^{\mu_i} = [F^{-1}(\beta_i)]^{\mu_i}, \quad \text{for } 1 \leq i \leq e. \\
+Y_i^* &= X_{k_{i-e}} \in [F^{-1}(\gamma_{k_{i-e}})]^{\mu_i} = [F^{-1}(\beta_i)]^{\mu_i}, \quad \text{for } e < i < e'. \\
+Y_{e+i}^* &= Z_{g(h(i))} \subset X_{g(h(i))} \subset F^{-1}(\gamma_{g(h(i))}) = F^{-1}(\beta_{e+i}) , \quad \text{for } i < \theta.
+\end{align*}
+
+Note that since \(h\colon \theta \longrightarrow \theta\) is a strictly increasing function, then we have \(h(i) \geq i\) for each \(i < \theta\), hence for \(i < \theta\):
+
+\[ |Y_{e+i}^*| = |Z_{g(h(i))}| \geq |Z_{g(i)}| \geq \pi_+^+, \]
+
+So \(\sup\left\{|Y_{e+i}^*|; i < \theta\right\} = \theta\). Also \(|Y_e^*| \geq \pi_0^+ > \pi_0 \geq \mu_{e'}\). Of course this will not cause a problem since we can easily replace \(Y_e^*\) by each one of its subsets of cardinality \(\mu_{e'}\). Also it is not hard to see that
+
+(15)
+
+\[
+\prod_{1 \leq i \leq e'}\left[Y_i^*\right]^r \times\left[F(\bigcup_{1 \leq i < \theta}Y_{e'+i}^*)\right]^{r,f'} \subset S.
+\]
+
+[Why? Observe that
+
+\[
+\prod_{1 \leq i \leq e'}\left[Y_i^*\right]^r \times\left[F(\bigcup_{1 \leq i < \theta}Y_{e'+i}^*)\right]^{r,f'} = \prod_{1 \leq i \leq e}\left[Y_i^*\right]^r \times \prod_{e < i \leq e'}\left[Y_i^*\right]^r \times\left[F(\bigcup_{1 \leq i < \theta}Y_{e'+i}^*)\right]^{r,f'}.
+\]
+
+The right side of the above equality can be rewritten as
+
+\[
+\prod_{1 \leq i \leq e}\left[X_i\right]^r \times \prod_{e < i < e'}\left[X_{k_{i-e}}\right]^r \times\left[Z_{g(h(0))}\right]^r \times\left[F(\bigcup_{1 \leq i < \theta}Z_{g(h(i))})\right]^{r,f'}
+\]
+
+which is a subset of
+
+\[
+\textbf{(✿)} \prod_{1 \leq i \leq e}\left[X_i\right]^r \times \prod_{e < i < e'}\left[X_{k_{i-e}}\right]^r \times\left[X_{g(h(0))}\right]^r \times\left[F(\bigcup_{1 \leq i < \theta}X_{g(h(i))})\right]^{r,f'}
+\]
+
+But we have \((d-1)+1+f' = f\) and for \(i < \theta\)
+
+\[ e < k_1 < \cdots < k_{d-1} < g(h(0)) < g(h(1)) < \cdots < g(h(i)) < \cdots \]
+
+so we deduce that \textbf{(✿)} is contained in
+
+\[
+\prod_{1 \leq i \leq e}\left[X_i\right]^r \times \left[F(\bigcup_{1 \leq i < \theta}X_{e+i})\right]^{r,f'}
+\]","10 SHAHRAM MOHSENIPOUR (cid:89) (cid:2) (cid:3) (cid:2) (cid:91) (cid:3) (cid:48) × | ⊂ (cid:48) r r,f (14) Y F ( Y (cid:48) ) S , i e +i ≤ ≤ (cid:48) ≤ 1 i e 1 i<θ (cid:48) − (cid:48) where f = s e . ∗ Our strategy to deﬁne Y will be as follows: we ﬁrst deﬁne sets Y such that they satisfy the i i ∈ ∗ •• relations (11), (12), (13). Then by the support of Lemma 3.3 we will ﬁnd Y (Y ) which satisfy i i (14). Obviously Y will automatically satisfy (11), (12), (13). ≤ ≤ i ∗ (cid:48) ∗ ∗ For 1 i e, let Yi = Xi and for e < i < e , ∗let Yi = Xki−e. Also for i < θ, let Ye(cid:48)+i = Zg(h(i)). The corresponding relations (12), (11) hold for Y because i ∗ ∈ − − ≤ ≤ Yi = Xi [F 1(γi)]µi = [F 1(βi)]µi, for 1 i e. ∗ ∈ − − (cid:48) Yi = Xki−e [F 1(γki−e)]µi = [F 1(βi)]µi, for e < i < e . ∗ ⊂ ⊂ − − Y (cid:48) = Z X F 1(γ ) = F 1(β (cid:48) ), for i < θ. e +i g(h(i)) g(h(i)) g(h(i)) e +i −→ ≥ Note that since h: θ θ is a strictly increasing function, then we have h(i) i for each i < θ, hence for i < θ: (cid:8) (cid:9) | ∗ | | | ≥ | | ≥ Y (cid:48) = Z Z π+, e +i g(h(i)) g(i) i | ∗ | | ∗| ≥ ≥ So sup Ye(cid:48)+i ; i < θ =∗θ. Also Ye(cid:48) π0+ > π0 µe(cid:48). Of course this will not cause a problem since we can easily replace Ye(cid:48) by each(cid:89)one(cid:2)of (cid:3)its su(cid:2)bsets(cid:91)of cardina(cid:3)lity µe(cid:48). Also it is not hard to see that (cid:48) ∗ × | ∗ ⊂ r r,f (15) Y F ( Y (cid:48) ) S. i e +i ≤ ≤ (cid:48) ≤ 1 i e 1 i<θ (cid:89) (cid:2) (cid:3) (cid:2) (cid:91) (cid:3) (cid:89) (cid:2) (cid:3) (cid:89) (cid:2) (cid:3) (cid:2) (cid:91) (cid:3) [Why? Observe that (cid:48) (cid:48) ∗ × | ∗ ∗ × ∗ × | ∗ r r,f r r r,f Y F ( Y (cid:48) ) = Y Y F ( Y (cid:48) ) . i e +i i i e +i ≤ ≤ (cid:48) ≤ ≤ ≤ ≤ (cid:48) ≤ 1 i e 1 i<θ 1 i e e<i e 1 i<θ (cid:89) (cid:2) (cid:3) (cid:89) (cid:2) (cid:3) (cid:2) (cid:3) (cid:2) (cid:91) (cid:3) The right side of the above equality can be rewritten as (cid:48) × × × | r r r r,f ≤ ≤ Xi (cid:48) Xki−e Zg(h(0)) F ( ≤ Zg(h(i))) 1 i e e<i<e 1 i<θ (cid:89) (cid:2) (cid:3) (cid:89) (cid:2) (cid:3) (cid:2) (cid:3) (cid:2) (cid:91) (cid:3) which is a subset of (cid:48) ♣ × × × | r r r r,f ( ) ≤ ≤ Xi (cid:48) Xki−e Xg(h(0)) F ( ≤ Xg(h(i))) 1 i e e<i<e 1 i<θ − (cid:48) But we have (d 1) + 1 + f = f and for i < θ · · · · · · · · · e < k < < k − < g(h(0)) < g(h(1)) < < g(h(i)) < 1 d 1 ♣ (cid:89) (cid:2) (cid:3) (cid:2) (cid:91) (cid:3) so we deduce that ( ) is contained in × | r r,f X F ( X ) i e+i ≤ ≤ ≤ 1 i e 1 i<θ",54.33375454850011,1272,False,False,0.7778672032193159,0.7254237288135593,0.4659949622166247,0.3135593220338983,0.37487335359675783,590,397,
+text,Sim__110.tar_1408.7010.gz_Wishart_20140828_27_ori,/kaggle/working/oprb_test/text/img/Sim__110.tar_1408.7010.gz_Wishart_20140828_27_ori.jpg,/kaggle/working/oprb_test/text/gt/Sim__110.tar_1408.7010.gz_Wishart_20140828_27_ori.txt,126921,Sim,N/A,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"28
+LONG TERM OPTIMAL INVESTMENT IN MATRIX VALUED FACTOR MODELS
+
+(B.5)
+\begin{equation}
+\sum_{i,j,k,l=1}^{d}A_{(ij),(kl)}D_{(ij),(kl)}v=0,
+\end{equation}
+
+\begin{equation}
+\sum_{i,j=1}^{d}\bar{b}_{ij}D_{(ij)}v=\mathrm{Tr}\left(x\left(K'M+MK-q\zeta'\nu' \Lambda'M-qM\Lambda\rho'\zeta\right)\right)+\mathrm{Tr}\left(LL'M\right),
+\end{equation}
+
+where we have used repeatedly that \(M,X\) are symmetric and that \(\mathrm{Tr}(ABC)=\mathrm{Tr}(BCA)=\mathrm{Tr}(CAB)\) for matrices \(A,B,C\). When \(d\leq n\), it follows that \(\Theta(x)=\mathbbm{1}_d\) and \(\bar{A}\) from (B.4) simplifies to
+
+\begin{equation}
+\bar{A}_{(ij),(kl)}(x)=x_{ik}\left(\Lambda\Lambda'-q\Lambda\rho\bar{\rho}'\Lambda'\right)_{jl}+x_{il}\left(\Lambda\Lambda'-q\Lambda\rho\bar{\rho}'\Lambda'\right)_{jk}
+\end{equation}
+
+\begin{equation}
++x_{jk}\left(\Lambda\Lambda'-q\Lambda\rho\bar{\rho}'\Lambda'\right)_{il}+x_{jl}\left(\Lambda\Lambda'-q\Lambda\rho\bar{\rho}'\Lambda'\right)_{ik},
+\end{equation}
+
+and hence using the symmetry for \(\Lambda\Lambda'-q\Lambda\rho\bar{\rho}'\Lambda'\):
+
+\begin{equation}
+\frac{1}{2}\sum_{i,j,k,l=1}^{d}\bar{A}_{(ij),(kl)}D_{(ij)}vD_{(kl)}v=2\mathrm{Tr}\left(x\left(M\Lambda(1-q\rho\bar{\rho}'\Lambda'M)\right)\right).
+\end{equation}
+
+Therefore, (B.1) follows using (B.3), (B.4), (B.6) and the definition of \(\widetilde{\mathfrak{F}}\) in (2.18). When \(d>n\):
+
+\begin{equation}
+\sqrt{x}\Theta(x)\sqrt{x}=\sqrt{x}\left(\sigma'\Sigma^{-1}\sigma\right)(x)\sqrt{x}=x\zeta'\left(\zeta x\zeta'\right)^{-1}\zeta x,
+\end{equation}
+
+therefore, using (B.4) it follows that
+
+\begin{equation}
+\frac{1}{2}\sum_{i,j,k,l=1}^{d}\bar{A}_{(ij),(kl)}D_{(ij)}vD_{(kl)}v=2\mathrm{Tr}\left(xM\Lambda\Lambda'M\right)-2q\mathrm{Tr}\left(x\zeta'\left(\zeta x\zeta'\right)^{-1}\zeta xM\Lambda\rho\bar{\rho}'\Lambda'M\right).
+\end{equation}
+
+(B.2) now follows from (B.3), (B.5) and (B.7).
+
+Proof of Proposition 3.3. Using Lemma B.1 it follows for \(d\leq n\) that if \(M\) solves (3.3) then \(\lambda=\lambda\) with \(\lambda=\mathrm{Tr}(LL'M)+pr_0\). Now, with \(D=-M\), (3.3) takes the form
+
+\begin{equation}
+D\left(2\Lambda(1-q\rho\bar{\rho}')\Lambda'\right)D-\left(q\Lambda\rho\nu'\zeta\right)-(K-q\Lambda\rho\bar{\rho}'\zeta)'D-\frac{1}{2}\left(-p(r_1+r_1')+q\zeta'\nu'\zeta\right)=0.
+\end{equation}
+
+Since the eigenvalues of \(\rho\bar{\rho}'\) are \(\rho'\rho\) and 0, then
+
+\begin{equation}
+2\Lambda(1-q\rho\bar{\rho}')\Lambda'\geq 2(1-q\rho'\rho)\Lambda\Lambda'>0.
+\end{equation}
+
+Furthermore, by assumption \(-p(r_1+r_1')+q\zeta'\nu'\zeta>0\). Thus, the Riccati equation takes the form
+
+\begin{equation}
+DBB'D-DA-\mathbf{A}'D-\mathbf{CC}'=0,
+\end{equation}","28 LONG TERM OPTIMAL INVESTMENT IN MATRIX VALUED FACTOR MODELS (cid:88) d A D v = 0, (cid:88) (ij),(kl) (ij(cid:0)),(k(cid:0)l) (cid:1)(cid:1) (cid:0) (cid:1) i,j,k,l=1 (B.5) d (cid:48) − (cid:48) (cid:48) (cid:48) − (cid:48) (cid:48) ¯b D v = Tr x K M + MK qζ νρ Λ M qMΛρν ζ + Tr LL M , ij (ij) i,j=1 where we have used repeatedly that M, X are symmetric and that Tr (ABC) = Tr (BCA) = ≤ Tr (CAB) for matrices A, B, C. Wh(cid:0)en d n, it fol(cid:1)lows tha(cid:0)t Θ(x) = 1 and(cid:1) A¯ from (B.4) simpliﬁes d to (cid:0) (cid:1) (cid:0) (cid:1) (cid:48) − (cid:48) (cid:48) (cid:48) − (cid:48) (cid:48) A¯ (x) =x ΛΛ qΛρρ Λ + x ΛΛ qΛρρ Λ (ij),(kl) ik jl il jk (cid:48) − (cid:48) (cid:48) (cid:48) − (cid:48) (cid:48) + x ΛΛ qΛρρ Λ + x ΛΛ qΛρρ Λ , jk il jl ik (cid:48) − (cid:48) (cid:48) and hence using the symmetry for ΛΛ qΛρρ Λ : (cid:88) (cid:0) (cid:0) (cid:1)(cid:1) d 1 − (cid:48) (cid:48) (B.6) A¯ D vD v = 2Tr x MΛ(1 qρρ Λ M) . 2 (ij),(kl) (ij) (kl) i,j,k,l=1 (cid:0) (cid:1) (cid:0) (cid:1) Therefore, (B.1) follows using (B.3), (B.5), (B.6) and the deﬁnition of F in (2.18). When d > n: √ √ √ √ (cid:48) − (cid:48) (cid:48) − xΘ(x) x = x σ Σ 1σ (x) x = xζ ζxζ 1 ζx, thus, using (B.4) it follows that (cid:88) (cid:0) (cid:1) (cid:16) (cid:0) (cid:1) (cid:17) 1 d (cid:48) − (cid:48) (cid:48) − (cid:48) (cid:48) (B.7) A¯ D vD v = 2Tr xMΛΛ M 2qTr xζ ζxζ 1 ζxMΛρρ Λ M . 2 (ij),(kl) (ij) (kl) i,j,k,l=1 (cid:3) (B.2) now follows from (B.3), (B.5) and (B.7). ≤ Proof of Proposition 3.3. Using Lemma B.1 it follows for d n that if M solves (3.3) then F[v] = λ (cid:0) (cid:48) (cid:1) − (cid:0) (cid:1) with λ = Tr (LL M) + pr . Now, with D = M, (3.3) takes the form 0 − (cid:48) (cid:48) − − (cid:48) − − (cid:48) (cid:48) − 1 − (cid:48) (cid:48) (cid:48) D 2Λ(1 qρρ )Λ D D(K qΛρν ζ) (K qΛρν ζ) D p(r + r ) + qζ νν ζ = 0. 2 1 1 (cid:48) (cid:48) Since the eigenvalues of ρρ are ρ ρ and 0, then − (cid:48) (cid:48) ≥ − (cid:48) (cid:48) 2Λ(1 qρρ )Λ 2(1 qρ ρ)ΛΛ > 0. − (cid:48) (cid:48) (cid:48) Furthermore, by assumption p(r + r ) + qζ νν ζ > 0. Thus, the Riccati equation takes the form 1 1 (cid:48) − − (cid:48) − (cid:48) (B.8) DBB D DA A D CC = 0, ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",54.33375454850011,1091,False,False,0.8288770053475936,0.7816593886462883,0.6211180124223602,0.2183406113537118,0.3231017770597739,458,161,
+nontext,White_Burnt__2p0pct__102.tar_1804.05082.gz_main_19_ori,/kaggle/working/oprb_test/nontext/img/White_Burnt__2p0pct__102.tar_1804.05082.gz_main_19_ori.jpg,/kaggle/working/oprb_test/nontext/gt/White_Burnt__2p0pct__102.tar_1804.05082.gz_main_19_ori.txt,127143,White_Burnt,2p0pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"figure 2: Graphs of eq. (3.7), eq. (3.8) and eq. (3.9).
+
+classes are to the left of the line (s_{r-1}, t) = 3 and on the upper half-plane, and consequently also above the line y = 0.
+
+Thus, v_{r-1} is the first class in the orbit of v_r and Φ_± both consist of one spherical twist.
+Proof of proposition 3.1. We shall let m be sufficiently large, then by lemma 3.10 we have a path γ := {σ_{H, H'}[t : ∞ → 0]} for H = c + mf and some suitable u such that it passes through W_i, 1 ≤ i ≤ r in decreasing order and at generic points of the walls. Let γ(t_i) denotes the point when γ meets W_i.
+
+By proposition 3.11, W_1 is the first totally semistable wall for v_1. Thus a generic stable object in the moduli M_{γ(t)}(v_1), for t > t_1, is of the form I_Z(c + nf), since it is stable at large volume limit.
+
+Then according to O'Grady's result and proposition 3.2, the wall-hitting derived equivalence at W_i is the unique extension
+
+0 → S_{i-1} → E_i → E_{i-1} → 0.
+
+In particular, a generic E_i is stable for t_i < t < ∞. That is, W_i is the first totally semistable wall of v_i along γ, for all i ≥ 1.
+Remarks on strange duality for elliptic K3.
+
+In ?? , we prove proposition 1.8. In ?? , we use wall-crossing and theorem 1.5 to give two examples of strange duality for an elliptic K3 surface.","Figure 2: Graphs of eq. (3.7),eq. (3.8) and eq. (3.9). classes are to the left of the line (s − , t) = 3 and on the upper half-plane, and consequently r 1 also above the line (v − , t) = 0. r 1 Thus, v − is the minimal class in the orbit of v and Φ± both consist of one spherical r 1 r twist. Proof of proposition 3.1. We shall let m be suﬃciently large, then by lemma 3.10 we have { | ∞ → } a path γ := σ t : 0 for H = c + mf and some suitable u such that it passes W u≤H,tH≤ through , 1 i r in decreasing order and at generic points of the walls. Let γ(t ) i W i denotes the point when γ meets . W i By proposition 3.11, is the ﬁrst totally semistable wall for v . Thus a generic stable 1 1 object in the moduli M (v ), for t > t , is of the form I (c + nf), since it is stable at γ(t) 1 1 Z large volume limit. Then according to O’Grady’s result and proposition 3.2, the wall-hitting derived equiv- W alence at is the unique extension i → S → → → 0 − E E − 0. i 1 i i 1 ∞ W In particular, a generic E is stable for t < t < . That is, is the ﬁrst totally semistable i ≥ i i wall of v along γ, for all i 1. i 4 Remarks on strange duality for elliptic K3. In ?? , we prove proposition 1.8. In ?? , we use wall-crossing and theorem 1.5 to give two examples of strange duality for an elliptic K3 surface. 20 ##LTFigure## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",26.386902091000138,409,False,False,0.20851063829787234,0.3269230769230769,0.875,0.717948717948718,0.7887323943661971,312,256,
+text,White_Whitener__2p0pct__105.tar_1705.06133.gz_RayleighNNM_arxive_6_ori,/kaggle/working/oprb_test/text/img/White_Whitener__2p0pct__105.tar_1705.06133.gz_RayleighNNM_arxive_6_ori.jpg,/kaggle/working/oprb_test/text/gt/White_Whitener__2p0pct__105.tar_1705.06133.gz_RayleighNNM_arxive_6_ori.txt,127290,White_Whitener,2p0pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"The function \( f: \mathbb{R} \rightarrow \mathbb{R} \) describes the nonlinear external force interaction with the foundation. Since the linear part is already described by parameter \( \gamma \), it is reasonable to make the following assumption:
+
+Assumption 2.2. The function \( f: \mathbb{R} \rightarrow \mathbb{R} \) is of class \( C^r \) for some \( r \in \mathbb{N} \cup \{\infty, a\} \) and of polynomial growth
+
+\[ |f(x)| \lesssim |x|^m \tag{2} \]
+
+for some \( m > 1 \), as well as of polynomial growth in its derivative
+
+\[ |f'(x)| \lesssim |x|^{m-1}, \tag{3} \]
+
+and satisfies
+
+\[ f(0) = 0 \quad , \quad f'(0) = 0. \tag{4} \]
+
+The integral of \( f: \mathbb{R} \rightarrow \mathbb{R} \) is a non-positive function.
+
+\[ \int_0^x f(\xi) d\xi \leq 0, \tag{5} \]
+
+for all \( x \in \mathbb{R} \).
+
+Remark 2.3. Assumptions (2) and (3) guarantee that the map \( u \mapsto f(u) \) is sufficiently regular as a map on Banach spaces, while assumption (5) ensures global existence of solutions to (1). This will become apparent in the subsequent paragraphs.
+
+Setting
+
+\[ S_T := \mathbb{R} \mod T, \]
+
+we will be making the following assumptions on the external, time-dependent forcing:
+
+Assumption 2.4. The function \( h: (0,\pi) \times S_\omega \rightarrow \mathbb{R} \) is continuously differentiable as a map \( h: \mathbb{R} \rightarrow L^2(0,\pi) \) and satisfies the same boundary conditions as the beam. In particular, we have that \( \|h(x,t)\|_{L^2(0,x)} \leq H_0 \) and \( \|h_t(x,t)\|_{L^2(0,x)} \leq H_1 \) for any \( t \in S_\omega \).
+
+An example for a foundation that leads to an equation like (1) could be a bed of nonlinear springs. In [25], a foundation of cubic springs is considered where \( f(u) = -Cu^3 \) for some \( C > 0 \).
+
+Requiring hinged ends (simply supported beam), we impose the following boundary conditions on the solution \( u \):
+
+\[ \left\{ \begin{array}{l} u(t,0) = u(t,\pi) = 0 \\ u_{xx}(t,0) = u_{xx}(t,\pi) = 0. \end{array} \right. \]","7 R → R The function 𝑓 : describes the nonlinear external force inter- action of the beam with the foundation. Since the linear part is already described by the parameter 𝛾, it is reasonable to make the following general assumptions: R → R Assumption 2.2. The function 𝑓 : is of class 𝐶𝑟 for some ∈ N ∪ {∞ } 𝑟 , 𝑎 and of polynomial growth | | (cid:46) | | 𝑓(𝑥) 𝑥 𝑚 (2) for some 𝑚 > 1, as well as of polynomial growth in its derivative | ′ | (cid:46) | | − 𝑓 (𝑥) 𝑥 𝑚 1, (3) and satisﬁes ′ 𝑓(0) = 0 , 𝑓 (0) = 0. (4) ∫︁ R → R The indeﬁnite integral of 𝑓 : is a non-positive function 𝑥 ≤ 𝑓(𝜉) 𝑑𝜉 0, (5) 0 ∈ R for all 𝑥 . ↦→ Remark 2.3. Assumptions (2) and (3) guarantee that the map 𝑢 𝑓(𝑢) is suﬃciently regular as a map on Banach spaces, while assump- tion (5) ensures global existence of solutions to (1). This will become apparent in the subsequent paragraphs. Setting R 𝑆 := mod 𝑇, 𝑇 we will be making the following assumptions on the external, time- dependent forcing: × → R Assumption 2.4. The function ℎ : (0, 𝜋) 𝑆 is continuously dif- R → 𝜔 ferentiable as a map ℎ : 𝐿2(0, 𝜋) and satisﬁes the same boundary ‖ ‖ ≤ conditions as the beam. In particular, we have that ℎ(𝑥, 𝑡) ‖ ‖ ≤ ∈ 𝐿2(0,𝜋) 𝐻 and ℎ (𝑥, 𝑡) 𝐻 for any 𝑡 𝑆 . 0 𝑡 𝐿2(0,𝜋) 1 𝜔 An example for a foundation that leads to an equation like (1) could be a bed of nonlinear springs. In [25], a foundation of cubic springs is − considered where 𝑓(𝑢) = 𝐶𝑢3 for some 𝐶 > 0. Requiring hinged end{︃s (simply supported beam), we impose the follow- ing boundary conditions on the solution 𝑢: 𝑢(𝑡, 0) = 𝑢(𝑡, 𝜋) = 0 (6) 𝑢 (𝑡, 0) = 𝑢 (𝑡, 𝜋) = 0. 𝑥𝑥 𝑥𝑥",26.386902091000138,653,False,False,0.41448189762796506,0.5145348837209303,0.6253776435045317,0.6017441860465116,0.6133333333333333,344,331,
+text,Through_Stamp__111.tar_1507.04983.gz_CMEinPNS_4_ori,/kaggle/working/oprb_test/text/img/Through_Stamp__111.tar_1507.04983.gz_CMEinPNS_4_ori.jpg,/kaggle/working/oprb_test/text/gt/Through_Stamp__111.tar_1507.04983.gz_CMEinPNS_4_ori.txt,127517,Through_Stamp,N/A,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"With $N_5 = \int \mathrm{d}^3\mathbf{r}\bar{\psi}\gamma_5\psi$ and $N_{CS} \equiv \int d^3\mathbf{r}K^0$ space integration implies the conservation relation
+
+\begin{equation}
+\frac{d}{dt}(N_5 - N_{CS}) = 0.
+\tag{2.8}
+\end{equation}
+
+Thus the Chern-Simons number of the electromagnetic field connects the chiral asymmetry to the magnetic helicity
+
+\begin{equation}
+\frac{d}{dt}\left(N_5 - \frac{e^2}{4\pi^2}\mathcal{H}\right) = 0, \quad \mathcal{H} = \int \mathrm{d}^3\mathbf{r}\mathbf{B}\cdot\mathbf{A},
+\tag{2.9}
+\end{equation}
+
+with the magnetic field $\mathbf{B}$ and vector potential $\mathbf{A}$.
+
+Maxwell's equations are then modified by the introduction of a current contribution
+
+\begin{equation}
+\mathbf{j}_5 = -\frac{e^2}{2\pi^2}\mu_5\mathbf{B}.
+\tag{2.10}
+\end{equation}
+
+in the presence of a chiral imbalance, with chiral chemical potential $\mu_5 \equiv (\mu_L - \mu_R)/2$. This affects the magnetohydrodynamics (MHD) equation that now takes the form
+
+\begin{equation}
+\partial_t\mathbf{B} = \nabla\times(\mathbf{v}\times\mathbf{B}) + \eta\Delta\mathbf{B} - \frac{2e^2}{\pi}\eta\mu_5\nabla\times\mathbf{B}.
+\tag{2.11}
+\end{equation}
+
+with $\eta = 1/(4\pi\sigma)$ being the resistivity. In the following we will neglect the velocity field $\mathbf{v}$ so that our subsequent analysis applies in the plasma rest frame, provided that the velocity field is sufficiently smooth, which we elaborate on in appendix . It will be left to future work to investigate under which conditions this is a good approximation in the presence of turbulence and other contributions to the velocity such as rotation.
+
+In Fourier space and introducing the expansion of the magnetic field into a left- and right-handed part
+
+\begin{equation}
+\tilde{\mathbf{B}}(\mathbf{k}) = b_\mathbf{k}^+\mathbf{h}_\mathbf{k}^+ + b_\mathbf{k}^-\mathbf{h}_\mathbf{k}^-,\quad \mathbf{h}_\mathbf{k}^\pm \equiv \frac{1}{\sqrt{2}}\left(\mathbf{e}\pm i\frac{\mathbf{k}}{k}\times\mathbf{e}\right),
+\tag{2.12}
+\end{equation}
+
+where $\mathbf{e}$ is an arbitrary unit vector perpendicular to $\mathbf{k}$, one can then rewrite (2.11) as
+
+\begin{equation}
+\partial_tb_\mathbf{k}^\pm = -\eta k\left(k\pm\frac{2e^2}{\pi}\mu_5\right)b_\mathbf{k}^\pm.
+\tag{2.13}
+\end{equation}
+
+The magnetic field energy density and helicity density can be written in terms of the power spectra in Fourier space, $M_k \equiv k^3|\tilde{\mathbf{B}}(\mathbf{k})|^2/2$ and $H_k \equiv -4\pi ik[\mathbf{k}\times\tilde{\mathbf{B}}(\mathbf{k})]\cdot\mathbf{B}^*(\mathbf{k})$, as","g2 (cid:82) ∂µj5µ = 32π(cid:82)2 FµανF˜α,µν = ∂µKµ . (2.7) With N = d3rψ¯γ ψ and N ≡ d3rK0 space integration implies the conservation 5 5 CS relation d (N − N ) = 0 . (2.8) 5 CS dt Thus the Chern-Simons number of the electromagnetic ﬁeld connects the chiral asym- (cid:18) (cid:19) (cid:90) metry to the magnetic helicity d e2 N − H = 0 , H = d3r B · A , (2.9) dt 5 4π2 with the magnetic ﬁeld B and vector potential A. Maxwell’s equations are then modiﬁed by the introduction of a current contribution e2 j = − µ B (2.10) 5 2π2 5 in the presence of a chiral imbalance, with chiral chemical potential µ ≡ (µ − µ )/2. 5 L R This aﬀects the magnetohydrodynamics (MHD) equation that now takes the form 2e2 ∂ B = ∇ × (v × B) + η∆B − ηµ ∇ × B , (2.11) t 5 π with η = 1/(4πσ) being the resistivity. In the following we will neglect the velocity ﬁeld v so that our subsequent analysis applies in the plasma rest frame, provided that the velocity ﬁeld is suﬃciently smooth, which we elaborate in appendix . It will be left to future work to investigate under which conditions this is a good approximation in the presence of turbulence and other contributions to the velocity such as rotation. In Fourier space and introducing the expansion of the magnetic ﬁeld into a left- and (cid:18) (cid:19) right-handed part − − ± 1 k B˜(k) = b+h+ + b h , h ≡ √ e ± i × e , (2.12) k k k k k 2 k (cid:18) (cid:19) where e is an arbitrary unit vector perpendicular to k, one can then rewrite (2.11) as ± 2e2 ± ∂ b = −ηk k ± µ b . (2.13) t k π 5 k The magnetic ﬁeld energy density and helicity density can be written in terms of the ∗ power spectra in Fourier space, M ≡ k3|B˜(k)|2/2 and H ≡ −4πik[k × B˜(k)] · B (k), as k k – 4 – ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",35.371293030500055,873,False,False,0.652292576419214,0.47989276139410186,0.7205882352941176,0.5254691689008043,0.6077519379844961,373,272,
+text,Through_Dust__2p0pct__107.tar_1804.07243.gz_main_7_ori,/kaggle/working/oprb_test/text/img/Through_Dust__2p0pct__107.tar_1804.07243.gz_main_7_ori.jpg,/kaggle/working/oprb_test/text/gt/Through_Dust__2p0pct__107.tar_1804.07243.gz_main_7_ori.txt,127949,Through_Dust,2p0pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"Figure 8: Γ(5).
+
+\begin{equation}
+x_{2i+1}x_{2i+2}z_{2i+2} = x_{2i}x_{2i-1}x_{2i}z_{2i-1}, \\
+z_{2i}z_{2i-2} = x_{2i+1}x_{2i+2}\cdots x_{2i+2}(n-2).
+\end{equation}
+
+Furthermore the element
+
+\begin{equation}
+t := \sum_{i=1}^{n}x_{2i-1}x_{2i}z_{2i} + \sum_{i=1}^{n}x_{2i}z_{2i}x_{2i-1}
+\end{equation}
+
+is central in B_Q.
+
+The proof of Theorem [3.1] is split into two main steps. First, we consider fan triangulations and show by induction that in this case the boundary algebra B has the desired structure for any n. The second step is to show that the flip of a diagonal does not change the boundary algebra i.e., B is flip-invariant. Using the fact that every triangulation of a polygon can be reached from any starting triangulation under application of finitely many flips (Theorem (a) in [5]), we get the claimed result.
+
+3.1 Boundary algebra of a fan triangulation
+
+The goal of this chapter is to show that the boundary algebra of a fan triangulation is isomorphic to the algebra B. Before describing the boundary algebra, the structure of the quiver of a fan triangulation of an n-gon will be determined. We will write Q_F(n) for the dimer model of the GL_2-dimer of a fan triangulation of the n-gon.
+
+Proposition 3.2. Let Q_F(n) be the dimer model with boundary of a fan triangulation of the n-gon, n ≥ 3. Then Q_F(n) has the following form:
+
+It consists of 2n vertices on the boundary, labelled anticlockwise by 1, ..., 2n, and n - 3 internal","1 x x 2 1 2 10 x x 3 z 10 2 3 9 z z 4 10 x x 4 9 4 8 z z 6 8 x x 5 8 x x 5 6 6 7 7 Figure 8: Γ(5). x x z = z x − x 2i+1 2i+2 2i+2 2i 2i 1 2i z z − = x x . . . x · − . 2i 2i 2 2i+1 2i+2 2i+2 (n 2) (cid:88) (cid:88) Furthermore the element n n t := x − x z + x z x − 2i 1 2i 2i 2i 2i 2i 1 i=1 i=1 B is central in . Q The proof of Theorem 3.1 is split into two main steps. First, we consider fan triangulations B and show by induction, that in this case the boundary algebra has the desired structure for any n. The second step is to show that the ﬂip of a diagonal does not change the boundary algebra B i.e. is ﬂip-invariant. Using the fact that every triangulation of a polygon can be reached from any starting triangulation under application of ﬁnitely many ﬂips (Theorem (a) in [5]), we get the claimed result. 3.1 Boundary algebra of a fan triangulation The goal of this chapter is to show that the boundary algebra of a fan triangulation is B isomorphic to the algebra . Before describing the boundary algebra, the structure of the quiver of a fan triangulation of an n-gon will be determined. We will write Q (n) for the dimer model F of the GL -dimer of a fan triangulation of the n-gon. 2 Proposition 3.2. Let Q (n) be the dimer model with boundary of a fan triangulation of the ≥ F n-gon, n 3. Then Q (n) has the following form: F − It consists of 2n vertices on the boundary, labelled anticlockwise by 1, . . . , 2n, and n 3 internal 8 ##LTLine##",35.371293030500055,466,False,False,0.21727210418094586,0.3944954128440367,0.8986784140969163,0.6238532110091743,0.7364620938628158,327,227,
