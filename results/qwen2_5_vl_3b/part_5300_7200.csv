@@ -734,3 +734,631 @@ $X^{\tau}=-\frac{\hat{f}}{a(1+\xi a)}+g$
 
 where $g=g(\tau)$ is an arbitrary function.","ExtendedPrinciple.tex 11 Then, as (cid:48) (cid:48) (cid:48) (cid:48) (cid:48) g (x , a (x ))dx µ dx ν = g (x, a (x))dxα dxβ µν B αβ B (cid:18) (cid:19) and keeping only ﬁrst order terms in , we have that (cid:88) ε ∂g Xα∂ g (x, a (x)) + 2 Xα| g (x, a (x)) + A µν = 0 α µν B (ν µ)α B B ∂a B B (x,aB(x)) where “|” means partial derivative. Or, equivalen(cid:88)tly, X (cid:107) + X (cid:107) + A ∂gµν = 0 (28) µ ν ν µ B ∂a B B which is the generalized Killing equation [12]. In the particular case of the interval (6), which contains only one function depending on only a(τ) one variable, we have that the above equation reduces to Xα∂ g (x, a(τ)) + 2 Xα| g + A(τ) ∂ g (x, a(τ)) = 0 , α µν (ν µ)α a µν that is µ = ν = 1 , ∂ Xξ = 0 (29) ξ − µ = 1 , ν = 2 , ∂ Xξ (1 + aξ)2 ∂ Xτ = 0 (30) τ ξ µ = ν = 2 , ∂ [(1 + aξ) Xτ] + a Xξ + A ξ = 0 (31) τ The solution to the ﬁrst equation is Xξ = f(τ) . (32) where is an arbitrary function. Including this, equation (30) reads f(τ) [1 + ξa(τ)]2 ∂ Xτ = f˙(τ) , (33) ξ whose solution is Xτ = − f˙ + g (34) a(1 + ξa) where is an arbitrary function. g = g(τ) ##LTLine## ##LTLine## ##LTLine##",27.27861234950001,621,False,False,0.8703374777975134,0.7148148148148148,0.6956521739130435,0.2962962962962963,0.41558441558441556,270,115,
 nontext,White_Burnt__0p5pct__101.tar_1408.2323.gz_ms_6_ori,/kaggle/working/oprb_test/nontext/img/White_Burnt__0p5pct__101.tar_1408.2323.gz_ms_6_ori.jpg,/kaggle/working/oprb_test/nontext/gt/White_Burnt__0p5pct__101.tar_1408.2323.gz_ms_6_ori.txt,80739,White_Burnt,0p5pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"Fig. 1.— TS maps (0.2–300 GeV) of the 5° × 5° region centered at R.A. = 237°1583, Decl. = –53°7′67″ (equinox J2000.0). The image scale of the maps is 0.1 pixel−1. The sources in the source model outside of the regions were considered and removed in the left panel, and all sources in the source model were considered and removed in the right panel. The green crosses mark the sources in the source model, the dark solid circle marks the radio counterpart of Kes 27 (Green 2009), and the dark dashed circle marks the 2σ error circle of the best-fit position of the Kes 27 γ-ray emission.","7 × ◦ − ◦ Fig. 1.— TS maps (0.2–300 GeV) of the 5o 5o region centered at R.A. = 237.1583, Decl. = 53.7867 (equinox J2000.0). The image ◦ − scale of the maps is 0.1 pixel 1. The sources in the source model outside of the regions were considered and removed in the left panel, and all sources in the source model were considered and removed in the right panel. The green crosses mark the sources in the source model, the dark solid circle indicates the radio counterpart of Kes 27 (?), and the dark dashed circle marks the 2σ error circle of the best-ﬁt position of the Kes 27 γ-ray emission. ##LTFigure## ##LTFigure##",27.27861234950001,176,False,False,0.11021069692058347,0.16521739130434782,0.9252336448598131,0.8608695652173913,0.891891891891892,115,107,
+text,Through_Stamp__111.tar_1409.0518.gz_hellmannarXiv_7_ori,/kaggle/working/oprb_test/text/img/Through_Stamp__111.tar_1409.0518.gz_hellmannarXiv_7_ori.jpg,/kaggle/working/oprb_test/text/gt/Through_Stamp__111.tar_1409.0518.gz_hellmannarXiv_7_ori.txt,79990,Through_Stamp,N/A,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"iv. Non-Hermitian Non-PT-Symmetric Form
+
+Case 1: a and b real, λ → iλ.
+
+In this case the potential satisfies [V(x)]* ≠ V(x) so it has a non-Hermitian non-PT-symmetric form given as
+
+V(x) = −iaλ(1/(1−e^(-iλx)) + ibλ(e^(-iλx)/(1−e^(-iλx)))
+
+Using the variable u = [1−e^(-iλx)]^-1, we obtain
+
+u(1−u)(d²φ(u)/dx²) + (1−2u)(dφ(u)/du)
+
+× [−((2mia/λħ²) + (2mE/λ²ħ²))/(1−u) − ((2mb/λħ²) + (2mE/λ²ħ²))(1/u)]φ(u) = 0.
+
+with
+
+λ₁² = (2m/λħ²)(ib + E/λ),
+
+λ₂² = (2m/λħ²)(ia + E/λ).
+
+Following the same steps, we obtain the wave function for the non-Hermitian non-PT-symmetric Hellmann-like potential
+
+φ(u) ∼ u^(λ₁)(1−u)^(λ₂)2F₁(a′, b′; c′; u),
+
+and the energy spectrum as
+
+E = −(1/(8mħ²(1+n)²){4m²a²
+
+− 4ma[2mb−iλħ²(1+n)²] + [2mb + iλħ²(1+n)²]²}.
+
+Case 2: β real, a → ia and b → iβ
+
+By using the variable t = 1/(1−e^(-βx)) we obtain the following in the present case","iv. Non-Hermitian Non-P→T-Symmetric Form Case 1: a and b real, λ iλ ∗ (cid:54) In this case the potential satisﬁes [V(x)] = V(x) so it has a non-Hermitian non-PT-symmetric form given as − − V(x) = iaλ − 1− + ibλ −e iλ−x , (43) 1 e iλx 1 e iλx − − − Using the variable u = [1 e iλx] 1, we obtain (cid:149) (cid:129)− d2φ(u) (cid:139) − d(cid:129)φ(u) (cid:139) (cid:152) u(1 u) + (1 2u) du2 du × − − 2mħia + 2mħE −1 2mħb + 2mħE 1 φ(u) = 0. (44) λh2 λ2h2 1 u λh2 λ2h2 u with 2m E λ2 = ħ (ib + ), (45) 1 λh2 λ 2m E λ2 = ħ (ia + ). (46) 2 λh2 λ Following the same steps, we obtain the wave function for the non-Hermitian non-PT-symmetric Hellmann-like potential ∼ − (cid:48) (cid:48) (cid:48) φ(u) uλ1(1 u)λ2 F (a , b ; c ;u), (47) 2 1 and the energy spectrum as (cid:167) − (cid:170) 1 E = ħ 4m2a2 8mh2(1 + n)2 − − ħ ħ 4ma[2mb iλh2(1 + n)2] + [2mb + iλh2(1 + n)2]2 . (48) → → Case 2: β real, a ia and b − i−b By using the variable t = 1/(1 e βx) we obtain the following in the present case page 8 of 16 ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",31.224735534000047,405,False,False,0.46258503401360546,0.6058091286307054,0.7751937984496124,0.4149377593360996,0.5405405405405406,241,129,
+text,Black_Ink__0p5pct__1.tar_1401.0435.gz_warh_dtigra_final_30_ori,/kaggle/working/oprb_test/text/img/Black_Ink__0p5pct__1.tar_1401.0435.gz_warh_dtigra_final_30_ori.jpg,/kaggle/working/oprb_test/text/gt/Black_Ink__0p5pct__1.tar_1401.0435.gz_warh_dtigra_final_30_ori.txt,80014,Black_Ink,0p5pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"c
+Asmp. 2.5 (ii)
+c_A = \frac{p-1}{2}(3A)^{p-2}
+Prop. 2.9
+\bar{c}_A = \frac{p-1}{2}(2r_\alpha + A)^{p-2}
+Theorem 3.7
+\bar{c}_{j,k} = \min \left\{ 1, \frac{2\bar{c}_A(\Phi_{\alpha_j}(x_{jk}) - \phi_{min,k})}{K^2 + 2c\sqrt{\bar{c}_A}K + c^2\bar{c}_A + 4\bar{c}_A\alpha_j} \right\}
+Theorem 3.7
+c_p, \bar{c}_p
+c_p(\alpha) = \frac{p-1}{2}\left(2r_\alpha + A) + 2(T_\alpha\kappa_\alpha)^{p-1}\right)^{p-2}
+Prop. 6.5
+c_q, \bar{c}_q
+Lemma 2.4
+\bar{c}_q(\alpha) = \max \left\{ 1, \frac{q-1}{2}\left(2(r_\alpha + A)^{p-1} + r_\alpha\right)^{q-2} \right\}
+Prop. 6.3
+d_\alpha
+Lemma 3.10
+\bar{q}
+\bar{q}_0 = \frac{2sc\vartheta}{1+sc\vartheta}
+Prop. 2.9
+r_\alpha = \frac{2}{sc(1+\sqrt{2})}\min \left\{ \frac{2\gamma\alpha}{3K}, \sqrt{\frac{9c}{10L}}\gamma\alpha \right\}
+Theorem 3.2
+s
+Asmp. 2.5 (iii)
+
+A = \left(\frac{p}{2\alpha^*}\right)^{1/p}\|F(0) - y\|
+Lemma 2.8
+C_{\alpha_j} \leqslant \gamma\alpha_j\min \left\{ \frac{d_{\alpha_{j+1}}}{3r_{\alpha_j}}, \frac{\delta\bar{c}_A}{K + r_{\alpha_j}(c\bar{c}_A + L)} \right\}
+Prop. 4.2
+K = LA + \|F'(0)\|
+Lemma 2.8
+L
+Asmp. 2.5 (i)
+M_\alpha = c^2\frac{T_\alpha^2\kappa_\alpha^2}{2c_p(\alpha)} + \frac{Lr_\alpha + K}{c_p(\alpha)} + c(c d_\alpha + (Lr_\alpha + K)r_\alpha + s\varrho\alpha) + \alpha
+Prop. 6.5
+T_\alpha = \frac{r_\alpha}{\bar{c}_q(\alpha)C_\alpha}
+Prop. 6.5","GLOBAL MINIMIZATION OF TIKHONOV FUNCTIONALS 31 c Asmp. 2.5 (ii) − p 1 − c = (3A)p 2 Prop. 2.9 A 2 − (cid:26) (cid:27) p 1 − c¯ = (2r + A)p 2 Theorem 3.7 A α 2 − 2c¯ (√Φ (x ) φ ) c¯ = min 1, A αj j,k min,k Theorem 3.7 j,k (cid:16) K2 + 2c c¯ K + c2c¯ +(cid:17) 4c¯ α A A A j c , c˜ Lemma 2.3 p p − − p 1 − p 2 cp(α) = 2 (cid:40) 3(rα + A(cid:18)) + 2(Tακα)p 1 (cid:19) (cid:41) Prop. 6.5 c , c˜ Lemma 2.4 q q − − q 1 − q 2 c˜ (α) = max 1, 2(r + A)p 1 + r Prop. 6.3 q α α 2 d Lemma 3.5 α q¯ Lemma 3.10 2sc(cid:37) (cid:40) (cid:114) (cid:41) q¯ = Prop. 2.9 0 1 + sc(cid:37) 2 √ 2γα 9c r = min , γα Theorem 3.2 α sc(1 + 2) 3K 10L s Asmp. 2.5 (iii) (cid:16) (cid:17) (cid:26) (cid:27) p 1/p (cid:107) − (cid:107) A = ∗ F (0) yδ 2/p Lemma 2.8 2α (cid:54) d δ c¯ C γα min αj+1 , A Prop. 4.2 αj j 3r K + r (c c¯ + L) (cid:107) (cid:48) (cid:107)αj αj A K = LA + F (0) Lemma 2.8 L Asmp. 2.5 (i) T 2κ2 Lr + K M = c2 α α + α + c(cd + (Lr + K)r + s(cid:37)α) + α Prop. 6.5 α α α α 2c (α) c (α) p p r α T = Prop. 6.5 α c˜ (α)C q α ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",31.224735534000047,694,False,False,0.8853658536585366,0.8006535947712419,0.5323741007194245,0.24183006535947713,0.3325842696629214,306,139,
+text,Sim__110.tar_1408.6723.gz_s-MPC2_R_Arxiv_3_ori,/kaggle/working/oprb_test/text/img/Sim__110.tar_1408.6723.gz_s-MPC2_R_Arxiv_3_ori.jpg,/kaggle/working/oprb_test/text/gt/Sim__110.tar_1408.6723.gz_s-MPC2_R_Arxiv_3_ori.txt,81129,Sim,N/A,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"where P(φ) denotes the probability of φ, br, cs are constant vectors, xr,max, us,max are bounds for state and control variables, pr,pu are design parameters. It is also assumed that the set of relations brxr ≤ xr,max, r = 1,...,nr (respectively, csrus ≤ us,max, s = 1,...,ns), defines a convex set X (respectively, U) containing the origin in its interior.
+
+2.2 Regulator structure
+
+For system (1), we want to design a standard regulation scheme made by the state observer
+
+xt+1 = Axt + Bu_t + Lt(y_t - Cxt)
+
+coupled with the feedback control law
+
+ut = ut − Kt(xt − xt)
+
+where x̄ is the state of the nominal model
+
+xt+1 = Axt + Bux̄
+
+In (4), (5), the feedforward term ut and the gains Lt, Kt are design parameters to be selected to guarantee convergence properties and the fulfillment of the probabilistic constraints (2), (3).
+
+Letting
+
+εt = xt − xt
+εt = xt − xt","P{ ≥ } ≤ bT x xmax px r = 1, . . . , n (2) P{ r t ≥ r } ≤ r r cT u umax pu s = 1, . . . , n (3) s t s s s P where (φ) denotes the probability of φ, b , c are constant vectors, xmax, r s r umax are bounds for the state and control variables, and px, pu are design s r ≤s parameters. It is also assumed that the set of relations bT x xmax, r = ≤ r r X 1, . . . , n (respectively, cT u umax, s = 1, . . . , n ), deﬁnes a convex set r U s s s (respectively, ) containing the origin in its interior. 2.2 Regulator structure For system (1), we want to design a standard regulation scheme made by the state observer − xˆ = Axˆ + Bu + L (y Cxˆ ) (4) t+1 t t t t t coupled with the feedback control law − − u = u¯ K (xˆ x¯ ) (5) t t t t t where x¯ is the state of the nominal model x¯ = Ax¯ + Bu¯ (6) t+1 t t In (4), (5), the feedforward term u¯ and the gains L , K are design parameters t t t to be selected to guarantee convergence properties and the fulﬁllment of the probabilistic constraints (2), (3). Letting − e = x xˆ (7a) t t − t ε = xˆ x¯ (7b) t t t 4",13.526118294500066,241,False,False,0.2749529190207156,0.5787545787545788,0.7707006369426752,0.4432234432234432,0.5627906976744187,273,157,
+text,White_Whitener__2p0pct__105.tar_1507.02189.gz_arxiv_18_ori,/kaggle/working/oprb_test/text/img/White_Whitener__2p0pct__105.tar_1507.02189.gz_arxiv_18_ori.jpg,/kaggle/working/oprb_test/text/gt/White_Whitener__2p0pct__105.tar_1507.02189.gz_arxiv_18_ori.txt,82032,White_Whitener,2p0pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"the facet has more than Ω((4d)d log d/η) points the convex combination has smallest singular value α2/16d. This is ensured when the number of samples is at least n = Ω((4d)d log (kd/η)/pmin) by Chernoff bound.
+
+Condition 2 is satisfied whenever n = Ω(log(k/η)/pmin) by simple Chernoff bound.
+
+Condition 3 follows from Lemma [7.3]. Suppose Q is a subspace that for any proper facet Qi we have ∥PQ, Qi∥ > Hε. Since W is α-robust this means ∥TQ, WSi∥ ≥ Hαε, therefore there is always a column that has norm Hαε/√r. By Lemma [7.3] we know no matter which subspace the point is chosen from, with probability at most pmin/8 it will be ε/2-close to the subspace. Now we can apply union bound to the product of all the ε-nets constructed for different proper facets, so the size of the net is exp(kdr log d). Therefore we know when n = Ω(kr2 log(r/pmin η)/pmin) here for simplicity we used d = r because in particular the interior points are in a space of dimension r) with high probability there will be at most pminn/4 points for this subspace Q.","the facet has more than Ω((4d)d log d/η) points the convex combination has smallest singular value α2/16d. This is ensured when the number of samples is at least n = Ω((4d)d log(kd/η)/p ) by Chernoff bound. min Condition 2 is satisﬁed whenever n = Ω(log(k/η)/p ) by simple Chernoff bound. min (cid:107) (cid:107) Condition 3 follows from Lemma 7.3. Suppose Q is a subspace that for any proper facet Q we have P ⊥Q √> (cid:107) (cid:107) ≥ i Q i H(cid:15). Since W is α-robust this means P ⊥WSi Hα(cid:15), therefore there is always a column that has norm Hα(cid:15)/ r. Q By Lemma 7.3 we know no matter which subspace the point is chosen from, with probability at most p /8 it will min be (cid:15)/2-close to the subspace. Now we can apply union bound to the product of all the (cid:15)-nets constructed for different proper facets, so the size of the net is exp(kdr log d). Therefore we know when n = Ω(kr2 log(r/p η)/p ) min min (here for simplicity we used d = r because in particular the interior points are in a space of dimension r) with high probability there will be at most p n/4 points for this subspace Q. min 19 ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",13.526118294500066,299,False,False,0.17387616624257846,0.22429906542056074,0.8888888888888888,0.7850467289719626,0.8337468982630273,214,189,
+text,Through_Stamp__110.tar_1804.08219.gz_nips_2016_7_ori,/kaggle/working/oprb_test/text/img/Through_Stamp__110.tar_1804.08219.gz_nips_2016_7_ori.jpg,/kaggle/working/oprb_test/text/gt/Through_Stamp__110.tar_1804.08219.gz_nips_2016_7_ori.txt,82699,Through_Stamp,N/A,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"[8] Nikolaus Hansen and Andreas Ostermeier. Completely derandomized self-adaptation in evolution strategies. Evolutionary computation, 9(2):159–195, 2001.
+
+[9] Nikolaus Hansen and Stefan Kern. Evaluating the cma evolution strategy on multimodal test functions. In International Conference on Parallel Problem Solving from Nature, pages 282–291. Springer, 2004.
+
+[10] Anne Auger and Nikolaus Hansen. A restart cma evolution strategy with increasing population size. In Evolutionary Computation, 2005. The 2005 IEEE Congress on, volume 2, pages 1769–1776. IEEE, 2005.
+
+[11] Anne Auger and Nikolaus Hansen. Performance evaluation of an advanced local search evolutionary algorithm. In Evolutionary Computation, 2005. The 2005 IEEE Congress on, volume 2, pages 1777–1784. IEEE, 2005.
+
+[12] Nikolaus Hansen. Benchmarking a bi-population cma-es on the bbob-2009 function testbed. In Proceedings of the 11th Annual Conference Companion on Genetic and Evolutionary Computation Conference: Late Breaking Papers, pages 2389–2396. ACM, 2009.","[8] Nikolaus Hansen and Andreas Ostermeier. Completely derandomized self-adaptation in evolu- tion strategies. Evolutionary computation, 9(2):159–195, 2001. [9] Nikolaus Hansen and Stefan Kern. Evaluating the cma evolution strategy on multimodal test functions. In International Conference on Parallel Problem Solving from Nature, pages 282–291. Springer, 2004. [10] Anne Auger and Nikolaus Hansen. A restart cma evolution strategy with increasing population size. In Evolutionary Computation, 2005. The 2005 IEEE Congress on, volume 2, pages 1769–1776. IEEE, 2005. [11] Anne Auger and Nikolaus Hansen. Performance evaluation of an advanced local search evolutionary algorithm. In Evolutionary Computation, 2005. The 2005 IEEE Congress on, volume 2, pages 1777–1784. IEEE, 2005. [12] Nikolaus Hansen. Benchmarking a bi-population cma-es on the bbob-2009 function testbed. In Proceedings of the 11th Annual Conference Companion on Genetic and Evolutionary Computa- tion Conference: Late Breaking Papers, pages 2389–2396. ACM, 2009. 8",15.263144582999985,311,False,False,0.005813953488372093,0.03571428571428571,0.9854014598540146,0.9642857142857143,0.9747292418772563,140,137,
+text,Through_Stamp__111.tar_1409.0492.gz_FINAL_Higgs_12_ori,/kaggle/working/oprb_test/text/img/Through_Stamp__111.tar_1409.0492.gz_FINAL_Higgs_12_ori.jpg,/kaggle/working/oprb_test/text/gt/Through_Stamp__111.tar_1409.0492.gz_FINAL_Higgs_12_ori.txt,82794,Through_Stamp,N/A,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"[44] M. Shaposhnikov and C. Wetterich, arXiv:0912.0208
+
+[45] J. Erdmenger, A. Gorsky, P.N. Kopnin, A. Krikun and A.V. Zayakin, JHEP 1103 (2011) 044, arXiv:1101.1586
+
+[46] G.F. Giudice, arXiv:1307.7879;
+
+G. Altarelli, arXiv:1407.2122;
+
+I. Antoniadis, E.M. Babalic and D.M. Ghilencea, arXiv:1405.4314;
+
+L. Bian, arXiv:1308.2783
+
+[47] P.H. Chankowski, A. Lewandowski, K.A. Meissner and H. Nicolai, arXiv: 1404.0548 and references therein; See also:
+
+R. Foot, A. Kobakhidze and R.R. Volkas, Phys.Lett. B655 (2007) 156, arXiv:0704.1165
+
+[48] M. Lindner, S. Schmidt and J. Smirnov, arXiv:1405.6204","[44] M. Shaposhnikov and C. Wetterich, arXiv:0912.0208 [45] J. Erdmenger, A. Gorsky, P.N. Kopnin, A. Krikun and A.V. Zayakin, JHEP 1103 (2011) 044, arXiv:1101.1586 [46] G.F. Giudice, arXiv:1307.7879; G. Altarelli, arXiv:1407.2122; I. Antoniadis, E.M. Babalic and D.M. Ghilencea, arXiv:1405.4314; L. Bian, arXiv:1308.2783 [47] P.H. Chankowski, A. Lewandowski, K.A. Meissner and H. Nicolai, arXiv: 1404.0548 and references therein; See also: R. Foot, A. Kobakhidze and R.R. Volkas, Phys.Lett. B655 (2007) 156, arXiv:0704.1165 [48] M. Lindner, S. Schmidt and J. Smirnov, arXiv:1405.6204 13",15.263144582999985,328,False,False,0.005119453924914676,0.012345679012345678,1.0,0.9876543209876543,0.9937888198757764,81,80,
+text,Black_Ink__2p0pct__10.tar_1701.04248.gz_Leoni_Shokef_13_ori,/kaggle/working/oprb_test/text/img/Black_Ink__2p0pct__10.tar_1701.04248.gz_Leoni_Shokef_13_ori.jpg,/kaggle/working/oprb_test/text/gt/Black_Ink__2p0pct__10.tar_1701.04248.gz_Leoni_Shokef_13_ori.txt,82479,Black_Ink,2p0pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"14
+
+| l | index | x | y | z |
+| --- | --- | --- | --- | --- |
+| 0 | (m,n,p) | 0 | 0 | H |
+| 1 | (m+1,n,p) | 2c | 0 | H |
+| 2 | (m+2,n,p-1) | 2c + c\(\frac{3d^2 - d^2}{c^2 + d^2}\) | -d\(\frac{H^2}{c^2 + d^2}\) | 0 |
+| 3 | (m+2,n+1,p-1) | 2c + c | d | 0 |
+| 4 | (m+1,n+1,p-1) | c | d | 0 |
+| 5 | (m-1,n+1,p) | 2c\(\frac{c^2 - d^2}{c^2 + d^2}\) | \(\frac{4c^2d}{c^2 + d^2}\) | H |
+| 6 | (m-1,n,p-1) | -c\(\frac{c^2 - d^2}{c^2 + d^2}\) | \(\frac{d}{c^2 + d^2}\) | 0 |
+| 7 | (m-1,n-1,p-1) | -c | -d | 0 |
+| 8 | (m+1,n-1,p-1) | c | -d | 0 |
+| 9 | (m+2,n-1,p) | 2c - 2c\(\frac{c^2 - d^2}{c^2 + d^2}\) | \(-\frac{4c^2d}{c^2 + d^2}\) | H |
+
+particles | dx | dy | dz |
+| --- | --- | --- | --- |
+| 1,0 | 2c | 0 | 0 |
+| 4,0 | c | d | -H |
+| 5,0 | 2c\(\frac{c^2 - d^2}{c^2 + d^2}\) | \(\frac{d}{c^2 + d^2}\) | 0 |
+| 6,0 | -c\(\frac{c^2 - d^2}{c^2 + d^2}\) | \(\frac{d}{c^2 + d^2}\) | -H |
+| 7,0 | -c | d | -H |
+| 8,0 | c | -d | -H |
+| 2,1 | c\(\frac{3d^2 - c^2}{c^2 + d^2}\) | -d\(\frac{H^2}{c^2 + d^2}\) | -H |
+| 3,1 | c\(\frac{c^2 - d^2}{c^2 + d^2}\) | \(\frac{d}{c^2 + d^2}\) | -H |
+| 4,1 | -c | d | -H |
+| 8,1 | -c | -d | -H |
+| 9,1 | -2c\(\frac{c^2 - d^2}{c^2 + d^2}\) | \(-\frac{4c^2d}{c^2 + d^2}\) | 0 |
+
+TABLE S2. Indices and positions of the particles 0 and 1 and their eight neighbours l = 2,...,9 (left) and distances between the neighbouring particles and 0 and 1 particles (right) in the unit cell of the maximally zigzagging stripe configuration.","14 l index x y z 0 (m,n,p) 0 0 H 1 (m+1,n,p) 2c 0 H − 3d2 c2 − H2 2 (m+2,n,p-1) 2c + c d 0 c2 + d2 c2 + d2 3 (m+2,n+1,p-1) 2c + c d 0 4 (m+1,n+1,p-1) c d 0 − c2 d2 4c2d 5 (m-1,n+1,p) 2c H c2 +−d2 c2 + d2 − 3d2 c2 H2 6 (m-1,n,p-1) c d 0 c−2 + d2 c2−+ d2 7 (m-1,n-1,p-1) c d 0 − 8 (m+1,n-1,p-1) c d 0 − − c2 d2 − 4c2d 9 (m+2,n-1,p) 2c 2c H c2 + d2 c2 + d2 particles dx dy dz 1,0 2c 0 0 4,0 c d -H − c2 d2 4c2d 5,0 2c 0 c2 +−d2 c2 + d2 − 3d2 c2 H2 6,0 c d -H c−2 + d2 c2−+ d2 7,0 c d -H − 8,0 c d -H − 3d2 c2 − H2 2,1 c d -H c2 + d2 c2 + d2 3,1 c d -H − 4,1 c d -H − − 8,1 c d -H − − c2 d2 − 4c2d 9,1 2c 0 c2 + d2 c2 + d2 TABLE S2. Indices and positions of the particles 0 and 1 and their eight neighbours l = 2, ..., 9 (left) and distances between the neighbouring particles and 0 and 1 particles (right) in the unit cell of the maximally zigzagging stripe conﬁguration. ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",37.28215345499996,829,False,False,0.8193832599118943,0.9608355091383812,0.38571428571428573,0.3524804177545692,0.3683492496589359,383,350,
+text,Black_Ink__1p0pct__10.tar_1401.6327.gz_Bouss1edits_15_ori,/kaggle/working/oprb_test/text/img/Black_Ink__1p0pct__10.tar_1401.6327.gz_Bouss1edits_15_ori.jpg,/kaggle/working/oprb_test/text/gt/Black_Ink__1p0pct__10.tar_1401.6327.gz_Bouss1edits_15_ori.txt,82608,Black_Ink,1p0pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"On the other hand, the numerical scheme (2.11) is mass conservative at the discrete level, provided that ψ̅0 = 0:
+
+u̅k := h∑i=0N−1ui ≡ u̅0 = C0.
+
+Meanwhile, for UN ∈ BN, for any k ≥ 0, we observe that
+
+U̅k = ∫ΩUN(·, t)dx ≡ ∫ΩUN(·, 0) = U̅0.
+
+As a result, we arrive at an O(hm) order average for the numerical error function at each time step:
+
+U̅k = U̅k − u̅k = U̅k − u̅k = U̅0 − u̅0 = O(hm), ∀k ≥ 0,
+
+which comes from the error associated with the projection. This is equivalent to
+
+∫Ωu̅k dx = U̅k = O(hm), ∀k ≥ 0,
+
+with the first step based on the fact that u̅k ∈ BN. As an application of elliptic regularity, we arrive at
+
+∥u̅k∥H2 ≤ C(∥∂xu̅k∥L2 + ∫Ωu̅k dx) ≤ C(∥D2u̅k∥2 + hm),
+
+in which the fact that u̅k ∈ BN was used in the last step. This finishes the proof of Lemma 4.1.
+
+Meanwhile, for a semi-discrete function w (continuous in space and discrete in time), the following norms are defined:
+
+∥w∥L∞(0,T;Hk) = max0≤t≤T∥wk∥Hk, for any integer k ≥ 0.
+
+Finally, we state the main result of this paper:","On the other hand, the numerical scheme (2.11) is mass conservative at the discrete level, ≡ provided that ψ0 0: (cid:88) − N 1 ≡ uk := h uk u0 = C¯ . (4.5) i 0 i=0 ∈ B ≥ Meanwhile, for Uk N, for any k 0, we observe that N (cid:90) (cid:90) · ≡ · Uk = U ( , tk) dx U ( , 0) = U0. (4.6) N N Ω Ω As a result, we arrive at an O(hm) order average for the numerical error function at each time step: − − − ∀ ≥ u˜k = Uk uk = Uk uk = U0 u0 = O(hm), k 0, (4.7) which comes from the error associated with the projection. This is equivalent to (cid:90) ∀ ≥ u˜k dx = u˜k = O(hm), k 0, (4.8) N Ω ∈ B with the ﬁrst step based on the fact that u˜k N. As an application of elliptic regularity, N we arrive at (cid:18) (cid:90) (cid:19) (cid:13) (cid:13) (cid:0)(cid:13) (cid:13) (cid:1) (cid:13) (cid:13) (cid:13) (cid:13) (cid:107) (cid:107) ≤ ≤ u˜k C ∂2u˜k + u˜k dx C D2 u˜k + hm , (4.9) N H2 x N L2 N N 2 Ω ∈ B in which the fact that u˜k N was used in the last step. This ﬁnishes the proof of Lemma N 4.1. Meanwhile, for a semi-discrete function w (continuous in space and discrete in time), the following norms are deﬁned: (cid:13) (cid:13) (cid:13) (cid:13) (cid:107) (cid:107) ≥ w (cid:96)∞(0,T∗;Hk) = 0≤mka≤xK wk Hk , for any integer k 0 . (4.10) Finally, we state the main result of this paper: 16 ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",37.28215345499996,387,False,False,0.42438692098092645,0.5351170568561873,0.8112244897959183,0.5317725752508361,0.6424242424242423,299,196,
+text,White_Burnt__1p0pct__102.tar_1507.00299.gz_PhD_thesis_ETH_arxiv_156_ori,/kaggle/working/oprb_test/text/img/White_Burnt__1p0pct__102.tar_1507.00299.gz_PhD_thesis_ETH_arxiv_156_ori.jpg,/kaggle/working/oprb_test/text/gt/White_Burnt__1p0pct__102.tar_1507.00299.gz_PhD_thesis_ETH_arxiv_156_ori.txt,82855,White_Burnt,1p0pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"\begin{equation}
+\rho_1^{(f)}(x,y) = \mathcal{N}^{(4)} e^{-(A-B_N)(x^2+y^2+z^2)} \int \mathrm{d}z e^{-2B_N z^2} e^{\frac{B_N^2}{2A}(N-1)(x+y+2z)^2} \cdot \sum_{k=0}^{N-1} \frac{1}{2^k k!} H_k\left(\frac{x}{z}\right) H_k\left(\frac{y}{z}\right).
+\tag{C.2.11}
+\end{equation}
+
+Finally, we simplify the $z$-integral. We rearrange
+
+\begin{align}
+2B_N z^2 - \frac{B_N^2}{2A}(N-1)(x+y+2z)^2 &= \left(2B_N - \frac{2B_N^2}{A}(N-1)\right) z^2 - 2\frac{B_N^2}{A}(N-1)(x+y)z - \frac{B_N^2}{2A}(N-1)(x+y)^2 \\
+&= r z^2 - 2t z + v \\
+&= r\left(z - \frac{t}{r}\right)^2 - \frac{t^2}{r} + v
+\tag{C.2.12}
+\end{align}
+
+with
+
+\begin{equation}
+r \equiv 2B_N\left(1 - \frac{B_N}{A}(N-1)\right), t \equiv \frac{B_N^2}{A}(N-1)(x+y), v \equiv -\frac{B_N^2}{2A}(N-1)(x+y)^2.
+\tag{C.2.13}
+\end{equation}
+
+From Eq. (C.2.13) it follows with Eq. (C.1.4)
+
+\begin{align}
+\frac{t^2}{r} &\cdot \frac{B_N^3(N-1)^2}{2A(A-B_N(N-1))}(x+y)^2 + \frac{B_N^2}{2A}(x+y)^2 \\
+&= C_N(x+y)^2 \\
+\frac{t}{r} &= \frac{B_N(N-1)}{2(A-B_N(N-1))}(x+y) = \frac{C_N}{B_N}(x+y)
+\tag{C.2.14}
+\end{align}
+
+and we obtain
+
+\begin{align}
+\rho_1^{(f)}(x,y) &= \mathcal{N}^{(5)} e^{-(A-B_N-C_N)(x^2+y^2)+2C_Nxy} \\
+&\cdot \int \mathrm{d}u e^{-u^2} \sum_{k=0}^{N-1} \frac{1}{2^k k!} H_k(pu+q(x,y))H_k(pu+q(y,x)),
+\tag{C.2.15}
+\end{align}
+
+where we defined
+
+\begin{equation}
+p \equiv \sqrt{\frac{B_N}{A-B_N(N-1)}}, q(x,y) = \sqrt{2A}\left[x - \frac{B_N}{2(A-B_N(N-1))}(x+y)\right].
+\tag{C.2.16}
+\end{equation}","(cid:90) ρ(1f)(x, y) = N(cid:88)(4) e−(A−BN)(cid:16)(x2+y2(cid:17)) d(cid:16)z e−2B(cid:17)Nz2 eB2AN2 (N−1)(x+y+2z)2 − N 1 · 1 (X) (Y ) H z H z . (C.2.11) 2kk! k 1 k 1 k=0 Finally, we simplify the z-integral. We rearrange (cid:18) (cid:19) − B2 − 2B z2 N (N 1)(x + y + 2z)2 N 2A − 2B2 − − B2 − − B2 − = 2B N (N 1) z2 2 N (N 1)(x + y) z N (N 1)(x + y)2 (cid:18) N (cid:19)A A 2A ≡ − r z2 2t z + v − t 2 − t2 = r z + v (C.2.12) r r with (cid:18) (cid:19) ≡ − B − ≡ B2 − ≡ −B2 − r 2B 1 N (N 1) , t N (N 1)(x + y) , v N (N 1)(x + y)2 . N A A 2A (C.2.13) From Eq. (C.2.13) it follows with Eq. (C.1.4) − t2 − B3 (N 1)2 B2 v = N− − (x + y)2 + N (x + y)2 r 2A (A B (N 1)) 2A N = C (x + y)2 N − t B (N 1) C = −N − (x + y) = N (x + y) (C.2.14) r 2 (A B (N 1)) B N N and we obtain (cid:90) N − − (cid:88)− ρ(f)(x, y) = (5) e (A BN CN)(x2+y2)+2CN xy (C.2.15) 1 − N 1 · − 1 du e u2 H (pu + q(x, y))H (pu + q(y, x)) , 2kk! k k k=0 wher(cid:115)e we deﬁned (cid:20) (cid:21) √ ≡ B − B p − N − , q(x, y) = 2A x − N − (x + y) . A B (N 1) 2 (A B (N 1)) N N (C.2.16) 152 ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",35.2105400895,783,False,False,0.8709428129829985,0.8927444794952681,0.26515151515151514,0.11041009463722397,0.155902004454343,317,132,
+nontext,Through_Dust__0p5pct__105.tar_1804.06289.gz_BJM0414_10_ori,/kaggle/working/oprb_test/nontext/img/Through_Dust__0p5pct__105.tar_1804.06289.gz_BJM0414_10_ori.jpg,/kaggle/working/oprb_test/nontext/gt/Through_Dust__0p5pct__105.tar_1804.06289.gz_BJM0414_10_ori.txt,83921,Through_Dust,0p5pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"Figure 1. Diagrammatic representation of the layer operator ΛN=4(x) for a closed spin chain.
+
+where H̃1(N)=ln(−iμS(1)(N))+γE.
+
+Eigenfunctions of the operator BN(u) provide the basis for Sklyanin's representation of separated variables. They have been constructed explicitly in [35] and are given by the product of layer operators acting on the exponential function. For the homogeneous chain considered here
+
+Ψ{p,̅}(z1,…,zN)=ΛN(x1)ΛN−1(x2)…Λ2(xN−1)e−ipz,
+
+where
+
+̅x={x1,…,xN−1}, xk∈R.
+
+The “momentum” p∈R+ is an eigenvalue of the generator of translations
+
+(Ŝ(1)+…+Ŝ(N))Ψ{p,̅}(z1,…,zN)=ipΨ{p,̅}(z1,…,zN).
+
+The layer operator ΛM(x) maps a function of M−1 variables into a function of M variables and is defined as follows:
+
+[ΛM(x)f](z1,…,zM)=((M−1)∫Dswk)ΛM(z1,…,zM|w1,…wM−1)f(w1,…wM−1),
+
+Here
+
+ΛM(z1,…,zM|w1,…wM−1)=k=1M−1Dx−ix(zk,wk)Dx+ix(zk+1,wk),","w w w 1 2 3 α β α β z1 z2 z3 z4 Figure 1. Diagrammatic representation of the layer operator Λ (x) for a closed spin chain. N=4 (cid:0) (cid:1) (cid:101) where H = ln − iµS−(1(N)) + γ . 1(N) E Eigenfunctions of the operator B (u) provide the basis for Sklyanin’s representation of N separated variables. They have been constructed explicitly in [35] and are given by the product of layer operators acting on the exponential function. For the homogeneous chain considered here − Ψ{ }(z , . . . , z ) = Λ (x )Λ − (x ) . . . Λ (x − )e ipz , (3.20) p,(cid:126)x 1 N N 1 N 1 2 2 N 1 where R (cid:126)x = {x , . . . , x − } , x ∈ . (3.21) 1 N 1 k R The “moment(cid:0)um” p ∈ + is an(cid:17)eigenvalue of the generator of translations S−(1) + . . . + S−(N) Ψ{ }(z , . . . , z ) = ip Ψ{ }(z , . . . , z ) . (3.22) p,(cid:126)x 1 N p,(cid:126)x 1 N The layer operator Λ (x) maps a function of M − 1 variables into a function of M variables M and is deﬁned as follows: (cid:32) (cid:33) (cid:90) (cid:89) − M 1 [Λ (x)f](z , . . . , z ) = D w Λ (z , . . . , z |w , . . . w − ) f(w , . . . , w − ) . (3.23) M 1 M s k M 1 M 1 M 1 1 M 1 k=1 Here (cid:89) − M 1 Λ (z , . . . , z |w , . . . w − ) = D − (z , w )D (z , w ) , (3.24) M 1 M 1 M 1 s ix k k s+ix k+1 k k=1 – 10 – ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure##",35.2105400895,339,False,False,0.4449438202247191,0.7633136094674556,0.8350515463917526,0.23964497041420119,0.37241379310344824,338,97,
+text,Through_Stamp__111.tar_1409.0048.gz_4bp090114_25_ori,/kaggle/working/oprb_test/text/img/Through_Stamp__111.tar_1409.0048.gz_4bp090114_25_ori.jpg,/kaggle/working/oprb_test/text/gt/Through_Stamp__111.tar_1409.0048.gz_4bp090114_25_ori.txt,84990,Through_Stamp,N/A,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"and then take the power series expansion of (1 + z)^{-1/2} at z = 0. For the case at hand we use this formula with a = x_1 and b being the remaining terms. Note that the first parenthesis in bracket is O(μ). Next we split
+
+\[
+\frac{2μ+1}{μ|x_1|}=\frac{1}{μ|x_1|}+\frac{2}{|x_1|}.
+\]
+
+Now we get using (4.8)
+
+\begin{align*}
+&\frac{1}{μ\left|x_1+\frac{μ}{1+2μ}x_4+\frac{μ}{1+μ}x_3\right|}=\frac{1}{μ|x_1|}-\frac{1}{|x_1|^3}\left(\langle x_4,x_1\rangle+\langle x_3,x_1\rangle\right)+O\left(\frac{1}{\chi^3}\right),\\
+&\frac{1}{|x_1+\frac{μ}{1+2μ}x_4-\frac{1}{1+μ}x_3|}=\frac{1}{|x_1|}+\frac{\langle x_3,x_1\rangle}{|x_1|^3}+O\left(\frac{1}{\chi^3}\right),\\
+&\frac{1}{\left|x_1-\frac{1+μ}{1+2μ}x_4\right|}=\frac{1}{|x_1|}+\frac{\langle x_4,x_1\rangle}{|x_1|^3}+O\left(\frac{1}{\chi^3}\right).
+\end{align*}
+
+The 1/|x_1| and inner product terms cancel leaving us with O(1/χ^3) remainder.
+
+When Q_3, Q_4 are moving inside the sphere |q_3-q_4|=μ^ν, we derive the Hamiltonian system describing the relative motion of Q_3, Q_4. We start with the Hamiltonian (4.1) and make the following symplectic changes to convert to the coordinates of relative motion and motion of mass center
+
+\begin{equation}
+\left\{
+\begin{array}{l}
+q_-=\frac{1}{2}(q_3-q_4)\\
+q_+=\frac{1}{2}(q_3+q_4)\\
+q_1=q_1
+\end{array}
+\right.
+\quad\left\{
+\begin{array}{l}
+p_-=p_3-p_4\\
+p_+=p_3+p_4\\
+p_1=p_1
+\end{array}
+\right.
+\tag{4.9}
+\end{equation}
+
+The symplectic form is now
+
+\[
+\barω=dp_1∧dq_1+dp_+∧dq_++dp_-∧dq_-
+\]
+
+Using (4.8) we see that the Hamiltonian (4.1) becomes","26 JINXIN XUE − and then take the power series expansion of (1 + z) 1/2 at z = 0. For the case at hand we use this formula with a = x and b being the remaining terms. Note that 1 the ﬁrst parenthesis in bracket is O(µ). Next we split 2µ + 1 1 2 | | = | | + | |. µ x µ x x 1 1 1 Now we get using (4.8) (cid:18) (cid:19) (cid:12) (cid:12) (cid:12) (cid:12) (cid:12) (cid:12) 1 1 − 1 (cid:104) (cid:105) (cid:104) (cid:105) 1 = | | | | ( x , x(cid:18) +(cid:19)x , x ) + O , µ (cid:12)x + µ x + µ x (cid:12) µ x1 x1 3 4 1 4 1 χ3 (cid:12) 1 1+2µ 4 1+µ 3(cid:12) (cid:12) (cid:12) (cid:104) (cid:105) 1 1 x , x 1 = | | + |3 | 1 + O (cid:18) (cid:19) , − x + µ(cid:12) x 1 x (cid:12) x1 x1 3 χ3 1 1+2(cid:12)µ 4 1+µ 3(cid:12) (cid:12) (cid:12) (cid:104) (cid:105) 1 1 x , x 1 = | | + |4 | 1 + O . − x 1+µ x x1 x1 3 χ3 1 1+2µ 4 (cid:18) (cid:19) | | 1 The 1/ x and inner product terms cancel leaving us with O remainder. 1 χ3 | − | When Q , Q are moving inside the sphere q q = µκ, we derive the Hamiltonian 3 4 3 4 system describing the relative motion of Q , Q . We start with the Hamiltonian 3 4 (4.1) and make the following symplectic changes to convert to the coordinates of relative motion andmotion of mass center   1 − −  q− = 2(q3 q4)  p− = p3 p4 1 (4.9) , p = p + p . q = (q + q ) + 3 4 + 2 3 4 p = p q = q 1 1 1 1 The symplectic form is now ∧ ∧ ∧ ω¯ = dp dq + dp dq + dp− dq−. 1 1 + + Using (4.8) we see that the Hamiltonian (4.1) becomes ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",43.95610318900003,684,False,False,0.6078316773816481,0.7131782945736435,0.7225806451612903,0.28940568475452194,0.41328413284132837,387,155,
+text,Through_Dust__0p5pct__106.tar_1507.02354.gz_ms2296_7_ori,/kaggle/working/oprb_test/text/img/Through_Dust__0p5pct__106.tar_1507.02354.gz_ms2296_7_ori.jpg,/kaggle/working/oprb_test/text/gt/Through_Dust__0p5pct__106.tar_1507.02354.gz_ms2296_7_ori.txt,85328,Through_Dust,0p5pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"8
+Xin et al.
+Table 1 Optical Afterglow Photometry Log of GRB J21011A by TNT. The reference time T0 is Swift BAT burst trigger time. ""T-T0"" is the middle time in second. ""Exposure"" is the exposure time in second. ""Merr"" means the uncertainty of magnitude. All data are calibrated by nearby USNOB1.0 reference stars in R2 mag. All Data are not corrected for the Galactic extinction (which is E(B-V) = 0.03, Schlegel et al. 1998).
+T-T0 Exposure Filter Mag Merr
+145 60 W 17.001 0.031
+215 60 W 17.908 0.056
+274 60 W 17.582 0.093
+330 60 W 17.490 0.043
+390 40 W 17.191 0.042
+416 20 W 17.057 0.092
+462 20 W 16.975 0.043
+485 20 W 17.040 0.042
+508 20 W 16.951 0.037
+551 40 W 17.114 0.029
+597 60 R 16.981 0.038
+666 60 R 17.019 0.034
+746 60 R 17.127 0.035
+824 60 R 17.191 0.040
+903 60 R 17.214 0.039
+982 60 R 17.315 0.042
+1061 60 R 17.427 0.055
+1218 60 R 17.445 0.050
+1297 60 R 17.447 0.051
+1376 60 R 17.565 0.062
+1453 60 R 17.806 0.062
+1533 60 R 17.913 0.087
+1612 60 R 17.866 0.071
+1691 60 R 17.953 0.065
+1779 60 R 17.970 0.082
+1848 60 R 17.803 0.075
+1927 60 R 18.238 0.124
+2006 60 R 18.021 0.084
+2085 60 R 18.331 0.116
+2153 300 R 18.416 0.061
+2483 300 R 18.506 0.068
+3119 300 R 18.976 0.102
+3437 300 R 19.291 0.133
+3745 300 R 19.037 0.127
+4073 300 R 19.227 0.145
+4391 300 R 19.242 0.133
+4709 300 R 19.581 0.213
+5027 300 R 19.397 0.225
+5345 300 R 19.367 0.314","8 Xin et al. Table 1 Optical Afterglow Photometry Log of GRB 121011A by TNT. The reference time T is Swift BAT burst 0 trigger time. ”T-T0” is the middle time in second. ”Exposure” is the exposure time in second. ”Merr” means the uncertainty of magnitude. All data are calibrated by nearby USNOB1.0 reference stars in R2 mag. All Data are not corrected for the Galactic extinction (which is E − = 0.03, Schlegel et al.1998). B V T-T0 Exposure Filter Mag Merr 145 60 W 18.544 0.131 215 60 W 17.908 0.056 274 40 W 17.582 0.093 330 60 W 17.490 0.043 390 40 W 17.122 0.042 416 20 W 17.057 0.093 462 20 W 16.975 0.043 485 20 W 17.040 0.042 508 20 W 16.951 0.037 551 40 W 17.014 0.029 587 60 R 16.988 0.038 666 60 R 17.019 0.034 746 60 R 17.127 0.035 824 60 R 17.222 0.040 903 60 R 17.214 0.039 982 60 R 17.315 0.042 1061 60 R 17.427 0.055 1218 60 R 17.445 0.050 1297 60 R 17.612 0.051 1376 60 R 17.565 0.062 1455 60 R 17.806 0.062 1533 60 R 17.913 0.087 1612 60 R 17.866 0.071 1691 60 R 17.905 0.065 1770 60 R 17.970 0.082 1848 60 R 17.803 0.075 1927 60 R 18.238 0.124 2006 60 R 18.052 0.084 2085 60 R 18.331 0.116 2165 300 R 18.416 0.061 2483 300 R 18.506 0.068 3119 300 R 18.976 0.102 3437 300 R 19.276 0.133 3755 300 R 19.037 0.127 4073 300 R 19.227 0.145 4391 300 R 19.242 0.133 4709 300 R 19.581 0.213 5027 300 R 19.397 0.225 5345 300 R 19.367 0.314 ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",43.95610318900003,988,False,False,0.07407407407407407,0.1166077738515901,0.9090909090909091,0.8833922261484098,0.8960573476702508,283,275,
+text,White_Whitener__2p0pct__105.tar_1507.01732.gz_archivetempsec_52_ori,/kaggle/working/oprb_test/text/img/White_Whitener__2p0pct__105.tar_1507.01732.gz_archivetempsec_52_ori.jpg,/kaggle/working/oprb_test/text/gt/White_Whitener__2p0pct__105.tar_1507.01732.gz_archivetempsec_52_ori.txt,85750,White_Whitener,2p0pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"\begin{align*}
+\mathbb{E}_{Z}[\mathbb{E}_{Y\subseteq Z}[|Y'|]]
+&= \sum_{y\in Y}\mathsf{Prob}[\left[|y-\gamma,y)\cap Y|<d\right]]\\
+&\geq |Y|\cdot\mathsf{Prob}[Bin(|Y|-1,\gamma)\leq d-1]\\
+&= |Y|\cdot(1-\mathsf{Prob}[Bin(\min(n,T)-1,\gamma)\geq d])\\
+&\geq |Y|\cdot(1-\mathsf{Prob}[Bin(T-1),\gamma\geq d])\\
+&= |Y|\cdot\left(1-\mathsf{Prob}\left[Bin(T-1,\gamma)\geq\left(1+\frac{d-(T-1)\gamma}{(T-1)\gamma}\right)(T-1)\gamma\right]\right)\\
+&= |Y|\cdot\left(1-\mathsf{Prob}\left[Bin(T-1,\gamma)\geq\left(1+\frac{\sqrt{3d\ln d}}{(T-1)\gamma}\right)(T-1)\gamma\right]\right)
+\end{align*}
+
+The derivation following the 4th line above follows since $d=(1+(\bar{d}-\bar{T}-1)\gamma)/(T-1)\gamma)(T-1)\gamma$. Applying the multiplicative form of the Chernoff bound ($\mathsf{Prob}[X\geq (1+\epsilon)\mu]\leq e^{-\frac{\epsilon^2\mu}{2}}$ when $X$ is sum of $n$ IID random variables and $\mu=\mathbb{E}[X]$ on $Bin(T-1,\gamma)$ with $\epsilon=\frac{\sqrt{3d\ln d}}{(T-1)\gamma}$ we obtain
+
+\begin{align*}
+\mathbb{E}_{Y\subseteq Z}[|Y'|]
+&\geq |Y|\cdot\left(1-e^{-\frac{1}{2}\left(\frac{\epsilon\sqrt{3d\ln d}}{(T-1)\gamma}\right)^2(T-1)\gamma}\right)\\
+&= |Y|\cdot\left(1-e^{-\frac{\epsilon^2d}{(T-1)\gamma}}\right)\\
+&= |Y|\cdot\left(1-e^{-\frac{d\ln d}{d-\sqrt{3d\ln d}}}\right)\\
+&\geq |Y|\cdot\left(1-e^{-\frac{d\ln d}{d}}\right)\\
+&= |Y|\cdot\left(1-1/d\right).
+\end{align*}
+
+Substituting $|Y|=\min\left(n,(d-\sqrt{3d\ln d})\cdot1/\gamma+1\right)$ we get
+
+\begin{align*}
+\mathbb{E}_{Y\subseteq Z}[|Y'|]
+&\geq\min\left(n,\left(d-\sqrt{3d\ln d}\right)\cdot1/\gamma\right)\cdot(1-1/d)\\
+&\geq\min\left(n,d/\gamma\right)\cdot\left(1-\frac{\sqrt{3\ln d}}{\sqrt{d}}\right)\cdot(1-1/d)\\
+&\geq\min\left(n,d/\gamma\right)\cdot\left(1-\frac{\sqrt{3\ln d}}{\sqrt{d}}-1/d\right)\\
+&=\min\left(n,d/\gamma\right)\cdot\left(1-\Theta\left(\sqrt{\frac{\ln d}{d}}\right)\right).
+\end{align*}","(cid:88) | (cid:48)| E [E ⊆ [ Y ]] Z Y Z · | − ∩ | = 1 Prob[ [y γ, y) Y < d ] ∈ y Y ≥ | | · | | − ≤ − Y Prob[ Bin( Y 1, γ) d 1 ] | | · − − ≥ = Y ((cid:18)1 Prob[(cid:20)Bin(min (n, T) 1(cid:18), γ) d ]) (cid:19) (cid:21)(cid:19) ≥ | | · − − ≥ Y (1 Prob[ Bin(T 1), γ) d ]) − − | | · (cid:32) − (cid:34) − ≥ (cid:32) d (T 1(cid:33))γ − (cid:35)(cid:33) = Y 1 Prob Bin(T 1, γ) 1 + − (T 1)γ √(T 1)γ | | · − − ≥ 3d ln d − = Y 1 Prob Bin(T 1, γ) 1 + − (T 1)γ . (98) (T 1)γ − − The derivation following the 4th line above follows since d = (1 + (d (T − − 1)γ)/(T 1)γ)(T 1)γ. Applying the multiplicative form of the Chernoﬀ bound (Prob[ X ≥ (1 + (cid:15))µ ] ≤ e−(cid:15)23µ when √X is sum of n IID random variables and − µ = E[X] on Bin(T 1, γ) with (cid:15) =(cid:18) 3−dlnd we obtain (cid:19) (T 1)γ (cid:16) (cid:17) EY ⊆Z[|Y (cid:48)|] ≥ |Y | · (cid:16)1 − e−13· √(T3−d(cid:17)1ln)γd 2·(T−1)γ (cid:16) (cid:17) | | · − − = Y 1 e (Td−ln1d)γ (cid:16) (cid:17) = |Y | · 1 − e−d−d√l3nddlnd ≥ | | · − − Y 1 e dldnd | | · − (cid:16)= Y (1 1/d) . (cid:17) √ | | − · Substituting Y = min n, ((cid:16)d (cid:16) 3d ln d) 1/(cid:17)γ + 1 (cid:17)we get √ (cid:32) (cid:33) | (cid:48)| ≥ (cid:16) −(cid:17) · · − E ⊆ [ Y ] min n, d 3d ln d 1/γ (1 1/d) Y Z √ ≥ · (cid:32) − √3 ln d · −(cid:33) min (cid:16)n, d/γ(cid:17) 1 (1 1/d) d √ ≥ · (cid:32) − (cid:32)√3(cid:114)ln d −(cid:33)(cid:33) min (cid:16)n, d/γ(cid:17) 1 1/d d · − ln d = min n, d/γ 1 Θ . d (cid:116)(cid:117) 53 ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",36.56664671599992,845,False,False,0.8637157833430402,0.9168900804289544,0.3229166666666667,0.08310991957104558,0.13219616204690832,373,96,
+nontext,Black_Ink__1p0pct__10.tar_1401.6522.gz_existence_11_ori,/kaggle/working/oprb_test/nontext/img/Black_Ink__1p0pct__10.tar_1401.6522.gz_existence_11_ori.jpg,/kaggle/working/oprb_test/nontext/gt/Black_Ink__1p0pct__10.tar_1401.6522.gz_existence_11_ori.txt,86315,Black_Ink,1p0pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,Fig. 3. Lid-driven cavity flow with Re = 100: (a) stream function; (b) pressure; (c) vorticity; (d) centerline velocities u and v. Results from Ghia et al. [8] are compared with current numerical solutions.,"12 (a) (b) Re=100 0 0.2 0.4 x 0.6 0.8 1 1 0.4 0.8 0.2 y 0.6 0 v(x,0.5) 0.4 -0.2 0.2 -0.4 Ghia Present 0 -0.4 -0.2 0 0.2 0.4 0.6 0.8 1 u(0.5,y) (c) (d) Fig. 3. Lid-driven cavity ﬂow with Re = 100 : (a) stream function; (b) pressure; (c) vorticity; (d) centerline velocities u and v. Results from Ghia et al. [?] are compared with current numerical solutions. ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",36.56664671599992,62,False,False,0.5932539682539683,0.6190476190476191,0.9411764705882353,0.38095238095238093,0.5423728813559321,84,34,
+nontext,Through_Stamp__111.tar_1507.05141.gz_ms_4_ori,/kaggle/working/oprb_test/nontext/img/Through_Stamp__111.tar_1507.05141.gz_ms_4_ori.jpg,/kaggle/working/oprb_test/nontext/gt/Through_Stamp__111.tar_1507.05141.gz_ms_4_ori.txt,86364,Through_Stamp,N/A,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"5
+(a)
+(b)
+(c)
+(d)
+Z [10^8 cm]
+X [10^8 cm]
+Fig. 1. Snapshots of mean intensity J for (a) t = 0.1 s and α = 0, (b) t = 0.3 s and α = 0, (c) t = 0.1 s and α = 10^-10 cm^-1, and (d) t = 0.3 s and α = 10^-10 cm^-1. The medium is at rest (v = 0) and the x and z axes are divided by 512 mesh points.","5 − − Fig. 1.— Snapshots of mean intensity J for (a) t = 0.1 s and α = 0, (b) t = 0.3 s and α = 0, (c) t = 0.1 s and α = 10 10 cm 1, and (d) − − t = 0.3 s and α = 10 10 cm 1. The medium is at rest (v = 0) and the x and z axes are divided by 512 mesh points. ##LTFigure## ##LTFigure##",19.149124310500042,144,False,False,0.27208480565371024,0.2948717948717949,0.8205128205128205,0.8205128205128205,0.8205128205128205,78,78,
+nontext,Sim__110.tar_1408.6944.gz_cours_cascades_30_ori,/kaggle/working/oprb_test/nontext/img/Sim__110.tar_1408.6944.gz_cours_cascades_30_ori.jpg,/kaggle/working/oprb_test/nontext/gt/Sim__110.tar_1408.6944.gz_cours_cascades_30_ori.txt,86464,Sim,N/A,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"We find
+
+\[
+q = q \tau'(q).
+\]
+
+We find
+
+\[
+q_{min} = -\frac{\sqrt{2 \ln \ell}}{\sigma} \quad \text{and} \quad q_{max} = \frac{\sqrt{2 \ln \ell}}{\sigma}.
+\]
+
+Fig. 9: The interval \((q_{min}, q_{max})\)
+
+When \(q \in (q_{min}, q_{max})\), we would like to compare the behavior of the cascades \(m\) and \(m'\). In the following subsection, we give a general result which can be applied to the present situation.
+
+7.1 Simultaneous behavior of two Mandelbrot cascades
+
+Theorem 6. Let \((W, W')\) be a random vector such that the Mandelbrot cascades \(m\) and \(m'\) associated to the weight \(W\) et \(W'\) are non-degenerate. Suppose that:
+
+- There exists \(r > 1\) such that \(E[Y'_w] < +\infty\) and \(E[Y_w'] < +\infty\)
+- There exists \(\alpha > 0\) such that \(E[Y_w^{-\alpha}] < +\infty\)
+
+Then, almost surely,
+
+\[
+\log m(I_v(x)) = 1 - E[W' \log_\ell W] \quad dm' - \text{almost every where}.
+\]
+
+Proof. The ideas are quite similar to those developed in the proof of Theorem 4. The probability measure on the product space \(\tilde{\Omega} = \Omega \times [0,1]\) is now
+
+\[
+Q'(A) = E \left[ \int \mathbbm{1}_A dm' \right]
+\]
+
+and the related expectation is denoted by \(E'\). The notations are the same as in Theorem 4. In particular","An introduction to Mandelbrot cascades 31 (cid:48) τ(q) = qτ (q). √ √ We ﬁnd − 2ln(cid:96) 2ln(cid:96) qmin = σ and qmax = σ . Fig. 9: The interval (qmin,qmax) ∈ Wh(cid:48)en q (qmin,qmax), we would like to compare the behavior of the cascades m and m . In the following subsection, we give a general result which can be applied to the present situation. 7.1 Simultaneous behavior of two Mandelbrot cascades (cid:48) Theorem 6. Let (W,W ) be a random vector such that the Mandelbrot cascades m (cid:48) (cid:48) and m associated to the weight W et W are non-degenerate. Suppose that : • (cid:48) • There exists r > 1 such that E[Y∞r−] < +∞ and E[Y∞r] < +∞ There exists α > 0 such that E[Y∞ α] < +∞ Then, almost surely, n→lim+∞ lologgm|(InIn((xx))|) = 1−E[W(cid:48) log(cid:96)W] dm(cid:48) −almost every where. Proof. The ideas are quite similar to those developed in the proof of Theorem 4. The probability measure on the product s(cid:20)p(cid:90)ace Ω˜ = Ω(cid:21) ×[0,1] is now (cid:48) (cid:48) Q (A) = E 11A dm E(cid:48) and the related expectation is denoted by . The notations are the same as in The- orem 4. In particular ##LTFigure## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",19.149124310500042,419,False,False,0.42083333333333334,0.48325358851674644,0.6372549019607843,0.6220095693779905,0.6295399515738499,209,204,
+nontext,White_Whitener__0p5pct__103.tar_1705.05660.gz_ICC_Spherical_arxiv_11_ori,/kaggle/working/oprb_test/nontext/img/White_Whitener__0p5pct__103.tar_1705.05660.gz_ICC_Spherical_arxiv_11_ori.jpg,/kaggle/working/oprb_test/nontext/gt/White_Whitener__0p5pct__103.tar_1705.05660.gz_ICC_Spherical_arxiv_11_ori.txt,87968,White_Whitener,0p5pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"Figure 5: (x, y) trajectory
+
+[8] T. Das and R. Mukherjee, ""Reconfiguration of a rolling sphere: a problem in evolute-involute geometry,"" ASME Journal of Applied Mechanics, vol. 73, pp. 590-597, 2006.
+
+[9] J. Shen, D. A. Schneider, and A. M. Bloch, ""Controllability and motion planning of a multibody: Klyugin's sphere and Chaplygin's top,"" International Journal of Robust and Nonlinear Control, vol. 18, pp. 905-945, 2008.
+
+[10] H. Karimpour, M. Keshmiri, and M. Mahzoon, ""Stabilization of an autonomous rolling sphere navigating in a labyrinth arena: A geometric mechanics perspective,"" Systems and Control Letters, vol. 61, pp. 494-505, 2012.
+
+[11] S. Gajbhiye and R. N. Banavar, ""The Euler-Poincaré equation for a spherical robot actuated by a pendulum,"" in Proceedings of the 4th IFAC Workshop on Lagrangian and Hamiltonian Methods for Nonlinear Control, (Bertinoro, Italy), pp. 72-77, August 2012.
+
+[12] R. W. Brockett, Asymptotic stability and feedback stabilization in Differential Geometric Control theory. MA: Boston, MA:Birkhauser, 1983.","3 2.5 2 1.5 1 0.5 0 −0.5 0 1 2 3 4 x(m) Figure 5: (x, y) trajectory [8] T. Das and R. Mukherjee, “Reconﬁguration of a rolling sphere: a prob- lem in evolute-involute geometry,” ASME Journal of Applied Mechanics, vol. 73, pp. 590–597, 2006. [9] J. Shen, D. A. Schneider, and A. M. Bloch, “Controllability and motion (cid:48) (cid:48) planning of a multibody Chaplygin s sphere and Chaplygin s top,” Inter- national Journal of Robust and Nonlinear Control, vol. 18, pp. 905–945, 2008. [10] H. Karimpour, M. Keshmiri, and M. Mahzoon, “Stabilization of an au- tonomous rolling sphere navigating in a labyrinth arena: A geometric me- chanics perspective,” Systems and Control Letters, vol. 61, pp. 494–505, 2012. [11] S. Gajbhiye and R. N. Banavar, “The Euler-Poincar´e equation for a spher- ical robot actuated by a pendulum,” in Proceedings of the 4th IFAC Workshop on Lagrangian and Hamiltonian Methods for Nonlinear Control, (Bertinoro, Italy), pp. 72–77, August 2012. [12] R. W. Brockett, Asymptotic stability and feedback stabilization in Diﬀer- ential Geometric Control theory. MA: Boston, MA:Birkhauser, 1983. 12 )m(y ##LTFigure## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",16.12659752500008,349,False,False,0.43784378437843785,0.45901639344262296,0.8571428571428571,0.5409836065573771,0.6633165829145728,244,154,
+nontext,White_Whitener__1p0pct__104.tar_1507.01454.gz_PCAwithPHF-arxiv_8_ori,/kaggle/working/oprb_test/nontext/img/White_Whitener__1p0pct__104.tar_1507.01454.gz_PCAwithPHF-arxiv_8_ori.jpg,/kaggle/working/oprb_test/nontext/gt/White_Whitener__1p0pct__104.tar_1507.01454.gz_PCAwithPHF-arxiv_8_ori.txt,88048,White_Whitener,1p0pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"Vanessa Robins and Katharine Turner/PCA of Persistent homology rank functions
+
+(a)
+(b)
+
+(c)
+(d)
+
+(e)
+(f)
+
+FIG (a), (c), (e) are the mean H0 persistent rank function of 100 i.i.d. spatial point patterns from the models of Strauss, Matern cluster, and Baddeley-Silverman, respectively. (b), (d) and (f) are the corresponding distributions of distances squared to Ŝ0.","Vanessa Robins and Katharine Turner/PCA of Persistent homology rank functions 9 (a) (b) (c) (d) (e) (f) Fig 5. (a), (c), (e) are the mean H0 persistent rank function of 100 i.i.d. spatial point patterns from the models of Strauss, Matern clustering and Baddeley-Silvermann, respectively. (b), (d) and (f) are the corresponding distributions of distances squared to β¯0. imsart-generic ver. 2014/07/30 file: PCAwithPHF-arxiv.tex date: May 27, 2020 ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure##",16.12659752500008,101,False,False,0.3180952380952381,0.28378378378378377,0.9464285714285714,0.7162162162162162,0.8153846153846154,74,56,
+text,White_Whitener__0p5pct__103.tar_1804.05496.gz_lzz-dsm-elastic-rough_18_ori,/kaggle/working/oprb_test/text/img/White_Whitener__0p5pct__103.tar_1804.05496.gz_lzz-dsm-elastic-rough_18_ori.jpg,/kaggle/working/oprb_test/text/gt/White_Whitener__0p5pct__103.tar_1804.05496.gz_lzz-dsm-elastic-rough_18_ori.txt,86715,White_Whitener,0p5pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"Near-field imaging of an unbounded elastic rough surface
+
+19
+
+we obtain that I₁ = I₂ = I₅ = I₆ = 0 and
+
+I₃ + I₄ + I₇ + I₈ = ∫₋∞⁺∞ i[(µ + Ṽ)(kₙ² - kₚ²) - λ̂kₚ² - Ṽ̂kₙ²]ξε^(i(b-h)(√kₚ² - ξ²) + √(ξ²))
+
+· [̂Ψₙ,h,xp(ξ) - ̂Ψₚ,h,yq(ξ)]ε^(i(b-h)(-ξ) - ̂Ψₚ,h,xp(ξ)) dξ.
+
+Since µ + λ = Ṽ + λ̂, kₙ² = ω²/µ and kₚ² = ω²/(2µ + λ), then I₃ + I₁ + I₇ + I₈ = 0. The required equation (A.1) thus follows. The lemma is thus proved. □
+
+LEMMA A.2: Let Bε(x):= {z ∈ ℝ² | |z - x| < ε} be a ball centered at x with radius ε. Then, for any total field u of the scattering problem corresponding to the incident point source u'(z; x, p) = Γ(z, x)p with p ∈ ℝ² we have
+
+u(x) · p = ∫∂Bε(x) [(Pu)(z) · u'(z; x, p) - u(z) · (Pu')(z; x, p)] ds(z).
+
+Proof: By a direct calculation it can be derived that on ∂Bε(x),
+
+Γ(z, x) := I₁ + I₂ + I₃ + I₄,
+
+where
+
+I₁ = i(4ω²)(kₚ²H₀¹(kₚε) - kₙ²H₀¹(kₙε))R ⊗ R̂,
+
+I₂ = -i(2ω²ε)(kₚH₁¹(kₚε) - kₙH₁¹(kₙε))R ⊗ R̂,
+
+I₃ = i(4ω²ε)(kₚH₁¹(kₚε) - kₙH₁¹(kₙε))I,
+
+I₄ = i(4μ²)(H₀¹(kₙε))I.
+
+Here, R = z - x := (R₁, R₂), |z - x| = ε and R̂ = (z - x)/|z - x|.
+
+By the definition of the generalised stress operator P in (2.4), and setting R⊥ =","Near-ﬁeld imaging of an unbounded elastic rough surface 19 we obtain that I = I = I = I = 0 and 1 2 5 6 (cid:90) √ √ ∞ + (cid:104) − − − − − (cid:105) − I3 + I4 + I7 + I8 = −∞ i[(µ + µ˜)(ks2 kp2) λ˜kp2 µ˜ks2]ξei(b h)( kp2 ξ2+ ks2 ξ2) · − − − Ψˆ (ξ)Ψˆ ( ξ) Ψˆ (ξ)Ψˆ ( ξ) dξ. s,h,xp p,h,yq s,h,yq p,h,xp Since µ + λ = µ˜ + λ˜, k2 = ω2/µ and k2 = ω2/(2µ + λ), then I + I + I + I = 0. s p 3 4 7 8 The required equation (A.1) thus follows. The lemma is thus proved. { ∈ R | | − | } Lemma A.2. Let B (x) := z 2 z x < ε be a ball centered at x with ε radius ε. Then, for any total ﬁeld u of the scattering problem corresponding to the ∈ R incident point source ui(z; x, p) = Γ(z, x)p with p 2 we have (cid:90) (cid:2) (cid:3) · · − · u(x) p = (P u)(z) ui(z; x, p) u(z) (P ui)(z; x, p) ds(z). (A.6) ∂Bε(x) Proof. By a direct calculation it can be derived that on ∂B (x), ε Γ(z, x) := I + I + I + I , 1 2 3 4 where (cid:16) (cid:17) i (cid:16) − (cid:17)⊗ I = k2H(1)(k ε) k2H(1)(k ε) Rˆ Rˆ, 1 4ω2 p 0 p s 0 s − i (cid:16) − (cid:17) ⊗ I = k H(1)(k ε) k H(1)(k ε) Rˆ Rˆ, 2 2ω2ε p 1 p s 1 s i − I = k H(1)(k ε) k H(1)(k ε) I, 3 4ω2ε p 1 p s 1 s i I = H(1)(k ε)I. 4 4µ 0 s − | − | − | − | Here, R = z x := (R , R ), z x = ε and Rˆ = (z x)/ z x . 1 2 By the deﬁnition of the generalised stress operator P in (2.4), and setting R⊥ = ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",28.690917345000003,603,False,False,0.415041782729805,0.5978260869565217,0.6820083682008368,0.4429347826086957,0.5370675453047776,368,239,
+text,Black_Ink__2p0pct__10.tar_1701.04510.gz_paper_17_ori,/kaggle/working/oprb_test/text/img/Black_Ink__2p0pct__10.tar_1701.04510.gz_paper_17_ori.jpg,/kaggle/working/oprb_test/text/gt/Black_Ink__2p0pct__10.tar_1701.04510.gz_paper_17_ori.txt,87152,Black_Ink,2p0pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"(1987).
+
+[18] M. Matsuo, Nucl. Phys. A 696, 371 (2001).
+
+[19] Y. Zhang, M. Matsuo, and J. Meng, Phys. Rev. C 84, 054301 (2011).
+
+[20] S. Q. Zhang, J. Meng, and S.-G. Zhou, Sci. China Phys. Mech. Astron. 46, 632 (2003).
+
+[21] M. Grasso, S. Yoshida, N. Sandulescu, and N. Van-Loon, Phys. Rev. C 74, 064317 (2006).
+
+[22] Y. Zhang, M. Matsuo, and J. Meng, Phys. Rev. C 86, 054318 (2012).
+
+[23] P.-G. Reinhard and H. Flocard, Nucl. Phys. A 584, 467 (1995).
+
+[24] J. C. Pei, F. R. Xu, and P. D. Stevenson, Nucl. Phys. A 765, 29 (2006).
+
+[25] M. Matsuo, Phys. Rev. C 73, 044309 (2006).
+
+[26] M. Matsuo and Y. Serizawa, Phys. Rev. C 82, 024318 (2010).
+
+[27] J. Dobaczewski, W. Nazarewicziczicziczicziczicziczicziczicziczicziczicziczicziczicziczicziczicziczicziczicziczicziczicziczicziczicziczicziczicziczicziczicziczicziczicziczicziczicziczicziczicziczicziczicziczicziczicz","(1987). [18] M. Matsuo, Nucl. Phys. A 696, 371 (2001). [19] Y. Zhang, M. Matsuo, and J. Meng, Phys. Rev. C 83, 054301 (2011). [20] S. Q. Zhang, J. Meng, and S.-G. Zhou, Sci. China Phys. Mech. Astron. 46, 632 (2003). [21] M. Grasso, S. Yoshida, N. Sandulescu, and N. Van Giai, Phys. Rev. C 74, 064317 (2006). [22] Y. Zhang, M. Matsuo, and J. Meng, Phys. Rev. C 86, 054318 (2012). [23] P.-G. Reinhard and H. Flocard, Nucl. Phys. A 584, 467 (1995). [24] J. C. Pei, F. R. Xu, and P. D. Stevenson, Nucl. Phys. A 765, 29 (2006). [25] M. Matsuo, Phys. Rev. C 73, 044309 (2006). [26] M. Matsuo and Y. Serizawa, Phys. Rev. C 82, 024318 (2010). [27] J. Dobaczewski, W. Nazarewicz, T. R. Werner, J. F. Berger, C. R. Chinn, and J. Decharg´e, Phys. Rev. C 53, 2809 (1996). 18",28.690917345000003,440,False,True,0.24508519003931847,0.16326530612244897,0.9761904761904762,0.8367346938775511,0.9010989010989012,147,126,
+nontext,White_Whitener__1p0pct__105.tar_1408.4004.gz_IBP_10_ori,/kaggle/working/oprb_test/nontext/img/White_Whitener__1p0pct__105.tar_1408.4004.gz_IBP_10_ori.jpg,/kaggle/working/oprb_test/nontext/gt/White_Whitener__1p0pct__105.tar_1408.4004.gz_IBP_10_ori.txt,88446,White_Whitener,1p0pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"Consider the 4D planar double box with 4 massless legs, p1, p2, p3 and p4. The two loop momenta are l1 and l2. There are 7 integrals for double box integrals,
+
+D1 = l1^2, D2 = (l1 - p1)^2, D3 = (l1 - p1 - p2)^2,
+D4 = (l2 - p3 - p4)^2, D5 = (l2 - p4)^2, D6 = l2^2, D7 = (l1 + l2)^2.
+
+Instead of using Minkowski components of l1 and l2, we use van Neerven-Vermaseren basis,
+
+x1 = l1 · p1, x2 = l1 · p2, x3 = l1 · p4, x4 = l1 · ω,
+y1 = l2 · p1, y2 = l2 · p2, y3 = l2 · p4, y4 = l2 · ω.
+
+where ω is the vector which is perpendicular to all external legs and ω^2 = tu/s. The denominators have the parity symmetry,
+
+x4 ↔ -x4, y4 ↔ -y4.
+
+Define the ideal I ≡ (D1, ..., D7). The ISPs are {x3, x4, y1, y4}. Integrals with operators linear in x4 or y4 are spurious, i.e., vanish by the orthogonal property of ω.
+
+The 4D double box cut has 6 branches,
+
+I = I1 ∩ I2 ∩ I3 ∩ I4 ∩ I5 ∩ I6.","Figure 1. Planar double box with 4 massless legs Consider the 4D planar double box with 4 massless legs, p , p , p and p . The two 1 2 3 4 loop momenta are l and l . There are 7 denominators for double box integrals, 1 2 − − − D = l2, D = (l p )2, D = (l p p )2, 1 1 2 1 1 3 1 1 2 − − − D = (l p p )2, D = (l p )2, D = l2, D = (l + l )2. (4.1) 4 2 3 4 5 2 4 6 2 7 1 2 Instead of using Minkowski components of l and l , we use van Neerven-Vermaseren 1 2 basis, · · · · x = l p , x = l p , x = l p , x = l ω, 1 1 1 2 1 2 3 1 4 4 1 · · · · y = l p , y = l p , y = l p , y = l ω. (4.2) 1 2 1 2 2 2 3 2 4 4 2 where ω is the vector which is perpendicular to all externel legs and ω2 = tu/s. The denominators have the parity symmetry, ↔ − ↔ − x x , y y . (4.3) 4 4 4 4 ≡ (cid:104) (cid:105) { } Deﬁne the ideal I D , . . . D . The ISPs are x , x , y , y . Integrals with numer- 1 7 3 4 1 4 ators linear in x or y are spurious, i.e., vanish by the orthogonal property of ω. 4 4 The 4D double box cut has 6 branches, ∩ ∩ ∩ ∩ ∩ I = I I I I I I , (4.4) 1 2 3 4 5 6 1This package can be downloaded from http://www.nbi.dk/~zhang/MathematicaM2.html. – 10 – ##LTFigure## ##LTLine##",32.08224962349993,370,False,False,0.4138817480719794,0.6818181818181818,0.6089108910891089,0.37272727272727274,0.46240601503759404,330,202,
+text,White_Burnt__2p0pct__102.tar_1705.05125.gz_eTPR_38_ori,/kaggle/working/oprb_test/text/img/White_Burnt__2p0pct__102.tar_1705.05125.gz_eTPR_38_ori.jpg,/kaggle/working/oprb_test/text/gt/White_Burnt__2p0pct__102.tar_1705.05125.gz_eTPR_38_ori.txt,88448,White_Burnt,2p0pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"Suppose for any given \( r_i \), we have
+
+\[
+-\log p_G(\mathbf{y}_i|r_i,\mathbf{X}_i) + \log p_0(\mathbf{y}_i|r_i,\mathbf{X}_i)
+\leq \frac{1}{2}\log|\mathbf{I}_n+\phi_0^{-1}\mathbf{K}_{in}| + \frac{r_i}{2}(||f_{0i}||^2_k+c) + c + n\varepsilon.
+\]
+
+Then we have
+
+\[
+-\log \int p_G(\mathbf{y}_i|r,\mathbf{X}_i)g(r)dr \leq \frac{1}{2}\log|\mathbf{I}_n+\phi_0^{-1}\mathbf{K}_{in}| + c + n\varepsilon
+\]
+\[
+-\log \int p_0(\mathbf{y}_i|r,\mathbf{X}_i)\exp\{-\frac{r}{2}(||f_{0i}||^2_k+c)\}\}g(r)dr.
+\]
+
+By simple computation, we show that
+
+\[
+\int p_0(\mathbf{y}_i|r,\mathbf{X}_i)\exp\{-\frac{r}{2}(||f_{0i}||^2_k+c)\}\}g(r)dr
+\]
+\[
+=\int p_0(\mathbf{y}_i|r,\mathbf{X}_i)g(r)dr\int \exp\{-\frac{r}{2}(||f_{0i}||^2_k+c)\}\}g^*(r)dr,
+\]
+
+where \( g^* \) is the density function of IG(\(\nu+n/2,(\nu-1)+q_i^2/2\)). From (C.5) and (C.6), we have
+
+\[
+-\log p_{\phi_0,\hat{\theta}}(\mathbf{y}_i|\mathbf{X}_i) + \log p_{\phi_0}(\mathbf{y}_i|f_{0i},\mathbf{X}_i)
+\leq \frac{1}{2}\log|\mathbf{I}_n+\phi_0^{-1}\mathbf{K}_{in}| + c - \log \int \exp\{-\frac{r}{2}(||f_{0i}||^2_k+c)\}\}g^*(r)dr
+\]
+\[
+\leq \frac{1}{2}\log|\mathbf{I}_n+\phi_0^{-1}\mathbf{K}_{in}| + c + \frac{|f_{0i}||^2_k+c}{2}\int rg^*(r)dr
+\]
+\[
+= \frac{1}{2}\log|\mathbf{I}_n+\phi_0^{-1}\mathbf{K}_{in}| + \frac{q_i^2+2(\nu-1)}{2(n+2\nu-2)}(||f_{0i}||^2_k+c) + c + n\varepsilon,
+\]
+
+which shows that Lemma 3 holds.","Suppose that for any given r , we have i − | | log p (y r , X ) + log p (y r , X ) G i i i 0 i i i ≤1 | − | r || || log I + φ 1K + i ( f 2 + c) + c + nε. (C.4) 2 n 0 in 2 0i k Then w(cid:90)e have (cid:90) − | ≤ 1 | − | log p (y r, X )g(r)dr log I + φ 1K + c + nε G i i 2 n 0 in − | {− r || || } log p (y r, X ) exp ( ( f 2 + c)) g(r)dr. (C.5) 0 i i 2 0i k By sim(cid:90)ple computation, we show that (cid:90) (cid:90) | {− r || || } p (y r, X ) exp ( ( f 2 + c)) g(r)dr 0 i i 2 0i k | {− r || || } ∗ = p (y r, X )g(r)dr exp ( ( f 2 + c)) g (r)dr, (C.6) 0 i i 2 0i k ∗ − where g (r) is the density function of IG(ν + n/2, (ν 1) + q2/2). From i (C.2), (C.3), (C.5) and (C.6), we have (cid:90) − | | log p (y X ) + log p (y f , X ) φ0,θˆ i i φ0 i 0i i (cid:90) ≤1 | − | − {− r || || } ∗ log I + φ 1K + c log exp ( ( f 2 + c)) g (r)dr 2 n 0 in 2 0i k || || ≤1 | − | f 2 + c ∗ log I + φ 1K + c + 0i k rg (r)dr 2 n 0 in 2 − 1 | − | q2 + 2(ν 1) || || = log I + φ 1K + i − ( f 2 + c) + c + nε, 2 n 0 in 2(n + 2ν 2) 0i k which shows that Lemma 3 holds. 39 ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",32.08224962349993,715,False,False,0.8922815945716709,0.8674033149171271,0.43859649122807015,0.13812154696132597,0.21008403361344538,362,114,
+nontext,"Black_Ink__2p0pct__100.tar_1506.08866.gz_Farasat_cylindrical_f_R,_T__13_ori","/kaggle/working/oprb_test/nontext/img/Black_Ink__2p0pct__100.tar_1506.08866.gz_Farasat_cylindrical_f_R,_T__13_ori.jpg","/kaggle/working/oprb_test/nontext/gt/Black_Ink__2p0pct__100.tar_1506.08866.gz_Farasat_cylindrical_f_R,_T__13_ori.txt",88060,Black_Ink,2p0pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"Case (i)
+Case (ii)
+
+Figure 1: Behavior of energy density versus radial coordinate for $f_2(T)=\lambda T$ with $\lambda=1$, $f_0=-1$ and $\kappa=8\pi$.
+
+$\rho=\frac{-2^{-\frac{1-\sqrt{2}}{2}}(2+\sqrt{2})f_0}{(\kappa+f_{2T}(T))r^{1-\sqrt{2}}}, \quad f_0<0.$
+
+Here we also assume $f_0$ to be negative in both cases to get physically acceptable results. The expressions for $f(R,T)$ in special case $f_2(T)=\lambda T$ takes the form
+
+$\rho=\frac{-2^{-\frac{1-\sqrt{3}}{2}}(2+\sqrt{2})f_0}{(\kappa+\lambda)r^{1-\sqrt{2}}},$
+
+while $f(R,T)$ takes the form
+
+$f(R,T)=\frac{-2^{-\frac{1-\sqrt{2}}{2}}[4\kappa(\sqrt{2}+1)+\lambda(5\sqrt{2}+6)]f_0}{(\kappa+\lambda)r^{1-\sqrt{2}}}.$
+
+Also, when $f_2(T)=\lambda T$, it follows that
+
+$2\lambda\rho^{\frac{1-\sqrt{2}}{2}}\rho+\frac{2^{-\frac{1-\sqrt{2}}{2}}(2+\sqrt{2})f_0}{r^{1-\sqrt{2}}}=0.$
+
+The graphical behavior for two roots of this equation is shown in Fig.(2).","Case (i) Case (ii) Ρ Ρ 0.015 0.14 0.12 0.10 0.010 0.08 0.06 0.005 0.04 0.02 r r 2 4 6 8 10 2 4 6 8 10 Figure 1: Behavior of energy density versus radial coordinate for f (T ) = λT − 2 with λ = 1, f = 1 and κ = 8π. 0 √ √ − − − 2 1 2 (2 + 2)f 2 √ 0 ρ = , f < 0. (55) − 0 (κ + f (T ))r1 2 2T Here we also assume f to be negative in both cases to get physically 0 acceptable results. The expressions for f(R, T ) in special case f (T ) = λT 2 takes the form √ √ − − − 2 1 2 (2 + 2)f 2 √ 0 ρ = , (56) − (κ + λ)r1 2 while f(R, T ) takes the form √ √ √ − − − 2 1 2 [4κ( 2 + 1) + λ(5 2 + 6)]f 2 √ 0 f(R, T ) = . (57) − (κ + λ)r1 2 Also, when f (T ) = λT 2, it follows that 2 √ √ − − 2 1 2 (2 + 2)f 2λρ2 + κρ + 2 √ 0 = 0. (58) − r1 2 The graphical behavior for two roots of this equation is shown in Fig.(2). 14 ##LTFigure## ##LTFigure## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",52.232374410000034,371,False,False,0.8463356973995272,0.8238636363636364,0.775,0.17613636363636365,0.28703703703703703,352,80,
+text,White_Burnt__1p0pct__101.tar_1605.09729.gz_template20160509_16_ori,/kaggle/working/oprb_test/text/img/White_Burnt__1p0pct__101.tar_1605.09729.gz_template20160509_16_ori.jpg,/kaggle/working/oprb_test/text/gt/White_Burnt__1p0pct__101.tar_1605.09729.gz_template20160509_16_ori.txt,88290,White_Burnt,1p0pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"Lemma 4 In t0 (i.e., Eq. (29)),
+\begin{equation}
+\frac{f(i^{2j+1})}{f(i^{2j-1})} < a^2, \ j = 2, 3, \cdots, i-1,
+\tag{33}
+\end{equation}
+
+and in t1 (i.e., Eq. (30)),
+\begin{equation}
+\frac{f(i^{2j})}{f(i^{2j-2})} < a^2, \ j = 2, 3, \cdots, i-1,
+\tag{34}
+\end{equation}
+
+Proof The smallest $i$ that make $f(i^{2j+1})$, $f(i^{2j-1})$, $f(i^{2j})$ and $f(i^{2j-2})$ exist is 3. According to Lemma 1 and because $t_{00} = t_0 = \frac{1}{a}$,
+
+\begin{align*}
+t_{30} &= \frac{7}{a} - \frac{56}{a^3} + \frac{112}{a^5} - \frac{64}{a^7} \\
+t_3 &= \frac{1}{a} - \frac{24}{a^3} + \frac{80}{a^5} - \frac{64}{a^7}
+\end{align*}
+
+According to the property of Grover's algorithm, the number of iterations $i$ no more than $a$, i.e., $i \leq a$. Hence, when $i = 3$, $a \geq 3$. As a consequence,
+
+\begin{equation}
+\frac{112}{56} = 2 < 9 \leq a^2 \quad \text{and} \quad \frac{80}{24} = 3.33 < 9 \leq a^2
+\end{equation}
+
+When $i = 4$, $a \geq 4$ and
+
+\begin{align*}
+t_{40} &= \frac{9}{a} - \frac{120}{a^3} + \frac{432}{a^5} - \frac{576}{a^7} + \frac{256}{a^9} \\
+t_4 &= \frac{1}{a} - \frac{40}{a^3} + \frac{240}{a^5} - \frac{448}{a^7} + \frac{256}{a^9}
+\end{align*}
+
+As a consequence,
+
+\begin{equation}
+\frac{432}{120} = 3.6 < 16 \leq a^2, \quad \frac{576}{432} = 1.33 < 16 \leq a^2
+\end{equation}
+
+and
+
+\begin{equation}
+\frac{240}{40} = 6 < 16 \leq a^2, \quad \frac{448}{240} = 1.87 < 16 \leq a^2
+\end{equation}
+
+By assuming that after the lth ($l \geq 4$) iteration, In t0,
+
+\begin{equation}
+\frac{f(i^{2j+1})}{f(i^{2j-1})} < a^2, \ j = 2, 3, \cdots, l-1,
+\end{equation}
+
+and in t1,
+
+\begin{equation}
+\frac{f(i^{2j})}{f(i^{2j-2})} < a^2, \ j = 2, 3, \cdots, l-1,
+\end{equation}
+
+then after the $(l+1)$th iteration, according to Lemma 1, in t0,
+
+\begin{equation}
+f((l+1)^{2j-1}) = \begin{cases}
+\frac{3}{a^2} f^{(2)}(2l+1) + \frac{2}{a^2} + \frac{2}{a^2} f(l+1) + \frac{3}{a^2} f(l+1)(2l+1) & j = 2 \\
+\frac{3}{a^2} f^{(2j-3)} + \frac{2}{a^2} f^{(2j-4)} + 2f^{(2j-2)} + f^{(2j-1)} & j = 3, \cdots, l \\
+\frac{3}{a^2} f^{(2j-3)} + \frac{2}{a^2} f^{(2j-4)} + 2 \cdot 2^{2(j-1)} + 2^{2(j-1)} & j = l+1
+\end{cases}
+\end{equation}","17 Lemma 4 In t (i.e., Eq. (29)), i0 f(i2j+1) · · · − − < a2, j = 2, 3, , i 1, (33) f(i2j 1) and in t (i.e., Eq. (30)), i f(i2j) · · · − − < a2, j = 2, 3, , i 1, (34) f(i2j 2) − − Proof The smallest i that make f(i2j+1), f(i2j 1), f(i2j) and f(i2j 2) exist is 3. According to Lemma 1 and because t = t = 1 00 0 a 7 − 56 112 − 64 t = + 30 a a3 a5 a7 1 − 24 80 − 64 t = + 3 a a3 a5 a7 According to the property of Grover’s algorithm, the number of iterations i is ≤ ≥ no more than a, i.e., i a. Hence, when i = 3, a 3. As a consequence, 112 ≤ 80 ≤ = 2 < 9 a2 and = 3.33 < 9 a2 56 24 ≥ When i = 4, a 4 and 9 − 120 432 − 576 256 t = + + 40 a a3 a5 a7 a9 1 − 40 240 − 448 256 t = + + 4 a a3 a5 a7 a9 As a consequence, 432 ≤ 576 ≤ = 3.6 < 16 a2, = 1.33 < 16 a2 120 432 and 240 ≤ 448 ≤ = 6 < 16 a2, = 1.87 < 16 a2 40 240 ≥ By assuming that after the lth (l 4) iteration, In t , l0 f(l2j+1) · · · − − < a2, j = 2, 3, , l 1, f(l2j 1) and in t , l f(l2j) · · · − − < a2, j = 2, 3, , l 1, f(l2j 2)   then after the (l + 1)th iteration, according to Lemma 1, in t , l0  2 (2l + 1) + 2 + 2 · 2l(l + 1) + 2l(l + 1)(2l + 1) j = 2 − a2 − a2 − 3− − · · · f((l+1)2j 1) = 2 f(l2j 3) + 2 f(l2j 4) + 2f(l2j 2) + f(l2j 1) j = 3, , l a2 − a2 − · − − 2 f(l2j 3) + 2 f(l2j 4) + 2 22(j 1) + 22(j 1) j = l + 1 a2 a2 ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",52.232374410000034,1137,False,False,0.8521790341578327,0.711943793911007,0.4675324675324675,0.3372365339578454,0.39183673469387753,427,308,
