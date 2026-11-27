@@ -7503,3 +7503,629 @@ nontext,Sim__110.tar_1408.6893.gz_MAM_0828_Arxiv_15_ori,/kaggle/working/oprb_tes
 FIG. 5. Stability of the solution. The characteristic time t* is plotted here as function of the number of tiles in a critical seed, N*, which was varied in simulations by changing the value of μ ∈ [1.50E, 1.90E]. The number of tiles needed to trigger assembly depends weakly (approximately logarithmically) on t* and remains small compared to the structure size of M = 400. Note that N* depends very weakly on the number of stored structures m. The simulations were run at fixed temperature kBT/E = 0.15.
 
 A) If a growing seed (black) can bind distinct sets of species through specific bonds, chimeric structures will form. To determine when this happens, we ask how many different choices ν of species can fill in the red sites Zr such that they bind specifically to each other (vertically) and to an arbitrary boundary (numbered black tiles to the left). Such choices correspond to stable chimeric structures that increase with recovery. B) The choice of species for Z1 is the intersection of the set of species X that bind specifically to 14 and species Y that bind specifically to 13. C) We used a transfer-matrix-like technique to explicitly count the number νL(m, N) of ways of filling in sites Z1, . . . , ZL in A) with species such that all bonds (vertical to the left with the black seed boundary) are specific. Thus νL gives the number of stable chimeric structures that can grow on the seed boundary. We find that νL rises sharply with number of memories m at mc(N) ∼ Nκ, with κ = 0.54 ± 0.01 consistent with the prediction κ = 1/2 (inset). We chose the length L ∼ √N/2 comparable to the linear size of the √N × √N shaped stored structures, however the capacity scaling mc ∼ √N is not influenced by this choice but rather by the coordination number of the lattice.","16 Fig5-eps-converted-to.pdf FIG. 5. Stability of the solution. The characteristic time t∗ is plotted here as function of the number of tiles in a critical ∈ seed, N∗, which was varied in simulations by changing the value of µ [1.50E, 1.90E]. The number of tiles needed to trigger assembly depends weakly (approximately logarithmically) on t∗ and remains small compared to the structure size of M = 400. Note that N∗ depends very weakly on the number of stored structures m. The simulations were run at ﬁxed temperature k T/E = 0.15. B A B C 100 ... 7 14 N 14 80 129566 ...... 1103 ZZ21 X 4600 11112.....24680 (cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31)(cid:31) 344562087740496 ...... 242 Z..3. 13 Y 20 001...6801.(cid:31)5(cid:31)(cid:31)2.0(cid:31)(cid:31)2.(cid:31)5 3.0 3.5 4.0 ... 29 00 5 10 15 20 25 FIG. S.1. A) If a growing seed (black) can bind distinct sets of species through speciﬁc bonds, chimeric structures will form. To determine when this happens, we ask how many diﬀerent choices ν of species can ﬁll in the red sites Z such that they a bind speciﬁcally to each other (vertically) and to an arbitrary seed boundary (numbered black tiles to the left). Such choices correspond to stable chimeric structures that interfere with recovery. B) The choice of species for Z is the intersection of the set 1 of species X that bind speciﬁcally to 14 and species Y that bind speciﬁcally to 13. C) We used a transfer-matrix-like technique to explicitly count the number ν (m, N) of ways of ﬁlling in sites Z , . . . Z in A) with species such that all bonds (vertical L 1 L and to the left with the black seed boundary) are speciﬁc. Thus ν gives the number of stable chimeric structures that can L ∼ ± grow on the seed boundary. We ﬁnd that ν rises sharply with number o√f memories m at m (N) Nκ, with κ = 0√.54 0√.01 L ∼ c × consistent with the prediction κ = 1/2 (inset). We chose the√length L N/2 comparable to the linear size of the N N ∼ shaped stored structures, however the capacity scaling m N is not inﬂuenced by this choice but rather by the coordination c number of the lattice. ##LTFigure## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",28.749744241999906,445,False,False,0.3411497730711044,0.32057416267942584,0.925,0.7081339712918661,0.802168021680217,418,320,
+text,Black_Ink__1p0pct__10.tar_1501.05063.gz_localization__6_ori,/kaggle/working/oprb_test/text/img/Black_Ink__1p0pct__10.tar_1501.05063.gz_localization__6_ori.jpg,/kaggle/working/oprb_test/text/gt/Black_Ink__1p0pct__10.tar_1501.05063.gz_localization__6_ori.txt,128930,Black_Ink,1p0pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"with α = 52.12 Hz.
+
+The matrix elements (2) also lead to the delocalized character of the rotational excitations. In general, the |g⟩ → |e⟩ excitation generates the following many-body excited state:
+
+|ψ_exc⟩ = ∑nCn|en⟩ ∏i≠n|gi⟩.
+
+In an ideal lattice, the coefficients Cn = eip·n/√N and |ψ_exc⟩ ⇒ |ψ_exc(p)⟩ represents a rotational Frenkel exciton with wave vector p [40], i.e., a rotational excitation completely localized over the entire lattice. If the lattice is disordered, the excited state is a localized coherent superposition of the Frenkel excitons with different p [28].
+
+When the lattice is partially filled with molecules, the excitation energy of the molecular ensemble depends on the location of molecules in the excited state. The excited states of the many-body system of molecules in a disordered lattice are the eigenstates of the following Hamiltonian:
+
+̅H = ∑ncn†cn + ∑nn′tn,n′cn†cn′,
+
+where the operator cn removes an excitation from site n, wn is the excitation energy of a molecule in site n, if the site is populated, and zero otherwise. The transition amplitudes tnn′ are given by Eq. (2) if both of the sites n and n′ are populated by molecules and zero otherwise. It is this disorder in the transition amplitudes tnn′ that localizes the delocalized excitations.
+
+In order to compute the time-evolution of the rotational excitations, we diagonalize the matrix of the Hamiltonian (6) in the site-representation basis |n⟩ ≡ cn†|0⟩, where the vacuum","(3 cos2 θ (cid:48) − 1) nn t (cid:48) = α × (cid:48) . (4) n,n |n − n |3 with α = 52.12 Hz. The matrix elements (2) also lead to the delocalized character of the rotational excitations. In general, the |g(cid:105) → |e(cid:105) excitation generates the following many-body excited state: (cid:88) (cid:89) |ψ (cid:105) = C |e (cid:105) |g (cid:105). (5) exc n n i (cid:54) n i=n · √ In an ideal lattice, the coeﬃcients C = eiap n/ N and |ψ (cid:105) ⇒ |ψ (p)(cid:105) represents a n exc exc rotational Frenkel exciton with wave vector p [40] , i.e. a rotational excitation completely delocalized over the entire lattice. If the lattice is disordered, the excited state is a localized coherent superposition of the Frenkel excitons with diﬀerent p [28]. When the lattice is partially ﬁlled with molecules, the excitation energy of the molecular ensemble depends on the location of molecules in the excited state. The excited states of the many-body system of molecules in a disordered lattice are the eigenstates of the following Hamiltonian: (cid:88) (cid:88) (cid:88) † † Hˆ = w c c + t (cid:48)c c (cid:48), (6) n n n n,n n n (cid:48) n n n where the operator c removes an excitation from site n, w is the excitation energy of n n a molecule in site n, if the site is populated, and zero otherwise. The transition amplitudes (cid:48) t (cid:48) are given by Eq. (2) if both of the sites n and n are populated by molecules and zero n,n otherwise. It is this disorder in the transition amplitudes t (cid:48) that localizes the delocalized n,n excitations. In order to compute the time-evolution of the rotational excitations, we diagonalize the † matrix of the Hamiltonian (6) in the site-representation basis |n(cid:105) ≡ c |0(cid:105), where the vacuum n 7 ##LTLine## ##LTLine##",16.693393885499972,376,False,False,0.21680672268907564,0.3194888178913738,0.9063829787234042,0.6805111821086262,0.7773722627737226,313,235,
+text,Sim__110.tar_1408.6888.gz_bmn-arxiv_25_ori,/kaggle/working/oprb_test/text/img/Sim__110.tar_1408.6888.gz_bmn-arxiv_25_ori.jpg,/kaggle/working/oprb_test/text/gt/Sim__110.tar_1408.6888.gz_bmn-arxiv_25_ori.txt,129317,Sim,N/A,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"Remark 5. It follows from the last lemma and from 2. in Section that the densities βΦt and βΦt′ are also positive for all finite t.
+
+6 Differential Equations for Transient Moment Measures
+
+The setting of this section is the same as that of Section , with the empty and augmented initial conditions. We complement the result on the finiteness of the special points stemming from a single point (Theorem 3) by a set of differential equations on the densities and higher order moment measures of nodes of all types. These equations will be needed in the coupling from the arguments of the next section.
+
+We assume that the augmentation Z0 is a motion invariant point process satisfying the assumptions of Subsection . The default setting is that Assumptions 0-3 hold.
+
+6.1 Densities
+
+6.1.1 Sheriff
+
+Let βΦt′ denote the density of the point process Φt built by Sheriff for the initial condition Z0. Let EΦt′ denote its Palm probability (since βΦt′ > 0, see Remark 5 the latter is well defined). For all x ∈ Rd, let
+
+πΦt′(x) = ∑X∈Φt′ f (∥X − x∥).
+
+This quantity can intuitively be interpreted as the death pressure exerted by Φt at x. The death rate of a typical node living at time t is EΦt′ πΦt′(0). The following equation is proved in Appendix .
+
+d dt βΦt′ = λ − βΦt′ EΦt′ πΦt′(0).
+
+From Proposition 1 and Property 1 at the end of Section , the term βΦt′ EΦt′ πΦt′(0) that we find on the R.H.S. of this differential equation is uniformly bounded in t.
+
+From the fact that βΦt′ is uniformly bounded and from [15], we also get that","Remark 5. It follows from the last lemma and from 2. in Section that the densities β and β (cid:48) are also positive for all ﬁnite t. Φt Φt 6 Diﬀerential Equations for Transient Moment Measures The setting of this section is the same as that of Section , with the empty and augmented initial conditions. We complement the result on the ﬁnite- ness of the special points stemming from a single point (Theorem 3) by a set of diﬀerential equations on the densities and higher order moment measures of nodes of all types. These equations will be needed in the coupling from the past arguments of the next section. Z We assume that the augmentation is a motion invariant point pro- 0 cess satisfying the assumptions of Subsection . The default setting is that Assumptions 0–3 hold. 6.1 Densities 6.1.1 Sheriﬀ (cid:48) Let β (cid:48) denote the density of the point process Φ built by Sheriﬀ for Φ t Z E t the initial condition . Let 0 (cid:48) denote its Palm probability (since β (cid:48) > 0, 0 Φt (cid:88) ∈ R Φ t see Remark 5, the latter is well deﬁned). For all x d, let (cid:107) − (cid:107) π (cid:48) (x) = f( X x ). (14) Φ t ∈ (cid:48) X Φ t This quantity can intuitively be interpreted as the death pressure exerted (cid:48) E by Φ at x. The death rate of a typical node living at time t is 0 (cid:48) π (cid:48) (0). t Φt Φt The following equation is proved in Appendix . d − E β (cid:48) = λ β (cid:48) 0 (cid:48) π (cid:48) (0). (15) dt Φ t Φt Φt Φt From Proposition 1 and Property 1 at the end of Section , the term E β (cid:48) 0 (cid:48) π (cid:48) (0) that we ﬁnd on the R.H.S. of this diﬀerential equation is uni- Φt Φt Φt formly bounded in t. From the fact that β (cid:48) is uniformly bounded and from (15), we also get Φ t that 26 ##LTLine##",16.693393885499972,406,False,False,0.1941143180531975,0.30434782608695654,0.8953068592057761,0.7188405797101449,0.797427652733119,345,277,
+text,Through_Stamp__111.tar_1409.0358.gz_mainpaper_3_ori,/kaggle/working/oprb_test/text/img/Through_Stamp__111.tar_1409.0358.gz_mainpaper_3_ori.jpg,/kaggle/working/oprb_test/text/gt/Through_Stamp__111.tar_1409.0358.gz_mainpaper_3_ori.txt,128716,Through_Stamp,N/A,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"where $p_{\bar{q}}$ and $p_{Q}$ are the momenta of the anti-quark $\bar{q}$ and quark $Q$, respectively, $p_{\gamma}$, $p_{l}$ and $p_{\nu}$ are the momenta of photon, lepton and neutrino, $\varepsilon_{\gamma}$ denotes the polarization vector of photon, and $P_{L}^{\mu}$ is defined as $\gamma^{\mu}(1-\gamma_{5})$.
+
+We work in the rest-frame of the meson, and we choose the frame such that the direction of the photon momentum is on the opposite z axis, so the momentum of the photon can be written as $p_{\gamma}=(E_{\gamma},0,0,-E_{\gamma})$, with $0\leq E_{\gamma}\leq m_{Q}/2$.
+
+To study the factorization, we consider the state of two free quark and anti-quark at first. The wave-function of the two quark and anti-quark state is defined as
+
+$\Phi(k_{q},k_{\bar{Q}})=\int d^{4}xd^{4}y\exp(i k_{q}\cdot x)\exp(i k_{\bar{Q}}\cdot y)<0|\bar{v}_{\bar{q}}(x)[x,y]u_{Q}(y)|\bar{q}Q>$
+
+where $[x,y]$ denotes the Wilson line [15]. And the matrix element is defined as
+
+$F=<\gamma|\bar{v}_{\bar{q}}(x)P_{L}^{\mu}u_{Q}(y)|\bar{q}Q>$
+
+The prove of factorization is to prove that, up to 1-loop order, the matrix element can be written as the convolution of the wave-function $\Phi$ and a hard-scattering kernel $T$, where $T$ is IR finite and independent of the external state.
+
+III. TREE LEVEL FACTORIZATION
+
+We start with the matrix elements at tree level. Using the definition of the wave-function in coordinate space
+
+$\Phi_{\alpha\beta}(x,y)=<0|\bar{q}_{\alpha}(x)[x,y]Q_{\beta}(y)|\bar{q}^{S}(p_{\bar{q}}),Q^{s}(p_{Q})>$
+
+where $S$ and $s$ are spin labels of $\bar{q}$ and $Q$, respectively. We find
+
+$\Phi_{\alpha\beta}^{(0)}(k_{\bar{q}},k_{Q})=(2\pi)^{4}\delta^{4}(k_{\bar{q}}-p_{\bar{definition of the wave-function in coordinate space
+
+$\Phi_{\alpha}(x,y)=<0|\bar{q}_{\alpha}(x)[x,y]Q_{\beta}(y)|\bar{q}^{S}(p_{\bar{q}}),Q^{s}(p_{Q})>$
+
+And then the matrix element can be written as","where p and p are the momenta of the anti-quark q¯ and quark Q, respectively, p , p q¯ Q γ l and p are the momenta of photon, lepton and neutrino, ε denotes the polarization vector ν γ − of photon, and P ν is deﬁned as γµ(1 γ ). L 5 We work in the rest-frame of the meson, and we choose the frame such that the direction of the photon momentum is on the opposite z axis, so the momentum of the photon can be − ≤ ≤ written as p = (E , 0, 0, E ), with 0 E m /2. γ γ γ γ Q To study the factorization, we consider the state of two free quark and anti-quark at ﬁrst. The wave-function of (cid:90)the two quark and anti-quark state is deﬁned as · · | | Φ(k , k ) = d4xd4y exp(ik x) exp(ik y) < 0 v¯ (x) [x, y] u (y) q¯Q > (3) q Q q Q q¯ Q where [x, y] denotes the Wilson line [15]. And the matrix element is deﬁned as | | F =< γ v¯ (x)P µu (y) q¯Q > (4) q¯ L Q The prove of factorization is to prove that, up to 1-loop order, the matrix element can be written as the convolution of the wave-function Φ and a hard-scattering kernel T , where T is IR ﬁnite and independent of the external state. III. TREE LEVEL FACTORIZATION We start with the matrix elements at tree level. Using the deﬁnition of the wave-function in coordinate space | | Φ (x, y) =< 0 q¯ (x)[x, y]Q (y) q¯S(p ), Qs(p ) > (5) αβ α β q¯ Q where S and s are spin labels of q¯ and Q, respectively. We ﬁnd − − Φ(0)(k , k ) = (2π)4δ4(k p )(2π)4δ4(k p )v¯ (p )u (p ) (6) αβ q¯ Q q¯ q¯ Q Q α q¯ β Q And then the matrix element can be written as 4",49.22803215099975,669,False,False,0.44057780695994747,0.4732394366197183,0.827433628318584,0.5267605633802817,0.6437177280550773,355,226,
+text,White_Whitener__0p5pct__103.tar_1705.05564.gz_main_11_ori,/kaggle/working/oprb_test/text/img/White_Whitener__0p5pct__103.tar_1705.05564.gz_main_11_ori.jpg,/kaggle/working/oprb_test/text/gt/White_Whitener__0p5pct__103.tar_1705.05564.gz_main_11_ori.txt,128883,White_Whitener,0p5pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"4. de Luca A. and De Luca A. Pseudopalindrome closure operators in free monoids. Theoret. Comp. Sci., 362:282–300, 2006.
+
+5. Czeizler E., Czeizler E., Kari L., and S. Seki. An extension of the Lyndon-Schützenberger result for pseudoperiodic words. Inf. Comput., 209:717–730, 2011.
+
+6. Manea F., Müller M., Nowotka D., and S. Seki. Generalised Lyndon-Schützenberger equations. In R. Suchaj-Variu, M. Dietzfelbinger, and Z. Ésik, editors, Acts of Mathematical Foundations of Computer Science 2014 (MFCS 2014), volume 9634, pages 402–413. Lect. Notes in Comp. Sci., 2014.
+
+7. Manea F., Mercas R., and D. Nowotka. Fine and Wilf theorem and pseudo-repetitions. In B. Rovan, V. Sassone, and P. Widmayer, editors, Acts of Mathematical Foundations of Computer Science 2012 (MFCS 2012), volume 7464, pages 668–680. Lect. Notes in Comp. Sci., 2012.
+
+8. Gawrychowski G., Manea F., Mercas R., Nowotka D., and C. Tisam. Finding Pseudo-repetitions. In Natacha Portier and Thomas Wike, editors, 30th International Symposium on Theoretical Aspects of Computer Science (STACS 2013), volume 20 of Leibniz International Proceedings in Informatics (LIPIcs), pages 257–268, Dagstuhl, Germany, 2013. Schloss Dagstuhl-Leibniz-Zentrum fuer Informatik.
+
+9. Berstel J., Perrin D., and C. Reutenauer. Codes and Automata. Cambridge University Press, 2010.
+
+10. Néraud J. Completing circular codes in regular submonoids. Theoret. Comp. Sci., 391:90–98, 2009.
+
+11. Kari L. and Mahalingam K. Dna codes and their properties. In C. Mao and T. Yokomori, editors, 12th International Meeting on DNA Computing (DNA12), Revised Selected Papers, volume 4287, pages 127–10. Néaud J. Completing circular codes in regular submonoids. Theoret. Comp. Sci, 20010.
+
+111. Kari L. and Completing circular codes in regular submonoids. Theoret. Comp. Sci., 391:90-98, 20006.
+
+12. Kari L. and Mahalingam K. Dna codes and their properties. In C. Mao and T. Yokomori, editors, 12th International Meeting on DNA Computing (DNA12), Revised Selected Papers, volume 4287, pages 277–142. Lect. Notes in Comp. Sci., June 2006.
+
+12. Kari L. and Mahalingam K. Watson-Crick conjugate and commutative words. In M.H. Garzon and H. Yan, editors, 13th International Meeting on DNA Computing (DNA12), volume 4848, pages 273–283. Lect. Notes in Comp. Sci., 2008.
+
+13. Bucci M., de Luca A., De Luca A., and L. Q. Zamboni. On θ-episturmian words. Eur. J. of Comb., 30:473–479, 2008.
+
+14. Lothaire M. Combinatorics on Words (2nd edition in Cambridge University Press 1997). Cambridge University Press, 2nd edition Cambridge University Press 1997, 1983.
+
+15. Brúyé J. On maximal codes with bounded synchronization delay. Theoret. Comp. Sci., 204:1–28, 1998.","12 J. N´eraud and C. Selmi 4. de Luca A. and De Luca A. Pseudopalindrome closure operators in free monoids. Theoret. Comp. Sci., 362:282–300, 2006. 5. Czeizler E., Czeizler E., Kari L., and S. Seki. An extension of the Lyndon-Schu¨tzenberger result to pseudoperiodic words. Inf. Comput., 209:717–730, 2011. 6. Manea F., Muller M., Nowotka D., and S. Seki. Generalised Lyndon-Schu¨tzenberger equations. In E. Csuhaj-Varu´, M. Dietzfelbinger, and Z. E´sik, editors, Acts of Mathematical Foundations of Computer Science 2014 (MFCS 2014), volume 8634, pages 402–413. Lect. Notes in Comp. Sci., 2014. 7. Manea F., Mercas R., and D. Nowotka. Fine and Wilf’ theorem and pseudo-repetitions. In B. Rovan, V. Sassone, and P. Widmayer, editors, Acts of Mathematical Foundations of Computer Science 2012 (MFCS 2012), volume 7464, pages 668–680. Lect. Notes in Comp. Sci., 2012. 8. Gawrychowski G., Manea F., Mercas R., Nowotka D., and C. Tiseanu. Finding Pseudo-repetitions. In Natacha Portier and Thomas Wilke, editors, 30th International Symposium on Theoretical Aspects of Computer Science (STACS 2013), volume 20 of Leibniz International Proceedings in Informatics (LIPIcs), pages 257–268, Dagstuhl, Germany, 2013. Schloss Dagstuhl–Leibniz- Zentrum fuer Informatik. 9. Berstel J., Perrin D., and C. Reutenauer. Codes and Automata. Cambridge University Press, 2010. 10. N´eraud J. Completing circular codes in regular submonoids. Theoret. Comp. Sci., 391:90–98, 2008. 11. Kari L. and Mahalingam K. Dna codes and their properties. In C. Mao and T. Yokomori, editors, 12th International Meeting on DNA Computing (DNA12), Revised Selected Papers, volume 4287, pages 127–142. Lect. Notes in Comp. Sci., june 2006. 12. Kari L. and Mahalingam K. Watson-Crick conjugate and commutative words. In M.H. Garzon and H. Yan, editors, 13th International Meeting on DNA Computing (DNA13), volume 4848, pages 273–283. Lect. Notes in Comp. Sci., 2008. 13. Bucci M., de Luca A., De Luca A., and L. Q. Zamboni. On θ-episturmian words. Eur. J. of Comb., 30:473–479, 2009. 14. Lothaire M. Combinatorics on Words (2nd edition in Cambridge University Press 1997). Cambridge University Press, (2nd edition Cambridge University Press 1997), 1983. 15. Bruy`ere V. On maximal codes with bounded synchronization delay. Theoret. Comp. Sci., 204:11–28, 1998.",49.22803215099975,983,False,False,0.19862424763542563,0.26628895184135976,0.8095238095238095,0.9150141643059491,0.8590425531914894,353,399,
+nontext,Sim__110.tar_1705.08200.gz_MainWanSong_5_ori,/kaggle/working/oprb_test/nontext/img/Sim__110.tar_1705.08200.gz_MainWanSong_5_ori.jpg,/kaggle/working/oprb_test/nontext/gt/Sim__110.tar_1705.08200.gz_MainWanSong_5_ori.txt,129451,Sim,N/A,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"Logical learning: A Hybrid Neural Network with Auxiliary Inputs
+(Wan & Song, 2017)
+
+Figure 4: The MNIST data and the apparent neural networks widely used in machine learning.
+
+Original Input
+Images of Hand Written Digits XN
+
+Apparent
+Neural
+Network
+
+Meaning
+y1 = 0
+y2 = 1
+y3 = 2
+y4 = 3
+y5 = 4
+y6 = 5
+y7 = 6
+y8 = 7
+y9 = 8
+y10 = 9
+
+New Labels
+in one-hot format
+Meanings
+y1 = 0
+y2 = 1
+y3 = 2
+y4 = 3
+y5 = 4
+y6 = 5
+y7 = 6
+y8 = 7
+y9 = 8
+y10 = 9
+
+Original Labels
+Meaning Indications
+as
+the Auxiliary Input
+
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+
+<5 -> z1
+>4 -> z2
+
+Figure 5: A hybrid neural network for training with an adapted MNIST data with two indicators, suggesting original labels smaller than five or not, as the auxiliary input.
+
+Table 1: Normal design examples of the auxiliary inputs for the MNIST data.","Logical Learning Through a Hybrid Neural Network with Auxiliary Inputs (Wan & Song, 2017) Original Labels in one-hot format Meaning Original Input 1 0 0 0 0 0 0 0 0 0 y1 =0 0 1 0 0 0 0 0 0 0 0 y2 =1 0 0 1 0 0 0 0 0 0 0 y3 =2 Images of Hand Written Digits Apparent 0 0 0 1 0 0 0 0 0 0 y4 =3 Neural XN Network 0 0 0 0 1 0 0 0 0 0 y5 =4 0 0 0 0 0 1 0 0 0 0 y6 =5 0 0 0 0 0 0 1 0 0 0 y7 =6 0 0 0 0 0 0 0 1 0 0 y8 =7 0 0 0 0 0 0 0 0 1 0 y9 =8 0 0 0 0 0 0 0 0 0 1 y10 =9 Figure 4: The MNIST data and the apparent neural networks widely used in machine learning. New Labels in one-hot format Meanings Original Input as 1 0 0 0 0 0 0 0 0 0 0 y1 =0 the Primary Input 0 1 0 0 0 0 0 0 0 0 0 y2 =1 0 0 1 0 0 0 0 0 0 0 0 y3 =2 Images of Hand 0 0 0 1 0 0 0 0 0 0 0 y4 =3 Hybrid Written Digits X Neural 0 0 0 0 1 0 0 0 0 0 0 y5 =4 N Network 0 0 0 0 0 1 0 0 0 0 0 y6 =5 0 0 0 0 0 0 1 0 0 0 0 y7 =6 0 0 0 0 0 0 0 1 0 0 0 y8 =7 0 0 0 0 0 0 0 0 1 0 0 y9 =8 Original Labels 0 0 0 0 0 0 0 0 0 1 0 y10 =9 0 0 0 0 0 0 0 0 0 0 0 1 y11 =conflict 1 2 <5 z1 3 Meaningful 4 Indications 5 as the Auxiliary Input 6 7 >4 z2 8 9 Figure 5: A hybrid neural network for training with an adapted MNIST data with two indicators, suggesting original labels smaller than ﬁve or not, as the auxiliary input. Meanings of Indicator Characteristics # the Indicators Total Count L Size Distribution 11 Smaller than 5 or not 2 Equal / 5-5 12 Even number or not 2 Equal / 5-5 13 Prime number or not 2 Unequal / 4-6 14 Zero or not 2 Unequal / 1-9 21 None 2 Equal / 5-5 22 None 2 Unequal / 3-7 × 23 None 5 Equal / 2 5 × 24 None 10 Equal / 1 10 Table 1: Normal design examples of the auxiliary inputs for the MNIST data. 6 ##LTFigure## ##LTFigure## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",13.597498575999907,295,False,False,0.6687048360200111,0.8132780082987552,0.7953216374269005,0.2821576763485477,0.4165390505359878,482,171,
+nontext,Sim__110.tar_1507.04576.gz_main_14_ori,/kaggle/working/oprb_test/nontext/img/Sim__110.tar_1507.04576.gz_main_14_ori.jpg,/kaggle/working/oprb_test/nontext/gt/Sim__110.tar_1507.04576.gz_main_14_ori.txt,129530,Sim,N/A,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"Figure 6: Normalized confidence value for fake tracklets generated from an occluded target (left) and for groundtruth tracklets (right). The threshold L we use to estimate occlusions is depicted in black.
+
+(a)
+
+(b)","Figure 6: Normalized conﬁdence value for fake tracklets generated from an occluded target (left) and for groundtruth tracklets (right). The threshold L we use to estimate occlusions is depicted in black. (a) 15 (b) Figure 7: Frame conﬁdence of two prototypes shown in Fig.5, as deﬁned in equation (3). The occurrence of occlusion for every person in the sequence in the groundtruth is shown by red stars in the plot. The black line corresponds to L, the threshold determined to estimate occlusions. As can be seen, the occurrence of the face occlusion indicated in the groundtruth, highly coincides with the calculated conﬁdence drop of the face in that frame. ##LTFigure## ##LTFigure## ##LTFigure##",13.597498575999907,48,False,False,0.6984352773826458,0.7053571428571429,1.0,0.29464285714285715,0.4551724137931034,112,33,
+text,Through_Dust__2p0pct__107.tar_1507.03246.gz_Maxwell-Kelvin-v4_0_ori,/kaggle/working/oprb_test/text/img/Through_Dust__2p0pct__107.tar_1507.03246.gz_Maxwell-Kelvin-v4_0_ori.jpg,/kaggle/working/oprb_test/text/gt/Through_Dust__2p0pct__107.tar_1507.03246.gz_Maxwell-Kelvin-v4_0_ori.txt,129407,Through_Dust,2p0pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"Squeezing out the last 1 nanometer of water: A detailed nanomechanical study*
+
+Shah H. Khan^1 and Peter M. Hoffmann^1,†
+
+(Dated: May 27, 2020)
+
+In this study, we present a detailed analysis of the squeeze-out dynamics of nanoconfined water confined between two hydrophilic surfaces measured by small-amplitude dynamic atomic force microscopy (AFM). Explicitly considering the instantaneous tip-surface separation during squeezeout, we confirm the existence of an adsorbed molecular water layer on mica and at least two hydration layers. We also confirm the previous observation of a sharp transition in the viscoelastic response of the nanoconfined water as the compression rate is increased beyond a critical value (previously determined to be about 0.8 nm/s). We find that below the critical value, the tip passes smoothly through the molecular layers of the film, while above the critical speed, the tip encounters ""pinning"" at separations where the film is able to temporarily order. Pre-ordering of the film is accompanied by increased force fluctuations, which lead to increased damping preceding a peak in the film stiffness once ordering is completed. We analyze the data using both Kelvin-Voigt and Maxwell viscoelastic models. This provides a complementary picture of the viscoelastic response of the confined water film.
+
+PACS numbers: 68.08.-p, 07.79.Lh, 61.30.Hn, 62.10.+s","∗ Squeezing out the last 1 nanometer of water: A detailed nanomechanical study † Shah H. Khan1 and Peter M. Hoﬀmann1, (Dated: May 27, 2020) In this study, we present a detailed analysis of the squeeze-out dynamics of nanoconﬁned water conﬁned between two hydrophilic surfaces measured by small-amplitude dynamic atomic force mi- croscopy (AFM). Explicitly considering the instantaneous tip-surface separation during squeezeout, we conﬁrm the existence of an adsorbed molecular water layer on mica and at least two hydration layers. We also conﬁrm the previous observation of a sharp transition in the viscoelastic response of the nanoconﬁned water as the compression rate is increased beyond a critical value (previously determined to be about 0.8 nm/s). We ﬁnd that below the critical value, the tip passes smoothly through the molecular layers of the ﬁlm, while above the critical speed, the tip encounters ”pinning” at separations where the ﬁlm is able to temporarily order. Pre-ordering of the ﬁlm is accompanied by increased force ﬂuctuations, which lead to increased damping preceding a peak in the ﬁlm stiﬀness once ordering is completed. We analyze the data using both Kelvin-Voigt and Maxwell viscoelastic models. This provides a complementary picture of the viscoelastic response of the conﬁned water ﬁlm. PACS numbers: 68.08.-p, 07.79.Lh, 61.30.Hn, 62.10.+s",57.50067118300012,322,False,False,0.007953723788864787,0.03827751196172249,0.9757281553398058,0.9617224880382775,0.9686746987951808,209,206,
+text,Sim__110.tar_1507.04602.gz_myz-RMorley_10_ori,/kaggle/working/oprb_test/text/img/Sim__110.tar_1507.04602.gz_myz-RMorley_10_ori.jpg,/kaggle/working/oprb_test/text/gt/Sim__110.tar_1507.04602.gz_myz-RMorley_10_ori.txt,129432,Sim,N/A,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"(by Lemma 2.1) &= |\sum_{K\in\mathcal{T}_h}\sum_{i=1}^d\int_{\partial K}\frac{\partial v}{\partial x_i}-P_K^{k-2}\frac{\partial v}{\partial x_i})(v_h^\chi-\Pi_K^1v_h^\chi)n_ids|\\
+&\leqslant \sum_{K\in\mathcal{T}_h}\sum_{i=1}^d\|\frac{\partial v}{\partial x_i}-P_K^{k-2}\frac{\partial v}{\partial x_i}\|_{0,\partial K}\|v_h^\chi-\Pi_K^1v_h^\chi\|_{0,\partial K}|n_i|\\
+&\lesssim h^{k-1}|v|_{3,\Omega}|v_h^\chi|_{1,h},\ k=2,3.
+
+By the similar technique, for any (d-1)-face f, making use of I_4(6), we obtain (3.5). The proof is completed.
+
+Lemma 3.3. It holds for all f that \(\omega_f\) is uniform that
+
+\[ |a_{\omega_f}(v,v_h^f)+(\Delta v,v_h^f)_{\omega_f}|\lesssim h_K^2|v|_{3,\omega_f}|v_h^f|_{1,\omega_f},\ \forall\ v_h^f\in P_M^f(\omega_f),\ v\in H^3(\omega_f).\]
+
+Here \(a_{\omega_f}(v,v_h^f)=(\nabla v,\nabla v_h^f)_{K_L}+(\nabla v,\nabla v_h^f)_{K_R}\).
+
+Proof: By Lemma 2.2, the lemma follows by the same technique as that for Lemma 3.2.
+
+Lemma 3.4. For any d-rectangle K, and f \(\subset\) \(\partial K\) a (d-1)-face, it holds that
+
+\[ |(\nabla v,\nabla v_h^f)_K+(\Delta v,v_h^f)_K|\lesssim h_K^2|v|_{3,K}|v_h^f|_{1,K},\ \forall\ v_h^f\in P_M^f(K),\ v\in H^3(K),\ v|_f=0.\]
+
+Proof: Without loss of generality, assume the normal direction of f to be x1, and f = F1. From the expression of the basis function, v_h^f = 0 on F1 and F2. Using formula of integration by parts, we have
+
+\[ |(\nabla v,\nabla v_h^f)_K+\ (\Delta v,v_h^f)_K|=|\sum_{i=1}^d\int_{\partial K}\frac{\partial v}{\partial x_i}v_h^fn_ids|\\
+=\ |\sum_{i=2}^d(\int_{F_{2i-1}}\frac{\partial v}{\partial x_i}v_h^fds-\int_{F_{2i}}\frac{\partialx_kv_h^fdx|\\
+
+Because v|f = 0, \(\frac{\partial^2v}{\partial x_k^2}=0(2\leqslant k\leqslant d)\) on f. Then by Poincaré inequality, we have \(|\frac{\partial^2v}{\partial x_k^2}|_{0,K}\lesssim h_K|v|_{3,K}\). Because \(\Pi_K^1v_h^f=0\),
+
+\[ |\sum_{i=2}^d\int_K\frac{\partial^2v}{\partial x_i^2}v_h^fdx|=|\sum_{i=2}^d\int_K\frac{\partial^2v}{\partial x_i^2}(v_h^f-\Pi_K^1v_h^f)dx|\\
+\lesssim\sum_{i=2}^d\|\frac{\partial^2v}{\partial x_i^2}\|_{0,K}|v_h^f-\Pi_K^1v_h^f|_{1,K}\lesssim h_K^2|v|_{3,K}|v_h^f|_{1,K}.\]
+
+This finishes the proof.
+
+Lemma 3.5. The estimate below holds for any shape-regular family of uniform triangulations:
+
+\[ |a_h(v,v_h^F)+(\Delta v,v_h^F)|\lesssim h^2|v|_{3,\Omega}|v_h^F|_{1,h},\ \forall v\in H^3(\Omega)\cap H_0^1(\Omega),\ v_h\in V_h^F.\]","M(cid:88)eng, Y(cid:88)ang(cid:90)and Zhang Sci China Math for Review 11 | d ∂v − − ∂v X − X | (by Lemma 2.1) = ( Pk 2 )(v Π1 v )n ds (cid:88)K∈Th(cid:88)i=1 ∂K ∂xi K ∂xi h K h i (cid:88) (cid:54) d (cid:107) ∂v − − ∂v (cid:107) (cid:107) X − X (cid:107) (cid:46) | | | X | Pk 2 v Π1 v hk v v ∈T ∂xi K ∂xi 0,∂K h K h 0,∂K ∈T K k,K h 2,K (cid:46) K −h|i=|1 | X | K h hk 1 v v , k = 2, 3. k,Ω h 1,h − By the similar technique, for any (d 1)-face f, making use of Lemma 2.1-(2), we obtain (3.5). The proof is completed. Lemma 3.3. It holds for all such f that ω is uniform that f | | (cid:46) | | | | ∀ ∈ ∈ a (v, vf) + (∆v, vf) h2 v vf , vf Pf (ω ), v H3(ω ). (3.6) ωf h h ωf ωf 3,ωf h 1,ωf h M f f ∇ ∇ ∇ ∇ Here a (v, vf) = ( v, vf) + ( v, vf) . ωf h h KL h KR Proof. By Lemma 2.2, the lemma follows by the same technique as that for Lemma 3.2. ⊂ − Lemma 3.4. For any d-rectangle K, and f ∂K a (d 1)-face, it holds that | ∇ ∇ | (cid:46) | | | | ∀ ∈ ∈ | ( v, vf) + (∆v, vf) h2 v vf , vf Pf (K), v H3(K), v = 0. (3.7) h K h K K 3,K h 1,K h M f Proof. Without loss of generality, assume the normal direction of f to be x , and f = F . From the 1 1 expression of the basis function, vf = 0 on F and F . Using formula of integration by parts, we have h 1 (cid:90) 2 (cid:88) | ∇ ∇ | | d ∂v | ( v, vhf)K + (∆(cid:88)v, v(cid:90)hf)K = (cid:90)∂x vhfnids (cid:88) (cid:90) i=1 ∂K i | d ∂v − ∂v | | d ∂2v | = ( vfds vfds) = vfdx ∂x h ∂x h ∂x2 h i=2 F2i−1 i F2i i i=2 K i | (cid:54) (cid:54) | | (cid:46) | | Because v = 0, ∂2v = 0(2 k d) on f. Then by Poincare´ inequality, we have ∂2v h v . f ∂x2 ∂x2 0,K K 3,K k k Because Π1 vf = 0, K h (cid:90) (cid:90) (cid:88) (cid:88) | d ∂2v | | d ∂2v − | ∂x2 vhfdx = (cid:88) ∂x2 (vhf Π1Kvhf)dx i=2 K i i=2 K i (cid:46) d (cid:107)∂2v (cid:107) (cid:107) − (cid:107) (cid:46) | | | | vf Π1 vf h2 v vf . ∂x2 0,K h K h 0,K K 3,K h 1,K i=2 i This ﬁnishes the proof. Lemma 3.5. The estimate below holds for any shape-regular family of uniform triangulations: | F F | (cid:46) | | | F| ∀ ∈ ∩ ∈ F a (v, v ) + (∆v, v ) h2 v v , v H3(Ω) H1(Ω), v V . (3.8) h h h 3,Ω h 1,h 0 h h ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",57.50067118300012,1080,False,False,0.7257046697517879,0.7893805309734513,0.5525114155251142,0.21415929203539824,0.30867346938775514,565,219,
+nontext,Black_Ink__0p5pct__1.tar_1601.00229.gz_Paper_13_ori,/kaggle/working/oprb_test/nontext/img/Black_Ink__0p5pct__1.tar_1601.00229.gz_Paper_13_ori.jpg,/kaggle/working/oprb_test/nontext/gt/Black_Ink__0p5pct__1.tar_1601.00229.gz_Paper_13_ori.txt,129613,Black_Ink,0p5pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"A detailed heterogeneous agent model for a single asset financial market with trading via an order book14
+
+(a) Direct (blue) and absolute (red) auto-correlation functions of returns from our simulation.
+
+(b) Corresponding auto-correlation functions from Airgas Inc.
+Data obtained from Quantopian35.
+
+Figure 8: Returns auto-correlation function for the simulation (a) and comparison with empirical data from Airgas Inc (b). While the auto-correlation of the direct returns (blue lines) is zero, the auto-correlation of the absolute value of the returns (red lines) remains positive for a long period of time, and decays slowly to zero.
+
+Table 2: Values of the mean log-likelihood ratios <R> between the powerlaw and lognormal fits and of the mean significance values <p>. The values are presented for empirical data and for three representative cases of our model with different values of γ. Here <R−> and <R+> stand for the log-likelihoods of the left and right tails, correspondingly. Similarly, <p−> and <p+> stand for the mean significance values for the left and right tails.","A detailed heterogeneous agent model for a single asset ﬁnancial market with trading via an order book14 (a) Direct (blue) and absolute (red) auto-correlation functions of returns from our the simulation. (b) Corresponding auto-correlation functions from Airgas Inc. Data obtained from QuantQuote[35]. Figure 8: Returns auto-correlation function for the simulation (a) and comparison with empirical data from Airgas Inc (b). While the auto-correlation of the direct returns (blue lines) is zero, the auto-correlation of the absolute value of the returns (red lines) remains positive for a long period of time, and decays slowly to zero. < R− > < p− > < R > < p > + + γ = 0.0025 -0.006 0.595 -0.032 0.057 γ = 0.0225 0.004 0.597 -0.053 0.623 γ = 0.0400 -0.050 0.609 0.203 0.489 Table 2: Values of the mean log-likelihood ratios < R > between the powerlaw and lognormal ﬁts and of the mean signiﬁcance values < p >. The values are presented for empirical data and for three representative cases of our model with different values of γ. Here < R− > and < R+ > stand for the log-likelihoods of the left and right tails, correspondingly. Similarly, < p− > and < p > stand for the mean + signiﬁcance values for the left and right tails. ##LTFigure## ##LTFigure## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",12.966966640499777,240,False,False,0.17958557175748274,0.27927927927927926,0.9580838323353293,0.7207207207207207,0.8226221079691516,222,167,
+nontext,Black_Ink__0p5pct__1.tar_1701.00185.gz_NeuralNetworks-004_7_ori,/kaggle/working/oprb_test/nontext/img/Black_Ink__0p5pct__1.tar_1701.00185.gz_NeuralNetworks-004_7_ori.jpg,/kaggle/working/oprb_test/nontext/gt/Black_Ink__0p5pct__1.tar_1701.00185.gz_NeuralNetworks-004_7_ori.txt,129614,Black_Ink,0p5pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"Figure 2: The architecture of dynamic convolutional neural network [1]. An input text is first projected to a matrix feature by looking up word embeddings, and then goes through wide convolutional layers, folding layers and k-max pooling layers, which provides a deep feature representation before the output layer.
+
+last section describe how to perform clustering on the learned features.
+
+3.1. Deep Convolutional Neural Networks
+
+In this section, we briefly review one popular deep convolutional neural network, Dynamic Convolutional Neural Network (DCNN) [1] as an instance of CNN in the following sections, which as the foundation of our proposed method has been successfully proposed for the completely supervised learning task, text classification.
+
+Taking a neural network with two convolutional layers in Figure 2 as an example, the network transforms raw input text to a powerful representation. Particularly, each raw text vector x_i is projected into a matrix representation S ∈ R^(d_u × s) by looking up a word embedding E, where s is the length of one text. We also let W̃ = {W_j}_{j=1,2} and W_O denote the weights of the neural networks. The network defines a transformation f(·): R^(d×1) → R^(r×1) (d ≫ r) which transforms an input raw text x to a r-dimensional deep representation h. There are three basic operations described as follows:","Figure 2: The architecture of dynamic convolutional neural network [11]. An input text is ﬁrst projected to a matrix feature by looking up word embeddings, and then goes through wide convolutional layers, folding layers and k-max pooling layers, which provides a deep feature representation before the output layer. last section describe how to perform clustering on the learned features. 3.1. Deep Convolutional Neural Networks In this section, we brieﬂy review one popular deep convolutional neural net- work, Dynamic Convolutional Neural Network (DCNN) [11] as an instance of CNN in the following sections, which as the foundation of our proposed method has been successfully proposed for the completely supervised learning task, text classiﬁcation. Taking a neural network with two convolutional layers in Figure 2 as an example, the network transforms raw input text to a powerful representation. Particularly, each raw text vector x is projected into a matrix representation i ∈ R × S dw s by looking up a word embedding E, where s is the length of one { } text. We also let W˜ = W and W denote the weights of the neural i i=1,2 O · R × → R × (cid:29) networks. The network deﬁnes a transformation f( ) : d 1 r 1 (d r) which transforms an input raw text x to a r-dimensional deep representation h. There are three basic operations described as follows: 8 ##LTFigure##",12.966966640499777,290,False,False,0.06966618287373004,0.15319148936170213,0.9395348837209302,0.8595744680851064,0.8977777777777778,235,215,
+text,White_Whitener__0p5pct__103.tar_1705.05628.gz_QuTel_5_ori,/kaggle/working/oprb_test/text/img/White_Whitener__0p5pct__103.tar_1705.05628.gz_QuTel_5_ori.jpg,/kaggle/working/oprb_test/text/gt/White_Whitener__0p5pct__103.tar_1705.05628.gz_QuTel_5_ori.txt,129551,White_Whitener,0p5pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"(Cambridge University Press, New York, NY, USA, 2011).
+
+[1] O. Hosten, M. T. Rakher, J. T. Barreiro, N. A. Zibin, S. Vaidman, Phys. Rev. A 87, 052104 (2013).
+
+[2] L. Vaidman, Phys. Rev. Lett. 112, 208901 (2014).
+
+[3] Z.-H. Li, M. Al-Amri, and M. S. Zubairy, Phys. Rev. A 92, 032305 (2015).
+
+[4] C. H. Bennett, The Bell System Technical Journal 27, 379-423 (1948). Yaidman, Phys. Rev. A 88, 046103 (2013).
+
+[5] C. H. Bennett and S. J. Wiesner, Phys. Rev. Lett. 69, 2881 (1992). H. Li, M. Al-Amri, and M. S. Zubairy, Phys. Rev. A 93, 066302.
+
+[6] B. Schumacher, Phys. Rev. A 51, 2738 (1995).
+
+[7] P. W. Shor and J. Preskill, Phys. Rev. Lett. 85, 441 (2000).
+
+[8] Z. Quan and T. Chaojing, Phys. Rev. A 65, 062301 (2002).
+
+[9] T.-G. Noh, Phys. Rev. Lett. 105, 230501 (2009).
+
+[10] N. Nakata and S. Inoue, Journal of Physics B: Atomic, Molecular, and Optical Physics 21, 7553 (2008). Peise, B. Lucke, L. Pezze, F. Deuretzbacher, W. Ertner, J. A. Pan, Phys. Rev. Lett. 109, 030501 (2012).
+
+[11] G. Brida, A. Cavanna, I. P. Degiovanni, M. Genovese, and P. Trifunac, Phys. Rev. Lett. 109, 030501 (2012).
+
+[12] Y. Liu, L. Ju, X.-L. Liang, S.-B. Tang, G.-L. Su, L. Zhou, T.-Z. Huang, M. Wu, and Y. Chen, Chinese Physics B 21, 093001 (2012).
+
+[13] A. Degasperis, L. Fonda, and G. C. Ghirardi, Il Nuovo Cimento A (1998) 119, 101-110. [14] R. Penrose, Shadows of the Mind: A Search for the Missing Science (Oxford University Press, Oxford, 1994), p. 240.","6 (Cambridge University Press, New York, NY, USA, 2011). [26] L. Vaidman, Phys. Rev. A 87, 052104 (2013). [11] O. Hosten, M. T. Rakher, J. T. Barreiro, N. A[.27]PZet.e-Hrs., Li, Man. dAl-AP.mrGi, . anKdwMia.t,S. ZNuabtuairrey, P43hy9s. R(2e0v0.6A), 88, 046102 (2013). http://dx.doi.org/10.1038/nature04523. [28] L. Vaidman, Phys. Rev. A 88, 046103 (2013). [12] H. Salih, Z.-H. Li, M. Al-Amri, and M. S. Zubairy, Phys. Re[v29. ]LLet.tV. 1ai1d0m, a1n7,05P0h2ys(.20R1e3v).. Lett. 112, 208901 (2014). [13] Z.-H. Li, M. Al-Amri, and M. S. Zubairy, Phys. Rev. A 92, [03502]3H15. S(2a0li1h5,)Z. .-H. Li, M. Al-Amri, and M. S. Zubairy, Phys. Rev. Lett. 112, 208902 (2014). [14] C. Shannon, The Bell System Technical Journal 27, 379–423[3(11]94L8.).Vaidman, Phys. Rev. A 93, 066301 (2016). [15] C. H. Bennett and S. J. Wiesner, Phys. Rev. Lett. 69, 2881 ([3129]92Z)..-H. Li, M. Al-Amri, and M. S. Zubairy, Phys. Rev. A 93, 066302 (2016). [16] B. Schumacher, Phys. Rev. A 51, 2738 (1995). [33] Y. Aharonov, D. Z. Albert, and L. Vaidman, Phys. Rev. Lett. 60, 1351 (1988). [17] P. W. Shor and J. Preskill, Phys. Rev. Lett. 85, 441 (2000). [34] P. G. Kwiat, A. G. White, J. R. Mitchell, O. Nairz, G. Weihs, H. Weinfurter, and A. Zeilinger, Phys. Rev. Lett. 83, 4725 [18] Z. Quan and T. Chaojing, Phys. Rev. A 65, 062301 (2002). (1999). [19] T.-G. Noh, Phys. Rev. Lett. 103, 230501 (2009). [35] N. Namekata and S. Inoue, Journal of Physics B: Atomic, Molecular and Optical Physics 39, 3177 (2006). [20] M. Ren, G. Wu, E. Wu, and H. Zeng, Laser Physics 21, 755[3(62]01J1.).Peise, B. Lucke, L. Pezze, F. Deuretzbacher, W. Ertmer, J. Arlt, A. Smerzi, L. Santos, and C. Klempt, Nature [21] G. Brida, A. Cavanna, I. P. Degiovanni, M. Genovese, and P. TraCionma,mLuanseicraPtihoynssic6s (L2e0t1t5e)r.s 9, 247 (2012). [22] Y. Liu, L. Ju, X.-L. Liang, S.-B. Tang, G.-L. S. Tu, L. Zhou[,37C].-PZ..KPweniagt,, KH.. CWheeinn,fuTrt.-eYr,.TC.hHene,rzZo.g-,BA. .CZheeinli,ngaenrd, Ja.n-dWM. . A. Kasevich, Phys. Rev. Lett. 74, 4763 (1995). Pan, Phys. Rev. Lett. 109, 030501 (2012). [38] A. Degasperis, L. Fonda, and G. C. Ghirardi, Il Nuovo Cimento A (1965-1970) 21, 471 (1974). [23] Z.-Q. Yin, H.-W. Li, W. Chen, Z.-F. Han, and G.-C. Guo, P[3h9y]s.BR.eMv.isAra8a2n,d04E2.3C35. G(2.0S1u0d).arshan, Journal of Mathematical Physics 18 (1977). [24] Z.-Q. Yin, H.-W. Li, Y. Yao, C.-M. Zhang, S. Wang, W. C[h40en] ,EG. T.-C. O. Gweuno,, Ma.nCd.ZD.-eFa.n,Haann,dPCh.yHs..RWev. .BAarn8e6s,, 0P2h2y3s1.3Rev. A 89, 032305 (2014). (2012). [41] R. Penrose, Shadows of the Mind: A Search for the Missing Science of Consciousness, 1st ed. (Oxford University Press, [25] X. Liu, B. Zhang, J. Wang, C. Tang, J. Zhao, and S. Zhang, PhyIsn.cR.,eNve.wAY9o0r,k0,2N2Y31,8U(S2A01,41)9.94) p. 240.",37.27218907350016,748,False,False,0.5274845285766291,0.5835294117647059,0.8449612403100775,0.5129411764705882,0.6383601756954611,425,258,
+text,White_Whitener__0p5pct__103.tar_1507.01051.gz_InvariantConnections-arXiv-v1-2015-07-04_22_ori,/kaggle/working/oprb_test/text/img/White_Whitener__0p5pct__103.tar_1507.01051.gz_InvariantConnections-arXiv-v1-2015-07-04_22_ori.jpg,/kaggle/working/oprb_test/text/gt/White_Whitener__0p5pct__103.tar_1507.01051.gz_InvariantConnections-arXiv-v1-2015-07-04_22_ori.txt,129585,White_Whitener,0p5pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"Lemma 3.28. There is a canonical isomorphism Ψ: π*P(E) → P ×NE of vector bundles over P. It is L- and Φ(E)-equivariant, in the sense that
+
+Ψ(γ · p, γ · ε) = γ · Ψ(p, ε)
+
+Ψ(p, φ−1, ε) = μφΨ(p, ε)
+
+for all (p, ε) ∈ π*P(E), γ ∈ L such that s(γ) = l(p), and φ ∈ Φ(E) such that s(φ) = r(p).
+
+Proof. Consider the map
+
+P ×X (P ×NE E) → P ×NE E : (p′, p, ε)) → (p′, DP(p, p′)−1 · ε),
+
+It is smooth and invariant under the Φ(E)-action on P ×X (P ×NE E) given by (φ, (p′, (p, ε))) → (p′, μφ(p, ε)). Hence it descends to a smooth map Ψ : P ×NE P(E) = π*P(E) → P ×NE E which is moreover an inverse of the map P ×NE E → π*P(E) : (p, ε) → (p, [p, ε]).
+
+The equivariance is now obvious from (41) and the equivariance of the division map DP.
+
+We will use the notation
+
+L M P N
+
+where X is still fibered over M, so that we may consider the subbundle T̅X = kerTl ⊂ TX, and correspondingly consider fibered differential k-forms on X. A P(E)-valued fibered k-form α on X is a section of Λk(T̅X)∗ ⊗ P(E) → X.
+
+On the other hand, we can consider the E-valued fibered k-forms on P, i.e. the bundle maps α : Λk(T̅P) → E over r : P → N. We make the following definition.
+
+Definition 3.29. An E-valued fibered k-form α on P is horizontal if it vanishes whenever one of its arguments is in kerTπ ⊂ T̅IP, where π : P → X is the projection:
+
+αp(Y1, . . . , Yk) = 0 if Yi ∈ kerTπ for some i ∈ {1, . . . , k},
+
+for all p ∈ P and Yi, . . . , Yk ∈ T̅iP. It is equivariant if it is equivariant for the Φ(E)-actions on P and E:
+
+R̅φ−1α = φ ∘ α for all φ ∈ Bis(Φ(E)),
+
+On the right-hand side, φ is considered as in Example 2.6 as a map E → E.
+
+Proposition 3.30. There is a Bis(L)-equivariant isomorphism of C∞(X)-modules
+
+Ωk(X, P(E)) → Ωheav(P, E)Φ(E)
+
+between the space Ωk(X, P(E)) of P(E)-valued fibered k-forms on X and the space Ωheav(P, E)Φ(E) of equivariant horizontal E-valued fibered k-forms on P.","INVARIANT CONNECTIONS AND PBW THEOREM FOR LIE GROUPOID PAIRS 23 ∗ → × Lemma 3.28. There is a canonical isomorphism Ψ : π P(E) P E of vector N bundles over P. It is L- and Φ(E)-equivariant, in the sense that · · · Ψ(γ p, γ (cid:15)) = γ Ψ(p, (cid:15)) · − Ψ(p φ 1, (cid:15)) = µ Ψ(p, (cid:15)) φ ∈ ∗ ∈ ∈ for all (p, (cid:15)) π P(E), γ L such that s(γ) = l(p), and φ Φ(E) such that s(φ) = r(p). Proof. Consider the map × × → × (cid:48) (cid:55)→ (cid:48) (cid:48) − · P (P E) P E : (p , (p, e)) (p , D (p, p ) 1 e). (41) X N N P × × It is smooth and invariant under the Φ(E)-action on P (P E) given by (cid:48) (cid:55)→ (cid:48) X N × (φ, (p , (p, e))) (p , µ (p, e)). Hence it descends to a smooth map Ψ : P P(E) = ∗ → × φ × →X ∗ π P(E) P E which is moreover an inverse of the map P E π P(E) : (cid:55)→ N N (p, e) (p, [(p, e)]). The equivariance is now obvious from (41) and the equivariance of the division (cid:3) map D . P We will use the notation L P Φ(E) (cid:15)(cid:15) (cid:15)(cid:15) (cid:126)(cid:126) (cid:126)(cid:126) l (cid:15)(cid:15)(cid:15)(cid:15) π r (cid:34)(cid:34) (cid:15)(cid:15) (cid:15)(cid:15) . (cid:111)(cid:111) (cid:111)(cid:111) l M X N Note that X is still ﬁbered over M, so that we may consider the subbundle TlX = ⊂ ker Tl TX, and correspondingly consider ﬁbered diﬀerential k-forms on X. A ∗ ⊗ → P(E)-valued ﬁbered k-form on X is a section of Λk(TlX) P(E) X. On the other hand, we can consider the E-valued ﬁbered k-forms on P, i.e. the → → bundle maps α : Λk(TlP) E over r : P N. We make the following deﬁnition. Deﬁnition 3.29. An E-valued ﬁbered k-form α on P is horizontal if it vanishes ⊂ → whenever one of its arguments is in ker Tπ TlP, where π : P X is the projection: ∈ ∈ { } α (Y , . . . , Y ) = 0 if Y ker Tπ for some i 1, . . . , k , p 1 k i ∈ ∈ for all p P and Y , . . . , Y TlP. It is equivariant if it is equivariant for the 1 k p Φ(E)-actions on P and E: ∗ ◦ ∈ R − α = φ α for all φ Bis(Φ(E)). φ 1 → On the right-hand side, φ is considered as in Example 2.6 as a map E E. ∞ Proposition 3.30. There is a Bis(L)-equivariant isomorphism of C (X)-modules −−∼→ Ωk(X, P(E)) Ωk (P, E)Φ(E) l hor between the space Ωk(X, P(E)) of P(E)-valued ﬁbered k-forms on X and the space l Ωk (P, E)Φ(E) of equivariant horizontal E-valued ﬁbered k-forms on P. hor ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",37.27218907350016,712,False,False,0.33415334153341536,0.439453125,0.8395989974937343,0.654296875,0.7354555433589463,512,399,
+nontext,Through_Stamp__111.tar_1409.0170.gz_abelian-networks-III-critical-arxiv-final_18_ori,/kaggle/working/oprb_test/nontext/img/Through_Stamp__111.tar_1409.0170.gz_abelian-networks-III-critical-arxiv-final_18_ori.jpg,/kaggle/working/oprb_test/nontext/gt/Through_Stamp__111.tar_1409.0170.gz_abelian-networks-III-critical-arxiv-final_18_ori.txt,130156,Through_Stamp,N/A,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"ABELIAN NETWORKS
+
+19
+
+Figure 1. State diagram of an abelian processor with two states 0,1 and two inputs a,b. Its kernel is { (m,n) ∈ Z^2 : m + n ≡ 0 (mod 2)}, so it is not rectangular. Each line crossed results in output of one letter c.
+
+T_{(a,b)}(0,0)=c
+
+T_{(a,b)}(1,0)=c
+
+Figure 1 shows the state diagram of P_1.
+
+The production matrix and Laplacian of this network, with rows and columns indexed by a,b,c in that order, are:
+
+P = \begin{pmatrix} 0 & 0 & 0 \\ 0 & 0 & 0 \\ \frac{1}{2} & \frac{1}{2} & 0 \end{pmatrix}
+
+L = \begin{pmatrix} 2 & 0 & 0 \\ 0 & 2 & 0 \\ -3 & -1 & 1 \end{pmatrix}
+
+We have Crit S(N) = Z^3 / LZ^3 = (Z/2Z)^3. On the other hand, τ_a = τ_b in Crit N (both send 0 → 1 → 0) so Crit N = Z/2Z.
+
+Processor P_1 in this example has another curious feature: The input words aa,ab,bb to state 0 all result in the same sequence of states 0,1,0 yet they produce different outputs (ccc, cc, ε respectively).
+
+Now we turn to the problem of counting recurrent states, or equivalently (by Theorem 3.3) finding the order of the critical group. Let
+
+ι = [K : DZ^A]
+
+be the index of DZ^A as a subgroup of K. Recalling that K = ∏_{v∈V} K_v, we can write ι = ∏_{v∈V} ι_v as a product of local indices
+
+ι_v = [K_v : D_vZ^{A_v}]
+
+where D_vZ^{A_v} = ∏_{a∈A_v} (r_aZ). Note ι = 1 if and only if N is rectangular.","ABELIAN NETWORKS 19 0 1 0 1 1 0 1 0 0 1 0 1 1 0 1 0 0 1 0 1 b a Figure 1. State diagram of an abelian processor with two states { ∈ Z ≡ 0, 1 and two inputs a, b. Its kernel is (m, n) 2 : m + n 0 } (mod 2) , so it is not rectangular. Each line crossed results in output of one letter c. T (0, b) = (cid:15) (i,j) T (1, b) = c. (i,j) P Figure 1 shows the state diagram of . i     The production matrix and Laplacian of this network, with rows and columns indexed by a, b, c in that order, are:   0 0 0 2 0 0 P = 0 0 0 L = 0 2 0 − − 3 1 0 3 1 1 2 2 Z Z Z Z We have Crit S(N) = 3/L 3 = ( /2 )2. On the other hand, τ = τ in Crit N (cid:55)→ (cid:55)→ Z Z a b (both send 0 1 0) so Crit N = /2 . P Processor in this example has another curious feature: The input words i aa, ab, bb to state 0 all result in the same sequence of states 0, 1, 0 yet they produce (cid:3) diﬀerent outputs (ccc, cc, c respectively). Now we turn to the problem of counting recurrent states, or equivalently (by Theorem 3.3) ﬁnding the order of the critical group. Let (cid:81) Z (cid:81) ι = [K : D A] Z be the index of D A as a subgroup of K. Recalling that K = ∈ K , we can v V v write ι = ∈ ι as a product of local indices v V v(cid:81) Z ι = [K : D Av] v v v Z Z where Dv Av := a∈Av(ra ). Note ι = 1 if and only if N is rectangular. ##LTFigure## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",27.80116378599996,484,False,False,0.33882521489971346,0.4823529411764706,0.7727272727272727,0.6,0.6754966887417219,340,264,
+text,Sim__110.tar_1408.6726.gz_modificat2_5_ori,/kaggle/working/oprb_test/text/img/Sim__110.tar_1408.6726.gz_modificat2_5_ori.jpg,/kaggle/working/oprb_test/text/gt/Sim__110.tar_1408.6726.gz_modificat2_5_ori.txt,130207,Sim,N/A,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"This gives (2.6) for j = 1. The argument follows by induction after j:
+
+We assume that for j = 1/r, r ∈ N, r ≤ d - l - 1, we have (2.6) for any k = 1/l and for any (t1, t2, ..., tr) ∈ I1 × I2 × ... × Ir.
+
+We show that this is also valid for j = r + 1. First we remark that
+
+(2.7) Fk(yr+1(t1, t2, ..., tr, 0)) = Frk(yr(t1, t2, ..., tr)) = 0, ∀ k = 1/l,
+
+due to the induction hypothesis.
+
+We also notice that
+
+(2.8)
+
+= ∇Fk(yr+1(t1, t2, ..., tr+1)) · vr+1(tr+1(t1, t2, ..., tr+1)) = 0,
+
+∀ (t1, t2, ..., tr+1) ∈ I1 × I2 × ... × Ir+1
+
+to the differential equation satisfied by yr+1 on Ir+1 due to the orthogonality relation (2.2) satisfied by the construction of vr+1(·).
+
+By (2.7), (2.8), we get (2.6) for j = r + 1 and this ends the proof.
+
+Remark 2.4 This theorem shows that Fk, k = 1/l, are prime integrals for each of the d - l ordinary differential systems defined in (2.3) - (2.5). In particular, each of the systems in (2.3) - (2.5) solve the ""inverse"" problem: given Fk, k = 1/l and x0 ∈ Ω such that Fk(x0) = 0, k = 1/l, find certain differential systems such that Fk, k = 1/l, are prime integrals for them. The importance of orthogonality properties for prime integrals is well known, Barbu [1], Hartman [5].
+
+Remark 2.5 Under hypotheses (2.1), it is well known that the local solution of (1.1) is a d-dimensional manifold around x0. We expect that yd-l(t1, t2, ..., td-l) is a local parametrization of this manifold on I1 × I2 × ... × Id-l.
+
+Theorem 2.6
+
+If Fk ∈ C2(Ω), k = 1/l, Ij are sufficiently small, j = 1/d - l, then the mapping
+
+yd-l : I1 × I2 × ... × Id-l → Rd
+
+is regular and one-to-one on its image.
+
+Proof:
+
+If ∇Fk ∈ C1(Ω)d for all k = 1/l, then vj ∈ C1(V)d for any j = 1/d - l, due to (2.1) and (2.2) and the way we choose the independent solutions in (2.2).","6 Dan Tiba This gives (2.6) for j = 1. The argument follows by induction after j: ∈ ≤ − − We assume that for j = 1, r, r N, r d l 1, we have (2.6) for ∈ × × × any k = 1, l and for any (t , t , . . . , t ) I I . . . I . 1 2 r 1 2 r We show that this is also valid for j = r + 1. First we remark that ∀ (2.7) F (y (t , t , . . . , t , 0)) = F (y (t , t , . . . , t )) = 0, k = 1, l, k r+1 1 2 r k r 1 2 r due to the induction hypothesis. We also notice that ∂ F (y (t , t , . . . , t )) = k r+1 1 2 r+1 ∂t r+1 ∇ · (2.8) = F (y (t , t , . . . , t )) v (y (t , t , . . . , t )) = 0, k r+1 1 2 r+1 r+1 r+1 1 2 r+1 ∀ ∈ × × × (t , t , . . . , t ) I I . . . I 1 2 r+1 1 2 r+1 due to the diﬀerential equation satisﬁed by y on I and to the r+1 r+1 · orthogonality relation (2.2) satisﬁed by the construction of v ( ). r+1 By (2.7), (2.8), we get (2.6) for j = r + 1 and this ends the proof. Remark 2.4 This theorem shows that F , k = 1, l, are prime integrals − k for each of the d l ordinary diﬀerential systems deﬁned in (2.3) - (2.5). In particular, each of the systems in (2.3) - (2.5) solve the ”inverse” ∈ problem: given F , k = 1, l and x0 Ω such that F (x0) = 0, k = 1, l, k k ﬁnd certain diﬀerential systems such that F , k = 1, l are prime integrals k for them. The importance of orthogonality properties for prime integrals is well known, Barbu [1], Hartman [5]. Remark 2.5 Under hypothesis (2.1), it is well known that the local − solution of (1.1) is a d l dimensional manifold around x0. We expect that y − (t , t , . . . , t − ) is a local parametrization of this manifold on × d×l 1 ×2 d l I I . . . I − . 1 2 d l Theorem 2.6 ∈ − If F C2(Ω), k = 1, l, and I are suﬃciently small, j = 1, d l, k j then the mapping × × × → y − : I I . . . I − Rd d l 1 2 d l is regular and one-to-one on its image. Proof. ∇ ∈ ∈ If F C1(Ω)d for all k = 1, l, then v C1(V )d for any j = − k j 1, d l, due to (2.1) and (2.2) and the way we choose the independent solutions in (2.2). ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",27.80116378599996,657,False,False,0.26483151400094923,0.5307971014492754,0.7853260869565217,0.5235507246376812,0.6282608695652174,552,368,
+text,Black_Ink__0p5pct__1.tar_1601.00063.gz_ExpDecayAnosov3Dim_Resubmit__30_ori,/kaggle/working/oprb_test/text/img/Black_Ink__0p5pct__1.tar_1601.00063.gz_ExpDecayAnosov3Dim_Resubmit__30_ori.jpg,/kaggle/working/oprb_test/text/gt/Black_Ink__0p5pct__1.tar_1601.00063.gz_ExpDecayAnosov3Dim_Resubmit__30_ori.txt,129891,Black_Ink,0p5pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"so that we can approximate the sum of them by an affine function, say ατ + β, with an error term bounded by C·ζ̅2(ω)−1. For the remaining term on the last line, we have
+
+|ψ̂q̃(−h,β)(τ) − ψ̂q̃(−h,β)(0)| ≤ C·ζ̅2(ω)−1/2 log(ω)
+
+from (14) and also
+
+⟨γ̂q̃(−h,β)(ûq̃(τ)), ê(ŵq̃(τ))⟩ = ε̂a,ω,n + O(ζ̅2(ω)−1/2)
+
+correspondingly to (77). Hence, with some α′, β′ ∈ ℜ, it holds
+
+|θ̂c(a,ω,n)(κ̂a,ω,n ∘ ŵp(τ)) − ĉa,ω,n · ψ̂q̃(−h,β)(τ) − α′τ − β′| < C·ζ̅2(ω)−1 log(ω)
+
+for −h < τ < h. Since we assume b0 ≤ b < ζ̅2 in the claim (67), we may suppose that the right-hand side above is much smaller than b−1−ρh > ζ̅2−1−ρ(ω)−1+ρ, by letting ω̅ be larger if necessary. Therefore we obtain the claim (67) from (80) with b replaced by ĉa,ω,n · b, noting that C−1 < |ĉa,ω,n| < C, from Remark 4.3.
+Remark 4.8.
+
+||Λ̂a,δ,η(ε̂a,ω,n(w′) − ε̂a,ω,n(w))|| ≤ C·r̅2·⟨ω⟩−1/2 · ⟨(ω)1/2∥w′ − w∥⟩
+
+where Λ̂a,δ,η is the 2 × 2 matrix defined by
+
+Λ̂a,δ,η :=
+
+Δ̂a,δ,η
+
+0
+
+0
+
+1,
+
+Δ̂a,δ,η := ⟨∆(p̂a,ω,n, ζ̅2(ω)−1/2)⟩.
+
+(Recall that A(δ, δ) is the approximate non-integrability defined in Definition 2.17.) For a technical reason to be explained in Remark 5.5, we will need to extend the functions ε̂a,ω,n(·) to ℜ2. Though the choice of the extension is rather arbitrary, we will suppose that the extension is continuous and satisfies (81) for all w, w′ ∈ ℜ2.
+
+In this subsection, we consider the flow f̃ viewed in the local charts κ̂a,ω,n. Below we consider (a, ω, n) and (a′, ω′, n′) with a, a′ ∈ A, ω, ω′ ∈ ℤ and n ∈ ℤ(a, ω), n′ ∈ ℤ(a′, ω′) and suppose
+
+t̅2 ≤ t ≤ ̅ ∈ Z and n ∈ ℤ(a, ω), n′ ∈ ℤ(a′, ω′)
+
+and suppose
+
+t̅2 ≤ t ≤ 2t̅2 and U = Ûa,ω,n ∩ f̃−1(Ûa′,ω′,n′) ≠ ∅.
+
+Then the flow f̃ viewed in the local charts κ̂a,ω,n and κ̂a′,ω′,n′ is
+
+f̃ := κ̂a′,ω′,n′ ∘ f̃ ∘ κ̂a,ω,n : κ̂a,ω,n(U) → κ̂a′,ω′,n′(f̃(U)).
+
+Since κ̂a,ω,n are flow box local charts, this diffeomorphism f̃ is written in the form
+
+f̃(x, y, z) = (̃f(x, y), z + ̃f(x, y))
+
+and therefore we may extend it naturally to
+
+f̃ : V × ℜ → V′ × ℜn with setting V := π ∘ κ̂a,ω,n(U), V′ := π ∘ κ̂a′,ω′,n′(f̃(U))","EXPONENTIAL MIXING FOR ANOSOV FLOWS 31 so that we can approximate the sum of them by an aﬃne function, say ατ+β, with an error (cid:104) (cid:105)− term bounded by C∗κ2 ω 1. For the remaining term on the last line, we have (cid:93) | − | ≤ (cid:104) (cid:105)− (cid:104) (cid:105) ψs − (τ) ψs − (0) C∗κ ω 1/2 log ω q,( h,h) q,( h,h) (cid:93) from (14) and also (cid:104) ⊥ (cid:105) (cid:104) (cid:105)− γq,(−h,h)(wuq(τ)), ey(wuq(τ)) = ca,ω,n + O∗(κ(cid:93) ω 1/2) (cid:48) (cid:48) ∈ correspondingly to (77). Hence, with some α , β R, it holds | ◦ − · − (cid:48) − (cid:48)| (cid:104) (cid:105)− (cid:104) (cid:105) θas,ω,n(κa,ω,n wup(τ)) ca,ω,n ψqs,(−h,h)(τ) α τ β < C∗κ2(cid:93) ω 1 log ω − ≤ ≤ for h < τ < h. Since we assume b0 b κ−(cid:93) −in the cl−ai−m(cid:104)(6(cid:105)7−), we may suppose that the right-hand side above is much smaller than b 1 ρh > κ 1 ρ ω 1+θ∗ by letting ω be larger (cid:93) (cid:93) · if necessary. Therefore we obtain the claim (67) from (80) with b replaced by c b, − | | a,ω,n noting that C∗1 < ca,ω,n < C∗ from Remark 4.3. (cid:3) Remark 4.8. (cid:107) − (cid:48) − (cid:107) ≤ · (cid:104) (cid:105)− · (cid:104)(cid:104) (cid:105) (cid:107) (cid:48) − (cid:107)(cid:105) (81) ∆a,1ω,n(ea,ω,n(w ) ea,ω,n(w)) C∗t(cid:93)2 ω 1/2 ω 1/2 w w × (cid:32) (cid:33) where ∆ is the 2 2 matrix deﬁned by a,ω,n ∆ 0 (cid:104) (cid:104) (cid:105)− (cid:105) (82) ∆a,ω,n = a0,ω,n 1 , ∆a,ω,n := ∆(pa,ω,n, κ(cid:93) ω 1/2) . (Recall that ∆(q, δ) is the approximate non-integrablity deﬁned in Deﬁnition 2.17.) For a technical reason to be explained in Remark 5.5, we will need to extend the functions · e ( ) to R2. Though the choice of the extension is rather arbitrary, we will suppose that a,ω,n (cid:48) ∈ the extension is continuous and satisﬁes (81) for all w, w R2. In this subsection, we(cid:48)con(cid:48)sid(cid:48)er how the(cid:48)ﬂ∈ow ft loo(cid:48)k∈s in the loca∈l charts κa,ω(cid:48),n.∈Below(cid:48) w(cid:48)e consider (a, ω, n) and (a , ω , n ) with a, a A, ω, ω Z and n N(a, ω), n N(a , ω ) and suppose ≤ ≤ ∩ − ∅ (83) t(cid:93) t 2t(cid:93) and U = Ua,ω,n f t(Ua(cid:48),ω(cid:48),n(cid:48)) (cid:44) . Then the ﬂow ft viewed in the local charts κa,ω,n and κa(cid:48),ω(cid:48),n(cid:48) is ◦ ◦ − → f := κa(cid:48),ω(cid:48),n(cid:48) ft κa,1ω,n : κa,ω,n(U) κa(cid:48),ω(cid:48),n(cid:48)(f(U)). Since κa,ω,n are ﬂow box local charts, this diﬀeomorphism f is written in the form (84) f(x, y, z) = (fˆ(x, y), z + fˇ(x, y)) and therefore we may extend it naturally to × → (cid:48) × ◦ (cid:48) ◦ f : V R V R, with setting V := π κa,ω,n(U), V := π κa(cid:48),ω,n(f(U))",48.81721322249996,1023,False,False,0.4203675344563553,0.5491452991452992,0.6788511749347258,0.5555555555555556,0.6110458284371327,468,383,
+text,White_Burnt__1p0pct__101.tar_1705.04755.gz_MBishop_PVBS_TwoSpecies_2018_03_09_3_ori,/kaggle/working/oprb_test/text/img/White_Burnt__1p0pct__101.tar_1705.04755.gz_MBishop_PVBS_TwoSpecies_2018_03_09_3_ori.jpg,/kaggle/working/oprb_test/text/gt/White_Burnt__1p0pct__101.tar_1705.04755.gz_MBishop_PVBS_TwoSpecies_2018_03_09_3_ori.txt,129945,White_Burnt,1p0pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"SPECTRAL GAPS OF THE TWO-SPECIES PVBS MODELS
+
+(3)
+\[
++\frac{(\lambda_{a,j}\left|a,b\right\rangle-\lambda_{b,j}\left|b,a\right\rangle)\left(\lambda_{a,j}\left<a,b\right|-\lambda_{b,j}\left<b,a\right>\right)}{\lambda_{a,j}^{2}+\lambda_{b,j}^{2}}+
+\]
+\[
++|\left<a,a\right>|_{x}+\left|b,b\right|_{x}
+\]
+
+where $\left<s,s'\right>$ denotes $\left<s\right>_{x}\otimes\left<s'\right>_{x+e_{j}}\in\mathbb{C}_{x}^{2}\otimes\mathbb{C}_{x+e_{j}}^{2}$. The first and second terms effectively 'hop' the $a$ particles and $b$ particles, respectively; the third term interchanges neighboring particles of different species; the final two terms repel particles of the same species. These edge projections preserve the number and species of particles occupying either $x$ or $x+e_{j}$. The finite-volume Hamiltonian on $\Lambda$ is the sum of these edge projections
+
+(4)
+\[
+H^{\Lambda}:=\sum_{j=1}^{d}\sum_{x,x+e_{j}\in\Lambda}h_{x,x+e_{j}}
+\]
+
+where each edge projection is extended by the identity operator on $\mathcal{H}^{\Lambda\setminus\{x,x+e_{j}\}}$. This Hamiltonian preserves the number of each species of particle in $\mathcal{H}^{\Lambda}$. The restriction of this Hamiltonian to the set of vectors with only one particle species $s$ is equivalent to the single-species PVBS Hamiltonian with $\log\Lambda=\log\lambda_{s}$.
+
+The ground state space of $h_{x,x+e_{j}}$ in $\mathbb{C}_{x}^{2}\otimes\mathbb{C}_{x+e_{j}}^{2}$ is four dimensional and spanned by
+
+(5)
+\[
+\left|0,0\right\rangle,\ \lambda_{a,j}\left|0,a\right\rangle+\left|a,0\right\rangle,\ \lambda_{b,j}\left|0,b\right\rangle+\left|b,0\right\rangle,\ \lambda_{a,j}\left|a,b\right\rangle+\lambda_{a,j}\left|b,a\right\rangle.
+\]
+
+The finite volume PVBS Hamiltonian ground state space is spanned by four corresponding vectors. Each are in the ground state space for all edge projections $h_{x,x+e_{j}}$, and therefore, $H^{\Lambda}$ is frustration-free.
+
+Theorem 1 (Two-species Finite Volume Ground State Space of $H^{\Lambda}$). For finite and connected $\Lambda\subset\mathbb{Z}^{d}$ and any choice of positive parameters $\lambda_{s}(j)$, $s=a,b$; $j=1,\ldots,d$, the ground state space of the associated PVBS Hamiltonian $H^{\Lambda}$ is four-dimensional and spanned by the orthonormal set:
+
+(6)
+\[
+\Psi_{0}^{\Lambda} associated PVS Hamiltonian $ is four-dimensional and spanned by the orthonormal set:
+\begin{equation}
+\begin{aligned}
+ & \Psi:=}:=\otimes_{x\in\Lambda}\left|0\right\rangle_{x}\\ & \Psi_{a}^{\Lambda}:=\frac{1}{\sqrt{C(\Lambda,a)}}\sum_{x\in\Lambda}\lambda_{a}^{x}|a\rangle_{x}\\ & \Psi_{b}^{\Lambda}:=\frac{1}{\sqrt{C(\Lambda,b)}}\sum_{y\in\Lambda}\lambda_{b}^{y}|b\rangle_{y}\\ & \Psi_{ab}^{\Lambda}:=\frac{1}{\sqrt{C(\Lambda,ab)}}\sum_{x,y\in\Lambda}\lambda_{a}^{x}\lambda_{b}^{y}|a\rangle_{x}\otimes|b\rangle_{y} \end{aligned}
+\]
+
+where
+
+(7)
+\[
+\lambda_{s}^{x}:=\prod_{j=1}^{d}\lambda_{s,j}^{x_{j}}\text{ for }s=a,b
+\]
+
+(8)
+\[
+C(\Lambda,s):=\sum_{x\in\Lambda}\lambda_{s}^{2x}\text{ for }s=a,b
+\]","4 SPECTRAL GAPS OF THE TWO-SPECIES PVBS MODELS | (cid:105) − | (cid:105) (cid:104) | − (cid:104) | (λ a, b λ b, a ) (λ a, b λ b, a ) + a,j b,j a,j b,j λ2 + λ2 a,j b,j | (cid:105)(cid:104) | | (cid:105)(cid:104) | (3) + a, a a, a + b, b b, b | (cid:48)(cid:105) | (cid:105) ⊗| (cid:48)(cid:105) ∈ C ⊗C where s, s denotes s s 3 3 . The ﬁrst and second terms eﬀec- x x+ej x x+ej tively ‘hop’ the a particles and b particles, respectively; the third term interchanges neighboring particles of diﬀerent species; the ﬁnal two terms repel particles of the same species. These edge projections preserve the number and species of particles occupying either x or x + e . The ﬁnite-volume Hamiltonian on Λ is the sum of j these edge projections (cid:88) (cid:88) d (4) HΛ := h ∈ x,x+ej j=1 x,x+ej Λ H \{ } where each edge projection is extended by the identity operator on Λ x,x+ej . H This Hamiltonian preserves the number of each species of particle in Λ. The restriction of this Hamiltonian to the set of vectors with only one particle species s is equivalent to the single-species PVBS Hamiltonian with log λ = log λ . C ⊗C s The ground state space of h in 3 3 is four dimensional and spanned x,x+ej x x+ej by | (cid:105) | (cid:105) | (cid:105) | (cid:105) | (cid:105) | (cid:105) | (cid:105) (5) 0, 0 , λ 0, a + a, 0 , λ 0, b + b, 0 , λ a, b + λ b, a . a,j b,j b,j a,j The ﬁnite volume PVBS Hamiltonian ground state space is spanned by four corresponding vectors. Each are in the ground state space for all edge projections h and therefore, HΛ is frustration-free. x,x+ej Theorem 1 (Two-species Finite Volume Ground State Space of HΛ). For ﬁnite ⊂ Z and connected Λ d and any choice of positive parameters λ (j), s = a, b; j = s 1, . . . , d, the ground state space of the associated PVBS Hamiltonian HΛ is four- dimensional and spanned by the orthonormal set: (cid:88) ⊗ | (cid:105) ΨΛ := (cid:112)∈ 0 0 x Λ x 1 | (cid:105) ΨΛ := (cid:88) λx a a (cid:112)C(Λ, a) ∈ a x x Λ 1 | (cid:105) ΨΛ := (cid:88)λx b b b y (cid:112)C(Λ, b) ∈ y Λ 1 | (cid:105) ⊗ | (cid:105) (6) ΨΛ := λxλy a b ab C(Λ, ab) ∈ a b x y x,y(cid:54) Λ (cid:89) x=y where d (7) λx := (cid:88)λxj for s = a, b s s,j j=1 (8) C(Λ, s) := λ2x for s = a, b s ∈ x Λ ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",48.81721322249996,1041,False,False,0.6804168475900999,0.5978947368421053,0.7245283018867924,0.40421052631578946,0.5189189189189188,475,265,
+text,Through_Stamp__110.tar_1804.08179.gz_ArticleControl_8_ori,/kaggle/working/oprb_test/text/img/Through_Stamp__110.tar_1804.08179.gz_ArticleControl_8_ori.jpg,/kaggle/working/oprb_test/text/gt/Through_Stamp__110.tar_1804.08179.gz_ArticleControl_8_ori.txt,130243,Through_Stamp,N/A,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"Proof. We consider two cases: 0 < r ≤ 1 and r > 1.
+
+Case 1: 0 < r ≤ 1 In this case |r cos θ| ≤ 1 and hence φ(r cos θ) = r cos θ for all θ ∈ [0, 2π]. Then if j = 1
+
+∫₀²π φ(r cos θ) cos θ dθ = r ∫₀²π cos² θ dθ = πr,
+
+and
+
+∫₀²π φ(r cos θ) sin θ dθ = r ∫₀²π cos θ sin θ dθ = 0.
+
+And if j > 1 then
+
+∫₀²π φ(r cos θ) cos((2j − 1)θ) dθ = r ∫₀²π cos θ cos((2j − 1)θ) dθ = 0,
+
+∫₀²π φ(r cos θ) sin((2j − 1)θ) dθ = r ∫₀²π cos θ sin((2j − 1)θ) dθ = 0.
+
+Case 2: r > 1 In this case choose θc ∈ (0, π/2) such that cos θc = 1/r. If j = 1 we have
+
+I₁(r) = ∫₀θc cos θ dθ + r ∫₀²π cos² θ dθ - ∫₀²π cos θ dθ
+
++ r ∫₀²π cos² θ dθ + ∫₀²π cos θ dθ
+
+= π + 2√r² - 1 - 2r arctan(√r² - 1).
+
+The same reasoning can be applied to see that J₁(r) = 0. If j > 1 then
+
+I₂(r) = ∫₀θc cos((2j − 1)θ) dθ + r ∫₀²π cos θ cos((2j − 1)θ) dθ - ∫₀²π cos θ dθ
+
++ r ∫₀²π cos θ cos((2j − 1)θ) dθ + ∫₀²π cos θ dθ
+
+= 2/(j(2j − 1)²) [(2j − 1)√(-1 + r²) cos((2j − 1) arctan √(-1 + r²))
+
+- sin((2j − 1) arctan √(-1 + r²))],
+
+and J₂(r) = 0.
+
+With the results presented previously we are able to prove Theorem 1. Since we can choose m sufficiently large to find the zeroes of the average function h in Dm, it is sufficient to look for them in (0, ∞) × [S¹ × (0, ∞)]ⁿ⁻¹. To calculate the expression of the average function we consider again two cases.
+
+Case 1: 0 < r ≤ 1. In this case the system whose zeros can provide limit cycles of system (4) is","LIMIT CYCLES OF CONTROL PIECEWISE LINEAR DIFFERENTIAL SYSTEMS 9 ≤ Proof. We consider two cases: 0 < r 1 and r > 1. ≤ | | ≤ Case 1: 0 < r 1(cid:90)In this case r cos θ 1(cid:90) and hence ϕ(r cos θ) = r cos θ for all ∈ θ [0, 2π]. Then if j = 1 2π 2π ϕ(r cos θ) cos θdθ = r cos2 θdθ = πr, (cid:90) (cid:90) 0 0 and 2π 2π ϕ(r cos θ) sin θdθ = r cos θ sin θdθ = 0. (cid:90) (cid:90) 0 0 And if j > 1 then 2π − 2π − ϕ(r cos θ) cos((2j 1)θ)dθ = r cos θ cos((2j 1)θ)dθ = 0, (cid:90) (cid:90) 0 0 2π − 2π − ϕ(r cos θ) sin((2j 1)θ)dθ = r cos θ sin((2j 1)θ)dθ = 0. 0 0 (cid:90) ∈(cid:90) (cid:90) Case 2: r > 1 In this case choose θ (0, π/2) such that cos θ = 1/r. If j = 1 we c c have − θc(cid:90) π θc(cid:90) − π+θc I (r) = cos θdθ + r cos2 θdθ cos θdθ 1 − 0 − θc π θc 2π(cid:112)θc 2π (cid:112) +r cos2 θdθ + cos θdθ − π+θc 2π θc 2 − − − = πr + r2 1 2r arctan( r2 1). (cid:90) r (cid:90) (cid:90) The same reasoning can be applied to see that J (r) = 0. If j > 1 then 1 − θc(cid:90) − π θc (cid:90) − − π+θc − I (r) = cos((2j 1)θ)dθ + r cos θ cos((2j 1)θ)dθ cos((2j 1)θ)dθ j − 0 2π−θc(cid:18) (cid:112) − θc 2π −(cid:112) π θc +r cos θ cos((2j 1)θ)dθ + cos((2j 1)θ)dθ − π+θc (cid:19) 2π θc 2 − (cid:112)− − − = − (2j 1) 1 + r2 cos((2j 1) arctan 1 + r2) j(2j 1)2 − − − sin((2j 1) arctan 1 + r2) , (cid:3) and J (r) = 0. j With the results presented previously we are able to prove Theorem 1. Since we can choose m suﬃciently large to ﬁnd the zeroes of the average function h in D it is ∞ × S × ∞ − m suﬃcient to look for them in (0, ) [ 1 (0, )]n 1. To calculate the expression of the average function we consider again two cases. ≤ Case 1: 0 < r 1. In this case the system whose zeros can provide limit cycles of system (4) is ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",32.12120856399997,678,False,False,0.38623751387347394,0.5165876777251185,0.7628571428571429,0.6327014218009479,0.6917098445595855,422,350,
+nontext,White_Burnt__0p5pct__100.tar_1804.04138.gz_main_9_ori,/kaggle/working/oprb_test/nontext/img/White_Burnt__0p5pct__100.tar_1804.04138.gz_main_9_ori.jpg,/kaggle/working/oprb_test/nontext/gt/White_Burnt__0p5pct__100.tar_1804.04138.gz_main_9_ori.txt,130338,White_Burnt,0p5pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"TABLE 1
+PUBLISHED SPACECRAFT DATASETS FOR EARTH AS AN EXOPLANET
+
+Spacecraft Date(s) Phase Angle(s) Source(s)
+Galileo 1990-12-10 35° Sagan et al. (1993); Drossart et al. (1993)
+1992-12-09 82°
+1992-12-16 89°
+MGS/ITES 1996-11-23 n/a Christensen & Pearl (1997)
+EPOXI 2008-03-18 58°
+2008-05-28 75°
+2008-06-04 77°
+2009-03-27 87°
+2009-10-04 86°
+LCROSS 2009-08-01 23° Robinson et al. (2014)
+2009-08-17 129°
+2009-09-18 75°
+DSCOVR ongoing 4–12° Biesecker et al. (2015); Yang et al. (2018)
+
+*Based on UT at start of observations.
+
+Fig. 8. Summary of published observations of the distant Earth at ultraviolet, visible, and near-infrared wavelengths. The first figure presents spectra of Earth's apparent albedo from Galileo, EPOXI, and LCROSS. A crescent-phase observation from LCROSS is marked by large apparent albedo, which was driven primarily by forward scattering from a well-defined glint spot. The second figure presents near-infrared emission observations from Galileo and EPOXI, and blackbody spectra are provided. Key absorption features are indicated in both figures.","TABLE 1 PUBLISHED SPACECRAFT DATASETS FOR EARTH AS AN EXOPLANET Spacecraft Datea Phase Angle(s) Source(s) ◦ 1990-12-10 35 ◦ Galileo 1992-12-09 82 Sagan et al. (1993); Drossart et al. (1993) ◦ 1992-12-16 89 MGS/TES 1996-11-23 n/a Christensen & Pearl (1997) ◦ 2008-03-18 58 ◦ 2008-05-28 75 ◦ EPOXI 2008-06-04 77 Livengood et al. (2011); Cowan et al. (2011); Fujii et al. (2011); Robinson et al. (2011) ◦ 2009-03-27 87 ◦ 2009-10-04 86 ◦ 2009-08-01 23 ◦ LCROSS 2009-08-17 129 Robinson et al. (2014) ◦ 2009-09-18 75 ◦ DSCOVR ongoing 4–12 Biesecker et al. (2015); Yang et al. (2018) aBased on UT at start of observations. Fig. 8.— Summary of published observations of the distant Earth at ultraviolet, visible, and near-infrared wavelengths. The ﬁrst ﬁgure presents spectra of Earth’s apparent albedo from Galileo, EPOXI, and LCROSS. A crescent-phase observation from LCROSS is marked by large apparent albedo, which was driven primarily by forward scattering from a well-deﬁned glint spot. The second ﬁgure presents near-infrared emission observations from Galileo and EPOXI, and blackbody spectra are provided. Key absorption features are indicated in both ﬁgures. 10 ##LTFigure## ##LTFigure## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",32.12120856399997,422,False,False,0.816303317535545,0.7661870503597122,0.8896103896103896,0.24640287769784172,0.3859154929577465,556,154,
+text,White_Burnt__0p5pct__101.tar_1408.2099.gz_energy_MHD_17_ori,/kaggle/working/oprb_test/text/img/White_Burnt__0p5pct__101.tar_1408.2099.gz_energy_MHD_17_ori.jpg,/kaggle/working/oprb_test/text/gt/White_Burnt__0p5pct__101.tar_1408.2099.gz_energy_MHD_17_ori.txt,130344,White_Burnt,0p5pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"ψ = u = T = ρ = 0 on ∂Ω and ∂u/∂n = ∂ψ/∂n = 0
+
+with n the outgoing normal to the domain. We can also use the boundary conditions
+
+ψ = u = T = ρ = 0 on ∂Ω and w = j = 0
+
+These two boundary conditions are relatively close (see [2]).
+
+Lemma 2.1. We define the energy E = |B|²/2 + ρ|v|² + γ⁻¹p. We assume that the boundary conditions are given by (36). If η = ν = 0 the total energy satisfies
+
+d/dt∫ΩEdW = d/dt∫ΩREEdV = 0
+
+and if η ≠ 0 and ν ≠ 0
+
+d/dt∫ΩEdW = −ν∫ωw²dW − η∫ωj²dW − η∫Ω|∇pold(∂jψ)/R²|²dW.
+
+Proof: To begin we compute dE/dt = d/dt∫Ω|B|²/2 + ρ|v|²/2 + γ⁻¹p dW. We obtain
+
+dE/dt = ∫Ω∂t(|∇poldψ|²/2)dW + ∫Ωρ∂t(|∇poldψ|²/2)dW + ∫Ωρ∂t(|v|²/2)dW + ∫Ωρ(v||·∂tvpold + vpold·∂tv||)dW
+
++ ∫Ω|∇poldψ|²/2∂tρdW + ∫Ω|v|²/2∂tρdW + ∫Ω(v||·vpold)∂tvρdW + ∫Ωγ∂p/∂t dW.
+
+After straightforward computations we show that the derivative of the energy is given by
+
+dE/dt = ∫Ω∂t(⟨∇poldψ⟩²/2R²) dW + ∫Ωρ∂t(⟨|∇poldu|²⟩/2) dW + ∫Ωρ|B|²∂t(⟨v²⟩/2) dW
+
++ ∫Ωρv²̅(∇poldψ · ∇pold(∂tψ)) dW − ∫Ωρ(∇poldu · ∂t(v|∇poldψ)) dW − ∫Ωρv|(∇poldψ · ∂t(∇poldu)) dW
+
++ ∫Ω|∇poldu|²/2∂tρdW + ∫Ωv²̅|B|²/2∂tρdW − ∫Ωv|(∇poldu · ∇poldψ)∂tvρdW + ∫Ωγ∂p/∂t dW.
+
+The term ∫Ω∂t(⟨∇poldψ⟩²/2R²) dW is equal to ∫Ωv̅(∇poldψ · ∇pold(∂tψ)) dW. Integrating by parts we obtain
+
+∫Ω∂t(⟨∇poldψ⟩²/2R²) dW = ∫Ω∂t(⟨|∇poldu|²⟩/2R²) dW = −∫Ω△∗ψ∂tvdW = −∫Ωj/R²∂tvψdW.
+
+Using an integration by parts we also obtain
+
+∫Ωρ∂t(⟨|∇poldu|²⟩/2) dW = −∫Ω∇ · (∂tψ) udW.
+
+Consequently
+
+dE/dt = −∫Ω(∂tvψ)j/R²dW − ∫Ω(∇ · (∂tψ)udW) − ∫Ω(ρ∂t(v|∇poldψ))udW
+
++ ∫Ωρ(⟨|B|²∂tv| + v|²/R²(∇poldψ · ∇pold(∂tψ)) − (∇poldψ · ∂tv(∇poldu)))vdW
+
++ ∫Ω|∇poldu|²/2∂tρdW + ∫Ωv²̅|B|²/2∂tρdW − ∫Ωv|(∇poldu · ∇poldψ)∂tvρdW + ∫Ωγ∂p/∂t dW.",∂u ∂ψ ψ = u = T = ρ = 0 on ∂Ω and = = 0 (36) ∂n ∂n with n the outgoing normal to the domain. We can also use the boundary conditions ψ = u = T = ρ = 0 on ∂Ω and w = j = 0 (37) These two boundary conditions are relatively close (see [2]). | | | | Lemma 2.1. We deﬁne the energy E(cid:90)= B 2 +ρ v 2 +(cid:90) −1 p.We assume that the boundary conditions 2 2 γ 1 are given by (36). If η = ν = 0 the total energy satisﬁes d d EdW = REdV = 0 dt dt (cid:90) (cid:90) Ω (cid:90) Ω (cid:90) (cid:18) (cid:19) (cid:54) (cid:54) and if η = 0 and ν = 0 d − − − |∇ ∂ ψ | EdW = ν w2(cid:82)dW η j2dW η φ 2dW. dt pol R2 Ω ω ω Ω (cid:90) (cid:90) | | (cid:90) | | (cid:90) Proof. To begin we compute dE = d B 2 + ρ v 2 + −1 pdW. We obtain dt dt Ω 2 2 γ 1 |∇ | | | | | dE (cid:90) ψ 2 (cid:90) v 2 (cid:90) v|| 2 (cid:90) · · = ∂ pol dW + ρ∂ pol dW + ρ∂ dW + ρ(v|| ∂ v + v ∂ v||)dW dt t 2R2 t 2 t 2 t pol pol t Ω | | Ω | | Ω Ω v 2 v|| 2 · ∂ p + pol ∂ ρdW + ∂ ρdW + (v|| v )∂ ρdW + −t dW. 2 t 2 t pol t γ 1 (cid:90) Ω (cid:18) (cid:19) Ω (cid:90) (cid:18) Ω(cid:19) (cid:90) (cid:32) Ω (cid:33) After straightforward computations we shows that the derivative of the energy is given by (cid:98) |∇ | |∇ | dE ψ 2 u 2 | | v|2| = (cid:90)∂ pol dW + ρ∂ po(cid:90)l dW + ρ B 2∂ dW(cid:90) dt t 2R2 t 2 t 2 Ω Ω Ω (cid:90) ρv|2| ∇ · ∇ (cid:90) − ∇(cid:90) · ∇ − (cid:90) ∇ · ∇ + ( ψ (∂ ψ))dW ρ( u ∂ (v|| ψ))dW ρv||( ψ ∂ ( u))dW R2 pol (cid:98) pol t pol t pol pol t pol Ω |∇ | | | Ω Ω + (cid:82) p(cid:16)olu 2 ∂ ρd(cid:17)W + v|2| B 2 ∂(cid:82)ρdW − v||(∇ u · ∇ ψ)∂ ρdW + ∂−tp dW. 2 t 2 t pol pol t γ 1 Ω Ω Ω Ω The te(cid:90)rm (cid:18)∂ |∇polψ(cid:19)|2 dW i(cid:90)s equa(cid:18)l to (∇p(cid:19)olψ ·∇ (∂(cid:90)ψ))dW. Integrating(cid:90)by parts we obtain Ω t 2R2 Ω R pol t |∇ | |∇ | (cid:52)∗ ψ 2 ψ 2 − ψ − j ∂ pol dW = ∂ pol dV = ∂ ψdV = ∂ ψdW. t 2R2 t 2R R t R2 t Ω (cid:90) (cid:18)Ω (cid:19) (cid:90) Ω Ω Using an integration by parts we also obtain (cid:98) (cid:98) |∇ | u 2 − ∇ · ∇ ρ∂ pol = (ρ (∂ u)) udW. t 2 pol t (cid:90) Ω (cid:90) Ω (cid:0) (cid:1) Consequently (cid:98) dE −(cid:90) (cid:16) j − ∇ · ∇ − ∇ · ∇ (cid:17) = (∂ ψ) dW (ρ (∂ u)) (ρ∂ (v|| ψ)) udW dt t R2 pol t t pol Ω Ω (cid:90) | | v|| (cid:90)∇ · ∇ −(cid:90) ∇ · ∇ (cid:90) + ρ B 2∂ v|| + ( ψ (∂ ψ)) ( ψ ∂ ( u)) v||dW t (cid:98) R2 pol pol t pol t pol Ω |∇ | | | u 2 v|2| B 2 − ∇ · ∇ ∂ p + pol ∂ ρdW + ∂ ρdW v||( u ψ)∂ ρdW + −t dW. 2 t 2 t pol pol t γ 1 Ω Ω Ω Ω 18 ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##,38.57532757650006,976,False,False,0.6519930675909879,0.7533234859675036,0.6940298507462687,0.27474150664697194,0.39365079365079364,677,268,
+nontext,White_Whitener__0p5pct__103.tar_1705.05334.gz_arxiv_final_1_14_ori,/kaggle/working/oprb_test/nontext/img/White_Whitener__0p5pct__103.tar_1705.05334.gz_arxiv_final_1_14_ori.jpg,/kaggle/working/oprb_test/nontext/gt/White_Whitener__0p5pct__103.tar_1705.05334.gz_arxiv_final_1_14_ori.txt,130371,White_Whitener,0p5pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"The PoS scheme was introduced as an alternative to PoW (Proof-of-Work). In this system, mining power is not attributed based on computational resources but rather on the proportion of coins held. Hence, the richer users are more likely to generate the next block. Miners are rewarded with the transactions fees. While proof-of-work relies heavily on energy, proof-of-stake doesn't suffer from this issue. However, consensus is not guaranteed since miners sole interest is to increase their profit. Through the years both protocols have been altered to fix certain issues and continue to improve.
+
+Figure A3 shows that the market share of the two types of cryptocurrencies follow the same behavior. The figure is generated using data collected from 59 and 11.
+
+Figure A3: Distribution of the market share for proof-of-work cryptocurrencies (light blue filled line) and distribution of market share of (proof-of-stake or hybrid) cryptocurrencies (dark blue filled line). The dashed line is power law curve with exponent α = 1.5.
+
+A.4 share and frequency-rank distributions for individual years
+
+This over-law fit for the distribution of market share (Table 2) and the frequency-rank distribution (Table 3) are consistent with the theoretical predictions of the neutral model [57] also for individual years. Fits coefficient for the distribution of market share are computed using the methodology described in [60] (errors are obtained by bootstrapping 1000 times). Fit coefficients with errors for frequency-rank distributions are computed with the least-square method.","Table 3: Power-law ﬁt coeﬃcients of the frequency-rank distributions. Year β − ± 2013 1.98 0.20 − ± 2014 2.00 0.13 − ± 2015 1.83 0.08 − ± 2016 1.88 0.08 − ± 2017 1.86 0.16 Table 2: Power-law ﬁt coeﬃcients of the market share distributions. − ± all years 1.93 0.23 Year α ± The PoS scheme was introduced as 2a0n13alternat1i.v3e7 to0P.0o4W. In this system, mining power is not ± attributed based on computational resou2r0c1e4s but o1n.5t4he 0p.r0o9portion of coins held. Hence, the richer ± users are more likely to generate the next block. Miners are rewarded with the transactions fees. While 2015 1.62 0.12 proof-of-work relies heavily on energy, proof-of-stake doe±sn’t suﬀer from this issue. However, consensus 2016 1.59 0.13 is not guaranteed since miners sole interest is to increase±their proﬁt. Through the years both protocols 2017 1.60 0.21 have been altered to ﬁx certain issues and continue to be improved. ± Figure A3 shows that the market shaallreyseaorfs th1e.5t8wo 0g.r1o2ups of cryptocurrencies follow the same behavior. The ﬁgure is generated using data collected from [59] and [11]. 107 105 103 α=1.5 101 proof-of-work proof-of-stake 10−7 10−5 10−3 market Share Figure A3: Distribution of market share. Distribution of the market share for proof-of-work cryptocurrencies (light blue ﬁlled line) and distribution of market share of (proof-of-stake or hybrid) cryptocurrencies (dark blue ﬁlled line). The dashed line is power law curve with exponent α = 1.5. A.4 share and frequency-rank distributions for individual years The power-law ﬁt for the distribution of market share (Table 2) and the frequency-rank distribu- tion (Table 3) are consistent with the theoretical predictions of the neutral model [37] also for individual years. Fits coeﬃcient for the distribution of market share are computed using the methodology described in [36] (errors are obtained by bootstrapping 1000 times). Fit coeﬃcients with errors for frequency-rank distributions are computed with the least-square method. 15 fdp ##LTFigure## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",38.57532757650006,317,False,False,0.4922297297297297,0.49373433583959897,0.9110169491525424,0.5388471177944862,0.6771653543307087,399,236,
+text,Through_Stamp__111.tar_1409.0417.gz_Quasi_satellite_2014_0_ori,/kaggle/working/oprb_test/text/img/Through_Stamp__111.tar_1409.0417.gz_Quasi_satellite_2014_0_ori.jpg,/kaggle/working/oprb_test/text/gt/Through_Stamp__111.tar_1409.0417.gz_Quasi_satellite_2014_0_ori.txt,130509,Through_Stamp,N/A,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"Celestial Mechanics and Dynamical Astronomy manuscript No.
+(Will be inserted by the editor)
+Quasi-satellite orbits in the general context of dynamics in the 1:1 mean motion resonance. Perturbative treatment *
+Vladislav V. Sidorenko · Anatoly I.
+Neishtadt · Anton V. Artemyev · Lev M.
+Zelenyi
+Abstract Our investigation is motivated by the recent discovery of asteroids orbiting the Sun and simultaneously staying near one of the Solar System planets for a long time. This regime of motion is usually called the quasi-satellite regime, since even at the times of the closest approach, the distance between the asteroid and the planet is significantly larger than the Hill's sphere (the region of space in which the planet can hold its satellites). We explore the properties of the quasi-satellite regimes in the context of the restricted circular three-body problem ""Sun-planet-asteroid"". Via double numerical averaging, we construct evolutionary equations which describe the long-term behaviour of the orbital elements of an asteroid. Special attention is paid to possible transitions between the motion in a quasi-satellite orbit and the one in another type of orbits available in the 1:1 resonance. A rough classification of the corresponding evolutionary paths is given for an asteroid's motion with a sufficiently small eccentricity and inclination.
+1 Introduction
+* Results of this paper were partially presented as Paper DDA 101.04 at the 53rd Annual Meeting of the Division on Dynamical Astronomy of the American Astronomical Society, 2013, Paraty, Brazil.
+V.V.Sidorenko Keldysh Institute of Applied Mathematics Russian Academy of Sciences, Moscow, 117923, 125047 Moscow, RUSSIA Moscow Institute of Physics and Technology Institutitskiy S-Str., 9, 141700 Dolgoprudny, RUSSIA E-mail: vvsidorenko@list.ru
+A.I.Neishtadt Loughborough University, LE11 3TU Loughborough, UK
+A.I.Neishtadt · A.V.Artemyev · L.M.Zelenyi Space Research Institute Russian Academy of Sciences, Profsoyuznaya Str., 84/32, 117997 Moscow, RUSSIA","Celestial Mechanics and Dynamical Astronomy manuscript No. (will be inserted by the editor) Quasi-satellite orbits in the general context of dynamics in the 1:1 mean motion resonance. Perturbative treatment (cid:63) · Vladislav V. Sidorenko Anatoly I. · · Neishtadt Anton V. Artemyev Lev M. Zelenyi Abstract Our investigation is motivated by the recent discovery of asteroids or- biting the Sun and simultaneously staying near one of the Solar System planets for a long time. This regime of motion is usually called the quasi-satellite regime, since even at the times of the closest approaches the distance between the asteroid and the planet is signiﬁcantly larger than the region of space (the Hill’s sphere) in which the planet can hold its satellites. We explore the properties of the quasi- satellite regimes in the context of the spatial restricted circular three-body problem “Sun-planet-asteroid”. Via double numerical averaging, we construct evolutionary equations which describe the long-term behaviour of the orbital elements of an asteroid. Special attention is paid to possible transitions between the motion in a quasi-satellite orbit and the one in another type of orbits available in the 1:1 resonance. A rough classiﬁcation of the corresponding evolutionary paths is given for an asteroid’s motion with a suﬃciently small eccentricity and inclination. 1 Introduction (cid:63) Results of this paper were partially presented as Paper DDA 101.04 at the 44th Annual Meeting of the Division on Dynamical Astronomy of the American Astronomical Society, 2013, Paraty, Brazil. V.V.Sidorenko Keldysh Institute of Applied Mathematics Russian Academy of Sciences, Miusskaya Sq., 4, 125047 Moscow, RUSSIA Moscow Institute of Physics and Technology Institutskiy S-Str., 9, 141700 Dolgoprudny, RUSSIA E-mail: vvsidorenko@list.ru A.I.Neishtadt Loughborough University, LE11 3TU Loughborough, UK · · A.I.Neishtadt A.V.Artemyev L.M.Zelenyi Space Research Institute Russian Academy of Sciences, Profsoyuznaya Str., 84/32, 117997 Moscow, RUSSIA ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",27.401420771499943,493,False,False,0.07623106060606061,0.11920529801324503,0.952054794520548,0.9205298013245033,0.9360269360269361,302,292,
+text,Sim__11.tar_1801.04491.gz_arXiv_2018-01-13_11_ori,/kaggle/working/oprb_test/text/img/Sim__11.tar_1801.04491.gz_arXiv_2018-01-13_11_ori.jpg,/kaggle/working/oprb_test/text/gt/Sim__11.tar_1801.04491.gz_arXiv_2018-01-13_11_ori.txt,130574,Sim,N/A,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"Note that (4.3) follows directly from the definition of v. Hence, we can state (4.4) rigorously to get the inequality
+
+We define the continuation region C and the action region A by
+
+C := {x ∈ R+ : Mv(x) < v(x)}
+
+A := R+ \ C = {x ∈ R+ : Mv(x) = v(x)}
+
+By Proposition 3.2 and Lemma 4.1, the members of (4.11) are finite continuous functions. In particular, C is open and A is closed in R.
+
+For x ∈ A, let us introduce the set
+
+Xi(x) := argmax{i > 0 | v(x + i) - c0i - c1}
+
+Clearly Xi(x) is empty if x ∈ C. In principle Xi(x) might be empty even if x ∈ A, but this is not the case as shown by the following.
+
+Proposition 4.2. Let x ∈ A.
+
+(i) Xi(x) is not empty.
+
+(ii) For all ξ ∈ Xi(x), we have x + ξ ∈ C.
+
+Proof. The proof is the same as the proof of [30, Prop. 2]. We provide it for the sake of completeness.
+
+(i) Let x ∈ A and take a sequence (in)n∈N ⊂ R+ such that
+
+Mv(x) ≥ v(x + in) - c0in - c1 ≥ Mv(x) - 1/n
+
+Then, considering Proposition 3.2, we deduce that the sequence (in)n∈N is bounded, hence, by considering a subsequence if necessary, we have in → i* ∈ R+. Let us show that i* > 0. Indeed, assume by contradiction that i* = 0. By (4.14), taking into account that v is continuous and that v(x) = Mv(x) as x ∈ A, we obtain v(x) = Mv(x) ≤ v(x) - c1, a contradiction. Then we have shown that i* > 0. From (4.14) we obtain, by continuity, Mv(x) = v(x + i*) - c0i* - c1 and the claim follows.
+
+(ii) Let x ∈ A and ξ ∈ Xi(x). We have
+
+v(x + ξ) - c0ξ - c1 = Mv(x) = sup{i > 0 | v(x + i) - c0i - c1}
+= sup{i > 0 | v(x + ξ + (i - ξ)) - c0(i - ξ) - c1} - c0ξ
+≥ sup{i > ξ | v(x + ξ + (i - ξ)) - c0(i - ξ) - c1} - c0ξ
+= Mv(x + ξ) - c0ξ.
+
+Hence v(x + ξ) > Mv(x + ξ), i.e., x + ξ ∈ C.","Note that (4.3) follows directly from the deﬁnition of v. Hence, we can state (4.4) rigorously to get the inequality ≥ v M v. (4.11) We deﬁne the continuation region C and the action region A by (cid:169) (cid:170) = ∈ (cid:169) < (cid:170) C : x (cid:82)++ : M v(x) v(x) (continuation region) (4.12) = = ∈ = A : (cid:82)++ \C x (cid:82)++ : M v(x) v(x) (action region). (4.13) By Proposition 3.2 and Lemma 4.1, both members of (4.11) are ﬁnite continuous functions. In particular, C is open and A is closed in (cid:82)++. ∈ (cid:169) (cid:170) For x A , let us introduce the set = + − − Ξ(x) : argmax v(x i) c i c . > 0 1 i 0 ∈ ∈ Clearly Ξ(x) is empty if x C . In principle Ξ(x) might be empty even if x A , but this is not the case as shown by the following. ∈ Proposition 4.2. Let x A . (i) Ξ(x) is not empty. ∈ + ∈ (ii) For all ξ Ξ(x), we have x ξ C . Proof. The proof is the same as the proof of [30, Prop. 2]. We provide it for the sake of complete- ness. ∈ ⊂ (i) Let x A and take a sequence {in}n∈(cid:78) (cid:82)++ such that ≥ + − − ≥ − 1 M v(x) v(x i ) c i c M v(x) . (4.14) n 0 n 1 n Then, considering Proposition 3.2, we deduce that the sequence {i } ∈ is bounded, hence, by → ∗ ∈ n n (cid:78) ∗ > considering a subsequence if n∗ec=essary, we have in i (cid:82)+. Let us show that i 0. Indeed, assume by contradiction that i 0. By (4.14), taking into account that v is continuous and that = ∈ = ≤ − v(x) M v(x) as x A , we obtain v(x) M v(x) v(x) c , a contradiction. Then we have shown ∗ > =1 + ∗ − ∗− that i 0. From (4.14) we obtain, by continuity, M v(x) v(x i ) c i c and the claim follows. ∈ ∈ 0 1 (ii) Let x A and ξ Ξ(x). We have (cid:169) (cid:170) + − − = (cid:169) = + − − (cid:170) v(x ξ) c ξ c M v(x) sup v(x i) c i c 0 1 > 0 1 i 0 = (cid:169) + + − − − − (cid:170)− sup v(x ξ (i ξ)) c (i ξ) c c ξ > 0 1 0 i 0 (4.15) ≥ + + − − − − − sup v(x ξ (i ξ)) c (i ξ) c c ξ > 0 1 0 i ξ = + − M v(x ξ) c ξ. 0 + > + + ∈ (cid:3) Hence v(x ξ) M v(x ξ), i.e. x ξ C . 12 ##LTLine##",27.401420771499943,638,False,False,0.323455549974887,0.549792531120332,0.7474489795918368,0.6078838174273858,0.6704805491990846,482,392,
+nontext,Sim__110.tar_1507.04400.gz_GENs_PRE_1.0_Combined_27_ori,/kaggle/working/oprb_test/nontext/img/Sim__110.tar_1507.04400.gz_GENs_PRE_1.0_Combined_27_ori.jpg,/kaggle/working/oprb_test/nontext/gt/Sim__110.tar_1507.04400.gz_GENs_PRE_1.0_Combined_27_ori.txt,130680,Sim,N/A,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"Figure 15: The importance from a node located in the x-y plane felt towards the node at x = (R, 0, 0). A schematic of the network topology is shown on top, and the importance ψ(x, x') for all points in the x-y plane are shown below, with red corresponding to a higher importance. (A) shows the effect of long-range connections between the poles and the center of the sphere (with each long-range edge having weight wij = 5) for all edges relative to x = (R, 0, 0) (marked with the blue sphere). While each pole feels somewhat closer to nearby nodes than it does to distant nodes, it is still clear that the poles are strongly connected. (B) shows a network with the same strength of all nodes but the origin and a differing topology of direct connections between poles with weight wij = 1. Surprisingly, the importance assigned between poles is lower in (B) than in (A) (i.e. stronger indirect connections produce a greater pole-to-pole importance than weaker direct connections), and the range of importance due to the distance-dependence connections is increased. (C) shows the material-only case with N = 0 (shown in Fig. 13 (A) as well).","(A) (B) (C) Hub at Origin, w = 5 u(0) Direct Connections, w = u(0) No Long-Range Connections − Figure 15: The importance from a node located in the x y plane felt towards the node at x = (R, 0, 0). A schematic of the network topology is shown on top, and the importance (cid:48) − ψ(x, x ) for all points in the x y plane are shown below, with red corresponding to a higher importance. (A) shows the eﬀect of long-range connections between the poles and the center of the sphere (with each long-range edge having weight w = 5) for all edges relative to ij x = (R, 0, 0) (marked with the blue sphere). While each pole feels somewhat closer to nearby nodes than it does to distant nodes, it is still clear that the poles are strongly connected. (B) shows a network with the same strength of all nodes but the origin and a diﬀering topology of direct connections between poles with weight w = 1. Surprisingly, ij the importance assigned between poles is lower in (B) than (A) (i.e. stronger indirect connections produce a greater pole-to-pole importance than weaker direct connections), and the range of importance due to the distance-dependence connections is increased. (C) shows the material-only case with N = 0 (shown in Fig. 13 (A) as well). 28 ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure##",11.113379772999906,268,False,False,0.16119402985074627,0.17094017094017094,0.9701492537313433,0.8333333333333334,0.896551724137931,234,201,
+nontext,Black_Ink__2p0pct__100.tar_1408.1348.gz_Efficient_recon_linear_BAO_v2_18_ori,/kaggle/working/oprb_test/nontext/img/Black_Ink__2p0pct__100.tar_1408.1348.gz_Efficient_recon_linear_BAO_v2_18_ori.jpg,/kaggle/working/oprb_test/nontext/gt/Black_Ink__2p0pct__100.tar_1408.1348.gz_Efficient_recon_linear_BAO_v2_18_ori.txt,130725,Black_Ink,2p0pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"Efficient Reconstruction of Linear Baryon Acoustic Oscillations in Galaxy Surveys.
+19
+
+Figure B1. Distribution in α and σα for the CMASS mocks at different densities pre and post reconstruction.
+
+Figure B2. Distribution in α and σα for the LOWZ mocks at different densities pre and post reconstruction.
+
+Figure B3. Distribution in α and σα for the CMASS edges sample compared to the standard reconstructed and non-reconstructed samples.","Eﬃcient Reconstruction of Linear Baryon Acoustic Oscillations in Galaxy Surveys. 19 200 pre recon pre recon 50 100 y c n y e c u n eq 0 ue 0 Fr post recon 20% density eq post recon 20% density 100 60% density Fr 200 60% density 100% density 100% density 50 100 00. 9 0.95 1 1.05 1.1 0 0.01 0.02 0.03 0.04 0.05 0.06 (cid:95) (cid:109) (cid:95) Figure B1. Distribution in α and σα for the CMASS mocks at diﬀerent densities pre and post reconstruction. 200 pre recon 100 pre recon 100 50 y y c c n n e que 0 20% density equ 0 post recon 20% density Fre 150 post recRo=n5h(cid:239)1Mpc 6100%0% d ednesnistyity Fr 6100%0% d ednesnistyity 100 R=40h(cid:239)1Mpc 200 100 50 00.8 5 0.9 0.95 1 (cid:95)1.05 1.1 0 0.02 0.04 (cid:109) 0.06 0.08 0.1 (cid:95) Figure B2. Distribution in α and σα for the LOWZ mocks at diﬀerent densities pre and post reconstruction. 250 250 no recon no recon 200 edges 200 edges survey standard ncy150 ncy150 Freque100 Freque100 50 50 00.9 4 0.96 0.98 1 1.02 1.04 1.06 0 0.01 0.015 0.02 0.025 0.028 (cid:109) (cid:95) (cid:95) Figure B3. Distribution in α and σα for the CMASS edges sample compared to the standard reconstructed and non-reconstructed samples. (cid:13) c 0000 RAS, MNRAS 000, 000–000 ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",11.113379772999906,96,False,False,0.7931199235547062,0.7774086378737541,1.0,0.22259136212624583,0.36413043478260865,301,67,
