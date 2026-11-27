@@ -12482,3 +12482,765 @@ Assumption 2.2. For any δ > 0, as N goes to infinity, we have
 sup_{λ ∈ supp(μ)) > δ} ||U_2r^*(zI - H_N)^{-1} U_2r - G_μ(z)||_op → 0.
 
 1. The multiplicity of an eigenvalue is defined as its order as a root of the characteristic polynomial, which is greater than or equal to the dimension of the associated eigenspace.","COMPLEX OUTLIERS OF HERMITIAN RANDOM MATRICES 3 ≥ × For all N 1, let H be an Hermitian random N N matrix whose empirical spectral measure, as N N goes to inﬁnity, converges weakly in probability to a compactly supported measure µ 1 ∑N −→ (1) µN := N δλi(H) µ. i=1 We shall suppose that µ is non trivial in the sense that µ is not a single Dirac measure. Also, we suppose that H does not possess any natural outliers, i.e. N Assumption 2.1. As N goes to inﬁnity, with probability tending to one, −→ sup dist(λ,supp(µ)) 0. ∈ λ Spec(HN) ≥ × For all N 1, let A be an N N random matrix independent from H (which does not satisﬁes ∗ N N necessarily AN = AN) whose rank is bounded by(cid:32)an integ(cid:33)er r (independent from N). We know that we can write A 0 ∗ (2) AN := U 0 U 0 0 × × where U is an N N unitary matrix and A is 2r 2r matrix. We notice that A only depends on the 0 N 2r-ﬁrst columns of U so that, we shall write ∗ AN := U2rA0U2r, × where the N 2r matrix U designates the 2r-ﬁrst columns of U. We shall assume that A is de- 2r 0 terministic and independent from N. We shall denote by θ1,...,θj the distinct non-zero eigenvalues ≤ of A0 and k1,...,kj their respective mu(cid:101)ltiplicity 1 (note that ∑ij=1 ki r). We consider the additive perturbation (3) HN := HN + AN, (cid:90) We set 1 (4) Gµ(z) := − µ(dx). z x ∈ { } the Cauchy transform of the(cid:26)measure µ. We introduce, for a(cid:27)ll i 1,..., j , the ﬁnite, possibly empty, set ∈ C\ 1 (5) Sθi := ξ supp(µ), Gµ(ξ ) = θ , and mi := CardSθi i We make the following assumption (cid:13) (cid:13) (cid:13) (cid:13) Assumption 2.2. For any δ > 0, as (cid:13)N goes to inﬁnity, we have (cid:13) ∗ − − − −P→ sup U2r (zI HN) 1 U2r Gµ(z)I ( ) 0. dist(z,supp(µ))>δ op 1. The multiplicity of an eigenvalue is deﬁned as its order as a root of the characteristic polynomial, which is greater than or equal to the dimension of the associated eigenspace. ##LTLine## ##LTLine## ##LTLine## ##LTLine##",25.998481468000136,593,False,False,0.24529262086513995,0.38441558441558443,0.7797101449275362,0.6987012987012987,0.7369863013698631,385,345,
+text,Sim__110.tar_1507.04316.gz_cnvxzar_19_ori,/kaggle/working/oprb_test/text/img/Sim__110.tar_1507.04316.gz_cnvxzar_19_ori.jpg,/kaggle/working/oprb_test/text/gt/Sim__110.tar_1507.04316.gz_cnvxzar_19_ori.txt,146547,Sim,N/A,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"Definition 4.14. Let $f \in \mathsf{HConc}_s(\mathcal{C})$ be $+$-differentiable. We say that $f$ satisfies a Morse-type inequality if for any $v \in \mathcal{C}_f$ and $x \in \mathcal{C}$ satisfying the inequality:
+
+\[ f(v) - \frac{f(x)}{s} \cdot x > 0 \]
+
+we have that $v - x \in \mathcal{C}^\circ$.
+
+Note that the prototype of the Morse-type inequality is the well-known algebraic Minkowski inequality for nef divisors.
+
+In order to translate the positivity in $\mathcal{C}$ to $\mathcal{C}^*$, we need the following “reverse” Khovanskii-Teissier inequality.
+
+Proposition 4.15. Let $f \in \mathsf{HConc}_s(\mathcal{C})$ be $+$-differentiable and satisfy a Morse-type inequality. Then we have
+
+\[ s(y^* \cdot v)(D(v) \cdot x) \geq f(v)(y^* \cdot x), \]
+
+for any $y^* \in \mathcal{C}^*$, $v \in \mathcal{C}_f$ and $x \in \mathcal{C}$.
+
+Proof. The inequality holds when $y^* = 0$, so we need to deal with the case when $y^* \neq 0$. Since both sides are homogeneous in all the arguments, we may rescale to assume that $y^* \cdot v = y^* \cdot x$. Then we need to show that $sD(v) \cdot x \geq f(v)$. If not, then
+
+\[ f(v) - sD(v) \cdot x > 0, \]
+
+so that $v - x \in \mathcal{C}^\circ$ by the Morse-type inequality. But then we conclude that $y^* \cdot v > y^* \cdot x$, a contradiction.
+
+Theorem 4.16. Let $f \in \mathsf{HConc}_s(\mathcal{C})$ be $+$-differentiable and satisfy a Morse-type inequality. Then for any $v \in \mathcal{C}_f$ and $y^* \in \mathcal{C}^*$ satisfying
+
+\[ \mathcal{H}f(D(v)) - sv \cdot y^* > 0, \]
+
+we have $D(v) - y^* \in \mathcal{C}^{s\circ}$. In particular, we have $D(v) - y^* \in \mathcal{C}^*_{\mathcal{H}_f}$ and
+
+\[ \begin{aligned}
+\mathcal{H}f(D(v) - y^*)^{s-1/s} &\geq (\mathcal{H}f(D(v)) - sv \cdot y^*)\mathcal{H}f(D(v))^{-1/s} \\
+&= (f(v) - sv \cdot y^*)f(v)^{-1/s},
+\end{aligned} \]
+
+As a consequence, we get
+
+\[ \mathcal{H}f(D(v) - y^*) \geq f(v) - \frac{s^2}{s-1}v \cdot y^*. \]
+
+Proof. Note that $\mathcal{H}f(D(v)) = f(v)$. First we claim that the inequality $f(v) - sv \cdot y^* > 0$ implies $D(v) - y^* \in \mathcal{C}^{s\circ}$. To this end, fix some sufficiently small $y^* \in \mathcal{C}^{s\circ}$ such that $y^* + y^*$ still satisfies $f(v) - sv \cdot (y^* + y^*) > 0$.
+
+Then by the “reverse” Khovanskii-Teissier inequality, for some $\delta > 0$ and any $x \in \mathcal{C}$ we have
+
+\[ D(v) \cdot x \geq \left( \frac{f(v)}{s(y^* + y^*) \cdot v} \right)(y^* + y^*) \cdot x \geq (1+\delta)(y^* + y^*) \cdot x. \]
+
+This implies $D(v) - y^* \in \mathcal{C}^{s\circ}$.
+
+By the definition of $\mathcal{H}f$ we have
+
+\[ \begin{aligned}
+\mathcal{H}f(D(v) - y^*) &= \inf_{x \in \mathbb{C}} \left( \frac{(D(v) - y^*) \cdot x}{f(x)^{1/s}} \right)^{s/s-1} \\
+&\geq \left( \frac{f(v) - sy^* \cdot v}{f(v)} \right)^{s/s-1} \inf_{x \in \mathbb{C}} \left( \frac{(D(v) \cdot x)}{f(x)^{1/s}} \right)^{s/s-1} \\
+&= \mathcal{H}f(D(v)) \left( \frac{f(v) - sy^* \cdot v}{f(v)} \right)^{s/s-1},
+\end{aligned} \]","20 BRIAN LEHMANN AND JIAN XIAO ∈ C Deﬁnition 4.14. Let f HConc ( ) be +-diﬀerentiable. We say that f satisﬁes a Morse-type ∈ C ∈sC inequality if for any v and x satisfying the inequality f − · f(v) sD(v) x > 0 − ∈ C◦ we have that v x . Note that the prototype of the Morse-type inequality is the well known algebraic Morse inequality for nef divisors. C C∗ In order to translate the positivity in to , we need the following “reverse” Khovanskii-Teissier inequality. ∈ C Proposition 4.15. Let f HConc ( ) be +-diﬀerentiable and satisfy a Morse-type inequality. Then s we have ∗ · · ≥ ∗ · s(y v)(D(v) x) f(v)(y x), ∗ ∈ C∗ ∈ C ∈ C for any y , v and x . f ∗ ∗ (cid:54) Proof. The inequality holds when y = 0, so we need to deal with the case when y = 0. Since both ∗ · ∗ · sides are homogeneous in all the arguments, we may rescale to assume that y v = y x. Then we · ≥ need to show that sD(v) x f(v). If not, then − · f(v) sD(v) x > 0, − ∈ C◦ ∗ · ∗ · so that v x by the Morse-type inequality. But then we conclude that y v > y x, a (cid:3) contradiction. ∈ C Theorem 4.16. Let f HConc ( ) be +-diﬀerentiable and satisfy a Morse-type inequality. Then for ∈ C ∗ ∈ C∗ s any v and y satisfying f H − · ∗ f(D(v)) sv y > 0, − ∗ ∈ C∗◦ − ∗ ∈ C∗ we have D(v) y . In particular, we have D(v) y H and f H − ∗ − ≥ H − · ∗ H − f(D(v) y )s 1/s ( f(D(v)) sv y ) f(D(v)) 1/s − · ∗ − = (f(v) sv y )f(v) 1/s. As a consequence, we get H − ∗ ≥ − s2 · ∗ f(D(v) y ) f(v) − v y . s 1 H − · ∗ Proof. Note that f(D(v)) = f(v). First we claim that the inequality f(v) sv y > 0 implies − ∗ ∈ C∗◦ (cid:48)∗ ∈ C∗◦ ∗ (cid:48)∗ D(v) y . To this end, ﬁx some suﬃciently small y such that y + y still satisﬁes − · ∗ (cid:48)∗ (cid:18) (cid:19) f(v) sv (y + y ) > 0. ∈ C Then by the “reverse” Khovanskii-Teissier inequality, for some δ > 0 and any x we have · ≥ f(v) ∗ (cid:48)∗ · ≥ ∗ (cid:48)∗ · D(v) x ∗ (cid:48)∗ · (y + y ) x (1 + δ)(y + y ) x. s(y + y ) v − ∗ ∈ C∗◦ This implies D(v) y . (cid:18) (cid:19) H By the deﬁnition of f we have − ∗ · − H − ∗ (cid:18) (D(v) y(cid:19)) x s/s (cid:18)1 (cid:19) f(D(v) y ) = inf x∈C◦ f(x)1/s − ∗ · − · − ≥ f(v) sy(cid:18) v s/s 1 (cid:19) D(v) x s/s 1 inf f(v) x∈C◦ f(x)1/s − ∗ · − H f(v) sy v s/s 1 = f(D(v)) , f(v) ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",50.212305135999486,1202,False,False,0.6060869565217392,0.6593001841620626,0.5044843049327354,0.4143646408839779,0.45500505561172905,543,446,
+text,Black_Ink__1p0pct__10.tar_1601.04812.gz_relaxingCFL_arxiv4_14_ori,/kaggle/working/oprb_test/text/img/Black_Ink__1p0pct__10.tar_1601.04812.gz_relaxingCFL_arxiv4_14_ori.jpg,/kaggle/working/oprb_test/text/gt/Black_Ink__1p0pct__10.tar_1601.04812.gz_relaxingCFL_arxiv4_14_ori.txt,146597,Black_Ink,1p0pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"and the fine mesh. The non-zero entries in the mass and stiffness matrix amount to O((2 log(H)/H)^d).
+
+4.2 Diagonal preconditioning of the mass matrix
+
+This subsection proves that the inverse of the diagonal of the mass matrix is a suitable preconditioner for it. Although this is shown for V_H with basis functions λ_z - Cλ_z, the arguments and therefore also the result hold as well for the perturbed spaces V^{(m)}_i of Subsection spanned by the local basis functions λ_i - C^mλ_i.
+
+Define D := dim(S^1_0(TH)). Let (Λ_k)_{k=1,...,D} denote the basis of S^1_0(TH) consisting of the standard nodal basis functions. Then (λ_k)_{k=1,...,D} with λ_k = (1-ξ)Λ_k for C from (2.7) defines a basis of V_H. Let M and M denote the mass matrices with respect to (Λ_k)_{k=1,...,D} and (λ_k)_{k=1,...,D}. Let x ∈ R^D and let
+
+U_H := ∑_{k=1}^D x_kΛ_k ∈ S^1_0(TH) and u_H := ∑_{k=1}^D x_kλ_k = (1-ξ)U_H ∈ V_H
+
+denote the corresponding functions in S^1_0(TH) and V_H. Then,
+
+x^TMx = ||u_H||^2 = ||(1-ξ)U_H||^2 ≤ (||U_H|| + ||C^mU_H||)^2.
+
+Since C^mU_H ∈ W_h, the approximation properties (2.5) and the inverse inequality (2.3) imply
+
+||U_H|| + ||C^mU_H|| ≤ ||U_H|| + C^{(1)}_{IH}H||∇U_H|| ≤ (1 + C^{(1)}_{IH}HC_{inv}(S^1_0(TH)))||U_H||
+
+= (1 + C^{(1)}_{IH}HC_{inv}(S^1_0(TH)))√x^TMx.
+
+On the other hand, since U_H = IHU_H, the L^2 stability (2.6) leads to
+
+√x^TMx = ||U_H|| ≤ C^{(0)}_{IP}||u_H|| = C^{(0)}_{IP}√x^TMx.
+
+Given A, B ∈ R, let A ≈ B abbreviate that there exist generic constants C_1 > 0, C_2 > 0 independent of the mesh size, such that A ≤ C_1B ≤ C_2A. Since HC_{inv}(S^1_0(TH)) ≈ H^{-1}, the above result reads
+
+x^TMx ≈ x^TMx.
+
+Since this result also holds for the unit vectors e_j ∈ R^D, this implies
+
+x^Tdiag(M)x = ∑_{j=1}^D x_j^2e_j^TMe_j ≈ ∑_{j=1}^D x_j^2e_j^TMe_j = x^Tdiag(M)x.
+
+Since x^Tdiag(M)x ≈ x^TMx [30], it follows
+
+x^Tdiag(M)x ≈ x^Tdiag(M)x ≈ x^TMx.
+
+Therefore, (diag(M))^{-1} is a suitable preconditioner for M and the application of M^{-1} may be replaced with a few iterations of the preconditioned conjugate gradient method.","and the ﬁne mesh. The non-zero entries in the mass and stiﬀness matrix amount to O((2 log(H)/H)d). 4.2 Diagonal preconditioning of the mass matrix This subsection proves that the inverse of the diagonal of the mass matrix is a suitable preconditioner for it. Although this is shown for V with basis functions − H λ Cλ , the arguments and therefore also the result hold as well for the perturbed z z − spaces V (m) of Subsection spanned by the local basis functions λ C λ . H z m z Deﬁne D := dim(S1(T )). Let (Λ ) denote the basis of S1(T ) consist- 0 H k k=1,...,D 0 H − ing of the standard nodal basis functions. Then (λ ) with λ = (1 C)Λ k k=1,...,D k k for C from (2.7) deﬁnes a basis of V . Let M and M denote the mass matrices with respec(cid:88)t to (Λ ) and (λ )H . Let(cid:88)x ∈ RD and let k k=1,...,D k k=1,...,D D D ∈ − ∈ U := x Λ S1(T ) and u := x λ = (1 C)U V H k k 0 H H k k H H k=1 k=1 denote the corresponding functions in S1(T ) and V . Then, 0 H H (cid:62) (cid:107) (cid:107) (cid:107) − (cid:107) ≤ (cid:107) (cid:107) (cid:107) (cid:107) x Mx = u 2 = (1 C)U 2 ( U + CU )2. H H H H ∈ Since CUH Wh, the approximation propert(cid:16)ies (2.5) and the inverse(cid:17) inequal- ity (2.3) imply (cid:16) (cid:17) (cid:107) (cid:107) (cid:107) (cid:107) ≤ (cid:107) (cid:107) (cid:107)∇ (cid:107) ≤ (cid:107) (cid:107) U + CU U + C(1)H U 1 + C(1)HC (S1(T )) U H H H IH H √ IH inv 0 H H (cid:62) = 1 + C(1)HC (S1(T )) x Mx. IH inv 0 H On the other hand, since U = I u , the L2 stability (2.6) leads to H H H √ √ (cid:62) (cid:107) (cid:107) ≤ (cid:107) (cid:107) (cid:62) x Mx = U C(0) u = C(0) x Mx. H IH H IH Given A, B ∈ R, let A ≈ B abbreviate that there exist generic constants C > ≤ ≤ 1 0, C > 0 independent of the mesh size, such that A C B C A. Since 2 ≈ − 1 2 C (S1(T )) H 1, the above result reads inv 0 H (cid:62) ≈ (cid:62) x Mx x Mx. Since this result also holds(cid:88)for the unit ve(cid:88)ctors e ∈ RD, this implies j D D (cid:62) (cid:62) ≈ (cid:62) (cid:62) x diag(M)x = x2e Me x2e Me = x diag(M)x. j j j j j j j=1 j=1 (cid:62) ≈ (cid:62) Since x diag(M)x x Mx [30], it follows (cid:62) ≈ (cid:62) ≈ (cid:62) ≈ (cid:62) x diag(M)x x diag(M)x x Mx x Mx. − Therefore, (diag(M)) 1 is a suitable preconditioner for M and the application − of M 1 may be replaced with a few iterations of the preconditioned conjugate gradient method. 15 ##LTLine## ##LTLine## ##LTLine##",50.212305135999486,788,False,False,0.4014993752603082,0.560546875,0.7453416149068323,0.46875,0.5755395683453236,512,322,
+text,Black_Ink__1p0pct__10.tar_1501.05085.gz_Nonlinear_Rado_Note_1_ori,/kaggle/working/oprb_test/text/img/Black_Ink__1p0pct__10.tar_1501.05085.gz_Nonlinear_Rado_Note_1_ori.jpg,/kaggle/working/oprb_test/text/gt/Black_Ink__1p0pct__10.tar_1501.05085.gz_Nonlinear_Rado_Note_1_ori.txt,146622,Black_Ink,1p0pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"In [EG80], Erdős and Graham ask whether the equation \(x^2 + y^2 = z^2\) is 2-regular. In [Gra08], Graham notes that it is not clear which answer is correct. In [FH13], it is proved that \(9x^2 + 5y^2 = n^2\) (along with a family of similar quadratic equations) is 2-regular if only \(x\) and \(y\) are supposed to be monochromatic (note \(n\)). We offer the following three results, which have been a part of ongoing work to settle the question:
+
+Theorem 1. \(R_2(x^2 + y^2 + z^2 = w^2) = 105\).
+
+Theorem 2. \(R_3(x_1^2 + x_2^2 + x_3^2 + x_4^2 = y_1^2 + y_2^2 + y_3^2) = 32\).
+
+Theorem 3. \(R_2(x^2 + y^2 = z^2) > 6500\).
+
+In the third of these results, we do not exclude the possibility that it is infinite.
+
+These results are all obtained computationally and will be included in [MP]. The first result also inspires a new sequence representing the non-negative integer for the equation \(x_1^2 + x_2^2 + \cdots + x_k^2 = z^2\), which is tabulated as follows:
+
+| k | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 |
+|---|---|---|---|---|---|---|---|---|----|----|----|----|----|----|----|----|
+| N | 7 | 105| 37 | 23 | 18 | 20 | 15 | 16 | 20 | 23 | 17 | 21 | 26 | 17 | 23 |
+
+This is now entry A250026 in the Online Encyclopedia of Integer Sequences.
+
+References
+
+[BB82] Albrecht Beutelspacher and Walter Brestovansky, Generalized Schur Numbers, Lecture Notes in Mathematics 696 (1982), 30–38.
+
+[EG80] Paul Erdős and Ron Graham, Old and New Problems and Results in Combinatorial Number Theory, Université de Genève, L'Enseignement Mathématique 28 (1980).
+
+[FH13] Nikos Frantzikinakis and Bernard Heilman, Uniformity of Multiplicative Functions and Partition Regularity of Some Quadratic Equations, ArXiv e-prints (2013).
+
+[Gra08] Ron Graham, Old and New Problems in Ramsey Theory, J. S. Soc. math. Stud. 17 (2008), 105–118.
+
+[MP] Kellen Myers and Joseph Parrish, Some Nonlinear Rado Numbers, (in preparation).
+
+[Rad33] Richard Rado, Studien zur Kombinatorik, Math. Zeit. 36 (1933), 242–280.
+
+[Sch16] Issai Schur, Über die Kongruenz \(x^m + y^m \equiv z^m (\bmod p)\), Jahresber. Deutsche Math.-Verein. 25 (1916), 114–116.","In [EG80], Erd˝os and Graham ask whether the equation x2+y2 = z2 is 2-regular. In [Gra08], Graham notes that it is not clear which answer is correct. In [FH13] it is proved that 9x2 + 16y2 = n2 (along with a family of similar quadratic equations) is 2-regular, but only x and y are supposed to be monochromatic (note n). We oﬀer(cid:0)the following three(cid:1)results, which have been a part of ongoing work to settle the question: (cid:0) (cid:1) Theorem 1. R x2 + y2 + z2 = w2 = 105. 2 (cid:0) (cid:1) Theorem 2. R x2 + x2 + x2 + x2 = y2 + y2 + y2 = 32. 3 1 2 3 4 1 2 3 Theorem 3. R x2 + y2 = z2 > 6500. 2 In the third of these results, we do not exclude the possibility that it is inﬁnite. These results are all obtained computationally and will be detailed in [MP]. The ﬁrst result also inspires a new sequence representing the Rado number for · · · the equation x2 + x2 + + x2 = z2, which is tabulated as follows: 1 2 k k = 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 N = ? 105 37 23 18 20 20 15 16 20 23 17 21 26 17 23 This is now entry A250026 in the Online Encyclopedia of Integer Sequences. References [BB82] Albrecht Beutelspacher and Walter Brestovansky, Generalized Schur Numbers, Lecture Notes in Mathematics 696 (1982), 30–38. [EG80] Paul Erd˝os and Ron Graham, Old and New Problems and Results in Combinatorial Number Theory, Universit´e de Gen`eve, L’Enseignement Math´ematique 28 (1980). [FH13] Nikos Frantzikinakis and Bernard Host, Uniformity of Multiplica- tive Functions and Partition Regularity of Some Quadratic Equations, ArXiv e-prints (2013). [Gra08] Ron Graham, Old and New Problems in Ramsey Theory, Bolyai Soc. math. Stud. 17 (2008), 105–118. [MP] Kellen Myers and Joseph Parrish, Some Nonlinear Rado Numbers, (in preparation). [Rad33] Richard Rado, Studien zur Kombinatorik, Math. Zeit. 36 (1933), 242– 280. ≡ [Sch16] Issai Schur, Uber die Kongruenz xm + ym zm(mod p), Jahresber. Deutsche Math.-Verein. 25 (1916), 114–116. 2 ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",35.91135628199936,827,False,False,0.34352744030163385,0.41089108910891087,0.7406417112299465,0.6856435643564357,0.712082262210797,404,374,
+text,White_Whitener__0p5pct__103.tar_1507.01051.gz_InvariantConnections-arXiv-v1-2015-07-04_21_ori,/kaggle/working/oprb_test/text/img/White_Whitener__0p5pct__103.tar_1507.01051.gz_InvariantConnections-arXiv-v1-2015-07-04_21_ori.jpg,/kaggle/working/oprb_test/text/gt/White_Whitener__0p5pct__103.tar_1507.01051.gz_InvariantConnections-arXiv-v1-2015-07-04_21_ori.txt,146688,White_Whitener,0p5pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"Proposition 3.25. Let P be an L-equivariant principal A-bundle, and Q an A-equivariant principal U-bundle, for some Lie groupoids L, A, and U. Let ωP and ωQ be fibered connection forms on P and Q, respectively. Then there is a fibered connection form ω on P × Q defined by
+
+ω([(X,Y)]) = ωQ(Y - ωP(X)·0q)
+
+for all (X,Y) ∈ T^i(P × M^j Q), where M is the base manifold of A, and q is the base point of Y.
+
+Proof. Property (B1) for ωP and property (B2) for ωQ imply that (X,Y) → ωQ(Y - ωP(X)·0q) is T*A-invariant, so ω is well-defined. Then (B1) follows from (B1) for ωQ and from the commutativity of the left and right actions on F-, and (B2) follows from (B2) for ωP.
+Proof ends here.
+
+In this section, for a Lie groupoid L → M and a vector bundle E → N, we exhibit an explicit correspondence between fibered connection forms on an L-equivariant principal (L-)bundle P and L-invariant fibered connections on the associated vector bundle P(E).
+
+The results in this section are natural analogues of the classical notions.
+
+Definition 3.26. Let L and U be Lie groupoids over M and N, respectively, let E → N be a U-module, and let P be an L-equivariant principal U-bundle over X. The associated L-module to P and E is the associated vector bundle
+
+P(E) = (P ×NE) / U → X
+
+with the L-module structure L ×M P(E) → P(E) defined by
+
+γ · [(p,e)] = [(γ · p,e)].
+
+We will denote by μ the (left) U-action on P ×NE that defines P(E):
+
+μ(p,e) = (p·v^−1,v·e)
+
+where v ∈ U, p ∈ P and e ∈ E satisfy r(p) = q(e) = s(v). Also, we will denote by πP(E) the projection (p,e) → [(p,e)] from P ×NE to P(E).
+
+Any vector bundle E is canonically a Φ̅(E)-module. In the rest of this section, we will only consider the case where P is an L-equivariant principal Φ̅(E)-bundle.
+
+Example 3.27. Let (L,A) be a Lie groupoid pair over M and E be an A-module. The Lie groupoid id pair defines an L-equivariant principal A-bundle over L/A, and the associated L-module to LLA and E is L×A,E.
+
+Considering the A-module structure on E̅ as a Lie groupoid morphism from A to the frame groupoid Φ̅(E) we get, as in Example 3.16, an L-equivariant r̅-equivariant Φ̅(E)-bundle P = L×AΦ̅(E) over X = L/A. The associated L-module r̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅","INVARIANT CONNECTIONS AND PBW THEOREM FOR LIE GROUPOID PAIRS 22 Proposition 3.25. Let P be an L-equivariant principal A-bundle, and Q an A- equivariant principal U-bundle, for some Lie groupoids L, A, and U. Let ω and P ω be ﬁbered connection forms on P and Q, respectively. Then there is a ﬁbered Q ◦ connection form ω on P Q deﬁned by − · ω([(X, Y )]) = ω (Y ω (X) 0 ) Q P q ∈ × for all (X, Y ) Tl(P r,l Q), where M is the base manifold of A, and q is the base M point of Y . (cid:55)→ Proof. Property (B1) for ω and property (B2) for ω imply that (X, Y ) − · P Q ω (Y ω (X) 0 ) is TA-invariant, so ω is well-deﬁned. Then (B1) follows from Q P q (B1) for ω and from the commutativity of the left and right actions on P. And Q (cid:3) (B2) follows from (B2) for ω . P ⇒ → In this section, for a Lie groupoid L M and a vector bundle E N, we exhibit an explicit correspondence between ﬁbered connection forms on an L-equivariant principal Φ(E)-bundle P and L-invariant ﬁbered connections on the associated vector bundle P(E). The results in this section are natural analogues of the classical notions. Deﬁnition 3.26. Let L and U be Lie groupoids over M and N, respectively, let → E N be a U-module, and let P be an L-equivariant principal U-bundle over X. The associated L-module to P and E is the associated vector bundle × P E → P(E) = N X U × → with the L-module structure L P(E) P(E) deﬁned by M · · γ [(p, e)] = [(γ p, e)]. × We will denote by µ the (left) U-action on P E that deﬁnes P(E): N · − · µ (p, e) = (p υ 1, υ e) υ ∈ ∈ ∈ where υ U, p P and e E satisfy r(p) = q(e) = s(υ). Also, we will denote by (cid:55)→ × π the projection (p, e) [(p, e)] from P E to P(E). P(E) N Any vector bundle E is canonically a Φ(E)-module. In the rest of this section, we will only consider the case where P is an L-equivariant principal Φ(E)-bundle. Example 3.27. Let (L, A) be a Lie groupoid pair over M and E be an A-module. The Lie groupoid pair deﬁnes an L-equivariant principal A-bundle over L/A, and × the associated L-module to LLA and E is L AME . Considering the A-module structure on E as a Lie groupoid morphism from A to the frame groupoid Φ(E) we get, as in Example 3.16, an L-equivariant × principal Φ(E)-bundle P = L MΦ(E) over X = L/A. The associated L-module × A× P(E) = P ME is isomorphic to L ME . Φ(E) A The following result will be needed in the proof of Proposition 3.30. ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",35.91135628199936,760,False,True,0.1926530612244898,0.34325396825396826,0.8725490196078431,0.7063492063492064,0.7807017543859649,504,408,
+nontext,Through_Stamp__111.tar_1507.04942.gz_RevisedNeelOrder_6_ori,/kaggle/working/oprb_test/nontext/img/Through_Stamp__111.tar_1507.04942.gz_RevisedNeelOrder_6_ori.jpg,/kaggle/working/oprb_test/nontext/gt/Through_Stamp__111.tar_1507.04942.gz_RevisedNeelOrder_6_ori.txt,146743,Through_Stamp,N/A,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"a) x_i --- y_j
+
+b) [x_0 | - | y_0] x_1 --- y_1
+
+c) x_0 --- y_0 x_1 --- y_1
+
+d) [x_0 | + | y_0] x_1 --- y_1
+
+Figure 4: Pictures representing the set of realisations where the pictured connections are present.
+
+It is intuitively clear that P(x_0 -> y_0) decays exponentially fast with respect to ||x - y|| for β small. Hence P([x_0 | - | y_0]) and P([x_0 | + | y_0]) should depend weakly on ||x - y|| for small enough β. For ||x - y|| large enough the probability may approach P(x_0 -> x_1)^2, it is not clear how to prove or disprove such a relation at this time.
+
+3 Space-time spin configurations
+
+In order to make the connection with spin systems we need the notion of a space-time spin configuration. The spin system we shall connect to is the spin-1 Heisenberg model, we shall make this connection via an intertwining that mixes two spin-1/2 models. For this reason we will take g = 2 from section (25 + r) for S = 1/2. This is also the reason the lattice Λ has two sites for every site in Λ. It is also possible to realise the spin-S model for general S by merging 2S spin-1/2 models, this will mean that Λ will have 2S sites for every site in Λ. See [18] for more details. This generalisation together with some results analogous to the ones presented here should be sought after once the spin-1 model is understood. It is not immediately clear which results will still hold however, investigation is required.
+
+From now on we take the cubic lattice Z^d with side length L, denoted Λ_L, with periodic boundary conditions. The edge set E_L will consist of pairs of nearest neighbour lattice points. Precisely
+
+Λ_L = {(-L/2 + 1, ..., L/2)}
+
+E_L = {(x, y) ∈ Λ_L | ||x - y|| = 1 or |x_i - y_i| = L - 1 for some i = 1, ..., d}.
+
+Where ||x - y|| is the graph distance between x and y. A space-time spin configuration is a function
+
+σ : Λ × [0, β]per → {-1/2, 1/2}.
+
+σ_{i,j} is piecewise constant in t for any x_i. We further define Σ to be the set of all such functions with a finite number of discontinuities. For a realisation of the process ω we consider σ that are constant on the vertical segments of each loop in L(ω) and that change value on crossing a bar. This restriction on configurations will allow to make","Figure 4: Pictures representing the set of realisations where the pictured connections are present. (cid:18) (cid:19) (cid:18) (cid:19) (cid:18) (cid:19) (cid:107) − (cid:107) It is intuitively clear that P(x y ) decays exponentially fast with respect to x y 0 0 for β small. Hence P x0(cid:0)(cid:0)(cid:64)(cid:64)y0 and P x0 y0 must also have exponential decay. P x0 y0 x1 y1(cid:107) − (cid:107) x1 y1 (cid:107) − (cid:107) x1 y1 should depend weakly on x y for small enough β. For x y large enough the probability may approach P(x x )2, it is not clear how to prove or disprove such a 0 1 relation at this time. 3 Space-time spin conﬁgurations In order to make the connection with spin systems we need the notion of a space-time spin conﬁguration. The spin system we shall connect to is the spin-1 Heisenberg model, we shall make this connection via an intertwining that merges two spin-1 models. For 2 this reason we will take θ = 2 from Section (2S + 1 for S = 1). This is also the reason 2 the lattice Λ˜ has two sites for every site in Λ. It is also possible to represent the spin-S model for general S by merging 2S spin-1 models, this will mean Λ˜ will have 2S sites 2 for every site in Λ. See [18] for more details. This generalisation together with some results analogous to the ones presented here should be straightforward once the spin-1 model is understood. It is not immediately clear which results will still hold however, investigation is required. From now on we take the cubic lattice in Zd with side length L, denoted Λ , with peri- E L odic boundary conditions. The edge set, , will consist of pairs of nearest neighbour L lattice points. Precisely (cid:26) (cid:27) −L L d ΛL = 2 + 1, . . . , 2 , (3.1) E {{ } ⊂ | (cid:107) − (cid:107) | − | − } L = x, y ΛL x y = 1 or xi yi = L 1 for some i = 1, ..., d . (3.2) (cid:107) − (cid:107) Where x y is the graph distance between x and y. A space-time spin conﬁguration (cid:40) (cid:41) is a function × → −1 1 σ : Λ˜ [0, β]per 2, 2 . (3.3) σxi,t is piecewise constant in t for any xi. We further deﬁne Σ to be the set of all such functions with a ﬁnite number of discontinuities. For a realisation of the process ω we L consider σ that are constant on the vertical segments of each loop in (ω) and that change value on crossing a bar. This restriction on conﬁgurations will allow to make 7 ##LTFigure## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",26.6409229209994,636,False,False,0.3260542168674699,0.4016393442622951,0.7822014051522248,0.6844262295081968,0.7300546448087432,488,427,
+text,White_Whitener__2p0pct__105.tar_1507.02253.gz_Full_50_ori,/kaggle/working/oprb_test/text/img/White_Whitener__2p0pct__105.tar_1507.02253.gz_Full_50_ori.jpg,/kaggle/working/oprb_test/text/gt/White_Whitener__2p0pct__105.tar_1507.02253.gz_Full_50_ori.txt,146831,White_Whitener,2p0pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"The boundary operator is given by counting the moduli spaces M(H,J;γ−,γ+) modulo 2. The algebraic structures are defined similarly.
+
+Recall that a local system on a topological space X is a functor from the fundamental groupoid Π1(X) to the category of groups. In more elementary terms, it is given by assigning a group Gx to every point x ∈ X and an isomorphism Gx ≅ Gy for every homotopy class of paths from x, where the isomorphisms behave coherently with respect to concatenation of paths. Similarly we can define a local system of R-modules.
+
+Given a ground ring R, a flat R-bundle over Ω̅L is by definition just a local system of R-modules over Ω̅L. Let E be such a bundle and for a path u in Ω̅L running from γ− to γ+ let
+
+Pu: Eγ− → Eγ+
+
+be the corresponding parallel transport isomorphism. We can then form the Floer complex of (H,J) twisted by E, as follows. As an R-module, we have
+
+CF∗(H:L;E) = ⊕γ∈CritAHL C(γ) ⊗R Eγ.
+
+The boundary operator has matrix elements
+
+∑[u]∈M(H,J;γ−,γ+) C(u) ⊗R Pu,
+
+where we lift u to a path in Ω̅L. The corresponding Floer homology is denoted
+
+HF∗(H,J:L;E).
+
+The continuation maps are similarly defined and we obtain the abstract Floer homology
+
+HF∗(L:E).
+
+We will employ the following useful piece of notation. For V a real 1-dimensional vector space we let [V] be its normalization, which is the rank 1 free Z-module generated by its two possible orientations. If L → B is a real line bundle, we let [L] be the flat Z-bundle with fibers |Lb| for b ∈ B. For a ring R, the R-normalization of L is the flat locally free R-bundle of rank 1 with fibers |Lb| ⊗ZR.
+
+3.11 Duality
+
+3.11.1 Dual complexes and dual Hamiltonians
+
+We only treat the Lagrangian case in detail, the Hamiltonian case being entirely analogous. Fix regular Floer datum (H,J) on the strip S. We define
+
+CF∗(H:L) = ⊕γ∈CritAHL C(γ)
+
+where
+
+C(γ) ≅ HomZ(C(γ),Z).
+
+We grade this by mHL. Note for future use that there is a canonical isomorphism
+
+C(γ) ≅ C(γ), c′ → c,","(cid:101) (cid:101) M The boundary operator is given by counting the moduli spaces (H, J; γ−, γ ) modulo 2. The alge- + braic structures are deﬁned similarly. Recall that a local system on a topological space X is a functor from the fundamental groupoid Π (X) to the category of groups. In more elementary terms, it is given by assigning a group G to 1 ∈ (cid:39) x every point x X and an isomorphism G G for every homotopy class of paths from x, where x y the isomorphisms behave coherently with respect t(cid:101)o concatenation of paths. Similarly we can deﬁne a local (cid:101)system of R-modules. (cid:101) (cid:101) (cid:101) Given a ground ring R, a ﬂat R-bundle over Ω is by deﬁnition just a local system of R-modules E L over Ω . Let be such a bundle and for a path u in Ω running from γ− to γ let L L + (cid:101) (cid:101) P E → E u: γ− γ+ be the corresEponding parallel transport isomorphism(cid:77). We can then form the Floer complex of (H, J) twisted by , as follows. As an R-module, we have (cid:101) (cid:101) E ⊗ E CF∗(H : L; ) = (cid:101) C(γ) . R γ ∈ A γ Crit H:L (cid:88) The boundary operator has matrix elements ⊗ P (cid:101) (cid:101) C(u) , R u (cid:101) ∈M [u] (H,J;γ−,γ+) where we lift u to a path in Ω . The corresponding Floer homology is denoted L E HF∗(H, J : L; ) . The continuation maps are similarly deﬁned and we obtain the abstract Floer homology E HF∗(L; ) . We will employ the following useful piece of notation. For V a real 1-dimensional vector space | | Z we let V be its normalization, which is the rank 1 free -module generated by its two possible L → |L| Z |L | ∈ orientations. If B is a real line bundle, we let be the ﬂat -bundle with ﬁbers for b B. L b |L | ⊗ For a ring R, the R-normalization of is the ﬂat locally free R-bundle of rank 1 with ﬁbers Z R. b 3.11 Duality 3.11.1 Dual complexes and dual Hamiltonians We only treat the Lagrangian case in detail, the H(cid:77)amiltonian case being entirely analogous. Fix a regular Floer datum (H, J) on the strip S. We deﬁne (cid:101) ∗ ∨ CF (H : L) = (cid:101) C(y) ∈ A y Crit H:L (cid:101) (cid:101) where ∨ Z C(y) = HomZ(C(y), ) . We grade this by m . Note for future u(cid:101)se that t(cid:101)here is a canonical isomorphism H:L ∨ ≡ ∨ (cid:55)→ C(y) C(y) , c c , 51",26.6409229209994,584,False,False,0.21054945054945054,0.37276785714285715,0.8485714285714285,0.6629464285714286,0.7443609022556391,448,350,
+text,White_Whitener__1p0pct__104.tar_1804.05956.gz_k-max_Subarray_14_ori,/kaggle/working/oprb_test/text/img/White_Whitener__1p0pct__104.tar_1804.05956.gz_k-max_Subarray_14_ori.jpg,/kaggle/working/oprb_test/text/gt/White_Whitener__1p0pct__104.tar_1804.05956.gz_k-max_Subarray_14_ori.txt,146836,White_Whitener,1p0pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"Size of input array | Average Time (in milliseconds) |
+| --- | --- |
+| k=5 | k=15 | k=25 | k=35 | k=45 |
+| 10^0 | 0.07 | 0.04 | 0.02 | 0.03 | 0.02 |
+| 10^1 | 0.31 | 0.33 | 0.24 | 0.31 | 0.28 |
+| 10^2 | 0.81 | 2.03 | 1.45 | 1.21 | 0.88 |
+| 10^3 | 4.03 | 4.78 | 6.2 | 5.39 | 5.02 |
+| 10^4 | 34.63 | 45.11 | 46.33 | 51.58 | 46.94 |
+
+Table 3: Average time taken to find the k-maximum subarrays for small k.
+
+Size of input array | Average Time (in milliseconds) |
+| --- | --- |
+| k=105 | k=205 | k=405 | k=605 | k=805 | k=1005 |
+| 10^0 | 0.54 | 0.4 | 0.69 | 0.24 | 0.31 | 0.93 |
+| 10^1 | 2.52 | 1.63 | 2.06 | 1.61 | 1.39 | 2.68 |
+| 10^2 | 10.29 | 8.4 | 9.96 | 14.24 | 13.65 | 15.16 |
+| 10^3 | 71.06 | 76.49 | 114.97 | 123.29 | 160.73 | 192.22 |
+
+Table 4: Average time taken to find the k-maximum subarrays.
+
+The algorithms benefit from simplicity and very fast execution time, even for large values of n and k. We implemented our algorithms and reported excellent results.
+
+References
+
+[1] Agrawal, Rakesh, Tomasz Imielinski, and Arun Swami. ""Mining association rules between sets of items in large databases."" ACM sigmod record. Vol. 22. No. 2. ACM, 1993.
+
+[2] Bae, Sung Eun, and Tadao Takaoka. ""Improved algorithms for the k-maximum subarray problem."" The Computer Journal 49.3 (2006): 358-374.
+
+[3] Bengtsson, Fredrik, and Jingsen Chen. ""Efficient algorithms for k maximum sums."" Algorithmica 46.1 (2006): 27-41.
+
+[4] Bengtsson, Fredrik, and Jingsen Chen. ""Ranking k maximum sums."" Theoretical Computer Science 377.1-3 (2007): 229-237.
+
+[5] J Bentley. Algorithm design techniques. Communications of the ACM, 27(9):865–871, 1984.
+
+[6] Bentley, Jon. ""Programming pearls: algorithm design techniques."" Communications of the ACM 27.9 (1984): 865-873.
+
+[7] Cheng, Chih-Huai, et al. ""Improved algorithms for the k maximum-sums problems."" Theoretical Computer Science 362.1-3 (2006): 162-170.
+
+[8] Cormen, Thomas H. Introduction to algorithms. MIT press, 2009.","Size of input array Average Time (in milliseconds) k=5 k=15 k=25 k=35 k=45 10 0.07 0.04 0.02 0.03 0.02 102 0.31 0.33 0.24 0.31 0.28 103 0.81 2.03 1.45 1.21 0.88 104 4.03 4.78 6.2 5.39 5.02 105 34.63 45.11 46.33 51.58 46.94 Table 3: Average time taken to ﬁnd the k-maximum subarrays for small k. Size of input ar- Average Time (in milliseconds) ray k=105 k=205 k=405 k=605 k=805 k=1005 102 0.54 0.4 0.69 0.24 0.31 0.93 103 2.52 1.63 2.06 1.61 1.39 2.68 104 10.29 8.4 9.96 14.24 13.65 15.16 105 71.06 76.49 114.97 123.29 160.73 192.22 Table 4: Average time taken to ﬁnd the k-maximum subarrays. tions beneﬁt from simplicity and very fast execution time, even for large values of n and k. We implemented our algorithms and reported excellent results. References [1] Agrawal, Rakesh, Tomasz Imielin´ski, and Arun Swami. ”Mining association rules between sets of items in large databases.” Acm sigmod record. Vol. 22. No. 2. ACM, 1993. [2] Bae, Sung Eun, and Tadao Takaoka. ”Improved algorithms for the k- maximum subarray problem.” The Computer Journal 49.3 (2006): 358-374. [3] Bengtsson, Fredrik, and Jingsen Chen. ”Eﬃcient algorithms for k maximum sums.” Algorithmica 46.1 (2006): 27-41. [4] Bengtsson, Fredrik, and Jingsen Chen. ”Ranking k maximum sums.” Theo- retical Computer Science 377.1-3 (2007): 229-237. [5] J Bentley. Algorithm design techniques. Communications of the ACM, 27(9):865–871, 1984. [6] Bentley, Jon. ”Programming pearls: algorithm design techniques.” Commu- nications of the ACM 27.9 (1984): 865-873. [7] Cheng, Chih-Huai, et al. ”Improved algorithms for the k maximum-sums problems.” Theoretical Computer Science 362.1-3 (2006): 162-170. [8] Cormen, Thomas H. Introduction to algorithms. MIT press, 2009. 15 ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",49.0703191574994,890,False,False,0.5721278433630866,0.6597222222222222,0.6639118457300276,0.5578703703703703,0.6062893081761007,432,363,
+text,White_Whitener__2p0pct__105.tar_1804.06133.gz_GH_13_ori,/kaggle/working/oprb_test/text/img/White_Whitener__2p0pct__105.tar_1804.06133.gz_GH_13_ori.jpg,/kaggle/working/oprb_test/text/gt/White_Whitener__2p0pct__105.tar_1804.06133.gz_GH_13_ori.txt,146875,White_Whitener,2p0pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"reversibility of $\mu$, $(X_0,X_1)$ is an exchangeable pair of law $\Pi$ whose the marginals are given by $\mu$. Then, for a set $U$, we have
+
+$\delta'(1_U)=\mathbb{E}\mathrm{I}_U(X_0)(1_U(X_0)-1_U(X_1))=\mathbb{P}(X_0\in U,X_1\not\in U)\leq\mathbb{P}(X_1\in\partial U)=\mu(\partial U).$
+
+Observe that if $d(U,V)\geq 1$, $U$ and $V$ are disjoint and $U\times V\not\in\operatorname{supp}\Pi$ so that $\delta'(1_U,1_V)=0$. By Courant-Fischer's min-max theorem
+
+$\lambda^{(k)}=\min_{\dim V=k+1}\max_{f\in V^*}\frac{\delta(f,f)}{\mu(f^2)}.$
+
+Choose sets $A_1,\ldots,A_k$ with $d(A_i,A_j)\geq 2n$ ($i\neq j$) and $(\mu(A_1),\ldots,\mu(A_k))\in\Delta_k$. Set $f_i=1_{A_i}$. The $f_i$'s have disjoint support and so they are orthogonal in $L^2$. From the previous variational representation of $\lambda^{(k)}$, we have
+
+$\lambda^{(k)}\leq\sup_{a_i}\frac{\delta\left(\sum_{i=0}^ka_if_i\right)}{\left(\sum_{i=0}^ka_if_i\right)^2}\mathrm{d}\mu=\sup_{a_i}\frac{\sum_{i}a_ia_{i'}\delta(f_i,f_{i'})}{\sum_{i}a_ia_{i'}\int f_if_{i'}\mathrm{d}\mu}=\sup_{a_i}\frac{\sum_{i=0}^ka_i^2\delta(f_i)}{\sum_{i=0}^ka_i\int f_i^2\mathrm{d}\mu}.$
+
+In other words,
+
+$\lambda^{(k)}\leq\max_{i=0,\ldots,k}\frac{\mu((A_i)_1)+\mu((A_i^c)_1)-1}{\mu(A_i)}\leq\frac{\mu((A_i)_1)-\mu(A_i)}{\mu(A_i)},$
+
+where the inequality comes from the fact that, by Lemma 1.5, $\mu(E\setminus(E\setminus A)_1)\geq\mu(E)$ under the set $B=\cup_{i=1}^kA_i$ and choose $A_0=E\setminus B_1$. In that case, by Lemma 1.6 with $\alpha=1$, we have
+
+$\max_{i=0,\ldots,k}\frac{\mu((A_i)_1)}{\mu(A_i)}\leq\frac{1-\mu(B)}{1-\mu(B_1)}.$
+
+Thus, we proved that
+
+$(1+\lambda^{(k)})(1-\mu(B_1))\leq(1-\mu(B)).$
+
+We derive the announced result by an immediate recursion.
+$\square$
+
+4. FUNCTIONAL FORMS OF THE MULTIPLE SETS CONCENTRATION PROPERTY
+
+We investigate the functional form of the multi-sets concentration of measure phenomenon results obtained in ??.
+
+Proposition 4.1. Let $(E,d)$ be a metric space equipped with a Borel probability measure $\mu$. Let $\alpha_k:[0,\infty)\to[0,\infty)$. The following properties are equivalent:
+
+(1) For all Borel sets $A_1,\ldots,A_k\subset E$ such that $(\mu(A_1),\ldots,\mu(A_k))\in\Delta_k$, the set $A=A_1\cup\cdots\cup A_k$ satisfies
+
+(4.1)
+
+$\mu(A_r)\geq 1-(1-\mu(A))\alpha_k(r),\quad\forall 0<r\leq\frac{1}{2}\min_{i\neq j}d(A_i,A_j).$
+
+(2) For all $1$-Lipschitz functions $f_1,\ldots,f_k:E\to\mathbb{R}$ such that the sublevel sets $A_i=\{f_i\leq 0\}$ are such that $(\mu(A_1),\ldots,\mu(A_k))\in\Delta_k$, the function $f^*=\min(f_1,\ldots,f_k)$ satisfies
+
+$\mu(f^*<r)\geq 1-\mu(f^*\leq 0)\alpha_k(r),\quad\forall 0<r\leq\frac{1}{2}\min_{i\neq j}d(A_i,A_j).$","14 NATHAËL GOZLAN & RONAN HERRY reversibility of , ( ) is an exchangeable pair of law Π whose the marginals are µ X0, X1 given by . Then, for a set , we have µ U E (1 ) = E1 (X0)(1 (X0) − 1 (X1)) = P(X0 ∈ U, X1 6∈ U) ≤ P(X1 ∈ ∂U) = µ(∂U). U U U U ≥ × 6∈ Observe that if ( ) 1, and are disjoint and supp Π so that d U, V U V U V E (1 , 1 ) = 0. By Courant-Fischer’s min-max theorem U V λ(k) = dimmV i=nk+1 mf∈aVx Eµ((ff,2f)). ≥ 6 ∈ Choose sets with ( ) 2 ( = ) and ( ( ) ( )) ∆ . Set A1, . . . , A d A , A n i j µ A1 , . . . , µ A k i j k k = 1 . The ’s have disjoint support and so they are orthogonal in 2( ). By the fpireviouAsi variatifoinal r(cid:16)ePpresentat(cid:17)ion of λ(k),Pwe have P L µ (cid:16) (cid:17) P P λ(k) ≤ suaip ´ EPki=ki0=a0iafiifi2dµ = suaip aaiiaaii00E´ (ffiif,if0di0µ) = suaip ki=ki=00aai2i´Ef(i2fdi)µ. In other words, − − λ(k) ≤ max µ((Ai)1) +(µ(()ACi )1) 1 ≤ µ((Ai)1() )µ(Ai), i=0,...,k µ Ai µ Ai \ \ ≥ where the last inequality comes from the fact that, by Lemma 1.5, ( ( ) ) µ E E A 1 ∪ \ µ(A). Consider the set B = ki=1Ai and choose A0 = E B1. In that case, by Lemma 1.6 with = 1, we have (cid:15) − (( ) ) 1 ( ) max µ (Ai )1 ≤ 1 − µ( B ). i=0,...,k µ Ai µ B1 Thus, we proved that (1 + λ(k))(1 − µ(B1)) ≤ (1 − µ(B)). We derive the announced result by an immediate recursion. (cid:3) 4. Functional forms of the multiple sets concentration property We investigate the functional form of the multi-sets concentration of measure phe- nomenon results obtained in ?? . Proposition 4.1. Let ( ) be a metric space equipped with a Borel probability measure E, d ∞ → ∞ . Let : [0 ) [0 ). The following properties are equivalent: µ α , , k ⊂ ∈ (1) For all Borel sets such that ( ( ) ( )) ∆ , the set A1, . . . , A E µ A1 , . . . , µ A ∪ · · · ∪ k k k = satisﬁes A A1 A k 1 ≥ − − ∀ ≤ (4.1) ( ) 1 (1 ( )) ( ) 0 min ( ) µ Ar µ A αk r , < r 2 6= d Ai, Aj . i j (2) For all 1-Lipschitz functions : → R such that the sublevel sets f1, . . . , f E = { ≤ 0} are such that ( ( )k ( )) ∈ ∆ , the function ∗ = A f µ A1 , . . . , µ A f i i k k min( ) satisﬁes f1, . . . , f k 1 ∗ ≥ − ∗ ≤ ∀ ≤ ( ) 1 ( 0) ( ) 0 min ( ) µ f < r µ f αk r , < r 2 6= d Ai, Aj . i j ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",49.0703191574994,1103,False,False,0.6761612620508326,0.7348353552859619,0.6781115879828327,0.2738301559792028,0.3901234567901235,577,233,
+text,Through_Dust__1p0pct__107.tar_1408.5309.gz_ConstructionArxiv_4_ori,/kaggle/working/oprb_test/text/img/Through_Dust__1p0pct__107.tar_1408.5309.gz_ConstructionArxiv_4_ori.jpg,/kaggle/working/oprb_test/text/gt/Through_Dust__1p0pct__107.tar_1408.5309.gz_ConstructionArxiv_4_ori.txt,146891,Through_Dust,1p0pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"where C depends only on F. We use this to obtain integral estimates, which are necessary since the authors know there is no equivalent of the Michael–Simon Sobolev inequality in Minkowski space. We obtain boundary and Sobolev inequalities on our flowing manifold by simply using the Euclidean equivalents on Ω. Of course these estimates are not coordinate invariant and so include factors of v, but these are good enough for our purposes.
+
+Lemma 2. Suppose Σ satisfies Condition [5]. Let f ∈ C1 be a positive function on a spacelike hypersurface M inside Σ with ∂M ⊂ Σ such that at the boundary ⟨ν, μ⟩ = 0. Then we may estimate
+
+(∫M |f|n+1)dV)n−1 ≤ C1 supx∈M̄v∫M |∇f| + |f|dV
+
+and if in addition M satisfies the perpendicular boundary condition then
+
+∫∂M fdV0 ≤ C2∫M |∇f| + f(|A| + v)dV
+
+For constants C1, C2 depending on n, Σ and F.
+
+Proof: We write Cn for any constant that depends only on Σ, F, n. Using the uniform boundedness of det ̃gij, and the Sobolev inequality in the plane with boundary (e.g. [5] Lemma 1.1, Lemma 1.4), for f ∈ C1(Ω),
+
+(∫M |f|n+1)dV)n−1 ≤ Cn(∫Ω |f|n+1dx)n−1
+
+≤ Cn∫Ω |Df| + |f|dx
+
+≤ Cn supx∈M̄v∫M |∇f| + |f|dV
+
+We consider the hypersurface ̂M written graphically as ̂F(x, φ, x̄). From properties of a compatible foliation, we have μ = S(x, λ)γi ∇i ∂ξ, where S(x, λ) > 0, so the boundary condition on ∂M becomes ν = ⟨ν, μ⟩ = νSεγi Dkφ, that is, γiDkφ = 0. Under such a condition we may see that the boundary volume form on ∂M may be written as ̂v√̂gij(x, φ), and so using [5] Lemma 1.A we see, for 0 ≤ f ∈ C1(M)
+
+∫∂M fdV0 ≤ Cn∫∂Ω ̂f̂v dS
+
+≤ Cn∫Ω [|Df| + ̂f̂v̂D̂v̂] + ̂f̂v̂1̂v dx
+
+≤ Cn∫M |∇f| + f(|A| + v)dC
+
+where we have used that |∇̂v|2 ≤ Cn|A|2̂v2 + ̂v4.
+
+Remark 5. By changing the constants in the above Lemma, we may exchange ̂v for v in the above, due to Condition [5]
+
+Now we calculate the evolution of φ such that F moves by mean curvature flow. We may calculate that
+
+hij = −⟨∂xjF, ∂xi⟩ = ̂v̂√−∂F∂λD̂ijφ + ̂bij(x, φ, Dφ)","CONSTRUCTION OF MAXIMAL HYPERSURFACES WITH BOUNDARY CONDITIONS 5 where C depends only on F. We use this to obtain integral estimates, which are necessary since to the authors knowledge there is no equivalent of the Michael– Simon Sobolev inequality in Minkowski space. We obtain boundary and Sobolev inequalities on our ﬂowing manifold by simply using the Euclidean equivalents on Ω. Of course these estimates are not coordinate invariant and so include factors of v, but these are good enough for our purposes. ∈ Lemma 2. Suppose Σ satisﬁes Condition 2. Let f C1 be a positive function ⊂ on a spacelike hypersurface M inside Σˆ with ∂M Σ such that at the boundary (cid:104) (cid:105) (cid:18)(cid:90) (cid:19) (cid:90) ν, µ = 0. Then we may estimate − n 1 |f|n−n1 dV n ≤ C1 s∈up vˆ |∇f| + |f|dV M(cid:90) (cid:90) x M M and if in addition M satisﬁes the perpendicular boundary condition then ≤ |∇ | | | fdV ∂ C f + f( A + vˆ)dV 2 ∂M M For constants C , C depending on n, Σ and F. 1 2 Proof. We write C for any constant that depends only on Σ, F, n. Using the uni- n form boundedness of det gˆ , and the Sobolev inequality in the plane with boundary (cid:18)(cid:90) ij (cid:19) ∈ (cid:18)(cid:90) (cid:19) (e.g. [5, Lemma 1.1, Lemma 1.4]), for f C1(Ω), − − |f|n−n1 dV nn1 ≤ Cn (cid:90) |f|n−n1 dx nn1 M Ω ≤ | (cid:90) | | | C Df + f dx n Ω ≤ |∇ | | | C sup vˆ f + f dV n ∈ x M M We consider the hypersurface M written graphically as F(x, φ(x)). From prop- erties of a compatible foliation, we have µ = S(x, λ)γi ∂F , where S(x, λ) > 0, so the (cid:113) (cid:104) (cid:105) ∂xi boundary condition on ∂M becomes 0 = ν, µ = vSψγkD φ , that is, γkD φ = 0. k k Under such a condition we may see that the boundary volume form on ∂M may be (cid:90) (cid:90) ≤ ∈ written as vˆ gˆ∂ (x, φ), and so using [5, Lemma 1.4] we see, for 0 f C1(M) ij ≤ (cid:90) (cid:20)f (cid:21) fdV ∂ C dS n vˆ ∂M ∂Ω | | ≤ (cid:90) | | Dvˆ 1 C Df + f + f dx n vˆ vˆ Ω ≤ |∇ | | | C f + f( A + vˆ)dC n M |∇ | ≤ | | (cid:3) where we have used that vˆ 2 C A 2vˆ2 + vˆ4. n Remark 5. By changing the constants in the above Lemma, we may exchange vˆ for v in the above, due to Condition 2. Now we calculate the evolution of φ(cid:115)such that F moves by mean curvature ﬂow. (cid:28) (cid:29) (cid:12) (cid:12) We may calculate that (cid:12) (cid:12) (cid:12) (cid:12) (cid:12) (cid:12) − ∂2F − ∂F 2 h = , ν = vˆ D2 φ + ˜b (x, φ, Dφ) . ij ∂xi∂xj ∂λ ij ij ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",35.86687652300043,743,False,False,0.36198409693297995,0.4689265536723164,0.8086253369272237,0.5649717514124294,0.6651884700665188,531,371,
+text,Sim__110.tar_1507.04774.gz_paperarxiv_8_ori,/kaggle/working/oprb_test/text/img/Sim__110.tar_1507.04774.gz_paperarxiv_8_ori.jpg,/kaggle/working/oprb_test/text/gt/Sim__110.tar_1507.04774.gz_paperarxiv_8_ori.txt,146916,Sim,N/A,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"- $R_{t_0}(X_j,c_j)=R_{from}(X_{j-1},c_{j-1})$ for all $2\leq j\leq i$.
+
+In particular, we compute maximum partial block clique embeddings with working rectangle $R$, those which maximize $\|X_i\|$ over all partial block clique embeddings with a given working rectangle. We denote a particular maximum partial block clique embedding for a given working rectangle $R$ by $maxPartialEmbedding(R)$, though many may exist. Our algorithm will operate by extending maximum partial block clique embeddings by ellipses, so we define $maxExtension(X,c)=maxPartialEmbedding(R_{t_0}(X,c))\cup\{(X,c)\}$ when $X$ has height $h>1$, and $maxExtension(X,c)=\{(X,c)\}$ otherwise.
+
+The following lemma encodes the key step of the algorithm: to find a maximum partial block clique embedding with working rectangle $R$, we need only consider partial block clique embeddings that include an ell block $(X,c)$ such that $R=R_{from}(X,c)$.
+
+Lemma 2 Given a rectangle $R$ of height $i\geq 1$ and width $n-i$,
+
+$\|maxPartialEmbedding(R)\|=\max_{(X,c)\in X_{t_0}(R)}|maxExtension(X,c)|$.
+
+Proof We proceed by induction on $i$. When $i=1$, our claim follows immediately from definitions. Assume that $i>1$ and that our claim holds for all working rectangles of height $i-1$.
+
+We consider the complete set of partial block clique embeddings with working rectangle $R$, $S=\{X_i\mid R_{from}(X_i,c_i)=R\}=\{X_i\mid (X_i,c_i)\in X_{t_0}(R)\}$ where $(X_i,c_i)$ is the ell block of height $i$ in $X_i$. By definition, $\|maxPartialEmbedding(R)\|=\max_{X_i\in S}\|X_i\|$. For contradiction, pick some maximum $X_i\in S$ and suppose that
+
+$\|X_i\|>\|maxPartialEmbedding(R_{t_0}(X,c))\cup\{(X,c)\}\|$ for all $(X,c)\in X_{t_0}(R)$. In particular, letting $X_{i-1}=X_i\setminus\{(X_i,c_i)\}$,
+
+$\|X_i\|=\|X_{i-1}\|+\|\{(X_i,c_i)\}\|$
+
+$>\|maxPartialEmbedding(R_{t_0}(X_i,c_i))\|+|maxBundle(X_i,c_i)|$,
+
+a contradiction since $X_{i-1}$ has working rectangle $R_{t_0}(X_i,c_i)$.
+$\square$
+
+We now present the algorithm. The idea follows from Lemma 2, to compute $maxPartialEmbedding(R)$ for rectangles of increasing height. To do so we treat the set of possible working rectangles as a digraph, where $R\rightarrow R'$ if and only if there is an ell block $(X,c)$ for which $R\in R_{from}(X,c)$ and $R'\in R_{t_0}(X,c)$. This means that if $R\rightarrow R'$, the height of $R'$ is one more than the height of $R$. The number of edges in this digraph is equal to the number of ell blocks. To compute $maxPartialEmbedding(R')$ for all rectangles of lesser height, we have computed $maxPartialEmbedding(R)$ for all rectangles of greater height.","9 ≤ ≤ – R (X , c ) = R (X − , c − ) for all 2 j i. to j j from j 1 j 1 In particular, we compute maximum partial block clique embeddings with (cid:107)X (cid:107) working rectangle R; those which maximize over all partial block clique i embeddings with a given working rectangle. We denote a particular max- imum partial block clique embedding for a given working rectangle R by maxPartialEmbedding(R), though many may exist. Our algorithm will operate by extending maximum partial block clique embeddings by ells, so we deﬁne ∪ { } maxExtension(X, c) = maxPartialEmbedding(R (X, c)) (X, c) when X { to } has height h > 1, and maxExtension(X, c) = (X, c) otherwise. The following lemma encodes the key step of the algorithm: to ﬁnd a max- imum partial block clique embedding with working rectangle R, we need only consider partial block clique embeddings that include an ell block (X, c) such that R = R (X, c). from ≥ − Lemma 2 Given a rectangle R of height i 1 and width n i, (cid:107) (cid:107) | | maxPartialEmbedding(R) = max maxExtension(X, c) . ∈ (X,c) Xto(R) Proof We proceed by induction on i. When i = 1, our claim follows imme- diately from deﬁnitions. Assume that i > 1 and that our claim holds for all − working rectangles of height i 1. We consider the complete set of partial block clique embeddings with {X | } {X | ∈ working rectangle R, S = R (X , c ) = R = (X , c ) } i from i i X i i i X (R) where (X , c ) is the ell block with height i in . By deﬁnition, (cid:107) to i i (cid:107) (cid:107)X (cid:107) i maxPartialEmbedding(R) = maxX ∈ . For contradiction, pick some X ∈ i S i maximum S and suppose that i (cid:107)X (cid:107) (cid:107) ∪ { }(cid:107) > maxPartialEmbedding(R (X, c)) (X, c) i to ∈ X X \ { } for all (X, c) X (R). In particular, letting − = (X , c ) , to i 1 i i i (cid:107)X (cid:107) (cid:107)X (cid:107) (cid:107){ }(cid:107) = − + (X , c ) i i 1 i i (cid:107) (cid:107) | | > maxPartialEmbedding(R (X , c )) + maxBundle(X , c ) , to i i i i X (cid:116)(cid:117) a contradiction since − has working rectangle R (X , c ). i 1 to i i We now present the algorithm. The idea follows from Lemma 2, to com- pute maxPartialEmbedding(R) for rectangles of increasing height. To do so → (cid:48) we treat the set of possible working rectangles as a digraph, where R R ∈ if and only if there is an ell block (X, c) for which R R (X, c) and (cid:48) ∈ → (cid:48) fr(cid:48)om R R (X, c). This means that if R R , the height of R is one more to than the height of R. The number of edges in this digraph is equal to the (cid:48) number of ell blocks. To compute maxPartialEmbedding(R ), assuming that we have computed maxPartialEmbedding(R) for all rectangles of lesser height, ##LTLine##",35.86687652300043,795,False,False,0.3297794117647059,0.5374771480804388,0.7807807807807807,0.4753199268738574,0.5909090909090909,547,333,
+text,Through_Dust__1p0pct__106.tar_1705.06910.gz_Mushtaq_25_ori,/kaggle/working/oprb_test/text/img/Through_Dust__1p0pct__106.tar_1705.06910.gz_Mushtaq_25_ori.jpg,/kaggle/working/oprb_test/text/gt/Through_Dust__1p0pct__106.tar_1705.06910.gz_Mushtaq_25_ori.txt,147019,Through_Dust,1p0pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"[4] Akmal, A., Pandharipande, V. R. and Ravephall, J.D.G.: Phys. Rev. C 58 (1998) 1804.
+
+[5] Schwarzschild, K.: Sitzer, Pruss. Acad. Wiss. 189 (1916) 424.
+
+[6] Buchdahl, H. A.: Phys. Rev. 116 (1959) 1027.
+
+[7] Baade, W. and Zwicky, F.: Phys. Rev. 46 (1934) 76.
+
+[8] Longair, M.S.: High Energy Astrophysics (Cambridge University Press, 1994).
+
+[9] Ghosh, P.: Rotation and Accretion Powered Pulsars (World Scientific, 2007).
+
+[10] Ruderman, R.: Annu. Rev. Astron. Astrophys. 10 (1972) 427.
+
+[11] Maurya, S.K. and Gupta, Y.K.: Astrophys. Space Sci. 344 (2013) 243.
+
+[12] Maurya, S.K. and Gupta, Y.K.: Phys. Scr. 86 (2012) 025009.
+
+[13] Maharaj, S.D., Sunzu, J.M., and Ray, S.: Eur. Phys. J. Plus 129 (2014) 3.
+
+[14] Kalam, M. et al.: Eur. Phys. J.C 72 (2012) 2248.
+
+[15] Krori, K.D. and Barua, J.: J. Phys. A: Math. Gen. 8 (1975) 508.
+
+[16] Rahaman, F. et al.: Gen. Relativ. Grav. 44 (2012) 107.
+
+[17] Rahaman, F. et al.: Eur. Phys. J. C 72 (2012) 2071.
+
+[18] Mak, M.K. and Harko, T.: Int. J. Mod. Phys. D 13 (2004) 149.
+
+[19] Hossein, S.K.M. et al.: Int. J. Mod. Phys. D 21 (2012) 1250088.
+
+[20] Yazadjiev, S. S., Doneva, D. D. and Kokkotas, K. D.: Phys. Rev. D 91 (2015) 084018.
+
+[21] Staykov, K. V., Doneva, D. D., Yazadjiev, S. S. and Kokkotas, K. D.: JCAP 10 (2014) 006
+
+[22] Nojiri, S. and Odintsov, S.D.: Phys. Rep. 505 (2011) 59.","[4] Akmal, A., Pandharipande, V. R. and Ravenhall, D.G.: Phys. Rev. C 58 (1998) 1804. [5] Schwarzschild, K.: Sitzer. Preuss. Akad. Wiss. 189 (1916) 424. [6] Buchdahl, H. A.: Phys. Rev. 116 (1959) 1027. [7] Baade, W. and Zwicky, F.: Phys. Rev. 46 (1934) 76. [8] Longair, M.S.: High Energy Astrophysics (Cambridge Univeristy Press, 1994). [9] Ghosh, P.: Rotation and Accretion Powered Pulsars(World Scientiﬁc, 2007). [10] Ruderman, R.: Annu. Rev. Astron. Astrophys. 10 (1972) 427. [11] Maurya, S.K. and Gupta, Y.K.: Astrophys. Space Sci. 344 (2013) 243. [12] Maurya, S.K. and Gupta, Y.K.: Phys. Scr. 86 (2012) 025009. [13] Maharaj, S.D., Sunzu, J.M., and Ray, S.: Eur. Phys. J. Plus 129 (2014) 3. [14] Kalam, M. et al.: Eur. Phys. J.C 72 (2012) 2248. [15] Krori, K.D. and Barua, J.: J. Phys. A: Math. Gen. 8 (1975) 508. [16] Rahaman, F. et al.: Gen. Relativ. Grav. 44 (2012) 107. [17] Rahaman, F. et al.: Eur. Phys. J. C 72 (2012) 2071. [18] Mak, M.K. and Harko, T.: Int. J. Mod. Phys. D 13 (2004) 149. [19] Hossein, S.K.M. et al.: Int. J. Mod. Phys. D 21 (2012) 1250088. [20] Yazadjiev, S. S., Doneva, D. D. and Kokkotas, K. D.: Phys. Rev. D 91 (2015) 084018. [21] Staykov, K. V., Doneva, D. D., Yazadjiev, S. S. and Kokkotas, K. D.: JCAP 10 (2014) 006 [22] Nojiri, S. and Odintsov, S.D.: Phys. Rep. 505 (2011) 59. 26",30.38961111200024,704,False,False,0.009111617312072893,0.03829787234042553,0.9659574468085106,0.9659574468085106,0.9659574468085106,235,235,
+nontext,Black_Ink__1p0pct__10.tar_1501.05315.gz_LargeCBlocks_2_ori,/kaggle/working/oprb_test/nontext/img/Black_Ink__1p0pct__10.tar_1501.05315.gz_LargeCBlocks_2_ori.jpg,/kaggle/working/oprb_test/nontext/gt/Black_Ink__1p0pct__10.tar_1501.05315.gz_LargeCBlocks_2_ori.txt,147208,Black_Ink,1p0pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"Figure 1. This figure suggests an AdS picture for the heavy-light CFT correlator, a light probe interacting with a heavy particle or black hole. We will show that the Virasoro blocks can be computed in this limit by placing the CFT2 in an appropriately chosen 2d metric, which is related to the flat metric by a conformal transformation.
+
+States in CFT2 can be decomposed into irreducible representations of the Virasoro symmetry algebra. Correlation functions can be written as a sum over the exchanges of these irreducible representations, which are individually called conformal partial waves or Virasoro conformal blocks. The conformal blocks are atomic ingredients in the CFT bootstrap [6-8], and are particularly crucial for obtaining analytic constraints on CFTs [9-25]. Via the AdS/CFT correspondence, one can interpret the Virasoro blocks as the exchange of a sum of AdS wavefunctions. The states in the Virasoro block correspond with the wavefunctions of some primary object in AdS3, plus any number of AdS3 gravitons. In other words, the Virasoro blocks capture quantum gravitational effects in AdS3, providing a way to precisely sum up all graviton exchanges. The Virasoro blocks have also been used to study entanglement entropy [26-35] and scrambling [36] in AdS/CFT, both in the vacuum and in the background of a heavy pure state [37]. There has also been significant recent progress [38-40] in using modular invariance to understand the spectrum of CFT2 at large central charge.
+
+We will present a new method for computing the Virasoro conformal blocks in the limit of large central charge
+
+c = 3/2G ≫ 1,","O (1) H O (z) L O (1) L O (0) H Figure 1. This ﬁgure suggests an AdS picture for the heavy-light CFT correlator – a light probe interacting with a heavy particle or black hole. We will show that the Virasoro blocks can be computed in this limit by placing the CFT in an appropriately chosen 2d metric, which is related to the ﬂat 2 metric by a conformal transformation. States in CFT can be decomposed into irreducible representations of the Virasoro sym- 2 metry algebra. Correlation functions can be written as a sum over the exchange of these irreducible representations, which are individually called conformal partial waves or Virasoro conformal blocks. The conformal blocks are atomic ingredients in the CFT bootstrap [6– 8], and are particularly crucial for obtaining analytic constraints on CFTs [9–25]. Via the AdS/CFT correspondence, one can interpret the Virasoro blocks as the exchange of a sum of AdS wavefunctions. The states in the Virasoro block correspond with the wavefunctions of some primary object in AdS , plus any number of AdS gravitons. In other words, the Vira- 3 3 soro blocks capture quantum gravitational eﬀects in AdS , providing a way to precisely sum 3 up all graviton exchanges. The Virasoro blocks have also been used to study entanglement entropy [26–35] and scrambling [36] in AdS/CFT, both in the vacuum and in the background of a heavy pure state [37]. There has also been signiﬁcant recent progress [38–40] in using modular invariance to understand the spectrum of CFT at large central charge. 2 We will present a new method for computing the Virasoro conformal blocks in the limit of large central charge 3 c = (cid:29) 1, (1.1) 2G – 2 – ##LTFigure## ##LTLine##",30.38961111200024,375,False,False,0.06451612903225806,0.16494845360824742,0.9384615384615385,0.8384879725085911,0.8856624319419238,291,260,
+text,Through_Dust__2p0pct__108.tar_1507.03346.gz_linquadarxiv_9_ori,/kaggle/working/oprb_test/text/img/Through_Dust__2p0pct__108.tar_1507.03346.gz_linquadarxiv_9_ori.jpg,/kaggle/working/oprb_test/text/gt/Through_Dust__2p0pct__108.tar_1507.03346.gz_linquadarxiv_9_ori.txt,146936,Through_Dust,2p0pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"energy estimate [16]. Nevertheless, the constants $c_{j,k,N}$ in (17) would be good enough for our purpose if, for each $p,q\in[1,+\infty]$, they were asymptotically equivalent, as $N\to+\infty$, to the corresponding lower bounds of $\|T^{j,k}_{N}\|_{L^{p}(B)^{\mathbb{Z}},L^{q}([0,1])}$ that we compute in Step 1.
+
+Step 1.
+
+(i) Focusing data
+
+When $x\in B(\eta/N^{\frac{1}{2}})$ we have $e^{iN|x|^{j}s}=e^{O(\eta)}=1+O(\eta)$, for all $s\in[0,1]$. Thus, if we take $f_{j}$ to be the focusing functions $f_{j}=\chi_{B(\eta/N^{\frac{1}{2}})}$ then $\|f'\|_{L^{p}(B)}=|B(\eta/N^{\frac{1}{2}})|^{\frac{1}{p}}$ and $T^{j,k}_{N}f_{j}(s)=\int_{B(\eta/N^{\frac{1}{2}})}e^{iN|x|^{js}}dx=\int_{B(\eta/N^{\frac{1}{2}})}(1+O(\eta))\,dx\gtrsim|B(\eta/N^{\frac{1}{2}})|$ for all $0\leq s\leq1$. Consequently, since $\eta$ is fixed,
+
+$\|\,T^{j,k}_{N}\,\|_{L^{p}(B)\to L^{q}([0,1])}\geq\frac{\|T^{j,k}_{N}f_{j}\|_{L^{q}([0,1])}}{\|\,f_{j}\,\|_{L^{p}(B)}}\gtrsim N^{-\frac{q}{p}}(1-\frac{1}{k})$
+
+The figure below illustrates the one dimensional case.
+\begin{center}
+\includegraphics[width=0.9\textwidth]{image.png}
+\end{center}
+
+Both real and imaginary parts of the functions $T^{1,k}_{N}f_{1}$ and $T^{2,k}_{N}f_{2}$ have the same profile.
+
+(ii) Constant data
+
+Let $g(x)=1$. Whenever $s\in[0,\eta/N^{\frac{1}{2}}]$ we have $iN|x|^{js}=\mathcal{O}(\eta)$ for all $x\in B$ and it follows that $e^{iN|x|^{js}}=1+O(\eta)$. Hence, when $s\in[0,\eta/N^{\frac{1}{2}}]$,
+
+$T^{j,k}_{N}g(s)=\int_{B}e^{iN|x|^{js}}dx=\int_{B}(1+O(\eta))\,dx\gtrsim1.$","σ(1,1) energy estimate (16). Nevertheless, the constants c p q in (17) would be ∈ j,k∞,N good enough for our purpose if, for each p, q [1, + ], they were asymp- → ∞ totically equivalent, as N + , to the corresponding lower bounds of (cid:107) (cid:107) T j,k → that we compute in Step 1. N Lp(B) Lq([0,1]) Step 1. (i) Focusing data ∈ | | O O ∈ When x B(η/N 1j ) we have eıN x jsk = e (η) = 1 + (η) , for all s [0, 1]. Thus, if we take f to be the focusing functions f = χ then (cid:90) j (cid:90) j 1 B(η/N j ) (cid:107) (cid:107) | | 1 1 f Lp(B) = B(η/N j ) p and | | O (cid:38) | | TNj,kfj(s) = 1 eıN x jsk dx = 1 (1 + (η)) dx B(η/N 1j ) B(η/N j ) B(η/N j ) ≤ ≤ for all 0 s 1. Consequently, since η is ﬁxed, (cid:107) (cid:107) (cid:107) (cid:107) ≥ T j,kf (cid:38) − − TNj,k Lp(B)→Lq([0,1]) (cid:107)Nf j(cid:107) Lq([0,1]) N nj (1 p1). (22) j Lp(B) (cid:110) (cid:111) (cid:110) (cid:111) The ﬁgure below illustrates the one dimensional case. N1/jRe Tj,kf (s) N1/jIm Tj,kf (s) f (x) N j N j j 1 1 k = 2 1 k = 1 k = 1 k = 2 −1 1 x 1 s 1 s N j Both real and imaginary parts of the functions T 1,kf and T 2,kf have the same proﬁle. N 1 N 2 (ii) Constant data ∈ | | O Let g(x) = 1. W(cid:90)henever s [0, η/(cid:90)N 1 ] we have ıN x jsk = (η) for all k ∈ | | O ∈ x B and it follows that eıN x jsk = 1+ (η) . Hence, when s [0, η/N 1 ], k | | O (cid:38) T j,kg(s) = eıN x jsk dx = (1 + (η)) dx 1. N B B 10 ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",68.17920167349985,677,False,False,0.6913145539906104,0.7382920110192838,0.7364341085271318,0.26170798898071623,0.3861788617886178,363,129,
+text,White_Burnt__2p0pct__103.tar_1507.00659.gz_KhrapakPoP_May2015_7_ori,/kaggle/working/oprb_test/text/img/White_Burnt__2p0pct__103.tar_1507.00659.gz_KhrapakPoP_May2015_7_ori.jpg,/kaggle/working/oprb_test/text/gt/White_Burnt__2p0pct__103.tar_1507.00659.gz_KhrapakPoP_May2015_7_ori.txt,146949,White_Burnt,2p0pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"[5] J. M. Caillol and D. Gilles, J. Stat. Phys. 100, 933 (2000).
+[6] H. Totsuji, M. S. Liman, C. Totsuji, and K. Tsuruta, Phys. Rev. E 70, 016405 (2004).
+[7] S. A. Khrapak and H. Thomas, Phys. Rev. E 91, 023108 (2015).
+[8] S. A. Khrapak, N. P. Kryuchyov, S. O. Yurchenko, and H. M. Thomas, J. Chem. Phys. (2015, in press).
+[9] Y. Rosenfeld and P. Tarazona, Mol. Phys. 95, 141 (1998).
+[10] M. Raus and J. P. Hansen, Phys. Rep. 59, 1 (1980).
+[11] S. Ichimaru, Rev. Mod. Phys. 54, 1017 (1982).
+[12] E. H. Lieb and H. Narnhofer, J. Stat. Phys. 12, 291 (1975).
+[13] N. D. Mermin, Phys. Rev. 171, 272 (1968).
+[14] S. A. Khrapak and A. G. Khrapak, Phys. Plasmas 22, 044504 (2015).
+[15] J. M. Caillol, J. Chem. Phys. 111, 6538 (1999).
+[16] S. A. Khrapak and A. G. Khrapak, Phys. Plasmas 21, 103901 (2014).
+[17] G. S. Stringfellow, H. E. DeWitt, and W. L. Slat, Phys. Rev. A 41, 1105 (1990).
+[18] D. H. E. Dubin and T. M. O'Neil, Rev. Mod. Phys. 71, 87 (1999).
+[19] S. A. Khrapak, A. G. Khrapak, A. V. Ilyev, and H. M. Thomas, Phys. Plasmas 21, 123705 (2014).
+[20] A. Ilyev, H. Löwen, G. Morfill, and C. P. Royall, Complex Plasmas and Colloidal Dispersions: Particle-Resolved Studies of Classical Liquids and Solids (World Scientific, Singapore, 2012).
+[21] S. Hamaguchi and R. T. Farouki, J. Chem. Phys. 101, 9876 (1994).
+[22] Y. Rosenfeld, Phys. Rev. E 62, 7524 (2000).
+[23] T. S. Ingebrigtsen, A. A. Veldhorst, T. B. Schröder, and J. C. Dyre, J. Chem. Phys. 139, 171101 (2013).
+[24] A. K. Batcher, T. B. Schröder, and J. C. Dyre, Nature Communications 5, 5424 (2014).
+[25] S. Hamaguchi, R. T. Farouki, and D. H. E. Dubin, J. Chem. Phys. 105, 7641 (1996).
+[26] S. G. Brush, H. L. Sahlin, and E. Teller, J. Chem. Phys. 45, 2102 (1966).
+[27] J. P. Hansen, Phys. Rev. A 8, 3096 (1973).
+[28] H. Totsuji, Phys. Rev. A 19, 2433 (1979).
+[29] J. M. Caillol, D. Levesque, J. J. Weis, and J. P. Hansen, J. Stat. Phys. 28, 325 (1982).
+[30] S. W. de Leeuw and J. W. Perram, Physica A 113, 546 (1982).
+[31] H. Totsuji, Phys. Rev. A 17, 399 (1978).
+[32] R. C. Gann, S. Chaikravarty and G. V. Chester, Phys. Rev. B 20, 326 (1979).
+[33] P. Hartmann, G. J. Kalman, Z. Donko, and K. Kutasi, Phys. Rev. E 77, 026409 (2005).
+[34] J. M. Caillol, D. Frenkel, W. Gignac, and J. P. McTague, J. Chem. Phys. 79, 4206 (1983).
+[35] S. C. Kapfer and W. Krauth, Phys. Rev. Lett. 114, 035702 (2015).
+[36] HOOMD-blue web page: http://codeblue.unm.edu/hoomd-blue
+[37] J. A. Anderson, C. D. Lorenz, and A. Travesset, J. Comput. Phys. 227, 5342 (2008).
+[38] L. D. Landau and E. M. Lifshitz, Statistical Physics (Elsevier, 1953).
+[39] S. A. Khrapak and H. M. Thomas, J. Stat. Phys. 91, 033110 (2015).","8 [5] J. M. Caillol and D. Gilles, J. Stat. Phys. 100, 933 (2000). J. C. Dyre, J. Chem. Phys. 139, 171101 (2013). [6] H. Totsuji, M. S. Liman, C. Totsuji, and K. Tsuruta, [24] A. K. Batcher, T. B. Schrøder, and J. C. Dyre, Nature Phys. Rev. E 70, 016405 (2004). Communications 5, 5424 (2014). [7] S. A. Khrapak and H. Thomas, Phys. Rev. E 91, 023108 [25] S. Hamaguchi, R. T. Farouki, and D. H. E. Dubin, J. (2015). Chem. Phys. 105, 7641 (1996). [8] S. A. Khrapak, N. P. Kryuchkov, S. O. Yurchenko, and [26] S. G. Brush, H. L. Sahlin, and E. Teller, J. Chem. Phys. H. M. Thomas, J. Chem. Phys. (2015, in press). 45, 2102 (1966). [9] Y. Rosenfeld and P. Tarazona, Mol. Phys. 95, 141 (1998). [27] J. P. Hansen, Phys. Rev. A 8, 3096 (1973). [10] M. Baus and J. P. Hansen, Phys. Rep. 59, 1 (1980). [28] H. Totsuji, Phys. Rev. A 19, 2433 (1979). [11] S. Ichimaru, Rev. Mod. Phys. 54, 1017 (1982). [29] J. M. Caillol, D. Levesque, J. J. Weis and J. P. Hansen, [12] E. H. Lieb and H. Narnhofer, J. Stat. Phys. 12, 291 J. Stat. Phys. 28, 325 (1982). (1975). [30] S. W. de Leeuw and J. W. Perram, Physica A 113, 546 [13] N. D. Mermin, Phys. Rev. 171, 272 (1968). (1982). [14] S. A. Khrapak and A. G. Khrapak, Phys. Plasmas 22, [31] H. Totsuji, Phys. Rev. A 17, 399 (1978). 044504 (2015). [32] R. C. Gann, S. Chakravarty and G. V. Chester, Phys. [15] J. M. Caillol, J. Chem. Phys. 111, 6538 (1999). Rev. B 20, 326 (1979). [16] S. A. Khrapak and A. G. Khrapak, Phys. Plasmas 21, [33] P. Hartmann, G. J. Kalman, Z. Donko, and K. Kutasi, 104505 (2014). Phys. Rev. E 72, 026409 (2005). [17] G. S. Stringfellow, H. E. DeWitt, and W. L. Slattery, [34] M. P. Allen, D. Frenkel, W. Gignac, and J. P. McTague, Phys. Rev. A 41, 1105 (1990). J. Chem. Phys. 79, 4206 (1983). [18] D. H. E. Dubin and T. M. O’Neil, Rev. Mod. Phys. 71, [35] S. C. Kapfer and W. Krauth, Phys. Rev. Lett. 114, 87 (1999). 035702 (2015). [19] S. A. Khrapak, A. G. Khrapak, A. V. Ivlev, and H. M. [36] HOOMD-blue web page: Thomas, Phys. Plasmas 21, 123705 (2014). http://codeblue.umich.edu/hoomd-blue [20] A. Ivlev, H. Lo¨wen, G. Morﬁll, and C. P. Royall, [37] J. A. Anderson, C. D. Lorenz, and A. Travesset, J. Com- Complex Plasmas and Colloidal Dispersions: Particle- put. Phys. 227, 5342 (2008). resolved Studies of Classical Liquids and Solids (World [38] L. D. Landau and E. M. Lifshitz, Statistical Physics (El- Scientiﬁc, Singapore, 2012). sevier, 2005). [21] S. Hamaguchi and R. T. Farouki, J. Chem. Phys. 101, [39] S. A. Khrapak and H. M. Thomas, Phys. Rev. E 91, 9876 (1994). 033110 (2015). [22] Y. Rosenfeld, Phys. Rev. E 62, 7524 (2000). [23] T. S. Ingebrigtsen, A. A. Veldhorst, T. B. Schrøder, and",68.17920167349985,1442,False,False,0.6939234808702176,0.8717434869739479,0.9554655870445344,0.9458917835671342,0.9506545820745217,499,494,
+text,White_Whitener__0p5pct__103.tar_1804.05305.gz_UMB-elsarticle-template-harv_HR_April3_18_ori,/kaggle/working/oprb_test/text/img/White_Whitener__0p5pct__103.tar_1804.05305.gz_UMB-elsarticle-template-harv_HR_April3_18_ori.jpg,/kaggle/working/oprb_test/text/gt/White_Whitener__0p5pct__103.tar_1804.05305.gz_UMB-elsarticle-template-harv_HR_April3_18_ori.txt,147316,White_Whitener,0p5pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"Two experiments are studied for two different organs of back muscle and liver.
+
+Back Muscle
+
+In-vivo RF data are collected using an ultrasound machine (E-Cube R12, Alpinion, Bothell, WA, USA) with a SC1-4H curvilinear probe at the center frequency of 3.2 MHz and sampling frequency of 40 MHz. In this experiment, the probe was hand-held and was placed axially on multifidus muscle while the subject was lying prone. The subject then performed a contralateral arm lift, which causes deformation (submaximal contraction) in the multifidus muscle. This study was approved by Central Ethics Committee of Health and Social Services from the Ministry of Quebec (MSSS: Ministere de la Sante et des Services Sociaux). The subject provided informed consent for this experiment.
+
+Figure 8 shows B-Mode image of the multifidus muscle, which is delineated by dashed red lines. Figures 9 a-b show the displacement fields estimated with NCC and STNCC with 70% overlap between windows. Figure 9 and Table 4 demonstrate that STNCC calculates a superior displacement field compared to NCC.
+
+We performed another comparison by changing the overlap between consecutive windows. Figures 9 c-d show the displacement field estimated with STNCC and NCC with 30% overlap of windows. Comparing Figures 9 a-b and 9 c-d, and also considering Table 4, it is clear that STNCC is substantially less susceptible to overlap between windows.
+
+Liver
+
+The data that in this experiment is acquired from a patient undergoing","Two experiments are studied for two diﬀerent organs of back muscle and liver. Back Muscle In-vivo RF data are collected using an ultrasound machine (E-Cube R12, Alpinion, Bothell, WA, USA) with a SC1-4H curvilinear probe at the center frequency of 3.2 MHz and sampling frequency of 40 MHz. In this experiment, the probe was hand-held and was placed axially on multiﬁdus muscle while the subject was lying prone. The subject then performed a contralateral arm lift, which causes deformation (submaximal contraction) in the multiﬁdus muscle. This study was approved by Central Ethics Committee of Health and Social Services from the Ministry of Quebec (MSSS: Ministere de la Sante et des Services Sociaux). The subject provided informed consent for this experiment. Figure 8 shows B-Mode image of the multiﬁdus muscle, which is delin- eated by dashed red lines. Figures 9 a-b show the displacement ﬁelds esti- mated with NCC and STNCC with 70% overlap between windows. Figure 9 and Table 4 demonstrate that STNCC calculates a superior displacement ﬁeld compared to NCC. We performed another comparison by changing the overlap between con- secutive windows. Figures 9 c-d show the displacement ﬁeld estimated with STNCC and NCC with 30% overlap of windows. Comparing Figures 9 a-b and 9 c-d, and also considering Table 4, it is clear that STNCC is substan- tially less susceptible to overlap between windows. Liver The data that in this experiment is acquired from a patient undergo- 19",37.72796601150003,334,False,False,0.008053691275167786,0.041666666666666664,0.9787234042553191,0.9583333333333334,0.968421052631579,240,235,
+text,Black_Ink__0p5pct__1.tar_1601.00226.gz_RCSurveyFinal2_12_ori,/kaggle/working/oprb_test/text/img/Black_Ink__0p5pct__1.tar_1601.00226.gz_RCSurveyFinal2_12_ori.jpg,/kaggle/working/oprb_test/text/gt/Black_Ink__0p5pct__1.tar_1601.00226.gz_RCSurveyFinal2_12_ori.txt,147394,Black_Ink,0p5pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"It turns out that the Paley-Wiener space $PW$ can be viewed as a certain type of model space. We follow [48]. Let
+
+$\Psi(z) := \exp\left(2\pi \frac{z+1}{z-1}\right)$
+
+be the atomic inner function with point mass at $z=1$ and with weight $2\pi$,
+
+$(\mathscr{F}f)(x) := \frac{1}{\sqrt{2\pi}} \int_{\mathbb{R}} e^{-ixt} f(t) dt,$
+
+the Fourier transform on $L^2(\mathbb{R})$, and
+
+$J: L^2(m) \to L^2(\mathbb{R}), \quad (Jg)(x) = \frac{1}{\sqrt{\pi}} \frac{1}{x+i} f\left(\frac{x-i}{x+i}\right).$
+
+It is well known that $\mathscr{F}$ is a unitary operator on $L^2(\mathbb{R})$ and a change of variables will show that $J$ is a unitary map from $L^2(m)$ onto $L^2(\mathbb{R})$. It is also known [48, p. 33] that
+
+$(\mathscr{F}J)\mathcal{K}_\Psi = L^2.$
+
+If
+
+$T: L^2[0,2\pi] \to L^2[-\pi,\pi], \quad (Th)(x) = h(x+\pi)$
+
+is the translation operator then
+
+$(T\mathscr{F}J)\mathcal{K}_\Psi = L^2[-\pi,\pi]$
+
+and
+
+$(\mathscr{F}T\mathscr{F}J)\mathcal{K}_\Psi = PW.$
+
+Thus the Paley-Wiener space is an isometric copy of a certain model space in a prescribed way.
+
+An important set associated with an inner function is its boundary spectrum
+
+$\sigma(\Theta) := \left\{\xi \in \mathbb{T}: \lim_{z \to \xi} |\Theta(z)| = 0\right\}.$
+
+Using the factorization of $\Theta$ into a Blaschke product and a singular inner function, one can show that when $\sigma(\Theta) \neq \mathbb{T}$, there is a two-dimensional open neighborhood $\Omega$ containing $\mathbb{T} \setminus \sigma(\Theta)$ such that $\Theta$ has an analytic continuation to $\Omega$.
+
+Functions in model spaces can have more regularity than generic functions in $H^2$. Indeed, a result of Moeller [38] says every function in $\mathcal{K}_\Theta$ follows the behavior of its corresponding inner functions and has an analytic continuation to a two-dimensional open neighborhood of $\mathbb{T} \setminus \sigma(\Theta)$. In fact, one can say a little bit more. Indeed, for every $\xi \in \mathbb{T} \setminus \sigma(\Theta)$ the evaluation functional $E_\xi f = f(\xi)$ is continuous on $\mathcal{K}_\Theta$ with
+
+$\|E_\xi f\| = \sqrt{|\Theta'(\xi)|}.$
+
+Thus","A SURVEY ON REVERSE CARLESON MEASURES 13 (cid:18) (cid:19) It turns out that the Paley-Wiener space P W can be viewed as a certain type of model space. We follow [48]. Let z + 1 Ψ(z) := exp 2π − (cid:90) z 1 be the atomic inner function with point mass at z = 1 and with weight 2π, √1 − (F f)(x) := e ixtf(t)dt, 2π R (cid:0) (cid:1) R the Fourier transform on L2( ), and − → R √1 1 x i J : L2(m) L2( ), (Jg)(x) = f . π x + i x + i R It is well known that F is a unitary operator on L2( ) and a change of variables will show that R J is a unitary map from L2(m) onto L2( ). It is also known [48, p. 33] that K (F J) = L2[0, 2π]. Ψ If → − T : L2[0, 2π] L2[ π, π], (T h)(x) = h(x + π) is the translation operator then K − (T F J) = L2[ π, π] Ψ and K (F T F J) = P W. Ψ Thus the Paley-Wiener space is an isometric copy of a certain model space in a prescribed way. An important set associated with an inner function is its boundary spectrum (cid:26) (cid:27) ∈ T | | (6.1) σ(Θ) := ξ : lim Θ (z) = 0 . → z ξ Using the factorization of Θ into a Blaschke product and a singular inner function, one can show (cid:54) T T \ that when σ(Θ) = , there is a two-dimensional open neighborhood Ω containing σ(Θ) such that Θ has an analytic continuation to Ω. Functions in model spaces can have more regularity than generic functions in H2. Indeed, a K result of Moeller [38] says every function in follows the behavior of its corresponding inner Θ T \ functions and has an analytic continuation to a two dimensional open neighborhood of σ(Θ). ∈ T \ In fact, one can say a little bit more. Indeed, fo(cid:112)r every ξ σ(Θ) the evaluation functional K E f = f(ξ) is continuous on with ξ Θ (cid:107) (cid:107) | (cid:48) | E = Θ (ξ) . ξ Thus ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",37.72796601150003,719,False,False,0.4958859023587493,0.4725848563968668,0.7342657342657343,0.5483028720626631,0.6278026905829597,383,286,
+text,White_Whitener__1p0pct__104.tar_1705.05901.gz_alex_poly_ratl_link_20_ori,/kaggle/working/oprb_test/text/img/White_Whitener__1p0pct__104.tar_1705.05901.gz_alex_poly_ratl_link_20_ori.jpg,/kaggle/working/oprb_test/text/gt/White_Whitener__1p0pct__104.tar_1705.05901.gz_alex_poly_ratl_link_20_ori.txt,147543,White_Whitener,1p0pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"THE ALEXANDER POLYNOMIAL OF A RATIONAL LINK
+
+inactive edges on the y-component are downers and all active edges on the y-component are uppers.
+
+Notice that since the x-component has two inactive edges in a row at each special vertex, the x-component will have both upper and downer active edges.
+
+Corollary 3.0.1. The clocked term in the Alexander polynomial will not have any y-factors.
+
+Proof. Suppose we have a link diagram with Alexander dots and markers indicating the clocked state. A marker in the clocked state will be in a corner that is also dotted when the active edge that has an undercrossing at the given crossing is a downer; the marker will start out in a dotted corner and as it rotates through clock moves it will end in a corner that is not dotted. Similarly, when the marker is in a corner that is not dotted, the active edge that undercrosses at the given crossing will be an upper. Since all of the active y-edges are uppers, the clocked term in the Alexander polynomial will not have any y-factors.
+
+Lemma 3.0.3. Let L be a rational link with diagram L̅ in standard form. The clocked state of L̅ will have clock moves available on all HV connector edges.
+
+Proof. Suppose L is a rational link with diagram L̅ in standard form, numbering crossings and regions as usual. All crossings in the diagram have overcrossings with positive slope. For each crossing we can determine which quadrant (see Figure 19) the marker will be in for the clocked state.
+
+Figure 19. Quadrant labels for a typical crossing in a rational link in standard form
+
+Recall that the markers in the clocked state are placed clockwise to the starred region(s). So, at crossing c1, the marker will be in the E quadrant, regardless of whether p is horizontal","THE ALEXANDER POLYNOMIAL OF A RATIONAL LINK 21 inactive edges on the y-component are downers and all active edges on the y-component (cid:3) are uppers. Notice that since the x-component has two inactive edges in a row at each special vertex, the x-compoent will have both upper and downer active edges. Corollary 3.0.1. The clocked term in the Alexander polynomial will not have any y- factors. Proof. Suppose we have a link diagram with Alexander dots and markers indicating the clocked state. A marker in the clocked state will be in a corner that is also dotted when the active edge that has an undercrossing at the given crossing is a downer; the marker will start out in a dotted corner and as it rotates through clock moves it will end in a corner that is not dotted. Similarly, when the marker is in a corner that is not dotted, the active edge that undercrosses at the given crossing will be an upper. Since all of the active y-edges are uppers, the clocked term in the Alexander polynomial will not have any (cid:3) y-factors. Lemma 3.0.3. Let L be a rational link with diagram Lˆ in standard form. The clocked state of Lˆ will have clock moves available on all HV connector edges. Proof. Suppose L is a rational link with diagram Lˆ in standard form, numbering crossings and regions as usual. All crossings in the diagram have overcrossings with positive slope. For each crossing we can determine which quadrant (see Figure 19) the marker will be in for the clocked state. N W E S Figure 19. Quadrant labels for a typical crossing in a rational link in standard form Recall that the markers in the clocked state are placed clockwise to the starred region(s). So, at crossing c , the marker will be in the E quadrant, regardless of whether p is horizontal 1",24.48729246199946,398,False,False,0.019807583474816072,0.05063291139240506,0.9803921568627451,0.9493670886075949,0.9646302250803858,316,306,
+text,White_Burnt__0p5pct__101.tar_1408.1853.gz_modelAnu_arxiv_v2_6_ori,/kaggle/working/oprb_test/text/img/White_Burnt__0p5pct__101.tar_1408.1853.gz_modelAnu_arxiv_v2_6_ori.jpg,/kaggle/working/oprb_test/text/gt/White_Burnt__0p5pct__101.tar_1408.1853.gz_modelAnu_arxiv_v2_6_ori.txt,147552,White_Burnt,0p5pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"FIG. 5. Conversion process between φI and φR. Here X and X′ are SM particles.
+
+there are two candidates, and in the following discussions we assume that N is a DM candidate 3. Therefore, our system consists of three DM particles, N, φR, χ. Consequently, there are three types of DM annihilation process [10] (Figures 2-4):
+
+Standard annihilation: NN → XX′, φRφR → XX′, χχ → XX′, (X, X′: SM particles),
+
+DM conversion: φRφR → χχ,
+
+Semi-annihilation: NφR → χν, χN → φRν, φRX → Nν,
+
+where we assume mφR > mχ. Moreover, since the mass difference between φR and φI is controlled by the lepton-number breaking mass m5, which is assumed to be much smaller than mφR so that mφR and mφI are practically degenerate, the contribution of φI to the annihilation processes during the decoupling of DMs is non-negligible. The annihilation processes of φI are φIφI → XX′ (standard annihilation), φIφI → φRφR and φIφI → χχ (DM conversion), NφI → χν, χN → φIν and φIX → Nν (semi-annihilation), where we have assumed that the decay of φI → Nχ is kinematically forbidden. There is a conversion between φR and φI, and its main process is shown in Fig. 5. This process is loop suppressed, and the cross section
+
+σφIX→φNX′|v| ≈ 10−14 × (vh/246 GeV)4 × (mφ/100 GeV)2 × ((100 GeV)6/(m2ηRm2ηI m2χ)) GeV−2
+
+would be roughly 2 orders of magnitude smaller than that of tree-level processes. The reaction rate of this process is ⟨σφIX→φNX′|v⟩nφInNX which is roughly n−1φI ∼ exp(mφI/T) times larger than the standard annihilation. Thus, during the decoupling of DMs, the reaction between φI and φR can reach chemical equilibrium, implying that we can use a similar method as [2] and sum up the number densities of particles having the same Z2 × Z′2 parities. The Boltzmann equations of the number densities nNX, nφ ≡ nφI + nφR, nχ are given by","7 (cid:48) FIG. 5. Conversion process between φ and φ . Here X and X are SM particles. I R there are two candidates, and in the following discussions we assume that N is a DM candidate 3. Therefore, our system consists of three DM particles, N, φ , χ. Consequently, there are three types of DM annihilation R process [10] (Figures 2-4); → (cid:48) → (cid:48) → (cid:48) (cid:48) Standard annihilation : NN XX , φ φ XX , χχ XX , (X, X : SM particles), (15) R R → DM conversion : φ φ χχ, (16) R R → → → Semi-annihilation : Nφ χν, χN φ ν, φ χ Nν, (17) R R R where we assume m > m . Moreover, since the mass diﬀerence between φ and φ is controlled by the lepton- φR χ R I number breaking mass m , which is assumed to be much smaller than m so that m and m are practically 5 φR φR φI degenerate, the contribution of φ to the annihilation processes during the decoupling of DMs is non-negligible. I → (cid:48) → → The annihilation processes of φ are φ φ XX (standard annihilation), φ φ φ φ and φ φ χχ (DM I I I I I R R I I → → → conversion), Nφ χν, χN φ ν and φ χ Nν (semi-annihilation), where we have assumed that the decay I I I → of φ Nχ is kinematically forbidden. There is a conversion between φ and φ , and its main process is shown I R I in Fig. 5. This process is loop suppressed, and the cross section (cid:32) (cid:33) (cid:16) (cid:17) (cid:16) (cid:17) | | ∼ − × v 4 m 2 (100 GeV)6 − σ → (cid:48) v 10 14 h φ GeV 2 (18) φIX φRX 246 GeV 100 GeV m2 m2 m2 η0 η0 χ R I would be roughly 2 orders of magnitude smaller than that of tree-level processes. The reaction rate of this (cid:104) | |(cid:105) − ∼ process is σ → (cid:48) v n n which is roughly n 1 exp(m /T) times larger than the standard annihilation. φIX φRX φI X φI φI Thus, during the decoupling of DMs, the reaction between φ and φ can reach chemical equilibrium, implying I R × (cid:48) that we can use a similar method as [26] and sum up the number densities of particles having the same Z Z 2 2 ≡ parities. The Boltzmann equations of their number densities n , n n + n , n are given by N φ φI φR χ (cid:110) − (cid:104) | |(cid:105) − n˙ + 3Hn = σ → (cid:48) v (n2 n¯2 ) N N NN XX N N (cid:104) | |(cid:105) − n (cid:104) | |(cid:105) − n + σ → v (n n n¯ n¯ χ ) + σ → v (n n n¯ n¯ φ ) Nφ χν N φ N φ n¯ Nχ φν N χ N χ n¯ χ φ 3 The other possibility, η0 -DM, is discussed in [4]. R ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",24.48729246199946,580,False,False,0.3433884297520661,0.5615671641791045,0.832807570977918,0.4925373134328358,0.6189917936694022,536,317,
+nontext,White_Burnt__0p5pct__100.tar_1705.04356.gz_version_12_ori,/kaggle/working/oprb_test/nontext/img/White_Burnt__0p5pct__100.tar_1705.04356.gz_version_12_ori.jpg,/kaggle/working/oprb_test/nontext/gt/White_Burnt__0p5pct__100.tar_1705.04356.gz_version_12_ori.txt,147683,White_Burnt,0p5pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"Figure 3: Pairwise comparisons of the various scores. (a) Upper right plots display Logarithmic Scores; lower left plots display Brier Scores. (b): upper right plots display proportion of agreements between methods (i.e., proportion of times the conclusions are the same; see the Appendix); lower left plots display Spherical Scores. Lines represent the identity y = x.
+
+We also evaluated how reasonable were the predictions by assessing the calibration of the methods considered, i.e., by evaluating how often events which have assigned probability p (for each 0 < p < 1) happened (see the Appendix). If these observed proportions are close to p, one concludes that the methods are well-calibrated. The results are shown in Figure 4. Because the Arruda and multinomial-Dirichlet models have curves that are close to the identity (45° line), we conclude that these methods are well-calibrated. On the other hand, BT and Lee seem to be poorly calibrated, over-estimating probabilities for the most frequent events.","Logarithmic Scores Proportion of Agreements 1 2 3 4 1 2 3 4 1 2 3 4 1 2 3 4 0.0 0.4 0.8 0.0 0.4 0.8 0.0 0.4 0.8 0.0 0.4 0.8 BT BT 0.92 0.89 0.86 0.87 Arruda Arruda 0.9 0.85 0.85 Lee Lee 0.88 0.87 Mn- Dir1 Mn- Dir1 0.97 Mn- Dir Mn- Dir 2 2 0.5 1.0 1.5 0.5 1.0 1.5 0.5 1.0 1.5 0.5 1.0 1.5 −0.8 −0.4 −0.8 −0.4 −0.8 −0.4 −0.8 −0.4 Brier Scores Spherical Scores (a) (b) Figure 3: Pairwise comparisons of the various scores. (a): upper right plots display Logarithmic Scores; lower left plots display Brier Scores. (b): upper right plots display proportion of agreements between methods (i.e., proportion of times the conclusions are the same; see the Appendix); lower left plots display Spherical Scores. Lines represent the identity y = x. We also evaluated how reasonable were the predictions by assessing the calibration of the methods considered, i.e., by evaluating how often events which have assigned probability p (for each 0 < p < 1) happened (see the Appendix). If these observed proportions are close to p, one concludes that the methods are well-calibrated. The results are displayed in Figure 4. Because the Arruda and multinomial-Dirichlet models have curves that are close to the identity (45o line), we conclude that these methods are well-calibrated. On the other hand, BT and Lee seem to be poorly calibrated, over-estimating probabilities for the most frequent events. 13 serocS reirB 5.1 0.1 5.0 5.1 0.1 5.0 5.1 0.1 5.0 5.1 0.1 5.0 4 3 2 1 4 3 2 1 4 3 2 1 4 3 2 1 serocS cimhtiragoL serocS lacirehpS 4.0− 8.0− 4.0− 8.0− 4.0− 8.0− 4.0− 8.0− 8.0 4.0 0.0 8.0 4.0 0.0 8.0 4.0 0.0 8.0 4.0 0.0 stnemeergA fo noitroporP ##LTFigure## ##LTFigure## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",27.34739408400037,213,False,False,0.7123678948871751,0.6709129511677282,0.9873417721518988,0.33121019108280253,0.4960254372019077,471,158,
+text,White_Whitener__0p5pct__103.tar_1804.05569.gz_WPT96_12_27_16_ori,/kaggle/working/oprb_test/text/img/White_Whitener__0p5pct__103.tar_1804.05569.gz_WPT96_12_27_16_ori.jpg,/kaggle/working/oprb_test/text/gt/White_Whitener__0p5pct__103.tar_1804.05569.gz_WPT96_12_27_16_ori.txt,147776,White_Whitener,0p5pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"Algorithm 2 E-AP algorithm in power-limited case
+
+1: Initialization: l←0, Z1[0]←0.
+
+2: while (true) do
+
+3: Estimate H1, ∀i=1,2,…,K,
+
+4: Wi[l]←H∗i[l]H1[i], ∀i=1,2,…,K,
+
+5: W′[l]←V∑k=1KWi[l]−Z1[l]I.
+
+6: if λmaxW′[l]>0 then
+
+7: x[l]←PpeakumaxW′[l],
+
+8: else
+
+9: x[l]←0.
+
+10: end if
+
+11: Z1[l+1]←max{Z1[l]+Tr(x[l]x∗[l])−Pavg,0}.
+
+12: l←l+1.
+
+13: end while
+
+Theorem 4. The E-AP transmission policy given in Algorithm 2:
+
+(a) Satisfies the constraint (15b).
+
+(b) Yields an average received power within a maximum distance of B V from the optimal solution, i.e., QoptPL≤QMDPPopt≤QoptPL+B V, where B=12Ppeak and V is a control parameter of MDPP algorithm.
+
+The proof is similar to the proof of Theorem 2, and is omitted here for brevity.
+
+V. Considering Fairness in Maximizing Received Energy
+
+The proposed transmission policy in Algorithm 2 is highly biased in favor of those E-Rs that are nearer to the E-AP. This is because the nearer E-Rs receive more energy than the farther E-Rs if the same amount of energy is transmitted toward them. In this section, we aim to ensure fairness in designing transmission policies. For this purpose, we investigate two techniques for imposing fairness among the E-Rs, namely Max-Min Fairness (MMF) and QoS-aware proportional fairness (QPF). In the following two subsections, we introduce each technique and propose transmission policies for them.
+
+A. Max-Min Fairness","17 Algorithm 2 E-AP algorithm in power-limited case ← ← 1: Initialization: l 0, Z [0] 0. 1 2: while (true) do ∀ 3: Estimate H , i = 1, 2, . . . , K. i(cid:80) ← ∗ ∀ 4: W [l] H [l]H [l], i = 1, 2, . . . , K. i i i (cid:48) ← − 5: W [l] V K W [l] Z [l]I. i=1 i 1 (cid:48) 6: if λW [l] > 0 then max ← (cid:48) 7: x[l] P uW [l], peak max else 8: ← 9: x[l] 0. end if 10: ← { ∗ − } 11: Z [l + 1] max Z [l] + T r(x[l]x [l]) P , 0 . 1 1 avg ← 12: l l + 1. end while 13: Theorem 4. The E-AP transmission policy given in Algorithm 2: (a) Satisﬁes the constraint (15b). (b) Yields an average received power within a maximum distance of B from the optimal solution, V ≤ ≤ i.e., Q¯Opt Q¯MDPP Q¯opt + B , where B = 1P 2 and V is a control parameter of MDPP PL PL PL V 2 peak algorithm. The proof is similar to the proof of Theorem 2, and is omitted here for brevity. V. CONSIDERING FAIRNESS IN MAXIMIZING RECEIVED ENERGY The proposed transmission policy in Algorithm 2 is highly biased in ﬂavor of those E-Rs that are nearer to the E-AP. This is because the nearer E-Rs receive more energy than the farther E-Rs if the same amount of energy is transmitted toward them. In this section, we aim to ensure fairness in designing transmission policies. For this purpose, we investigate two techniques for imposing fairness among the E-Rs, namely Max-Min Fairness (MMF) and QoS-aware proportional fairness (QPF). In the following two subsections, we introduce each technique and propose transmission policies for them. A. Max-Min Fairness ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",27.34739408400037,444,False,False,0.19509125235997482,0.4161490683229814,0.9234449760765551,0.5993788819875776,0.7269303201506591,322,209,
+text,White_Burnt__2p0pct__102.tar_1705.04941.gz_htoggN1_30_ori,/kaggle/working/oprb_test/text/img/White_Burnt__2p0pct__102.tar_1705.04941.gz_htoggN1_30_ori.jpg,/kaggle/working/oprb_test/text/gt/White_Burnt__2p0pct__102.tar_1705.04941.gz_htoggN1_30_ori.txt,147425,White_Burnt,2p0pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"\begin{equation}
+\frac{(-1/2)q_{3}^{2}g_{\mu\nu}}{(q_{1}^{2}-M^{2})(q_{3}^{2}-M^{2})}\delta(P-q_{1}+q_{2})\delta(q_{1}-k_{1}-q_{3}/a)\delta(q_{3}-(k_{2}+q_{2})a)
+\tag{67}
+\end{equation}
+
+\begin{equation}
++\frac{(1/2)M^{2}g_{\mu\nu}}{(q_{1}^{2}-M^{2})(q_{3}^{2}-M^{2})}\delta(P-q_{1}+q_{2})\delta(q_{1}-k_{1}-q_{3}/a)\delta(q_{3}-(k_{2}+q_{2})a)
+\tag{68}
+\end{equation}
+
+\begin{equation}
++\frac{(-1/2)M^{2}g_{\mu\nu}}{(q_{1}^{2}-M^{2})(q_{2}^{2}-M^{2})}\delta(P-q_{1}+q_{2})\delta(k_{1}+k_{2}-q_{1}+q_{2})
+\tag{69}
+\end{equation}
+
+\begin{equation}
++\frac{(-1/2)M^{2}g_{\mu\nu}}{(q_{1}^{2}-M^{2})(q_{2}^{2}-M^{2})}\delta(P-q_{1}+q_{2})\delta(q_{1}-k_{1}-q_{3})\delta(q_{3}-k_{2}-q_{2})
+\tag{70}
+\end{equation}
+
+\begin{equation}
++\frac{q_{3\mu}q_{3\nu}}{(q_{1}^{2}-M^{2})(q_{2}^{2}-M^{2})}\delta(P-q_{1}+q_{2})\delta(q_{1}-k_{1}-q_{3})\delta(q_{3}-k_{2}-q_{2})
+\tag{71}
+\end{equation}
+
+with $a=\sqrt{2}$.
+
+Since $\delta$ only appear in $\delta$ function for line (67), we first integrate it with the 3rd function and then integrate the $q_{1}$ with the second $\delta$ function, we get
+
+\begin{equation}
+\frac{(-1/4)q_{3}^{2}g_{\mu\nu}}{((q_{3}+\sqrt{2}k_{1})^{2}-2M^{2})(q_{3}^{2}-M^{2})}.
+\tag{72}
+\end{equation}
+
+It combines with the fourth line (70)(also use $q_{3}$ as independent integrated momentum). The quadratic divergence is cancelled by means of symmetrical integration; then the linear one also zero under symmetrical integration; then the remained logarithmic(q_{3})-q_{2})\]
+
+It combines with the fourth line (70)(The quadratic divergence is cancelled by means of symmetrical integration; then the linear one also zero under symmetrical integration (67), we first integrate it with the 3rd function and then integrate the $q_{1}$ with the second $\delta$ function, we get
+
+\begin{equation}
+\frac{(-1/4)M^{4}^{2}g_{\mu\nu}}{((q_{3}+\sqrt{2}k_{1})^{2}-2M^{2})(q_{3}^{2}-M^{2})}
+\end{equation}
+
+The quadratic divergence is cancelled by means of symmetrical integration; fourth line (70)(also use $q_{3}$ as independent integrated momentum). The linear divergence is cancelled by means of symmetrical integration; then the remaining logarithmic term cancelling integration; then the remaining logarithmic term cancelling second line (68) to leave finite term
+
+\begin{equation}
+\frac{(-1/4)M^{4}g_{\mu\nu}}{((q_{3}+\sqrt{2}k_{1})^{2}-2M^{2})(q_{3}^{2}-M^{2})^{2}}
+\tag{73}
+\end{equation}
+
+For the remaining 3rd line (69) and 5th line (71), they are logarithmic, and the 3rd line (69) again need rescaled variable $q_{3}$ introduced. But now we need take $q_{1}$ as independent variable: In one word, this re-scaling converts the multiple to the shift, and cancels the divergence employing symmetrical integration. Rather, we can consider the re-introducing $q_{3}$ and the corresponding $\delta$ functions in above sections and those in this section before the dealing with the quadratic divergence cancellation as the the case of re-scaling factor $a=1$.
+
+Now we see that the total result on the terms proportional to $M_{Z}^{2}/M^{4}$ not only finite but simply zero. And the $M_{Z}^{2}/M^{2}$ terms they left after all the above cancellation are finite.","(−1/2)q2g 3 µν δ(P − q + q )δ(q − k − q /a)δ(q − (k + q )a) (67) (q2 − M2)(q2 − M2) 1 2 1 1 3 3 2 2 1 3 (1/2)M2g µν + δ(P − q + q )δ(q − k − q /a)δ(q − (k + q )a) (68) (q2 − M2)(q2 − M2) 1 2 1 1 3 3 2 2 1 3 (−1/2)M2g µν + δ(P − q + q )δ(k + k − q + q ) (69) (q2 − M2)(q2 − M2) 1 2 1 2 1 2 1 2 q q 3µ 3ν + δ(P − q + q )δ(q − k − q )δ(q − k − q ) (70) (q2 − M2)(q2 − M2) 1 2 1 1 3 3 2 2 1 3 q q 3µ 3ν + δ(P − q + q )δ(q − k − q )δ(q − k − q ), (71) (q2 − M2)(q2 − M2)(q2 − M2) 1 2 1 1 3 3 2 2 1 2 3 √ with a = 2. Since q only appear in δ function for the ﬁrst line (67), we ﬁrst integrate it with the 3rd 2 δ function, and then integrate the q with the second δ function, we get 1 (−1/4)q2g √ 3 µν . (72) ((q + 2k )2 − 2M2)(q2 − M2) 3 1 3 It combines with the fourth line (70)(also use q as independent integrated momentum). 3 The quadratic divergence is cancelled by means of symmetrical integration; then the linear divergence also zero under symmetrical integration; then the remained logarithmic term canceling second line (68) to leave ﬁnite term (−1/4)M4g µν √ . (73) ((q + 2k )2 − 2M2)(q2 − M2)2 3 1 3 For the remaining 3rd line (69) and 5th line (71), they are logarithmic, and the 3rd line (69) again need rescaled variable q introduced. But now we need take q as independent 3 1 variable: In one word, this re-scaling converts the multiple to the shift, and cancels the divergence employing symmetrical integration. Rather, we can consider the re-introducing q and the corresponding δ functions in above sections and those in this section before the 3 dealing with the quadratic divergence cancellation as the the case of re-scaling factor a = 1. Now we see that the total result on the terms proportional to M2/M4 not only ﬁnite but Z simply zero. And the M2/M2 terms they left after all the above cancellation are ﬁnite. Z 31 ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",57.2533033615,1165,False,False,0.9743589743589743,0.628175519630485,0.5878594249201278,0.42494226327944573,0.49329758713136734,433,313,
+nontext,White_Burnt__2p0pct__103.tar_1507.00767.gz_trgmc_10_ori,/kaggle/working/oprb_test/nontext/img/White_Burnt__2p0pct__103.tar_1507.00767.gz_trgmc_10_ori.jpg,/kaggle/working/oprb_test/nontext/gt/White_Burnt__2p0pct__103.tar_1507.00767.gz_trgmc_10_ori.txt,147487,White_Burnt,2p0pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"ing this algorithm in the Julia programming language is provided freely and is available for download from github at http://github.com/andyferris/sampling.
+The Ising model as a tensor network state
+
+The thermal states of classical statistical models can generally be written in a tensor product form. We specialize here to the case of 2-body Hamiltonians acting on a square lattice,
+
+where s = [s1, s2, . . . ] denotes a particular configuration. We wish to calculate the probability distribution
+
+which is zero unless i = j = k = . . . It is drawn as a simple dot in tensor network diagrams, like
+
+and the related partition function Z
+
+To simplify the notation, we write the 2-body transfer matrix,
+
+such that
+
+For the Ising model it is
+
+To express Z as a tensor network, it is convenient to introduce a generalized Kronecker-δ function (also called a 'copy tensor')","11 ing this algorithm in the Julia programming language is pro- vided freely and is available for download from github at http://github.com/andyferris/sampling. The Ising model as a tensor network state The thermal states of classical statistical models can gener- ically be written in a tensor product form. We specialize here to the case of 2-body Hamiltonians acting on a square lattice, (cid:88) H(s) = h(s , s ), (30) i j <i,j> where s = [s , s , . . . ] denotes a particular conﬁguration. FIG. 7: The partition function of a statistical system on an open 1 2 We wish to calculate the probability distribution square lattice with nearest-neighbour two-body interactions. − (cid:16) (cid:17) exp( H(s)/(cid:80)k T) p(s) = B which is zero unless i = j = k = . . . . It is drawn as a Z simple dot in tensor network diagrams, like exp (cid:81) h(s ,(cid:0)s )/k T (cid:1) <i,j> i j B = Z exp h(s , s )/k T = <i,j> i j B , (31) Z (37) and the related par(cid:88)tition(cid:89)function(cid:0) Z (cid:1) This lets us easily ‘stitch’ together the transfer matrices Z = exp h(si, sj)/kBT (32) onto whatever lattice we like. The partition function on a s <i,j> square lattice is shown in Fig. 7. To convert this to a stan- dard ‘vertex’ model, we make the following identiﬁcation To simplify the notation, we write the 2-body transfer ma- trix, (cid:0) (cid:1) T(s , s ) = exp h(s , s )/k T , (33) 1 2 i j B (38) such that (cid:88) (cid:89) which leads to the structure in Fig. 1 (a), given the appro- Z = T(si, sj). (34) priate modiﬁcations to the tensors on the edges and corners. s <i,j> Extra bonds can be ‘opened up’ at lattice sites for the purpose of measuring local observables, such as the magnetization in For the Ising(cid:20)model in Eq. (9), the transfer matr(cid:21)ix is the centre of the lattice. − · · exp(J/k T) exp( J/k T) T( , ) = − B B . (35) exp( J/k T) exp(J/k T) B B To express Z as a tensor network, it is convenient to intro- duce a generalized Kronecker-δ function (also called a ‘copy (39) tensor’) δ = δ δ . . . , (36) i,j,k,... i,j i,k ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",57.2533033615,191,False,False,0.7465123181953102,0.7333333333333333,0.9256756756756757,0.26862745098039215,0.41641337386018235,510,148,
+text,White_Burnt__2p0pct__102.tar_1705.05135.gz_disc-2scale_14_ori,/kaggle/working/oprb_test/text/img/White_Burnt__2p0pct__102.tar_1705.05135.gz_disc-2scale_14_ori.jpg,/kaggle/working/oprb_test/text/gt/White_Burnt__2p0pct__102.tar_1705.05135.gz_disc-2scale_14_ori.txt,148260,White_Burnt,2p0pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"Poincaré and Log-Sobolev Constants for Metastable Markov Chains
+
+15
+
+n ≥ n₀ ∨ n₁ there exists N₂ < ∞ such that for all N ≥ N₀(h) ∨ N₁(h) ∨ N₂ the random field Curie-Weiss model satisfies a Poincaré inequality with constant
+
+C_Pi = μ[Ș₁]μ[Ș₂] / (μ[M₂]) (1 + O(e⁻⁸βN))
+
+as well as a logarithmic Sobolev inequality with constant
+
+C_Lsi = C_Pi / (Λ(μ[Ș₁], μ[Ș₂])) (1 + O(e⁻⁸βN)).
+
+Let us highlight that this result is valid in the symmetric (F(m₁) = F(m₂)) as well asymmetric case (F(m₁) ≠ F(m₂)). Moreover, the capacities between pairs of metastable sets are calculated asymptotically with explicit error bounds in [12, 5, 11]. Hence, the right hand side of (1.25) and (1.26) can be made asymptotically explicit in terms of the free energy (1.23).
+
+Corollary 1.22. Suppose that the assumptions of Theorem 1.21 hold with ρ = e⁻⁸βN. Then, for any c₂ ∈ (0, min(c₁/2, F(m₂) - F(m₁))) it holds
+
+C_Pi = Eσ[τ_M₂] (1 + O(e⁻⁸βN)), ∀ σ ∈ M₂.
+
+In view of [5, Equation (3.16)], C⁻¹_ratio := μ[Ș₂] / μ[Ș₁] = O(e⁻⁸βN) for any δ ∈ (0, F(m₂) - F(m₁)). Thus, (1.27) immediate consequence of Corollary 1.15 and [6, Theorem 1.1].
+
+Finally, notice that sharp asymptotics of the mean hitting time including the prefactor has been established in [5].
+
+FUNCTIONAL INEQUALITIES
+
+The results in this section consider functional inequalities, which do not make any explicit reference to time. Therefore, the results hold in the more general setting of L as defined in (1.1) being the generator of a continuous time Markov chain on a countable state space Σ. This accounts to dropping the normalization condition ∑_y p(x, y) = 1 and assuming p(x, y) to be the elements of the symmetrical generator satisfying
+
+∀ x ≠ y : p(x, y) ≥ 0, ∀ x : 0 ≤ −p(x, x) < ∞ and ∑_y p(x, y) = 0.","POINCARÉ AND LOG-SOBOLEV CONSTANTS FOR METASTABLE MARKOV CHAINS 15 ≥ ∨ ∞ ≥ ∨ ∨ n n n there exists N < such that for all N N (h) N (h) N the random 0 1 2 0 1 2 ﬁeld Curie-Weiss model satisﬁes a Poincaré in(cid:128)equalit(cid:0)y with c(cid:1)o(cid:138)nstant (cid:83) (cid:83) µ[ ]µ[ ] − CPI = cap(1M , M2) 1 + O e c2βN (1.25) 1 2 as well as a logarithmic Sobolev inequality w(cid:128)ith con(cid:0)stant (cid:1)(cid:138) − CLSI = Λ(µ[(cid:83)C]P,Iµ[(cid:83) ]) 1 + O e c2βN . (1.26) 1 2 Let us highlight that this re(cid:54) sult is valid in the symmetric (F(m ) = F(m )) as 1 2 well asymmetric case (F(m ) = F(m )). Moreover, the capacities between pairs of 1 2 metastable sets are calculated asymptotically with explicit error bounds in [12, 5, 6, 11]. Hence, the right hand side of (1.25) and (1.26) can be made asymptotically explicit in terms of the free energy (1.23). − Corollary 1.22.∈Suppose{that the assum−ptions o}f Theorem 1.21 hold with (cid:37) = e c1βN. Then, for any c (0,min c /(cid:2)2, F((cid:3)m(cid:128) ) F(cid:0)(m ) )(cid:1)i(cid:138)t holds 2 1 2 1 − ∀ ∈ CPI = Eσ τM 1 + O e c2βN , σ M2. (1.27) 1 − (cid:83) (cid:83) − Pr∈oof. In view−of [5, Equation (3.16)], C 1 := µ[ ]/µ[ ] = O(e βδN) for any ratio 2 1 δ (0, F(m ) F(m )). Thus, (1.27) immediate consequence of Corollary 1.15 and 2 1 [6, Theorem 1.1] Finally, notice that sharp asymptotics of the mean hitting time including the pre- cise prefactor has been establish in [5]. 2. FUNCTIONAL INEQUALITIES The results in this section consider functional inequalities, which do not make any explicit reference to time. Therefore, the results hold in the more general set- (cid:80) ting of L as deﬁned in (1.1)(cid:83)being the generator of a continuous time Markov chain on a countable state space . This accounts to dropping the normalization condi- tion p(x, y) = 1 and assuming p(x, y) to be the element(cid:88)s of the inﬁnitesimal y generator satisfying ∀ (cid:54) ≥ ∀ ≤ − ∞ x = y : p(x, y) 0, x : 0 p(x, x) < and p(x, y) = 0. ∈(cid:83) y ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",25.877566395499343,598,False,False,0.2653256704980843,0.4401041666666667,0.7692307692307693,0.625,0.6896551724137931,384,312,
+nontext,White_Burnt__0p5pct__101.tar_1506.09095.gz_xsect_22_ori,/kaggle/working/oprb_test/nontext/img/White_Burnt__0p5pct__101.tar_1506.09095.gz_xsect_22_ori.jpg,/kaggle/working/oprb_test/nontext/gt/White_Burnt__0p5pct__101.tar_1506.09095.gz_xsect_22_ori.txt,148306,White_Burnt,0p5pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"Total cross section ratios
+
+Figure 11: Total cross section ratios for pPb and pO reactions, as well as for γ∗O and γ∗Au, with inter-nucleon of swing mechanism switched off as compared to on.
+
+pPb/pp total cross section ratios
+
+Figure 12: Left panel indicates the frame dependence of the normalised σtotpp/σtotpp total cross section ratios calculated in three different frames given by Yframe = (1 - Y)·yp + Y·yA, with Y = 0.5, 0.7, and 0.9, as a function of the centre-of-mass energy. We see that even these normalised ratios have a frame dependence of about 25%. The right panel, however, illustrates that most of the frame dependence enters through the frame dependence of the total pp cross section: if these values are correctly tuned to the measurements in the frame of the calculation, the results (with less than 1% error) become approximately frame independent.
+
+screening effects in interactions with nuclei are most sensitive to the cross section for individual NN collisions. Therefore, although the result depends on the frame used when the parameter values are fixed, as is shown in the left panel of figure 12, the result is insensitive to the frame if the parameters are tuned, in the same frame, to pp cross section data. This is illustrated on the right panel of figure 12, which shows σtotpp/σtotpp as function of the pp total cross section.
+
+This way the error due to the frame dependence is reduced to a level of about 1% or less, as illustrated in the right panel of figure 12, which negligible as compared to the 10 – 15% size of the dynamical swing effect that we explored in the previous sub-section.","ptoptσA/ bPtoptσ gniwtostσ/ gniwstoontσ ptoptσA/ bPtoptσ Total cross section ratios 1.25 pPb pO 1.20 γ*O (Q2=5GeV2) γ*Au (Q2=5GeV2) 1.15 1.10 1.05 1.00 0.95 10-1 1 10 s [TeV] NN Figure 11: Total cross section ratios for pPb and pO reactions, as well as for γ(cid:63)O and γ(cid:63)Au, with inter-nucleon of swing mechanism switched oﬀ as compared to on. pPb/pp total cross section ratios pPb/pp total cross section ratios 0.5 0.5 DIPSY (Y=0.5) DIPSY (Y=0.5) DIPSY (Y=0.7) DIPSY (Y=0.7) 0.4 DIPSY (Y=0.9) 0.4 DIPSY (Y=0.9) 0.3 0.3 0.2 0.2 0.1 0.1 0.0 0.0 10-1 1 10 102 sNN [TeV] σtpopt [mb] Figure 12: Left panel indicates the frame dependence of the normalised σpPb/Aσpp total cross − tot· tot · section ratios calculated in three diﬀerent frames,given by y = (1 Y ) y + Y y , with frame p A Y = 0.5, 0.7, and 0.9, as a function of the centre-of-mass energy. We see that even these normalised ratios have a frame dependence of about 25%. The right panel, however, illustrates that most of the frame dependence enters through the frame dependence of the total pp cross section: if these values are correctly tuned to the measurements in the frame of the calculation, the results (with less than 1% error) become approximately frame independent. screening eﬀects in interactions with nuclei are most sensitive to the cross section for the individual NN collisions. Therefore, although the result depends on the frame used when the parameter values are ﬁxed, as is shown in the left panel of ﬁgure 12, the result is insensitive to the frame if the parameters are tuned, in the same frame, to pp cross section data. This is illustrated on the right panel of ﬁgure 12, which shows σpPb/Aσpp as function tot tot of the pp total cross section. This way the error due to the frame dependence is reduced to a level of about 1% or less, as illustrated in the right panel of ﬁgure 12, which negligible as compared to the − 10 15% size of the dynamical swing eﬀect that we explored in the previous sub-section. – 22 – ##LTFigure## ##LTFigure## ##LTFigure## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",25.877566395499343,381,False,False,0.7176766768566805,0.6085672082717873,0.9640287769784173,0.39586410635155095,0.5612565445026177,677,278,
+nontext,Sim__110.tar_1606.03790.gz_The_super_spanning_connectivity_of_the_arrngement_graphs_11_ori,/kaggle/working/oprb_test/nontext/img/Sim__110.tar_1606.03790.gz_The_super_spanning_connectivity_of_the_arrngement_graphs_11_ori.jpg,/kaggle/working/oprb_test/nontext/gt/Sim__110.tar_1606.03790.gz_The_super_spanning_connectivity_of_the_arrngement_graphs_11_ori.txt,147973,Sim,N/A,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"Figure 15: Illustration for step 2 of case 2.2(b) in Lemma 3.1
+
+\begin{equation}
+M_{t}^{\prime}=\langle u,u^{s(\alpha,v_{k-2}^{\prime})},H_{k-2}^{\prime},(z^{(k-2)(n-k)})^{s(\beta,v_{k-2}^{\prime})},z^{(k-2)}v_{k-2}^{\prime},Q_{(k-2)(n-k)}^{\prime},v\rangle,
+\end{equation}
+
+\begin{equation}
+M_{t+1}^{\prime}=\langle u,u^{s(\alpha,v_{k-2}^{\prime})},H_{k-1}^{\prime},(z^{(k-1)(n-k)})^{s(\beta,v_{k-2}^{\prime})},z^{(k-1)}v_{k-2}^{\prime},Q_{(k-1)(n-k)}^{\prime},v\rangle,
+\end{equation}
+
+\begin{equation}
+M_{(k-2)(n-k)}^{\prime}=\langle u,P_{(k-2)(n-k)}^{\prime},y^{(k-2)(n-k)},y,z,v\rangle,
+\end{equation}
+
+\begin{equation}
+M_{(k-1)(n-k)}^{\prime}=\langle u,P_{(k-1)(n-k)}^{\prime},y^{(k-1)2}y_{k-2}^{\prime}-k,y^{(k-1)(n-k)}s(\alpha,u_{k-2}^{\prime}),H_{k-1}^{\prime},v^{s(\beta,u_{k-2}^{\prime})},v\rangle.
+\end{equation}
+
+Figure 16: Illustration for step 3 of case 2.2(b) in Lemma 3.1
+
+Case 2.3: $U\cap V=\emptyset$.
+
+Let $u=u_{1}u_{2}\cdots u_{k},v=v_{1}v_{2}\cdots v_{k},\langle n\rangle\backslash(U\cup V)=\{w_{1},w_{2},\cdots,w_{n-2k}\}$. Set $y=v_{1}v_{2}\cdots v_{k-1}u_{k}z=u_{1}u_{2}\cdots u_{k-1}v_{k}$. By induction, there exists an $(n-k)(k-1)^{*}$-container $\{F_{ij}:1\leq i\leq k-1,1\leq j\leq n-k\}$ of $A_{n,k}^{( Set $y=v_{1}v_{2}\cdots v_{k-1}u_{k}z=u_{1}u_{2}\cdots u_{k-1}v_{k}$. By induction, there exists an $(n-k)(k-1)^{*}$-container $\{F_{ij}:1\leq i\leq n-k-1,1\leq j\leq n-k\}$ of $A_{n,k}^{(k,v_{k})}$ joining $u$ to $y$ and an $(n-k)(k-1)^{*}$-container $\{Q_{ij}:1\leq i\leq n-k,1\leq j\leq n-k\}$ of $A_{n,k}^{(k,u_{k})}$ joining $z$ to $v$. We represent $P_{ij}$ as $\langle u,P_{ij}^{\prime},y^{j}y_{i}^{\prime},Q_{ij}^{\prime}\rangle$ as $\langle z,z^{ij},Q_{ij}^{\prime},v\rangle$ for $1\leq i\leq k-1,1\leq j\leq n-k$ where","Figure 15: Illustration for step 2 of case 2.2(b) in Lemma 3.1 (cid:48) (cid:104) (cid:48) (cid:48) − − (cid:48) − − (cid:48) (cid:105) M (cid:48) = u, us(α,vk−2), H − , (z(k 2)(n k))s(β,vk−2), z(k 2)(n k), Q − − , v , l k 2 (k 2)(n k) (cid:48) (cid:104) (cid:48) (cid:48) − − (cid:48) − − (cid:48) (cid:105) M (cid:48) = u, us(α,vk−1), H − , (z(k 1)(n k))s(β,vk−1), z(k 1)(n k), Q − − , v , l +1 k 1 (k 1)(n k) (cid:48)(cid:48) (cid:104) (cid:48) − − (cid:105) M − − = u, P − − , y(k 2)(n k), y, z, v , (k 2)(n k) (k 2)(n k) (cid:48)(cid:48) (cid:104) (cid:48) − − − − (cid:48) (cid:48) (cid:105) M(k−1)(n−k) = u, P(k−1)(n−k), y(k 1)(n k), (y(k 1)(n k))s(α,uk−2), Hk−1, vs(β,uk−2), v . Figure 16: Illustration for step 3 of case 2.2(b) in Lemma 3.1 ∩ ∅ Case 2.3 : U V = . · · · · · · (cid:104) (cid:105)\ ∪ { · · · } · · · Let u = u u u , v = v v v , n (U V ) = w , w , , w − . Set y = v v v − u , z = · · · 1 2 k 1 2 k − −1 ∗2 n 2{k ≤ ≤1 −2 k≤1 ≤k − u u u − v . By induction, there exists an (n k)(k 1) -container P : 1 i k 1, 1 j n 1 2 k 1 k ij } − − ∗ { ≤ ≤ − ≤ ≤ − } (k,u ) (k,v ) k of A k joining u to y and an (n k)(k 1) -container Q : 1 i n k, 1 j n k of A k n,k (cid:104) (cid:48) (cid:105) (cid:104) ij (cid:48) (cid:105) ≤ ≤ − ≤ ≤ n,−k joining z to v. We represent P as u, P , yij, y , Q as z, zij, Q , v for 1 i k 1, 1 j n k ij ij ij ij where 12 ##LTFigure## ##LTFigure##",42.021587450999505,904,False,False,0.9125090383224873,0.871866295264624,0.3898305084745763,0.12813370473537605,0.1928721174004193,359,118,
+text,Through_Dust__0p5pct__106.tar_1408.4889.gz_dwcrystal_13_ori,/kaggle/working/oprb_test/text/img/Through_Dust__0p5pct__106.tar_1408.4889.gz_dwcrystal_13_ori.jpg,/kaggle/working/oprb_test/text/gt/Through_Dust__0p5pct__106.tar_1408.4889.gz_dwcrystal_13_ori.txt,148029,Through_Dust,0p5pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"[19] M. Abramowitz and I. A. Stegun, Handbook of Mathematical Functions, National Bureau of Standards, 1964.
+
+[20] E. T. Whittaker and G. N. Watson, A Course of Modern Analysis, 4th edition (Cambridge University Press, Cambridge), 1927.
+
+[21] B. Sutherland, Phys. Rev. A 8, 2514 (1973).
+
+[22] P. Bruno, V. K. Dugaev, and M. Taillefumier, Phys. Rev. Lett. 93, 096806 (2004).
+
+[23] K. Y. Guslienko, G. R. Aranda, and J. M. Gonzalez, Phys. Rev. B 81, 014414 (2010).
+
+[24] W. Greiner and J. Reinhardt, Field Quantization, Springer-Verlag, 1996.
+
+[25] R. Verba, V. Tiberkevich, E. Bankowski, T. Meitzler, G. Melkov, and A. Slavin, Appl. Phys. Lett. 103, 082407 (2013).
+
+[26] I. Lisenskoy, V. Tyberkevych, A. Slavin, P. Bondarenko, B. A. Ivanov, E. Bankowski, T. Meitzler, and S. Nikitov, Phys. Rev. B 90, 104417 (2014).
+
+[27] W. Greiner and A. Schäfer, Quantum Chromodynamics, Springer-Verlag, Berlin Heidelberg, 1994; W. Greiner and B. Müller, Gauge Theory of Weak Interactions, Springer-Verlag, Berlin Heidelberg, 1994.
+
+[28] E. L. Albuquerque, P. Fulco, E. F. Sarmento and D. R. Tilley, Solid State Commun. 58, 41 (1986).
+
+[29] E. L. Albuquerque and M. G. Cottam, Phys. Rev. B 46, 14543 (1992).
+
+[30] J. Barnaś, Phys. Rev. B 45, 10427 (1992).
+
+[31] J. O. Vusser, L. Dobrzynski, B. Djafari-Rouhani, and H. Puszkarski, Phys. Rev. B 54, 1043 (1996).
+
+[32] X. Wang, G. Guo, Z. Li, D. Wang, Y. Nie, W. Rev. B 45, 10427 (19992).
+
+[31] J. O. Vasseur, L. Dobrzynski, B. Djafari-Rouhani, and H. Puszkarski, Phys. Rev. B 54, 1043 (1996).
+
+[32] X. Wang, G. Guo, Z. Li, D. Wang, Y. Nie, W. Tang, Europhys. Lett. 109, 37008 (2015).
+
+[33] K.-S. Lee, D.-S. Han, and S.-K. Kim, Phys. Rev. Lett. 102, 127202 (2009).
+
+[34] C. Kittel, Introduction to solid state physics (8th ed.), John Wiley & Sons Inc., 2005.
+
+[35] R. Hertel, W. Wulfhekel, and J. Kirschner, Phys. Rev. Lett. 93, 257202 (2004).","[15] H.-B. Braun, Phys. Rev. B 50, 16485 (1994). [16] V. V. Kruglyak, P. S. Keatley, and R. J. Hicken, J. R. Childress, and J. A. Katine, Phys. Rev. B 75, 024407 (2007). [17] F. Giesen, J. Podbielski, and D. Grundler, Phys. Rev. B 76, 014431 (2007). [18] D. Wang, X. Wang, and G. Guo, EuroPhys. Lett. 101, 27007 (2013). [19] M. Abramowitz and I. A. Stegun, Handbook of Mathematical Functions, National Bureau of Standards, 1964. [20] E. T. Whittaker and G. N. Watson, A Course of Modern Analysis, 4th edition (Cambridge University Press, Cambridge), 1927. [21] B. Sutherland, Phys. Rev. A 8, 2514 (1973). [22] P. Bruno, V. K. Dugaev, and M. Taillefumier, Phys. Rev. Lett. 93, 096806 (2004). [23] K. Y. Guslienko, G. R. Aranda, and J. M. Gonzalez, Phys. Rev. B 81, 014414 (2010). [24] W. Greiner and J. Reinhardt, Field Quantization, Springer-Verlag, 1996. [25] R. Verba, V. Tiberkevich, E. Bankowski, T. Meitzler, G. Melkov, and A. Slavin, Appl. Phys. Lett. 103, 082407 (2013). [26] I. Lisenkov, V. Tyberkevych, A. Slavin, P. Bondarenko, B. A. Ivanov, E. Bankowski, T. Meitzler, and S. Nikitov, Phys. Rev. B 90, 104417 (2014). [27] W. Greiner and A. Sch¨afer, Quantum Chromodynamics, Springer-Verlag, Berlin Heidel- berg, 1994; W. Greiner and B. Mu¨ller, Gauge Theory of Weak Interactions, Springer- Verlag, Berlin Heidelberg, 1994. [28] E. L. Albuquerque, P. Fulco, E. F. Sarmento and D. R. Tilley, Solid State Commun. 58, 41 (1986). [29] E. L. Albuquerque and M. G. Cottam, Phys. Rev. B 46, 14543 (1992). [30] J. Barna´s, Phys. Rev. B 45, 10427 (1992). 14",42.021587450999505,891,False,False,0.6121794871794872,0.6917293233082706,0.7028753993610224,0.8270676691729323,0.7599309153713298,266,313,
