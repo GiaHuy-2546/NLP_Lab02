@@ -2308,3 +2308,670 @@ Proof: We try the Ansatz:
 \[
 V(x, r) = e^{-r}F(x, b)
 \]","OPTIMAL DIVIDEND IN THE DUAL RISK MODEL 13 Figure 2. Illustration of the barrier strategy in dual risk model, the x axis denote the time evolution. The y axis consists of three components, the red line is the barrier b, the solid line is the sur- plus, the dashed line is the accumulated dividends. When the surplus is above the threshold, we pay the excess of the surplus. When the surplus is below the threshold, we pay no dividend.   Lemma 5.  − ≤ − K(es3x es4x) x b V (x, r) = e r − x b + F(b, b) x > b solves the HJB equation, where s , s are respectively positive and negative solutions of the equation: 3 4 − δ2 − − − δ2 cx2 + (m + λ βc)x β(m ) = 0 2 2 λ × 1 K = − − − β (cs3 + m δ22 )es3b (cs4 + m δ22 )es4b − λ × es3x es4x ≤ ≤ F(x, b) = − − − , 0 x b β (cs3 + m δ22 )es3b (cs4 + m δ22 )es4b − 1 s (cs + m δ2 ) b = − ln 4 4 − 2 s3 s4 s3(cs3 + m δ22 ) Proof. We try the Ansatz: − V (x, r) = e rF(x, b) (2.2.2) ##LTFigure## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",22.448829314500017,480,False,False,0.5091911764705882,0.5371900826446281,0.6175115207373272,0.5537190082644629,0.5838779956427016,242,217,
+text,Black_Ink__1p0pct__10.tar_1401.6323.gz_chibloop_12_ori,/kaggle/working/oprb_test/text/img/Black_Ink__1p0pct__10.tar_1401.6323.gz_chibloop_12_ori.jpg,/kaggle/working/oprb_test/text/gt/Black_Ink__1p0pct__10.tar_1401.6323.gz_chibloop_12_ori.txt,100172,Black_Ink,1p0pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"B_0(2) = B_0(4m_b^2, 0, 0) = 2 + \ln(\frac{\mu^2}{4m_b^2}) + i\pi \ , 
+
+B_0(3) = B_0(m_b^2, 0, m_b^2) = 2 + \ln(\frac{\mu^2}{m_b^2}) \ , 
+
+B_0(4) = B_0(m_b^2, m_b^2, m_b^2) = \ln(\frac{\mu^2}{m_b^2}) + 2 - \frac{\pi}{\sqrt{3}} \ , 
+
+B_0(5) = B_0(m_b^2, m_c^2, m_c^2) = 2 + \ln(\frac{\mu^2}{m_b^2}) - \sum_{i=1}^{2} 2x_i \ln(x_i) + i\pi \ , 
+
+B_0(6) = B_0(m_c^2, m_b^2, m_c^2) = 2 + \ln(\frac{\mu^2}{m_c^2}) - \sum_{i=1}^{2} (x_i \ln(\frac{x_i-1}{x_i}) - \ln(x_i-1)) \ , 
+
+B_0(7) = B_0(2m_b^2 + m_c^2, 0, m_c^2) = 2 + \ln(\frac{\mu^2}{m_c^2}) - \frac{2}{2+a} (\ln(2a) - i\pi) \ , 
+
+C_0(1) = C_0(m_b^2, m_c^2, m_c^2, m_b^2, m_b^2, m_c^2) \ , 
+
+C_0(2) = C_0(m_b^2, m_c^2, 2m_b^2 + m_c^2, m_c^2, m_c^2, 0) \ , 
+
+C_0(3) = C_0(4m_b^2, m_c^2, 2m_b^2 + m_c^2, 0, 0, m_c^2) \ , 
+
+C_0(4) = C_0(m_b^2, m_c^2, m_c^2, 0, 0, m_c^2) \ , 
+
+C_0(5) = C_0(m_b^2, m_c^2, m_c^2, m_c^2, m_c^2, m_b^2) \ , 
+
+C_0(6) = C_0(m_b^2, m_c^2, 2m_b^2 + m_c^2, 0, 0, m_c^2) \ , 
+
+C_0(7) = C_0(m_b^2, m_c^2, 2m_b^2 + m_c^2, 0, m_b^2, m_c^2) \ , 
+
+C_0(8) = C_0(m_c^2, 4m_b^2, 2m_b^2 + m_c^2, 0, m_b^2, m_c^2) \ . 
+
+In above expressions, the divergent parts of the A_0 and B_0 functions have been removed, the value of C_0 function was given in [14] and we rechecked it analytically. The numerical evaluation was performed by means of the software nPTools.","µ2 B (2) = B (4m2, 0, 0) = 2 + ln( ) + iπ , (A11) 0 0 b 4m2 b µ2 B (3) = B (m2, 0, m2) = 2 + ln( ) , (A12) 0 0 b b m2 b µ2 − √π B (4) = B (m2, m2, m2) = ln( ) + 2 , (A13) 0 0 b b b m2 (cid:88) 3 b µ2 − 2 B (5) = B (m2, m2, m2) = 2 + ln( ) 2x ln(x ) + iπ , (A14) 0 0 b c c m2 i i (cid:88)b i=1 − µ2 − 2 x 1 − − B (6) = B (m2, m2, m2) = 2 + ln( ) (x ln( i ) ln(x 1)) , (A15) 0 0 c b c m2 i x i c i=1 i µ2 − 2 − B (7) = B (2m2 + m2, 0, m2) = 2 + ln( ) (ln(2a) iπ) , (A16) 0 0 b c c m2 2 + a c C (1) = C (m2, m2, m2, m2, m2, m2) , (A17) 0 0 b c c b b c C (2) = C (m2, m2, 2m2 + m2, m2, m2, 0) , (A18) 0 0 b c b c c c C (3) = C (4m2, m2, 2m2 + m2, 0, 0, m2) , (A19) 0 0 b c b c c C (4) = C (m2, m2, m2, 0, 0, m2) , (A20) 0 0 b c c c C (5) = C (m2, m2, m2, m2, m2, m2) , (A21) 0 0 b c c c c b C (6) = C (m2, m2, 2m2 + m2, 0, 0, m2) , (A22) 0 0 b c b c c C (7) = C (m2, m2, 2m2 + m2, 0, m2, m2) , (A23) 0 0 b c b c b c C (8) = C (m2, 4m2, 2m2 + m2, 0, m2, m2) . (A24) 0 0 c c b c c c In above expressions, the divergent parts of the A and B functions have been 0 0 removed, the value of C function was given in [? ] and we rechecked it analytically. 0 The numerical evaluation was performed by means of the software LoopTools. 13 ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",36.51160103899997,795,False,False,0.5848348348348348,0.766497461928934,0.4657534246575342,0.25888324873096447,0.33278955954323003,394,219,
+text,White_Burnt__2p0pct__102.tar_1705.05192.gz_SWKT_6_ori,/kaggle/working/oprb_test/text/img/White_Burnt__2p0pct__102.tar_1705.05192.gz_SWKT_6_ori.jpg,/kaggle/working/oprb_test/text/gt/White_Burnt__2p0pct__102.tar_1705.05192.gz_SWKT_6_ori.txt,100459,White_Burnt,2p0pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"by the assignment:
+( A B A' B' ) ( A A' ∨θ B B' )
+This is why we call it (simplicial) sum functor. Precomposing the projection functor
+Cospan(C.) → C × C.
+(A → C ← B) → (A, B)
+with
+functor, one can further extend it to the simplicial exact functor below
+Cospan(C.) → Cospan(C.)
+(A → C ← B) → (A → A ∨θ B → B).
+This extension comes with a simplicial natural transformation
+φ : θ → id,
+that encodes the unique morphism from A ∨θ B to C, meaning
+( A C B ) ( A A ∨θ B C B )
+The point is that once the choices of categorical sums are compatible, all these induced functors and natural transformations are automatically well-defined (compatible with the simplicial structure). For this reason, we use the same notation θ for all these extensions of the (simplicial) sum functor.
+
+With this definition, the following can be readily derived from Proposition 1.3.2 in [19].
+
+Corollary 1.5. (i) Given C, a simplicial Waldhausen category equipped with a sum functor θ, then the following simplicial exact functors
+E(C.) → C.
+(A → C → B) → C
+→ A ∨θ B.
+induce two homotopic maps
+t : |wS.E(C.)| → |wSC|.
+s ∨θ q : |wS.E(C.)| → |wSC|.
+(ii) Let the sequence
+F′ → F → F″","by the assignment: ∨ A B A A θ B B ( ) (cid:55)−→ ( ) (cid:48) , (cid:48) (cid:48) (cid:48) ∨ (cid:48) (cid:48) A B A A θ B B This is why we call it (simplicial) sum functor. Precomposing the projection functor (C ) → C × C Cospan · · · ( → ← ) (cid:55)−→ ( ) A C B A, B with the sum functor, one can further extend it to the simplicial exact functor below (C ) → (C ) Cospan · Cospan · ( → ← ) (cid:55)−→ ( → ∨ ← ) A C B A A θ B B . This extension comes with a simplicial natural transformation (cid:55)→ φ· : θ· id, ∨ that encodes the unique morphism from A θ B to C, meaning ∨ A θ B ( → ← ) (cid:55)−→ ( ) φ· : A C B A B (5) C The point here is that, once the choices of categorical sums are compatible, all these induced functors and natural transformations are automatically well-deﬁned (compatible with the simplicial structure). For this reason, we use the same notation θ· for all these extensions of the (simplicial) sum functor. With this deﬁnition, the following can be readily derived from Proposition 1 3 2 in [19]. . . C Corollary 1.5. (i) Given · a simplicial Waldhausen category equipped with a sum functor θ·, then the following simplicial exact functors (C ) → C E · · ( → → ) (cid:55)→ A C B C (cid:55)→ ∨ A θ B. induce two homotopic maps | (C )| → | C | t : wS·E · wS· · ; ∨ | (C )| → | C | s θ q : wS·E · wS· · . (ii) Let the sequence F (cid:48) → F → F (cid:48)(cid:48) · · · 7 ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",36.51160103899997,361,False,False,0.31369953673064194,0.4813664596273292,0.8157894736842105,0.577639751552795,0.6763636363636364,322,228,
+nontext,Black_Ink__0p5pct__1.tar_1501.00467.gz_MultiTranslativePackingOfTriangles_5_ori,/kaggle/working/oprb_test/nontext/img/Black_Ink__0p5pct__1.tar_1501.00467.gz_MultiTranslativePackingOfTriangles_5_ori.jpg,/kaggle/working/oprb_test/nontext/gt/Black_Ink__0p5pct__1.tar_1501.00467.gz_MultiTranslativePackingOfTriangles_5_ori.txt,101020,Black_Ink,0p5pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"Fig. 4: An example for 2-fold shadow cell
+
+Fig. 5: A counter example
+
+contrast, the shape of stair polygons is much more simple. Therefore, when we study a k-fold translative packing of a triangle, it seems that using the concept of stair polygons is better than using the concept of shadow cells.
+
+2 Normal k-Fold Translative Packing
+
+Let D be a connected subset of R^2 and K = {K_1, K_2, . . .} a family of convex disks. Suppose that K is a k-fold packing of D. We say that K is normal provided K_i ≠ K_j for all i ≠ j. When K is normal and K_i are translates of a fixed convex disk K, the corresponding family is called a normal k-fold translative packing of D with K. Let M(K, k, l) be the maximum number of convex disks in a normal k-fold translative packing of I^2 with K. Then, we","v = (0,−1) Ki Si Fig. 4: An example for 2-fold shadow cell v q K D 1 K 2 K 3 Fig. 5: A counter example contrast, the shape of stair polygons is much more simple. Therefore, when we study a k-fold translative packing of a triangle, it seems that using the concept of stair polygons is better than using the concept of shadow cells. 2 Normal k-Fold Translative Packing R Let D be a connected subset of 2 and K = {K , K , . . .} a family of convex 1 2 disks. Suppose that K is a k-fold packing of D. We say that K is normal provided K (cid:54)= K for all i (cid:54)= j. Wh(cid:102)en K is normal and K are translates i j i of a ﬁxed convex disk K, the corresponding family is called a normal k-fold translative packing of D with K. Let M(K, k, l) be the maximum number of convex disks in a normal k-fold translative packing of lI2 with K. Then, we 6 ##LTFigure## ##LTFigure## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",17.133551007999927,206,False,False,0.2609542356377799,0.2552083333333333,0.934640522875817,0.7447916666666666,0.8289855072463768,192,153,
+text,Through_Stamp__110.tar_1804.08111.gz_RCregular-arXiv-2018-04-20_49_ori,/kaggle/working/oprb_test/text/img/Through_Stamp__110.tar_1804.08111.gz_RCregular-arXiv-2018-04-20_49_ori.jpg,/kaggle/working/oprb_test/text/gt/Through_Stamp__110.tar_1804.08111.gz_RCregular-arXiv-2018-04-20_49_ori.txt,101913,Through_Stamp,N/A,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"[22] A. Sinclair, P. Srivastava, and M. Thurley. Approximation algorithms for two-state antiferromagnetic spin systems on bounded degree graphs. Journal of Statistical Physics, 155(4):666–686, 2014.
+
+[23] A. Sinclair, P. Srivastava, and Y. Yin. Spatial mixing and approximation algorithms for graphs with bounded connective constant. In 54th Annual IEEE Symposium on Foundations of Computer Science, FOCS 2013, pages 300–309, 2013.
+
+[24] L. E. Thomas. Bound on the mass gap for finite volume stochastic Ising models at low temperature. Communications in Mathematical Physics, 126(1):1–11, 1989.
+
+[25] D. Weitz. Counting independent sets up to the tree threshold. In Proceedings of the 38th Annual ACM Symposium on Theory of Computing (STOC), pages 140–149, 2006.
+
+[26] Y. Yin and C. Zhang. Sampling in Potts model on sparse random graphs. In Approximation, Randomization, and Combinatorial Optimization. Algorithms and Techniques, APPROX/RANDOM 2016, pages 47:1–47:22, 2016.
+
+[27] J. Zhang, H. Liang, and F. Bai. Approximating partition functions of the two-state spin system. Information Processing Letters, 111(14):702 – 710, 2011.","[22] A. Sinclair, P. Srivastava, and M. Thurley. Approximation algorithms for two-state anti- ferromagnetic spin systems on bounded degree graphs. Journal of Statistical Physics, 155(4):666– 686, 2014. [23] A. Sinclair, P. Srivastava, and Y. Yin. Spatial mixing and approximation algorithms for graphs with bounded connective constant. In 54th Annual IEEE Symposium on Foundations of Computer Science, FOCS 2013, pages 300–309, 2013. [24] L. E. Thomas. Bound on the mass gap for ﬁnite volume stochastic Ising models at low temperature. Communications in Mathematical Physics, 126(1):1–11, 1989. [25] D. Weitz. Counting independent sets up to the tree threshold. In Proceedings of the 38th Annual ACM Symposium on Theory of Computing (STOC), pages 140–149, 2006. [26] Y. Yin and C. Zhang. Sampling in Potts model on sparse random graphs. In Approximation, Ran- domization, and Combinatorial Optimization. Algorithms and Techniques, APPROX/RANDOM 2016, pages 47:1–47:22, 2016. [27] J. Zhang, H. Liang, and F. Bai. Approximating partition functions of the two-state spin system. Information Processing Letters, 111(14):702 – 710, 2011. 49",17.133551007999927,362,False,False,0.007042253521126761,0.04242424242424243,0.9813664596273292,0.9575757575757575,0.9693251533742331,165,161,
+nontext,Sim__110.tar_1705.08198.gz_ms_7_ori,/kaggle/working/oprb_test/nontext/img/Sim__110.tar_1705.08198.gz_ms_7_ori.jpg,/kaggle/working/oprb_test/nontext/gt/Sim__110.tar_1705.08198.gz_ms_7_ori.txt,102060,Sim,N/A,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"- 8 -
+AIA-131Å
+03:37:33 UT
+AIA-131Å
+03:41:33 UT
+Magnetic Flux Rope
+Coronal Mass Ejection
+2013-05-22 12:45 UT
+13:36 UT
+(a)
+(b)","– 8 – Fig. 2.— (a) AIA 131 ˚A images showing the pre-existence (left) and eruption (right) of a hot channel-like MFR (from Zhang et al. 2012; Cheng et al. 2013a). (b) Transformation of a hot channel-like MFR, as seen in the AIA 131 ˚A passband (left), to the CME imaged by the LASCO C2 white-light coronagraph (right). ##LTFigure## ##LTFigure##",13.981161615000019,80,False,False,0.8343023255813954,0.9666666666666667,0.13636363636363635,0.05,0.07317073170731708,60,22,
+nontext,Through_Dust__0p5pct__106.tar_1705.06542.gz_hep-th_14_ori,/kaggle/working/oprb_test/nontext/img/Through_Dust__0p5pct__106.tar_1705.06542.gz_hep-th_14_ori.jpg,/kaggle/working/oprb_test/nontext/gt/Through_Dust__0p5pct__106.tar_1705.06542.gz_hep-th_14_ori.txt,102131,Through_Dust,0p5pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"z± = −1 ± √(1 − g²) / g,
+
+and the values of the potential at z = z± and z = −1 are found to be
+
+Φ(z±) = −Sinst(g), Φ(−1) = 0.
+
+Note that the potential is constant along the unit circle
+
+Φ(z) = 0 for |z| = 1,
+
+and this is higher than the potential at z = z± (4.8).5 It is tempting to identify the one-instanton correction O(e−NSinst(g)) as the effect of eigenvalue tunneling from z = z− to z = −1. However, it is not clear to us whether the eigenvalue distribution along the contour Φ(z) = −Sinst(g) is realized as a complex saddle of the GWW matrix integral.6 It would be very interesting to clarify this point further.
+
+Figure 8: Effective potential Φ(z) along the negative real z-axis for g = 0.7.
+
+5 This is different from the claim in [11]. In our notation, eq.(89) in [11] reads Φ(z±) = +δinst(g), but we believe that eq.(89) in [11] has a sign error.
+6 We would like to thank P. Buividovich, G. Dunne, and S. Valgushev for discussion on this point.","(cid:112) − ± − 1 1 g2 z± = , (4.7) g − and the values of the potential at z = z± and z = 1 are found to be − − Φ(z±) = S (g), Φ( 1) = 0. (4.8) inst Note that the potential is constant along the unit circle | | Φ(z) = 0 for z = 1, (4.9) and this is higher than the potential at z = z± (4.8).5 It is tempting to identify the O − one-instanton correction (e NSinst(g)) as the eﬀect of eigenvalue tunneling from z = z− to − z = 1. However, it is not clear to us whether the eigenvalue distribution along the contour − Φ(z) = S (g) is realized as a complex saddle of the GWW matrix integral.6 It would be inst very interesting to clarify this point further. Φ 0.2 0.1 Re(z) -5 -4 -3 -2 -1 -0.1 -0.2 Figure 8: Eﬀective potential Φ(z) along the negative real z-axis for g = 0.7. 5This is diﬀerent from the claim in [11]. In our notation, eq.(89) in [11] reads Φ(z±) = +S (g), but we inst believe that eq.(89) in [11] has a sign error. 6We would like to thank P. Buividovich, G. Dunne, and S. Valgushev for discussion on this point. – 14 – ##LTFigure## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",13.981161615000019,300,False,False,0.45187001839362356,0.4065934065934066,0.9081081081081082,0.6153846153846154,0.7336244541484717,273,185,
+nontext,Through_Dust__1p0pct__107.tar_1507.03041.gz_LengthSpectrum_7_ori,/kaggle/working/oprb_test/nontext/img/Through_Dust__1p0pct__107.tar_1507.03041.gz_LengthSpectrum_7_ori.jpg,/kaggle/working/oprb_test/nontext/gt/Through_Dust__1p0pct__107.tar_1507.03041.gz_LengthSpectrum_7_ori.txt,102918,Through_Dust,1p0pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"DAVID KLAPHECK AND MICHAEL VANVALKENBURGH
+
+Figure 1. Case 1b.
+
+Figure 2. Case 2.
+
+Figure 3. ξ₁ = 0.1, ξ₂ = 0.2.
+
+Figure 4. ξ₁ = 0.1, ξ₂ = -0.2.
+
+Since in this case θ₀ is not constant, its period is
+Period(θ₀) = 2 ∫ₐᵇ dθ₀ / √[2(H − U)]
+           = 2 ∫ₐᵇ dθ₀ / √[2H − (cotθ₀ξ₁ − tanθ₀ξ₂)²]
+
+Here a and b are the “turning points,” where the kinetic energy is zero.
+
+Fortunately it is possible to evaluate this integral using freshman calculus. Substituting
+x = cos²θ₀,
+    0 < θ₀ < π/2,
+
+we get
+Period(θ₀) = ∫cos²(a) dx / √[−2H − (ξ₁ + ξ₂)²]x² + 2(H + ξ₁ξ₂ + ξ₂²)x − ξ₂²","8 DAVID KLAPHECK AND MICHAEL VANVALKENBURGH Figure 1. Case 1b. Figure 2. Case 2. − Figure 3. ξ = 0.1, ξ = 0.2. Figure 4. ξ = 0.1, ξ = 0.2. 1 2 1 2 (cid:90) Since in this case θ is not co(cid:112)nstant, its period is 0 (cid:90) b dθ 0 Period(θ ) = 2 − 0 (cid:112)2(H U) a b dθ 0 = 2 − − . 2H (cotθ ξ tanθ ξ )2 a 0 1 0 2 Here a and b are the “turning points,” where the kinetic energy is zero. Fortunately it is possible to evaluate this integral using freshman calculus. Sub- stituting (cid:90) x = cos2θ0 , 0 < θ0 < π/2, we get (cid:112) cos2(a) dx Period(θ ) = − − − . 0 [ 2H (ξ + ξ )2]x2 + 2(H + ξ ξ + ξ2)x ξ2 cos2(b) 1 2 1 2 2 2 ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",19.9473643849999,261,False,False,0.7317073170731707,0.6907630522088354,0.7433628318584071,0.3373493975903614,0.4640883977900553,249,113,
+text,White_Whitener__0p5pct__104.tar_1408.3780.gz_rough_general_arxiv_99_ori,/kaggle/working/oprb_test/text/img/White_Whitener__0p5pct__104.tar_1408.3780.gz_rough_general_arxiv_99_ori.jpg,/kaggle/working/oprb_test/text/gt/White_Whitener__0p5pct__104.tar_1408.3780.gz_rough_general_arxiv_99_ori.txt,103048,White_Whitener,0p5pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"Lemma 10.12. For scalar functions f, with 2 < q < ∞, there holds
+
+||f||L∞q ≤ ||μ1−1/2Eμf||L2q L2q
+
+Proof. We recall the Littlewood-Paley inequality for smooth functions f for 1 < q' < ∞
+
+(10.66)
+
+||f||L∞q' ≈ ||(Eμf)||L2q ||L∞q'.
+
+Using (10.66), (5.36), the finite band inequality and the Minkowski inequality, we can infer
+
+||f||L∞q ≈ ||(Eμf)||L2q ||L∞q' ≤ ||μ1−1/2Eμf||L2q L2q
+
+as desired.
+
+Applying the Littlewood-Paley projections Pt in R3 with ∑tPt = Id, and using the finite band property, we can derive for scalar function f and μ > 1 that
+
+(10.67)
+
+μ′||Eμf||L2q L2q ≤ (∑ℓ>μ(μ/ℓ)ε + ∑1<ℓ≤μ(ℓ/μ)1−ε)(ℓεPtf||L2(Σ0) + μ−1+ε||f||L2(Σ0)),
+
+Lemma 10.13. For μ > 1 and ℓ > 1, there holds with ε > 0 sufficiently close to 0,
+
+μ′||Pμ∇Pℓ2f||L2q ≤ min((μ/ℓ)ε, (ℓ/μ)2−εℓεℓεℓεℓεℓεℓεℓεℓεℓεℓεℓεℓεℓεℓεℓεℓεℓεℓεℓεℓεℓεℓεℓεℓεℓεℓεℓεℓεℓεℓεℓεℓεℓε","100 QIAN WANG ∞ Lemma 10.12. For scalar functions f, with 2 < q < , there holds (cid:107) (cid:107) (cid:46) (cid:107) − (cid:107) f Lqω µ1 q2 E/µf lµ2L2ω (cid:48) ∞ Proof. We recall the Littlewood-Paley inequality for smooth functions f for 1 < q < (cid:107) (cid:107) ≈ (cid:107) (cid:107) (10.66) f (cid:48) (E/ f) (cid:48). Lqω µ lµ2 Lqω Using (10.66), (5.36), the ﬁnite band inequality and the Minkowski inequality, we can infer (cid:107) (cid:107) ≈ (cid:107) (cid:107) (cid:46) (cid:107) − (cid:107) f Lqω (E/µf)lµ2 Lqω µ1 q2 E/µf(cid:80)lµ2L2ω (cid:3) as desired. R Applying the Littlewood-Paley projections P in 3 with P = Id, and using the ﬁnite  (cid:96)  (cid:96) (cid:96) band property, we can derive f(cid:88)or s(cid:16)cal(cid:17)ar func(cid:88)tion(cid:18)f a(cid:19)nd µ > 1 that   − (cid:107) (cid:107) ≤ µ (cid:15) (cid:96) 1 (cid:15) (cid:107) (cid:107) − (cid:107) (cid:107) (10.67) µ(cid:15) E/ f + (cid:96)(cid:15)P f + µ 1+(cid:15) f . µ L2vL2x (cid:96) ≤ µ (cid:96) L2(Σ0) L2(Σ0) (cid:96)>µ 1<(cid:96) µ (cid:32)(cid:16) (cid:17) (cid:18) (cid:19) (cid:33) Lemma 10.13. For µ > 1 and (cid:96) > 1, there holds with c > 0 suﬃciently close to 0, − (cid:107) ∇ (cid:107) (cid:46) µ (cid:15) (cid:96) 2 (cid:15) (cid:107) ∇ (cid:107) − − (cid:107)∇ (cid:107) µ(cid:15) P/µ / P/2(cid:96)f L2ω min (cid:96) , µ (cid:96)(cid:15) / P/(cid:96)f L2ω + µ12 p2+c(cid:96) c / f L2ω. Proof. If µ < (cid:96), using (10.61) (cid:107) ∇ (cid:107) (cid:46) µ (cid:107) ∇ (cid:107) (cid:46) µ (cid:107) ∇ (cid:107) (10.68) µ(cid:15) P/ / P/2f ( )(cid:15) (cid:96)(cid:15) / P/2f ( )(cid:15) (cid:96)(cid:15) / P/ f . µ (cid:96) L2ω (cid:96) (cid:96) L2ω (cid:96) (cid:96) L2ω In the case that µ > (cid:96), by (10.55) we have (cid:107)µ(cid:15)P/ ∇/ P/2f(cid:107) (cid:46) (cid:107)µ(cid:15)−2v2∆/ P˜/ ∇/ P/2f(cid:107) µ (cid:96) L2ω µ (cid:96) L2ω (10.69) (cid:46) v2(cid:107)µ(cid:15)−2P˜/ [∆/ , ∇/ ]P/2f(cid:107) + v2(cid:107)µ(cid:15)−2P˜/ ∇/ ∆/ P/2f(cid:107) µ (cid:96) L2ω µ (cid:96) L2ω | − | ≤ By using (10.39) and a 1 1, 2 (cid:13) (cid:18)(cid:18) (cid:19) (cid:19)(cid:13) Iµ := µ(cid:15)−2v2(cid:13)(cid:13)(cid:13)(cid:107)P˜/µ[∆/ , ∇/ ]P/2(cid:96)f(cid:107)L2ω (cid:13)(cid:13)(cid:13) (10.70) (cid:46) µ(cid:15)−2v2 P˜/ K − 1 ∇/ P/2f + µ(cid:15)−2(cid:107)P˜/ ∇/ P/2f(cid:107) . µ a2v2 (cid:96) µ (cid:96) L2ω L2 ω ∇ In view of K = 1 + Kˇ + / π from (10.51), we will show a2v2 ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",19.9473643849999,424,False,True,0.7577299412915851,0.7830423940149626,0.7580645161290323,0.2344139650872818,0.3580952380952381,401,124,
+text,White_Burnt__0p5pct__101.tar_1506.09009.gz_paper_8_ori,/kaggle/working/oprb_test/text/img/White_Burnt__0p5pct__101.tar_1506.09009.gz_paper_8_ori.jpg,/kaggle/working/oprb_test/text/gt/White_Burnt__0p5pct__101.tar_1506.09009.gz_paper_8_ori.txt,102177,White_Burnt,0p5pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"We define the extinguished power $P_e$ to be the total power lost from the incident field due to absorption and scattering:
+
+\[ P_e(\omega) = P_a(\omega) + P_s(\omega) \]
+
+It follows from (34) and (36) that the extinguished power is given by
+
+\[ P_e(\omega) = \frac{ck(\omega)}{2\pi^2} \int_V \text{Im}(\mathbf{E}_{inc}^*(\mathbf{r}',\omega) \cdot \mathbf{P}(\mathbf{r}',\omega)) d^3r' \]
+
+We note that if either Eqs. (15) or (16) for the polarization is inserted into the above expression, we see that the power extinguished from the incident field is due to interference between the incident field and the total field within the volume of the scatterer.
+
+We can now rewrite (38) in terms of the scattering amplitude, provided that the incident field is a plane wave of the form
+
+\[ \mathbf{E}_{inc}(\mathbf{r},\omega) = \mathbf{E}_0(\omega) e^{ik(\omega)\hat{\mathbf{s}}\cdot\mathbf{r}} \]
+
+where $\hat{\mathbf{s}}$ is the direction of propagation. Upon comparing (38) and (23), we obtain the optical theorem
+
+\[ P_e(\omega) = \frac{c}{2\pi^2 k(\omega)} \text{Im}\mathbf{A}(\hat{\mathbf{s}},\omega) \cdot \mathbf{E}_0^*(\omega) \]
+
+Using this result, we see that the time-averaged extinguished power is given by
+
+\[ \bar{P}_e = \int_0^\infty P_e(\omega) d\omega = \frac{c}{2\pi^2} \int_0^\infty \frac{1}{k(\omega)} \text{Im}\mathbf{A}(\hat{\mathbf{s}},\omega) \cdot \mathbf{E}_0^*(\omega) d\omega \]","We deﬁne the extinguished power P to be the total power lost from the incident ﬁeld e due to absorption and scattering: P (ω) = P (ω) + P (ω) . (37) e a s It follows from (34) and (36) that the extinguished power is given by (cid:90) ck(ω) ∗ (cid:48) · (cid:48) (cid:48) P (ω) = Im(E (r , ω) P(r , ω))d3r . (38) e 2π2 inc V We note that if either Eqs. (15) or (16) for the polarization is inserted into the above expression, we see that the power extinguished from the incident ﬁeld is due to interference between the incident ﬁeld and the total ﬁeld within the volume of the scatterer. We can now rewrite (38) in terms of the scattering amplitude, provided that the incident ﬁeld is a plane wave of the form · E (r, ω) = E (ω)eik(ω)ˆs r , (39) inc 0 where ˆs is the direction of propagation. Upon comparing (38) and (23), we obtain the optical theorem c · ∗ P (ω) = ImA(ˆs, ω) E (ω) . (40) e 2π2k(ω) 0 Using this result, we see that the time-averaged extinguished power is given by (cid:90) (cid:90) ∞ ∞ c 1 · ∗ P¯ = P (ω)dω = ImA(ˆs, ω) E (ω)dω . (41) e e 2π2 k(ω) 0 0 0 9 ##LTLine## ##LTLine## ##LTLine## ##LTLine##",42.76976366949998,474,False,False,0.47555555555555556,0.4017467248908297,0.7666666666666667,0.6026200873362445,0.6748166259168704,229,180,
+text,White_Burnt__1p0pct__102.tar_1408.2666.gz_rel_Landau_damping_v2_42_ori,/kaggle/working/oprb_test/text/img/White_Burnt__1p0pct__102.tar_1408.2666.gz_rel_Landau_damping_v2_42_ori.jpg,/kaggle/working/oprb_test/text/gt/White_Burnt__1p0pct__102.tar_1408.2666.gz_rel_Landau_damping_v2_42_ori.txt,102660,White_Burnt,1p0pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"8.1.1 Reaction Term
+
+We would like to prove an estimate of the form
+
+$\|AR\|_{L_x^2 L_t^2(I)}^2 \leq K \epsilon^3 \|A\widehat{\mu}\|_{L_x^2 L_t^2(I)}^2,$
+
+for some constant $K$. We can then absorb this term into the left-hand side of (8.5). It will be of utmost importance to keep track of the parameters $K$ depends on! Inserting our assumption on $\widehat{W}$ yields
+
+$\begin{aligned} \|AR\|_{L_x^2 L_t^2(I)}^2 &\leq \left(\frac{2\pi C_W}{L}\right)^2 \sum_{k \neq 0} \int_0^T \left[ A\left(t,k,\frac{kt}{L}\right) \int_0^t \sum_{\ell \neq 0} \sum_{N \geq 8} \frac{|k|(t-\tau)}{|\ell|^{\gamma}} |\widehat{\rho}(\tau,\ell)_N| \right. \\ &\quad \cdot \left. \alpha \Phi\left(\tau,k-\ell,\frac{kt-\ell\tau}{L}\right) < N/8 \right] \left|d\tau\right|^2 dt \\ &+ 2\pi \left(\frac{C_W}{L}\right)^2 \sum_{k \neq 0} \int_0^T \left[ A\left(t,k,\frac{kt}{L}\right) \int_0^t \sum_{\ell \neq 0} \sum_{N \geq 8} \frac{(t-\tau)}{|\ell|^{\gamma}} |\widehat{\rho}(\tau,\ell)_N| \right. \\ &\quad \cdot \left. k \cdot \nabla_2 v \alpha \Phi\left(\tau,k-\ell,\frac{kt-\ell\tau}{L}\right) < N/8 \right] \left|d\tau\right|^2 dt \\ &\leq \leftarrow \right. \\ &\quad \cdot \sum_{|m| \leq 2} \left|v^m \alpha \Phi\left(\tau,k-\ell,\frac{kt-\ell\tau}{L}\right)\right|^{2} d\tau \right]^2 dt, \end{aligned}$
+
+where $m$ runs over the set of multi-indices in $\mathbb{N}^3$ of order not more than two. Our frequency localizations imply the following controls:
+
+$\begin{aligned} \frac{N}{2} &\leq |\ell| + |\ell\tau/L| \leq \frac{3N}{2}, \\ |k-\ell| + |(kt-\ell\tau)/L| &\leq \frac{3N}{2}, \\ \frac{13}{16} &\leq \frac{|k| + |kt/L|}{|\ell| + |\ell\tau/L|} \leq \frac{19}{16}. \end{aligned}$
+
+Using these controls and Lemma 4.2[item iii], we can make the following estimate:
+
+$\begin{aligned} A\left(t,k,\frac{kt}{L}\right) &= e^{(\lambda(t)-\lambda(\tau))(k,kt/L)^{\varphi}} A\left(\tau,k,\frac{kt}{L}\right) \\ &\leq c_1 e^{(\lambda(t)-\lambda(\tau))(k,kt/L)^{\varphi}} e^{c_2 \lambda(\tau)(k-\ell,(kt-\ell\tau)/L)^{\varphi}} A\left(\tau,\ell,\frac{lt}{L}\right), \end{aligned}$","8.1.1 Reaction Term We would like to prove an estimate of the form (cid:98) (cid:107) (cid:107) ≤ (cid:107) (cid:107) AR 2 K(cid:15)2 Aρ 2 , L2L2(I) L2L2(I) k t k t for some consta(cid:99)nt K. We can then absorb this term into the left-hand side of (8.5). It will be of utmost importance to keep track of the parameters K depends on! Inserting our assumption on W (cid:18)yields (cid:19) (cid:90) (cid:34) (cid:18) (cid:19) (cid:90) (cid:88) (cid:88) (cid:88) (cid:98) | | − (cid:107) (cid:107) ≤ 2πC 2 T kt t k (t τ)| | AR 2L2kL2t(I) LW k(cid:54)=0 0 A (cid:12)(cid:12)(cid:12)(cid:12)t(cid:99), k,(cid:18)L 0 (cid:96)(cid:54)=0 N≥8 (cid:19) |(cid:96)|γ (cid:12)(cid:12)(cid:12)(cid:12) ρ(cid:35)(τ, (cid:96))N (cid:12) − (cid:12) 2 (cid:18) (cid:19) (cid:88) (cid:90) (cid:34) (cid:18)· αΦ τ,(cid:19)k(cid:90)− (cid:96)(cid:88), kt(cid:88)(cid:96)τ dτ dt L <N/8 (cid:98) − C 2 T kt t (t τ)| | +2π LW k(cid:54)=0 0 A (cid:12)(cid:12)(cid:12)(cid:12)t, k, L (cid:100)0(cid:18)(cid:96)(cid:54)=0 N≥8 |(cid:96)|γ ρ(cid:19)(τ, (cid:96))N(cid:12)(cid:12)(cid:12)(cid:12) (cid:35) (cid:12) − (cid:12) 2 (cid:18) (cid:19) (cid:88) (cid:90) (cid:34) (cid:18)· k · ∇2v(cid:19)α(cid:90)Φ (cid:88)τ, k (cid:88)− (cid:96), kt L (cid:96)τ dτ dt <(cid:98)N/8 | | − ≤ 2πC 2 T kt t k (t τ)| | LW k(cid:54)=0 0 A t(cid:88), k, L(cid:12)(cid:12)(cid:12)(cid:12) 0 (cid:18)(cid:96)(cid:54)=0 N≥8 |(cid:96)|γ (cid:19)ρ (τ, (cid:96))(cid:12)(cid:12)(cid:12)(cid:12)N (cid:35) (cid:12) − (cid:12) 2 · (cid:92) − kt (cid:96)τ vmαΦ τ, k (cid:96), dτ dt, |m|≤2 L <N/8 (8.7) N where m runs over the set of multi-indices in 3 of order not more than two. Our frequency localizations imply the following controls: N ≤ | | | | ≤ 3N (cid:96) + (cid:96)τ/L , (8.8) 2 2 | − | | − | ≤ 3N k (cid:96) + (kt (cid:96)τ)/L , (8.9) 32 | | | | 13 ≤ k + kt/L ≤ 19 | | | | . (8.10) 16 (cid:96) + (cid:96)τ/L 16 Using(cid:18)these co(cid:19)ntrols and Lemma 4.2[item(cid:18) iii], we(cid:19)can make the following estimate: kt − (cid:104) (cid:105) kt (cid:18) (cid:19) A t, k, = e(λ(t) λ(τ)) k,kt/L νA τ, k, L L ≤ − (cid:104) (cid:105) (cid:104) − − (cid:105) (cid:96)τ c e(λ(t) λ(τ)) k,kt/L νec2λ(τ) k (cid:96),(kt (cid:96)τ)/L νA τ, (cid:96), , (8.11) 1 L 43 ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",42.76976366949998,865,False,False,0.7217076117599678,0.7877984084880637,0.37962962962962965,0.21750663129973474,0.2765598650927487,377,216,
+text,Through_Dust__1p0pct__106.tar_1705.06760.gz_article_ARI_18_ori,/kaggle/working/oprb_test/text/img/Through_Dust__1p0pct__106.tar_1705.06760.gz_article_ARI_18_ori.jpg,/kaggle/working/oprb_test/text/gt/Through_Dust__1p0pct__106.tar_1705.06760.gz_article_ARI_18_ori.txt,103108,Through_Dust,1p0pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"APPENDIX B. PROOF OF COROLLARY 3.4
+
+Corollary 3.4.
+
+(1) ∀(p,q) ∈ (H × L) × (H′ × L′), we have the following relations between the margins,
+
+n∗zzw′ = n∗z′q ⊗ n∗w′q and n∗zwz′ = n∗z′p ⊗ n∗w′p
+
+(2) The CARI associated with the contingency table n∗zwz′ defined as in Equation 6 remains symmetric, that is to say,
+
+CARI(z,w),(z′,w′)) = CARI((z′,w′),(z,w)).
+
+(1) This assertion forms part of the known properties of the Kronecker product.
+
+(2) The proof of this result is the direct consequence of the following Lemma:
+
+Lemma B.1. Let z, w, z′, w′, nzz′, and nww′ be defined as in Definition 3.1 and nzwz′ be defined according to Theorem 3.3. Then we have,
+
+nzz′w′zw = t(nzwz′w′),
+
+where t denotes the transpose of a matrix.
+
+Proof. Thanks to the property of the Kronecker product with the transpose, we have,
+
+nzz′w′zw = nzz′ ⊗ nww′
+= t(nzz′) ⊗ t(nww′)
+= t(nzz′ ⊗ nww′)
+= t(nzwz′w′).
+
+ACKNOWLEDGMENTS
+
+The authors are grateful to Gilles Celeux and Christine Kerbin for initiating this work, to Vincent Brault and Gerard Govaert for useful discussions.","19 Appendix B. Proof of Corollary 3.4 Corollary 3.4. ∀ ∈ × × (cid:48) × (cid:48) (1) (p, q) (H L) (H L ), we have the following relations between the margins, (cid:48) (cid:48) ⊗ (cid:48) (cid:48) (cid:48) ⊗ (cid:48) nz(cid:5) wzw = nz(cid:5) z(cid:48) nw(cid:5) w(cid:48) and nzw(cid:5) zw = nzz (cid:5) nww(cid:5) ,q hq ,(cid:96)q p, hp, (cid:96)p, . (cid:48) (2) The CARI associated with the contingency table nzwzw deﬁned as in Equation 6 remains symmetric, that is to say, (cid:48) (cid:48) (cid:48) (cid:48) CARI((z, w), (z , w )) = CARI((z , w ), (z, w)). (1) This assertion forms part of the known properties of the Kronecker product. (2) The proof of this result is the direct consequence of the following Lemma: (cid:48) (cid:48) (cid:48) (cid:48) Lemma B.1. Let z, w, z , w , nzz , and nww be deﬁned as in Deﬁnition 3.1 and (cid:48) nzwzw be deﬁned according to Theorem 3.3. Then we have, (cid:48) (cid:48) (cid:48) (cid:48) nz w zw = t(nzwz w ), where t denotes the tranpose of a matrix. Proof. Thanks to the property of the Kronecker product with the transpose, we have, (cid:48) (cid:48) (cid:48) ⊗ (cid:48) nz w zw = n(cid:18)z z nw w (cid:19) (cid:48) ⊗ (cid:48) = t(nzz ) t(nww ) (cid:48) ⊗ (cid:48) = t nzz nww (cid:48) (cid:48) = t(nzwz w ). (cid:3) Acknowledgments The authors are grateful to Gilles Celeux and Christine Keribin for initiating this work, to Vincent Brault and Gerard Govaert for useful discussions.",43.63822182800004,363,False,False,0.3405142460041696,0.4448818897637795,0.8370786516853933,0.5866141732283464,0.6898148148148148,254,178,
+text,Through_Dust__0p5pct__106.tar_1507.02539.gz_distribution_eigenvalue_19_ori,/kaggle/working/oprb_test/text/img/Through_Dust__0p5pct__106.tar_1507.02539.gz_distribution_eigenvalue_19_ori.jpg,/kaggle/working/oprb_test/text/gt/Through_Dust__0p5pct__106.tar_1507.02539.gz_distribution_eigenvalue_19_ori.txt,103108,Through_Dust,0p5pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"in this case.
+
+If $d > 1$, put $q := \frac{1}{d}$, such that $D(n,d) = (1 - q^n)/(q^{n-1}(1 - q))$. Then (4.4) becomes
+
+$\rho_{\text{ge}}^{n,d}(R) = \sum_{k=0}^{n-1} \frac{e^{-\frac{R}{2}} R^k}{2^{k+1} k!} \frac{(1-q)q^k}{1 - q^n} = \sum_{k=1}^{n} \frac{e^{-\frac{R}{2}} R^{k-1}}{2^k(k-1)!} \frac{(1-q)q^{k-1}}{1 - q^n}.$
+
+Using that $\text{Prob}_{X \sim \text{Geo}(1-q)}\{X = k \mid X \leq n\} = q^{k-1}(1-q)/(1 - q^n)$, see (2.1), finishes the proof.
+$\blacksquare$
+
+To prove Corollary 1.3 we will need the following lemma.
+
+Lemma 4.2 Let $n \geq 1$.
+
+1. If $d = 1$, then $\mathbb{E}_{\lambda \sim \rho^{n,1}}[\lambda]^2 = \mathbb{E}_{X \sim \text{Unif}\{1,...,n\}}[X]^2$.
+
+2. If $d > 1$, then $\mathbb{E}_{\lambda \sim \rho^{n,d}}[\lambda]^2 = \mathbb{E}_{X \sim \text{Geo}(1-\frac{1}{d})}[X \mid X \leq n]$.
+
+Proof We prove the claim for $d > 1$. (The case $d = 1$ is proven similarly.) If $R = 2|\lambda|^2$, then $\mathbb{E}_{\lambda \sim \rho^{n,d}}[|\lambda|^2] = \frac{1}{2} \mathbb{E}[R]$. From Theorem 1.1 we get
+
+$\mathbb{E}[R] = \int_{R=0}^{\infty} R \rho_{\text{ge}}^{n,d}(R) \mathrm{d}R$
+
+$= \sum_{k=1}^{n} \text{Prob}_{X \sim \text{Geo}(1-\frac{1}{d})}\{X = k \mid X \leq n\} \int_{R=0}^{n} R \chi_{2k}^2(R) \mathrm{d}R$
+
+$= \sum_{k=1}^{n} \text{Prob}_{X \sim \text{Geo}(1-\frac{1}{d})}\{X = k \mid X \leq n\} 2k = 2 \mathbb{E}_{X \sim \text{Geo}(1-\frac{1}{d})}[X \mid X \leq n],$
+
+where we have used that a $\chi_{2k}^2$-distributed random variable with $2k$ degrees of freedom has the expectation $2k$.
+$\blacksquare$
+
+Proof (Proof of Corollary 1.3) If $d = 1$, from Lemma 4.2 we immediately get $\mathbb{E}_{\lambda \sim \rho^{n,1}}[\lambda]^2 = \frac{n+1}{2}$.
+
+If $d > 1$, by Lemma 4.2, we have that $\mathbb{E}_{\lambda \sim \rho^{n,d}}[\lambda]^2 = \mathbb{E}_{X \sim \text{Geo}(1-\frac{1}{d})}[X \mid X \leq n]$. Therefore, Lemma 2.4 with $q := \frac{1}{d}$ implies
+
+$\mathbb{E}_{\lambda \sim \rho^{n,d}}[\lambda]^2 = \frac{n-(n+1)d + d^{n+1}}{(d^n - 1)(d-1)}$","in this case. − − − If d > 1, put q := 1, such that D(n, d) = (1 qn)/(qn 1(1 q)). Then (4.4) d becomes (cid:88) (cid:88) − − − − − − − ρnR,d(R) = n 1 e R2 Rk (1 −q)qk = n e R2 R−k 1 (1 −q)qk 1 . 2k+1k! 1 qn 2k(k 1)! 1 qn k=0 k=1 { | ≤ } − − − Using that Prob X = k X n = qk 1(1 q)/(1 qn), see (2.1), ﬁn- ∼ − X Geo(1 q) ishes the proof. (cid:4) To prove Corollary 1.3 we will need the following lemma. ≥ Lemma 4.2 Let n 1. E | | E 1. If d = 1, then λ 2 = [X], ∼ ∼ { } λ ρn,1 X Unif( 1,...,n ) E | | E | ≤ 2. If d > 1, then λ 2 = [X X n]. ∼ ∼ − λ ρn,d X Geo(1 1) d PROOF We prove the claim for d > 1. (The case d = 1 is proven similarly.) If | | E | | E R = 2 λ 2(cid:90), then [ λ 2] = 1 [R]. From Theorem 1.1 we get ∼ 2 λ ρn,d ∞ E[R] = (cid:88) R ρnR,d(R)dR (cid:90) R=0 n { | ≤ } n = (cid:88) Prob X = k X n R χ2 (R)dR. ∼ − 2k X Geo(1 1) R=0 k=1 d n { | ≤ } E | ≤ = Prob X = k X n 2k = 2 [X X n], ∼ − ∼ − X Geo(1 1) X Geo(1 1) k=1 d d where we have used that a χ2 -distributed random variable with 2k degrees of 2k freedom has the expectation 2k. (cid:4) PROOF (PROOF OF COROLLARY 1.3) If d = 1, from Lemma 4.2 we immediately E | | get λ 2 = n+1. ∼ 2 λ ρn,1 E | | E | ≤ If d > 1, by Lemma 4.2, we have that λ 2 = [X X n]. ∼ ∼ − λ ρn,d X Geo(1 1) d Therefore, Lemma 2.4 with q := 1 implies d − E | | n (n + 1)d + dn+1 λ 2 = − − λ∼ρn,d (dn 1)(d 1) 20 ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",43.63822182800004,927,False,False,0.8040629095674967,0.6992481203007519,0.5116279069767442,0.3308270676691729,0.4018264840182649,399,258,
+text,White_Whitener__0p5pct__103.tar_1804.05201.gz_StSyser1br3_14_ori,/kaggle/working/oprb_test/text/img/White_Whitener__0p5pct__103.tar_1804.05201.gz_StSyser1br3_14_ori.jpg,/kaggle/working/oprb_test/text/gt/White_Whitener__0p5pct__103.tar_1804.05201.gz_StSyser1br3_14_ori.txt,104294,White_Whitener,0p5pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"Table 9: Description of Model A-Gd-8 dS/dt = h/(1. + t/L)^8 by h1exp(-α1t) + h2exp(-α2t) (σsyst. = σstat.) asymmetric case with bias ni = 1.04; 0.92; 1.16; 1.24
+
+| Model | ΣNχ² | h1 | α1 | h2 | α2 |
+|-------|------|----|----|----|----|
+| σ²st. | 990  | 86.5 ± 0.6 | 9.14 ± 0.05 | 2.97 ± 0.09 | 3.6 ± 0.03 |
+| σ²st. + σ²syst. | 198  | 86.5 ± 1.3 | 9.24 ± 0.1 | 2.1 ± 0.2 | 3.4 ± 0.1 |
+| σ²st. | 836  | 88.4 ± 2.6 | 10.2 ± 0.1 | 8.3 ± 0.5 | 4.4 ± 0.1 |
+
+Table 10: Description of Model A-Gd-8 by dS/dt = h/(1. + t/L)α (σsyst. = σstat.) symmetric case with bias ni = 1.04; 0.92; 1.16; 0.76
+
+| ΣNχ² | h | α | L | ni |
+|------|---|---|---|----|
+| 1211 (σ²st.) | 103.8 ± 0.8 | 8.6 ± 0.06 | 0.77 ± 0.1 | ni = 1. |
+| 242 (σ²st. + syst.) | 103.8 ± 16 | 8.6 ± 0.14 | 0.77 ± 0.2 | ni = 1. |
+| 616 (σ²st.) | 101.9 ± 3.6 | 7.8 ± 0.12 | 0.69 ± 0.02 | ni = 1. |
+
+Table 11: Description of Model A-Gd-8 by dS/dt = h/(1. + t/L)α (σsyst. = σstat.) asymmetric case with bias ni = 1.04; 0.92; 1.16; 1.24
+
+| ΣNχ² (err.) | h | α | L | ni |
+|--------------|---|---|---|----|
+| 1030 (σ²st.) | 109.4 ± 0.8 | 7.6 ± 0.05 | 0.65 ± 0.01 | ni = 1. |
+| 206 (σ²st. + syst.) | 109.4 ± 2 | 7.6 ± 0.11 | 0.65 ± 0.02 | ni = 1. |
+| 576 (σ²st.) | 102.6 ± 3.6 | 7.8 ± 0.1 | 0.69 ± 0.02 | ni = 1. |",− Table 9: Descrip(cid:80)tion of Model A-Gd-8 dS/dt = h/(1. + t/L)8 by h exp( α t) + − 1 1 h exp( α t) (σ = σ ) asymmetric case with bias n = 1.04; 0.92; 1.16; 1.24 2 2 syst. stat. i Model χ2 h α h α N 1 1 2 2 ± ± ± ± σ2 990 86.5 0.6 9.14 0.05 2.97 0.09 3.6 0.03 st. ± ± ± ± σ2 + σ2 198 86.5 1.3 9.24 0.1 2.1 0.2 3.4 0.1 st. syst. ± ± ± ± σ2 836 88.4 2.6 10.2 0.1 8.3 0.5 4.4 0.1 st. Table 10: De(cid:80)scription of Model A-Gd-8 by dS/dt = h/(1. + t/L)α (σ = σ ) sym- syst. stat. metric case with bias n = 1.04; 0.92; 1.16; 0.76 i χ2 h α L n N i ± ± ± 1211 (σ2 ) 103.8 0.8 8.6 0.06 0.77 0.1 n = 1. st. ± ± ± i 242 (σ2 ) 103.8 16 8.6 0.14 0.77 0.2 n = 1. st.+syst. ± ± ± i 616 (σ2 ) 101.9 3.6 7.8 0.12 0.69 0.02 n st. i Table 11:(cid:80)Description of Model A-Gd-8 by dS/dt = h/(1. + t/L)α (σ = σ ) asym- syst. stat. metric case with bias n = 1.04; 0.92; 1.16; 1.24 i χ2 (err.) h α L n N i ± ± ± 1030 (σ2 ) 109.4 0.8 7.6 0.05 0.65 0.01 n = 1. st. ± ± ± i 206 (σ2 ) 109.4 2 7.6 0.11 0.65 0.02 n = 1. st.+syst. ± ± ± i 576 (σ2 ) 102.6 3.6 7.8 0.1 0.69 0.02 n st. i 15 ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##,33.23579706649991,792,False,False,0.7494832575444399,0.8070175438596491,0.5751633986928104,0.44110275689223055,0.49929078014184397,399,306,
+text,Black_Ink__1p0pct__10.tar_1601.04779.gz_manuscript_11_ori,/kaggle/working/oprb_test/text/img/Black_Ink__1p0pct__10.tar_1601.04779.gz_manuscript_11_ori.jpg,/kaggle/working/oprb_test/text/gt/Black_Ink__1p0pct__10.tar_1601.04779.gz_manuscript_11_ori.txt,105106,Black_Ink,1p0pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"H_n\theta^*, where H_n \in R^{M_n\times M} and monotonicity condition is trivially satisfied by the positive definiteness of the matrix \sum_{n=1}^\infty H_n^\top\Sigma_n^{-1}H_n.
+
+We make the following assumption on the weight sequences \{\alpha_t\} and \{\beta_t\}:
+
+Assumption A5.
+
+\begin{equation}
+\alpha_t = \frac{a}{(t+1)}\beta_t = \frac{b}{(t+1)^{\tau_2}},
+\end{equation}
+
+where ac_1 \geq 1 with c_1 as defined in Assumption A4. The weight sequences \{\alpha_t\}_{t\geq0} and \{\beta_t\}_{t\geq0} are given by
+
+\begin{equation}
+\alpha_t = \frac{a}{(t+1)}\beta_t = \frac{b}{(t+1)^{\tau_2}},
+\end{equation}
+
+where ac_1 \geq 1 with c_1 as defined in Assumption A4.
+
+Decision Statistic Update. The algorithm CIGLRT - L generates a scalar-valued decision statistic sequence \{z_n(t)\} at the n-th agent according to the distributed recursive scheme
+
+\begin{equation}
+z_n(t+1) = \frac{t}{t+1}\left(z_n(t) - \delta\sum_{l\in\Omega_n}(z_n(t)-z_l(t)) + \frac{1}{t+1}\log\frac{f_{\theta_n(t)}(y_n(t))}{f_0(y_n(t))}\right),
+\end{equation}
+
+where f_\theta(.) and f_0(.) represent the likelihoods under H_1 and H_0 respectively,
+
+\begin{equation}
+\delta \in \left(0,\frac{2}{\lambda_N(\mathbf{L})}\right),
+\end{equation}
+
+and
+
+\begin{equation}
+\log\frac{f_{\theta_n(t)}(y_n(t))}{f_0(y_n(t))} = \mathbf{h}_n^\top(\theta_n(t))\Sigma_n^{-1}y_n(t) - \frac{\mathbf{h}_n^\top(\theta_n(t))\Sigma_n^{-1}\mathbf{h}_n(\theta_n(t))}{2},
+\end{equation}
+
+which follows due to the Gaussian noise assumption in the observation model in (3). However, we specifically choose \delta = \frac{2}{\lambda_2(\mathbf{L})+\lambda_N(\mathbf{L})} for subsequent analysis.
+
+The decision statistic update in (17) can be written in a compact manner as follows:","12 (cid:80) ∗ ∈ R × Hnθ , where Hn Mn M the monotonicity condition is trivially satisﬁed by the positive deﬁniteness of the (cid:62) − matrix N H Σ 1H . n=1 n n n { } { } We make the following assumption on the weight sequences α and β : t t Assumption A5. a b α = β = , (15) t (t + 1) t (t + 1)τ2 ≥ { } { } where ac 1 with c is as deﬁned in Assumption A4. The weight sequences α ≥ and β ≥ are given 1 1 t t 0 t t 0 by a b α = β = , (16) t (t + 1) t (t + 1)τ2 ≥ where ac 1 with c is as deﬁned in Assumption A4. 1 1 where 0 < τ < 1/2, b > 0. 2 CIGLRT − L Decision Statistic Update. The algorithm generates a scalar-valued decision statistic sequence { } zn(t) at the n-th agent according to the distributed recursive scheme    (cid:88)        z (t + 1) = t z (t) − δ(cid:124) (z (cid:123)((cid:122)t) − z (t)(cid:125)) + (cid:124) 1 log f(cid:123)θ(cid:122)n(t)(yn(t))(cid:125), (17) n t + 1 n ∈ n l t + 1 f0(yn(t)) l Ωn local innovation neighborhood consensus H H where f (.) and f (.) represent the likelihoods under and respectively, θ 0 (cid:18) 1 (cid:19)0 ∈ 2 δ 0, , (18) λ (L) N and (cid:62) − f (y (t)) (cid:62) − − h (θ (t))Σ 1h (θ (t)) log θn(t) n = h (θ (t))Σ 1y (t) n n n n n , (19) f (y (t)) n n n n 2 0 n which follows due to the Gaussian noise assumption in the observation model in (3). However, we speciﬁcally choose δ = 2 for subsequent analysis. λ2(L)+λN(L) The decision statistic update in (17) can be written in a compact manner as follows: ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",33.23579706649991,617,False,False,0.6508135168961201,0.6753623188405797,0.6853932584269663,0.3536231884057971,0.46653919694072654,345,178,
+text,White_Whitener__1p0pct__104.tar_1507.01441.gz_outliers_16_ori,/kaggle/working/oprb_test/text/img/White_Whitener__1p0pct__104.tar_1507.01441.gz_outliers_16_ori.jpg,/kaggle/working/oprb_test/text/gt/White_Whitener__1p0pct__104.tar_1507.01441.gz_outliers_16_ori.txt,105291,White_Whitener,1p0pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"be the index set for the $Z_{i,j}$'s. For $s\in S$ we write $s=(s_a,s_b,s_c,s_d)$. Recalling [23] can be written as
+
+$n^{-Q_1}\mathbb{E}\prod_{s\in S}(u_{s_a}^*X^{s_b}v_{s_a})^{(s_d)}.$
+
+We let
+
+$T:=\{(s,e):s\in S\text{ and }e\in[s_{b+1}]\}$
+
+be the index set of terms within the $Z_{i,j}$'s. For $t\in T$, we write
+
+$t=(t_s,t_e)=(t_a,t_b,t_c,t_d,t_e).$
+
+By a slight abuse of notation, we will write $u_t$ for $u_{t_a}$ and $u_s$ for $u_{s_a}$. We denote the index set for terms in the expansion of [24] by
+
+$\mathcal{F}':=\{F:T\to[n]:t_b=1\Rightarrow(F(t,1),F(t,2))\in L^F\}.$
+
+Finally for $s\in S$ and $F\in\mathcal{F}'$ let
+
+$W_s(F):=(u_{s,F(s,1)}^*v_{s,F(s,s+1)})\mathbbm{1}_{[s_b\geq 2\text{ or }(F(s,1),F(s,2))\in L^F]}^{(s_d)}(\mathbb{E}\prod_{e=1}^{n_b}xF_{(s,e)},F_{(s,e+1)})^{(s_d)}$
+
+$=:V_{\ldots,\ldots,\infty}^\infty(F)W_{s,\varepsilon}(F)$
+
+and set
+
+$W_{u,v}(F):=\prod_{s\in S}W_{s,(u,v)}(F),$
+
+$W_\varepsilon(F):=\prod_{s\in S}W_{s,\varepsilon}(F)$
+
+and
+
+$W(F):=\prod_{s\in S}W_s(F).$
+
+Now we can write [24] as
+
+$n^{-Q_1}\mathbb{E}\prod_{s\in S}(u_{s}^*X^{s_b}v_{s})^{(s,d)}\prod_{F\in\mathcal{F}'}W(F).$
+
+For each partition $\mathcal{T}=\{T_1,\ldots,\stackrel{\cdots}{\cdots}\stackrel{\cdots}{\cdots}T_q\}$, set
+
+$\mathcal{F}_\mathcal{T}:=\{F\in\mathcal{F}:(F^{-1}|_{\{i':i'\in[n],F^{-1}(i)\neq\emptyset\}}=\{T_1,\ldots,T_q\})\}$
+
+to be the set of sets of terms $F$ whose preimages induce the partition $\{T_1,\ldots,T_q\}$. We can now write
+
+$n^{-Q_1}\sum_{F\in\mathcal{F}}W(F)=n^{-Q_1}\sum_{\mathcal{T}=\{T_1,\ldots,T_q\}}\sum_{F\in\mathcal{F}_\mathcal{T}}W(F).$
+
+We now define notation for the edges of the graph induced by the terms $F$. First, let $E:=\{(t,t')\in T^2:t_a=t'_a,t'_c=t_c+1\}$ and fix a partition $\mathcal{T}=\{T_1,\ldots,T_q\}$ of $T$. For $F\in\mathcal{F}_\mathcal{T}$ and $i,j\in[q]$ ($q(|\mathcal{T}|)$), let
+
+$E_{i,j}^{\mathcal{T}}:=\{(t,t')\in E:t\in T_i\text{ and }t'\in T_j\}$","OUTLIER EIGENVALUE FLUCTUATIONS OF PERTURBED IID MATRICES 17 ∈ be the index set for the Z ’s. For s(cid:89) S we write s = (s , s , s , s ). Recalling (1), i,j a b c d (23) can be written as − E ∗ (24) n Q1 ∈ (usaXsbvsa)(sd). s S We let { ∈ ∈ } T := (s, e) : s S and e [s ] b+1 ∈ be the index set of terms within the Z ’s. For t T, we write i,j t = (t , t ) = (t , t , t , t , t ). s e a b c d e By a slight abuse of notation, we will write u for u and u for u . We denote t ta s sa the index set for terms in the expansion of (24) by F(cid:48) { → ⇒ ∈ } := F : T [n] : t = 1 (F(t, 1), F(t, 2)) Lc . b ∈ ∈ F(cid:48) Finally for s S and F let (cid:89) (25) ∗ E sb Ws(F) := (us,F(s,1)vs,F(s,sb+1)1[sb≥2 or (F(s,1),F(s,2))∈Lc])(sd)( xF(s,e),F(s,e+1))(sd) e=1 (26) =: W (F)W (F) (cid:89) s,(u,v) s,x and set (27) W (F) := (cid:89)W (F), u,v s,(u,v) ∈ s S W (F) := W (F) x s,x (cid:89)∈ s S and (28) W(F) := W (F). s ∈ (cid:89) s S (cid:88) Now we can write (24) as − E ∗ − (29) n Q1 (usXsbvs)(sd) = n Q1 W(F). ∈ ∈F(cid:48) s S F T { } For each partition = T , . . . , T of T, set 1 q F { ∈ F { − ∈ − (cid:54) ∅} { }} T := F : F 1(i) : i [n], F 1(i) = = T . . . , T 1 q { } (cid:88) (cid:88) (cid:88) to be the set of terms F whose preimages induce the partition T . . . . , T . We 1 q can now write − − n Q1 W(F) = n Q1 W(F). ∈F T { } ∈F F = T1,...,Tq F T We now deﬁne notation for the edges of the graph induced by the terms F. First, { (cid:48) ∈ (cid:48) (cid:48) } T { } let E := (t, t ) T2 : t = t , t = t + 1 and ﬁx a partition = T . . . , T of ∈ F s∈ s e T e 1 q T. For F T and i, j [q] = [q( )], let T { (cid:48) ∈ ∈ (cid:48) ∈ } E := e = (t, t ) E : t T and t T i,j i j",38.19206613850008,911,False,False,0.7440334128878282,0.7668845315904139,0.6586826347305389,0.23965141612200436,0.35143769968051114,459,167,
+text,Black_Ink__2p0pct__10.tar_1801.04050.gz_comm_ci_jmlr_prefinal_32_ori,/kaggle/working/oprb_test/text/img/Black_Ink__2p0pct__10.tar_1801.04050.gz_comm_ci_jmlr_prefinal_32_ori.jpg,/kaggle/working/oprb_test/text/gt/Black_Ink__2p0pct__10.tar_1801.04050.gz_comm_ci_jmlr_prefinal_32_ori.txt,105852,Black_Ink,2p0pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"Since, 2μ = τ + τ̃ and τ̃ < 1/2, we have the following equations
+
+\begin{equation}
+\sum_{t \geq 0} (t+1)^{2\mu}\alpha_t \left\| \mathbf{U}_t^\delta \right\| \left\| \mathbf{I}_M - \alpha_t \mathbf{\Gamma} \right\| \left\| \mathbf{z}_t^\delta \right\| < \infty
+\end{equation}
+
+\begin{equation}
+\sum_{t \geq 0} (t+1)^{2\mu}\alpha_t^2 \left\| \mathbf{U}_t^\delta \right\| \left\| \mathbf{J}_t \right\| < \infty
+\end{equation}
+
+\begin{equation}
+\sum_{t \geq 0} (t+1)^{2\mu}\alpha_t^2 \left\| \mathbf{U}_t^\delta \right\|^2 < \infty
+\end{equation}
+
+\begin{equation}
+\sum_{t \geq 0} (t+1)^{2\mu}\alpha_t^2 \left\| \mathbf{J}_t \right\|^2 < \infty.
+\end{equation}
+
+With the above development in place, let {W_t^δ} denote the F_t+1-adapted sequence given by
+
+\begin{equation}
+W_t^δ = \alpha_t \left( \mathbf{z}_t^\delta \right)^\top (\mathbf{I} - \alpha_t \mathbf{\Gamma}) \mathbf{J}_t,
+\end{equation}
+
+where E_θ [W_t^δ | F_t] = 0 and for t chosen sufficiently large, we have that,
+
+\begin{equation}
+E_\theta \left[ \left(W_t^δ \right)^2 \Big| F_t \right] = o \left( (t+1)^{-2-2\tau} \right)
+\end{equation}
+
+\begin{equation}
+\Rightarrow E_\theta \left[ \left(t+1\right)^{4\mu} \left(W_t^δ \right)^2 \Big| F_t \right] = o \left( (t+1)^{-2-2\tau+4\mu} \right)
+\end{equation}
+
+\begin{equation}
+= o \left( (t+1)^{-2+2\tau} \right).
+\end{equation}
+
+Since, 2τ̃ < 1, the sequence E_θ [ (t+1)^{4\mu} (W_t^δ)^2 ] is summable and by Lemma 8, ∑_{t≥0} (t+1)^{2\mu} W_t^δ exists. It may be shown that as α_t → 0 as t → ∞,
+
+\begin{equation}
+\left\| \mathbf{I} - \alpha_t \mathbf{\Gamma} \right\|^2 ≤ 1 - c_1 \alpha_t,
+\end{equation}
+
+where c_1 = λ_min(Γ). Then, from (75), we have,
+
+\begin{equation}
+\left\| \mathbf{z}_{t+1}^\delta \right\|^2 ≤ (1 - c_1 \alpha_t) \left\| \mathbf{z}_t^\delta \right\|^2 + d_t (t+1)^{-2\mu},
+\end{equation}
+
+where the term d_t (t+1)^{-2\mu} represents all the residual terms in (75). The fact that lim_t→∞ ∑_{s=0}^t d_s exists and is finite in conjunction with c_1 α_t (t+1) ≥ 1 ≥ 2μ (from Assumption M4) brings (83) under the purview of Lemma 7 and yields","Communication Optimality Trade-offs For Distributed Estimation (cid:101) (cid:101) Since, 2µ = τ + τ an(cid:88)d τ < 1/2, we (cid:13)have(cid:13)the following(cid:13)con(cid:13)clusions (cid:13) (cid:13) (cid:13) (cid:13) (cid:13) (cid:13) (cid:13) (cid:13) (cid:88)(t + 1)2µα (cid:13)(cid:13)Uδ (cid:13)(cid:13)(cid:107)I − α Γ(cid:107) zδ < ∞ ≥ t (cid:13) t (cid:13) M t t t 0 (cid:107) (cid:107) ∞ (cid:88)(t + 1)2µαt2 (cid:13)(cid:13)Uδt(cid:13)(cid:13) Jt < ≥ (cid:13) (cid:13) t 0 (cid:88)(t + 1)2µα2 Uδ 2 < ∞ t t ≥ t 0 (cid:107) (cid:107) ∞ (t + 1)2µα2 J 2 < . (79) t t ≥ t 0 { } F With the above development in place, let W δ denote the -adapted sequence given t t+1 by (cid:16) (cid:17) (cid:62) − (cid:2) (cid:12) (cid:3) Wtδ = αt zδt (I αtΓ) Jt, (80) (cid:12) E F where θ Wtδ t =(cid:20)(cid:16)0 an(cid:17)d (cid:12)(cid:12)for (cid:21)t chos(cid:0)en suﬃciently(cid:1) large, we have that, (cid:12) (cid:12) Eθ W(cid:20)tδ 2 Ft =(cid:16) o (cid:17)(t (cid:12)(cid:12)(cid:12)+ 1)(cid:21)−2−2τ(cid:0) (cid:1) (cid:12) ⇒ E(cid:16) (cid:17) 2 F − − (t + 1)4µ W δ = o (t + 1) 2 2τ+4µ θ (cid:101) t t − = o (t + 1) 2+2(cid:104)τ . (cid:0) (cid:1) (cid:12)(cid:12) (cid:105) (81) (cid:101) (cid:12) (cid:80) Since, 2τ < 1, the sequence E (t + 1)4µ W δ 2 F is summable and by Lemma .8, θ t t → → ∞ ≥ (t + 1)2µW δ exists. It may be shown that as α 0 as t , t 0 t t (cid:107) − (cid:107) ≤ − I α Γ 2 1 c α , (82) t 1 t where c = λ (Γ).(cid:13)Then(cid:13), from (75), we(cid:13)hav(cid:13)e, 1 min (cid:13) (cid:13) (cid:13) (cid:13) (cid:13) (cid:13) (cid:13) (cid:13) 2 ≤ − 2 − zδ (1 c α ) zδ + d (t + 1) 2µ, (83) t+1 1 t t t (cid:80) − where the term d (t + 1) 2µ represents all the residual terms in (75). The fact that t ≥ ≥ lim →∞ t d exists and is ﬁnite in conjunction with c α (t+1) 1 2µ (from Assump- t s=0 s 1 t tion M4) brings (83) under the purview of Lemma .7 and yields 33 ##LTLine## ##LTLine## ##LTLine##",38.19206613850008,908,False,False,0.7622014537902388,0.7520661157024794,0.3917910447761194,0.2892561983471074,0.3328050713153724,363,268,
+text,White_Burnt__0p5pct__101.tar_1408.2127.gz_GyurkiKlin_arXiv_20_ori,/kaggle/working/oprb_test/text/img/White_Burnt__0p5pct__101.tar_1408.2127.gz_GyurkiKlin_arXiv_20_ori.jpg,/kaggle/working/oprb_test/text/gt/White_Burnt__0p5pct__101.tar_1408.2127.gz_GyurkiKlin_arXiv_20_ori.txt,106829,White_Burnt,0p5pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"Table 2: Summary. (Used abbreviations: ps-Is parameter set new?; am-The amount of new constructed DSRGs.)
+(n,k,t,λ,μ)
+| ps | am | constructed in | (n,k,t,λ,μ) | ps | am | constructed in |
+| --- | --- | --- | --- | --- | --- | --- |
+| (30,13,11,6,5) | Yes | 1 | Section 4.1 | (54,19,9,6,7) | Yes | 2 | Section 4.1 |
+| (32,9,6,1,3) | No | 1 | Section 5.1 | (54,20,16,6,8) | Yes | 2 | Section 4.1 |
+| (32,13,9,4,6) | No | 3 | Section 5.1 | (54,21,17,8,8) | Yes | 2 | Section 4.1 |
+| (32,14,10,6,6) | No | 2 | Section 5.1 | (54,25,14,11,12) | Yes | 8 | Section 4.1 |
+| (36,13,7,4,5) | Yes | 6 | Section 4.1 | (60,13,5,2,3) | Yes | 1 | Section 4.2 |
+| (36,13,11,2,6) | Yes | 1 | Section 4.1 | (60,26,20,10,12) | Yes | 2 | Section 4.2 |
+| (39,10,6,1,3) | Yes | 0 | Section 5.2 | (63,22,10,7,8) | Yes | 1 | Section 4.3 |
+| (39,12,4,3,4) | No | 3 | Section 5.2 | (72,19,11,2,6) | Yes | 1 | Section 4.3 |
+| (39,14,6,5,5) | No | 2 | Section 5.2 | (72,20,14,4,6) | Yes | 1 | Section 4.3 |
+| (39,16,12,7,6) | Yes | 2 | Section 5.2 | (72,21,15,6,6) | Yes | 1 | Section 4.3 |
+| (45,16,8,5,6) | Yes | 2 | Section 4.1 | (72,22,9,6,7) | Yes | 2 | Section 4.3 |
+| (48,10,6,2,2) | Yes | 1 | Section 4.2 | (72,26,10,8,10) | Yes | 1 | Section 4.3 |
+| (48,13,7,2,4) | Yes | 1 | Section 4.2 | (84,29,19,6,12) | Yes | 1 | Section 4.2 |
+| (50,16,10,3,6) | Yes | 1 | Section 4.1 | (84,31,17,12,11) | Yes | 1 | Section 4.2 |
+| (50,23,13,10,11) | Yes | 1 | Section 4.1 | (84,39,27,18,18) | Yes | 2 | Section 4.2 |
+| (54,8,3,2,1) | Yes | 1 | Section 4.1 | (90,28,16,10,8) | Yes | 1 | Section 4.3 |
+| (54,16,12,6,4) | Yes | 1 | Section 4.1 | (105,36,16,11,13) | Yes | 1 | Section 4.2 |","Table 2: Summary. (Used abbreviations: ps – Is parameter set new?; am – The amount of new constructed DSRGs.) (n, k, t, λ, µ) ps am constructed in (n, k, t, λ, µ) ps am constructed in (30,13,11,6,5) Yes 1 Section 4.1 (54,19,9,6,7) Yes 2 Section 4.1 (32,9,6,1,3) No 1 Section 5.1 (54,20,16,6,8) Yes 2 Section 4.1 (32,13,9,4,6) No 3 Section 5.1 (54,21,17,8,8) Yes 2 Section 4.1 (32,14,10,6,6) No 2 Section 5.1 (54,25,14,11,12) Yes 8 Section 4.1 (36,13,7,4,5) Yes 6 Section 4.1 (60,13,5,2,3) Yes 1 Section 4.2 (36,13,11,2,6) Yes 1 Section 4.1 (60,26,20,10,12) Yes 2 Section 4.3 (39,10,6,1,3) No 0 Section 5.2 (63,22,10,7,8) Yes 1 Section 4.3 (39,12,4,3,4) No 3 Section 5.2 (72,19,11,2,6) Yes 1 Section 4.3 (39,14,6,5,5) No 2 Section 5.2 (72,20,14,4,6) Yes 1 Section 4.3 (39,16,12,7,6) Yes 2 Section 5.2 (72,21,15,6,6) Yes 1 Section 4.3 (45,16,8,5,6) Yes 2 Section 4.1 (72,22,9,6,7) Yes 2 Section 4.3 (48,10,6,2,2) Yes 1 Section 4.2 (72,26,10,8,10) Yes 1 Section 4.3 (48,13,7,2,4) Yes 1 Section 4.2 (84,29,19,6,12) Yes 1 Section 4.2 (50,16,10,3,6) Yes 1 Section 4.1 (84,31,17,12,11) Yes 1 Section 4.2 (50,23,13,10,11) Yes 1 Section 4.1 (84,39,27,18,18) Yes 2 Section 4.2 (54,8,3,2,1) Yes 1 Section 4.1 (90,28,16,10,8) Yes 1 Section 4.3 (54,16,12,6,4) Yes 1 Section 4.1 (105,36,16,11,13) Yes 1 Section 4.2 21 ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",45.09442235149993,979,False,False,0.7225572979493365,0.9028132992327366,0.5094339622641509,0.4833759590792839,0.49606299212598426,391,371,
+text,Through_Dust__0p5pct__106.tar_1606.01747.gz_EDM_m331_PRDrs_8_ori,/kaggle/working/oprb_test/text/img/Through_Dust__0p5pct__106.tar_1606.01747.gz_EDM_m331_PRDrs_8_ori.jpg,/kaggle/working/oprb_test/text/gt/Through_Dust__0p5pct__106.tar_1606.01747.gz_EDM_m331_PRDrs_8_ori.txt,106968,Through_Dust,0p5pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"where in the quark model $g_{T}^{u}=4/3$, $g_{T}^{d}=-1/3$. Here we use the form factors obtained from lattice QCD: $g_{T}^{d}=0.774$, $g_{T}^{u}=-0.233$ and $g_{T}^{s}=0.008$ [26-28].
+
+The analytical expressions for each quark contribution are:
+
+\begin{equation}
+\left.\frac{d_{J}}{e\cdot\text{cm}}\right|_{Y}=\begin{cases}\operatorname{Im}\Bigl[(K_{J_{L}D_{R})31}(K_{D_{L}J_{R})13)\Bigr]-\operatorname{Im}\Bigl[(K_{D_{L}J_{R})31}(K_{J_{L}D_{R})13)\Bigr]\\\cdot\Bigl[I_{1}^{dJY}+I_{2}^{dJY}\Bigr],\\-(197\times10^{-16}\,\text{GeV})\left[\frac{2\sqrt{2}|v_{\rho}|}{|v_{\rho}|^{2}+|v_{\chi}|^{2}}(V_{L}^{D})_{13}\sum_{k}(V_{R}^{D})_{1k}\tilde{F}_{3k}\right]\\\cdot\Bigl[I_{1}^{dJY}+I_{2}^{dJY}\Bigr]\sin(2\theta_{\chi})m_{J},\end{cases}
+\tag{15}
+\end{equation}
+
+where $Y$ denotes $Y^{++}$.
+
+\begin{equation}
+\left.\frac{d_{s}}{e\cdot\text{cm}}\right|_{Y}=\begin{cases}\operatorname{Im}\Bigl[(K_{J_{L}D_{R})32}(K_{D_{L}J_{R})23)\Bigr]-\operatorname{Im}\Bigl[(K_{D_{L}J_{R})32}(K_{J_{L}D_{R})23)\Bigr]\\\cdot\Bigl[I_{1}^{dJY}+I_{2}^{dJY}\Bigr],\\-(197\times10^{-16}\,\text{GeV})\left[\frac{2\sqrt{2}|v_{\rho}|}{|v_{\rho}|^{2}+|v_{\chi}|^{2}}(V_{L}^{D})_{23}\sum_{k}(V_{R}^{D})_{2k}\tilde{F}_{3k}\right]\\\cdot\Bigl[I_{1}^{dJY}+I_{2}^{dJY}\Bigr]\sin(2\theta_{\chi})m_{J},\end{cases}
+\tag{16}
+\end{equation}
+
+Similarly, considering the figures involving the $u$ quark in Fig. 1, in this case the charged scalar is $Y_{2}^{+}$,
+
+\begin{equation}
+\left.\frac{d_{u}}{e\cdot\text{cm}}\right|_{Y_{2}}=\begin{cases}\operatorname{Im}\Bigl[(K_{J_{L}U_{R})3\bar{\mathbf{M}}(K_{U_{L}J_{R})13}\Bigr)-\operatorname{Im}\Bigl[(K_{U_{L}J_{R})31}(K_{J_{L}U_{R})13)\Bigr]\Bigl[I_{1}^{uJY_{2}}+I_{2}^{uJY_{2}}\Bigr]\\\cdot\Bigl[I_{1}^{uJY_{2}}+I_{2}^{uJY_{2}}\Bigr]\sin(2\theta_{\chi})m_{J},\end{cases}
+\tag{17}
+\end{equation}
+
+and the integrals $I_{1,2}^{dJY}$ are given by
+
+\begin{equation}
+I_{1,2}^{dJY}=\int_{-\infty}^{\infty}\frac{d^{4}p}{(2\pi)^{4}}\frac{1}{p^{2}-m_{J}^{2}+i\epsilon}\frac{1}{p^{2}-m_{J}^{2}+i\epsilon}\frac{1}{p^{2}-m_{J}^{2}+i\epsilon}\frac{1}{p^{2}-m_{J}^{2}+i\epsilon}.
+\end{equation}","− where in the quark model gu = 4/3, gd = 1/3. Here we use the form factors obtained T T − from lattice QCD: gd = 0.774, gu = 0.233 and gs = 0.008 [26–28]. T T T The analytical expressions for each quark contribution are: (cid:12) (cid:110) (cid:104) (cid:105) (cid:104) (cid:105)(cid:111) (cid:12) (cid:12) (cid:12) d (cid:104) (cid:105) − † † · d = Im (K ) (K ) Im (K ) (K ) e cm JLDR 31 DLJR 13 DLJR 31 JLDR 13 Y (cid:34) (cid:35) · (cid:88) IdJY + IdJY ) , 1 2 √ | | −(cid:104) × − (cid:105) 2 2 v = (197 10 16 GeV) | | |ρ | (V D) (V D) F˜ v 2 + v 2 L 13 R 1k 3k ρ χ k · IdJY + IdJY sin(2θ )m , (15) 1 2 χ J where Y denotes Y ++. (cid:12) (cid:110) (cid:104) (cid:105) (cid:104) (cid:105)(cid:111) (cid:12) (cid:12) (cid:12) d (cid:104) (cid:105) − † † · s = Im (K ) (K ) Im (K ) (K ) e cm JLDR 32 DLJR 23 DLJR 32 JLDR 23 Y (cid:34) (cid:35) · (cid:88) IdJY + IdJY ) , 1 2 √ | | −(cid:104) × − (cid:105) 2 2 v = (197 10 16 GeV) | | |ρ | (V D) (V D) F˜ v 2 + v 2 L 23 R 2k 3k ρ χ k · IdJY + IdJY sin(2θ )m , (16) 1 2 χ J Similarly, considering the ﬁgures involving the u quark in Fig. 1, in this case the charged scalar is Y +, (cid:12)2 (cid:110) (cid:104) (cid:105) (cid:104) (cid:105)(cid:111) (cid:104) (cid:105) (cid:12) (cid:12) (cid:12) d (cid:34) − † † (cid:35) · u = Im (K ) (K ) Im (K )(cid:88)(K ) IuJY2 + IuJY2) e cm JLUR 31 ULJR 13 √ ULJR 31 JLUR 13 1 2 Y2 | | −(cid:104) × − (cid:105) 2 2 v = (197 10 16 GeV) | | |η | (V U) (V U) F v 2 + v 2 L 13 R 1k 3k ρ χ k · IuJY2 + IuJY2 sin(2θ )m , (17) 1 2 χ J and the integrals IdJY are given by 1,2 9 ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",45.09442235149993,1081,False,False,0.9458483754512635,0.8723958333333334,0.6533333333333333,0.12760416666666666,0.21350762527233114,384,75,
+text,Black_Ink__0p5pct__1.tar_1501.00358.gz_deepwalk_1_ori,/kaggle/working/oprb_test/text/img/Black_Ink__0p5pct__1.tar_1501.00358.gz_deepwalk_1_ori.jpg,/kaggle/working/oprb_test/text/gt/Black_Ink__0p5pct__1.tar_1501.00358.gz_deepwalk_1_ori.txt,107259,Black_Ink,0p5pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"Goldberg showed that Skip-Gram with Negative Sampling model (SGNS) is implicitly factorizing a word-context matrix [1] by assuming that dimensionality d is sufficiently large. In other words, we can assign each product $\overrightarrow{v} \cdot \overrightarrow{c}$ a value independently of the others.
+
+In SGNS model, we have
+
+$P((v,c) \in D)=\sigma(\overrightarrow{v} \cdot \overrightarrow{c})=\frac{1}{1+e^{-\overrightarrow{v} \cdot \overrightarrow{c}}}$
+
+Suppose we choose k negative samples for each node-context pair $(v,c)$ according to the distribution $P_{D}(c_{N})=\frac{\#(c_{N})}{|D|^{2}}$. Then the objective function for SGNS can be written as
+
+$l=\sum_{v \in V} \sum_{c \in V_{C}} \#(v, c)(\log \sigma(\overrightarrow{v} \cdot \overrightarrow{c})+k \cdot \mathbb{E}_{c_{N} \sim P_{D}}[\log \sigma(-\overrightarrow{v} \cdot \overrightarrow{c}))])$
+
+$=\sum_{v \in V} \sum_{c \in V_{C}} \#(v, c)(\log \sigma(\overrightarrow{v} \cdot \overrightarrow{c})+k \cdot \sum_{c \in V} \#(v) \sum_{c_{N} \in V_{C}} \frac{\#(c_{N})}{|D|} \log \sigma(-\overrightarrow{v} \cdot \overrightarrow{c}))$
+
+$=\sum_{v \in V} \sum_{c \in V_{C}} \#(v, c)(\log \sigma(\overrightarrow{v} \cdot \overrightarrow{c})+k \cdot \#(v) \cdot \frac{\#(c)}{|D|} \log \sigma(-\overrightarrow{v} \cdot \overrightarrow{c})$
+
+Denote $x=\overrightarrow{v} \cdot \overrightarrow{c}$. By solving $\frac{\partial l}{\partial x}=0$, we have
+
+$\overrightarrow{v} \cdot \overrightarrow{c}=x=\log \frac{\#(v, c) \cdot |D|}{\#(v) \cdot \#(c)}-\log k$
+
+Thus we have $M_{ij}=\log \frac{\#(v_{i}, v_{j})}{\#(v_{i}) \cdot \#(v_{j})}-\log k$. $M_{ij}$ can be interpreted as Pointwise Mutual Information (PMI) of node-context pair $(v_{i}, c_{j})$ shifted by $\log k$.
+
+2.2 Softmax
+
+Since both Negative Sampling and Hierarchical Softmax are variants of softmax, we pay more attention to softmax model and give a further discussion in next section. We also assume that the values of $\overrightarrow{v} \cdot \overrightarrow{c}$ are independent.
+
+In softmax model,
+
+$P((v, c) \in D)=\frac{e^{\overrightarrow{v} \cdot \overrightarrow{c}}}{\sum_{c^{\prime} \in V_{C}} e^{\overrightarrow{v} \cdot \overrightarrow{c^{\prime}}}}$
+
+And the objective function is
+
+$l=\sum_{v \in V} \sum_{c \in V_{C}} \#(v, c) \cdot \log \frac{e^{\overrightarrow{v} \cdot \overrightarrow{c}}}{\sum_{c^{\prime} \in V_{C}} e^{\overrightarrow{v} \cdot \overrightarrow{c^{\prime}}}}$
+
+After extracting all terms associated to $\overrightarrow{v} \cdot \overrightarrow{c}$ as $l(v, c)$, we have
+
+$l(v, c)=\#(v, c) \log \frac{e^{\overrightarrow{v} \cdot \overrightarrow{c}}}{\sum_{c^{\prime} \in V_{C}, c^{\prime} \neq c} e^{\overrightarrow{v} \cdot \overrightarrow{c^{\prime}}}+e^{\overrightarrow{v} \cdot \overrightarrow{c}}+\sum_{\tilde{c} \in V_{C}, \tilde{c} \neq c} \#(v, \tilde{c}) \log \frac{e^{\overrightarrow{v} \cdot \overrightarrow{c}}}{\sum_{c^{\prime} \in V_{C}, c^{\prime} \neq c} e^{\overrightarrow{v} \cdot \overrightarrow{c^{\prime}}}+e^{\overrightarrow{v} \cdot \overrightarrow{c}}}$","Goldberg showed that Skip-Gram with Negative Sampling model(SGNS) is im- plicitly factorizing a word-context matrix [1] by assuming that dim→−ens→−ionality d · is suﬃciently large. In other words, we can assign each product v c a value independently of the others. In SGNS model, we have →− →− ∈ · 1 P((v, c) D) = σ( v c ) = −→− ·→− 1 + e v c Suppose we choose k negative samples for each node-context pair (v, c) ac- cordin(cid:88)g to(cid:88)the distribution PD(cN) = #|(DcN| ). Then the objective function for SGNS can be written as →− →− →− →− · · E − · l = (cid:88) (cid:88) #(v, c)(log σ( v c ) + k (cid:88)∼ [log(cid:88)σ( v c )]) ∈ ∈ cN PD v V c VC →− →− →− →− · · #(c ) − · = (cid:88) (cid:88) #(v, c)(log σ( v c ) + k #(v) | N| log σ( v c ) ∈ ∈ ∈ ∈ D v V c VC v V cN VC →− →− →− →− · · · #(c) − · = (#(v, c)(log σ( v c ) + k #(v) | | log σ( v c ) ∈ ∈ D v V c VC →− →− · Denote x = v c . By solving ∂l = 0, we have ∂x →− →− · | | · #(v, c) D − v c = x = log · log k #(v) #(c) #(v|i,|cj) − Thus we have M = log D log k. M can be interpreted as Point- ij #|(v|i)·#|(cj|) ij D D wise Mutual Information(PMI) of node-context pair (v , c ) shifted by log k. i j 2.2 Softmax Since both Negative Sampling and Hierarchical Softmax are variants of soft- max, we pay more attention to softmax model a→−nd g→−ive a further discussion in · next section. We also assume that the values of v c are independent. In softmax model, (cid:80) →− →− · ∈ e v c P((v, c) D) = →− →− · (cid:48) (cid:48)∈ e v c c VC (cid:88) (cid:88) And the objective function is (cid:80) →− →− · · e v c l = #(v, c) log →− →− · (cid:48) v∈V c∈VC c(cid:48)∈VC e v c →− →− · After extracting all terms associated to v c (cid:88)as l(v, c), we have (cid:80) →− →− (cid:80) →− →− · · e v c e v c˜ l(v, c) = #(v, c) log →− →− →− →− + #(v, c˜) log →− →− →− →− · (cid:48) · · (cid:48) · c(cid:48)∈VC,c(cid:48)(cid:54)=c e v c + e v c c˜∈VC,c˜(cid:54)=c c(cid:48)∈VC,c(cid:48)(cid:54)=c e v c + e v c 2 ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",46.24538738000001,1095,False,False,0.8592278719397364,0.7292110874200426,0.416403785488959,0.2814498933901919,0.3358778625954198,469,317,
+nontext,Through_Stamp__111.tar_1409.0499.gz_rad_24_ori,/kaggle/working/oprb_test/nontext/img/Through_Stamp__111.tar_1409.0499.gz_rad_24_ori.jpg,/kaggle/working/oprb_test/nontext/gt/Through_Stamp__111.tar_1409.0499.gz_rad_24_ori.txt,107562,Through_Stamp,N/A,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"VERIFIED
+Fig. 13. Output drawing for a graph with 203 vertices; contained vertices: 22.1%; contained vertex weight: 95.2%; contained edges: 22.0%; contained edge weight: 94.0%","d e n ai nt o c %; 0 2. 2 ) s: 610 ge 2025 1 7 1221 1125 25 315 8·(10 205 35 eded n ai nt o c %; 2 ) 5, ) ) 55 9 1525 155 1+2 ht: · · g 20(25 20(5 355 1212 115 35 113 .48 20(25 wei x e rt e v d e n ai nt 125 210 25 25 515 co 45 2 65 1 2 1 43 1 %; 1 2. 2 s: e c rti 1)3 ve 1215 1225 1210 1220 125 4·(1 ·(41)·(13) 2015 34 ained nt o c s; e c rti e v ) 53 3 725 710 ·(43)·(55) ·(43)5 75 4·(5 ·(45)·(53) 1520 with20 h p a r g a r o ) f 35 g n 4·5 wi% ( a utdr94,0 utpht: Og 3.wei 1 g.ge Fied ##LTFigure## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",46.24538738000001,59,False,False,0.9502487562189055,0.9962264150943396,0.04,0.0037735849056603774,0.006896551724137932,265,25,
+text,Sim__110.tar_1507.04659.gz_delTesoEndalJakobsen2AdvMath_Sep2016_35_ori,/kaggle/working/oprb_test/text/img/Sim__110.tar_1507.04659.gz_delTesoEndalJakobsen2AdvMath_Sep2016_35_ori.jpg,/kaggle/working/oprb_test/text/gt/Sim__110.tar_1507.04659.gz_delTesoEndalJakobsen2AdvMath_Sep2016_35_ori.txt,107567,Sim,N/A,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"(a) Let $\psi\in W^{1,\infty}(\mathbb{R}^N)\cap W^{1,1}(\mathbb{R}^N)$. Then
+
+$I:=\int_{\mathbb{R}^N}\zeta(\psi(x))\mathcal{L}^\mu[\psi](x)\,\mathrm{d}x$
+
+$=\frac{1}{2}\int_{\mathbb{R}^N}\int_{|z-x|>0}\big(\zeta(\psi(z))-\zeta(\psi(x))\big)\big(\psi(z)-\psi(x)\big)\,\mathrm{d}\mu(z)\,\mathrm{d}x$
+
+$\leq 0.$
+
+(b) Let $\psi\in W^{2,\infty}(\mathbb{R}^N)\cap W^{2,1}(\mathbb{R}^N)$. If $Z\in C^2(\mathbb{R})$ is such that $Z(0)=0$ and $(Z')^2=\zeta$, then
+
+$\int_{\mathbb{R}^N}\zeta(\psi(x))\mathcal{L}^\mu[\psi](x)\,\mathrm{d}x\leq-\frac{1}{2}\int_{\mathbb{R}^N}\int_{|z-x|>0}(Z(\psi(z))-Z(\psi(x)))^2\,\mathrm{d}\mu_{-x}(z)\,\mathrm{d}x.$
+
+Moreover,
+
+$\Big(Z(\psi),\mathcal{L}^\mu[Z(\psi)]\Big)_{L^2(\mathbb{R}^N)}=-\frac{1}{2}\int_{\mathbb{R}^N}\int_{|z-x|>0}(Z(\psi(z))-Z(\psi(x)))^2\,\mathrm{d}\mu_{-x}(z)\,\mathrm{d}x$
+
+$=-\Big\|\big(\mathcal{L}^\mu\big)^{\frac{1}{2}}[Z(\psi)]\Big\|^2_{L^2}.$
+
+Remark 6.6. The (energy) norm in part (b) is much studied when $\mathcal{L}^\mu=-(\Delta)^{\frac{s}{2}}$, $s\in(0,2)$, and $Z=I$ (see [53]). In this case
+
+$\Big(\psi,(-\Delta)^{\frac{s}{2}}\psi\Big)_{L^2(\mathbb{R}^N)}=\frac{1}{2}\int_{\mathbb{R}^N}\int_{|z-x|>0}\frac{(\psi(z)-\psi(x))^2}{|z-x|^{N+s}}\,\mathrm{d}z\,\mathrm{d}x=\Big\|(-\Delta)^{\frac{s}{2}}\psi\Big\|^2_{W^{\frac{s}{2},2}(\mathbb{R}^N)}.$
+
+This is called the Gagliardo (semi)norm of $\psi$ and is denoted by $[\psi]_{W^{\frac{s}{2},2}(\mathbb{R}^N)}$.
+
+Proof. (a) By Remark 6.1 (b),
+
+$\left|\int_{\mathbb{R}^N}\zeta(\psi)(\mathcal{L}^\mu-\mathcal{L}^{\mu_r})[\psi]\,\mathrm{d}x\right|\leq\|\zeta(\psi)\|_{L^\infty}\|( \mathcal{L}^\mu-\mathcal{L}^{\mu_r})[\psi]\|_{L^1}\to 0\quad\text{as}\quad r\to 0^+$,
+
+and we may send $r\to 0^+$ in Lemma 6.2 to get
+
+$\begin{aligned}&\int_{\mathbb{R}^N}\zeta(\psi(x))\mathcal{L}^\mu[\psi](x)\,\mathrm{d}x\\&\quad=\frac{1}{2}\lim_{r\to 0^+}\int_{\mathbb{R}^N}\int_{|z-x|>0}\big(\zeta(\psi(z))-\zeta(\psi(x))\big)\big(\psi(z)-\psi(x)\big)\,\mathrm{d}\mu_{-x}(z)\,\mathrm{d}x.\end{aligned}$
+
+By the assumptions on $\zeta,\psi$ (Lemma 6.2), $\big(\zeta(\psi(z))-\zeta(\psi(x))\big)\big(\psi(z)-\psi(x)\big)\geq 0$ is integrable with respect to $\mathrm{d}\mu_{-x}(z)\,\mathrm{d}x$ on $\mathbb{R}^N\times\mathbb{R}^N\backslash\{0\}$ since
+
+$\begin{aligned}&\int_{\mathbb{R}^N}\left|\int_{|z-x|>0}\big(\zeta(\psi(z))-\zeta(\psi(x))\big)\big(\psi(z)-\psi(x)\big)\,\mathrm{d}\mu_{-x}(z)\right|\,\mathrm{d}x\\&\quad\leq\|\zeta'( \psi)\|_{L^\infty}\|D\psi\|_{L^\infty}\|D\psi\|_{L^1}\int_{|z|\leq 1}|z|^2\,\mathrm{d}\mu(z)\\&\qquad+\| \zeta(\psi)\|_{L^\infty}\|\psi\|_{L^1}\int_{|z|\geq 1}\,\mathrm{d}\mu(z).\end{aligned}$
+
+Thus, Lebesgue's dominated convergence theorem gives the desired result.
+
+(b) For $a,b\in\mathbb{R}$, the Fundamental Theorem of Calculus and Jensen's inequality gives the following pointwise inequality:","36 F. DEL TESO, J. ENDAL, AND E. R. JAKOBSEN ∈ ˆ ∞ R ∩ R (a) Let ψ W1, ( N) W1,1( N). Then I := ˆζ(ψˆ(x))Lµ[ψ(cid:0)](x) dx (cid:1)(cid:0) (cid:1) R N −1 − − = ζ(ψ(z)) ζ(ψ(x)) ψ(z) ψ(x) dµ(z) dx 2 R | − | ≤ N z x >0 0. ∈ ∞ R ∩ R ∈ R (b) Let ψ W2, ( N) W2,1( N). If Z (cid:0) C2( ) is such that(cid:1) Z(0) = 0 and ˆ (cid:48) (cid:48) ˆ ˆ (Z )2 = ζ , then L ≤ − 1 − ζ(ψ(x)) µ[ψ](x) dx Z(ψ(z)) Z(ψ(x)) 2dµ− (z) dx. (cid:16)RN (cid:17) 2 RN |z−x|>0 (cid:0) (cid:1) x ˆ ˆ Moreover, Z(ψ), Lµ[Z(ψ)] = −1(cid:13)(cid:13) (cid:13)(cid:13) Z(ψ(z)) − Z(ψ(x)) 2dµ− (z) dx L2(RN) 2(cid:13) RN |z−x|>0(cid:13) x − L 2 = ( µ)12 [Z(ψ)] . L2 L − − R(cid:16)e∈mark 6.6. (cid:17)The (energy) norm in part(cid:0) (b) is much(cid:1)studied wh(cid:13)en µ = (cid:13)( ∆)2s , s (0, 2), and Z = I (see ˆ[7, 33ˆ]). In this case (cid:13) (cid:13) (cid:13) (cid:13) − 2 − 1 ψ(z) ψ(x) − 2 ψ, ( ∆)2s ψ L2(RN) = 2 RN |z−x|>0 |z − x|N+s dz dx = ( ∆)4s ψ L2(RN). This is called the Gagliardo (semi)norm of ψ and is denoted by [ψ]W 2s,2(RN). (cid:12) (cid:12) (cid:12) (cid:12) (cid:12)ˆ (cid:12) P(cid:12) roof. (a) By Remark 6.1 (cid:12)(b), L − L ≤ (cid:107) (cid:107) (cid:107) L − L (cid:107) → → R ζ(ψ)( µ µr)[ψ] dx ζ(ψ) L∞ ( µ µr)[ψ] L1 0 as r 0+, N ˆ → and we may send r 0+ in Lemma 6.2 to get ζ(ψ(x))ˆLµ[ψˆ](x) dx (cid:0) (cid:1)(cid:0) (cid:1) R N −1 −(cid:0) − (cid:1)(cid:0) (cid:1) = lim ζ(ψ(z)) ζ(ψ(x)) ψ(z) ψ(x) dµ− (z) dx. 2 r→0+ RN |z−x|>r x − − ≥ By the assumptions on ζ, ψ and (A ), ζ(ψ(z)) ζ(ψ(x)) ψ(z) ψ(x) 0 is (cid:12) µ R × R \{ } (cid:12) integrable with (cid:12)respect to dµ− (z) dx on N N 0 since (cid:12) ˆ (cid:12)ˆ (cid:0) x (cid:1)(cid:0) (cid:1) (cid:12) (cid:12) (cid:12) (cid:12) (cid:12) − − R | − | ζ(ψ(z)) ζ(ψ(xˆ)) ψ(z) ψ(x) dµ−x(z) dx N z x >0 ≤ (cid:107) (cid:48) (cid:107) (cid:107) (cid:107) (cid:107) (cid:107) | | (6.2) ζ (ψ) ∞ Dψ ∞ Dˆψ z 2 dµ(z) L L L1 | |≤ z 1 (cid:107) (cid:107) (cid:107) (cid:107) + 4 ζ(ψ) ∞ ψ dµ(z). L L1 | | z >1 Thus, Lebesgue’s dominated convergence theorem gives the desired result. ∈ R (b) For a, b , the Fundamental Theorem of Calculus and Jensen’s inequality gives the following pointwise inequality: ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",57.88092314200003,1359,False,False,0.9602297834732656,0.8258928571428571,0.5735294117647058,0.17410714285714285,0.2671232876712329,448,136,
+text,Black_Ink__0p5pct__1.tar_1501.00287.gz_consistent-algorithms-multi-class-non-decomposable-performance-metrics_18_ori,/kaggle/working/oprb_test/text/img/Black_Ink__0p5pct__1.tar_1501.00287.gz_consistent-algorithms-multi-class-non-decomposable-performance-metrics_18_ori.jpg,/kaggle/working/oprb_test/text/gt/Black_Ink__0p5pct__1.tar_1501.00287.gz_consistent-algorithms-multi-class-non-decomposable-performance-metrics_18_ori.txt,107617,Black_Ink,0p5pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"A Proofs
+
+A.1 Proof of Proposition 1
+
+Proposition (Convexity of C_D). C_D is a convex set.
+
+Proof. Let C_1, C_2 ∈ C_D. Let λ ∈ [0, 1]. We show that λC_1 + (1 - λ)C_2 ∈ C_D.
+
+By definition of C_D, there exists randomized classifiers h_1, h_2 : X → Δ_n such that
+
+C_1 = conf(h_1, D)
+
+C_2 = conf(h_2, D)
+
+Consider the randomized classifier h^λ : X → Δ_n defined as
+
+h^λ(x) = λh_1(x) + (1 - λ)h_2(x).
+
+It can be shown that
+
+conf(h^λ, D) = λC_1 + (1 - λ)C_2.
+
+□
+
+A.2 Proof of Lemma 3
+
+While Lemma 3 is simple to state, its proof is rather intricate and hence we give its proof via several intermediate lemmas and propositions.
+
+Lemma 14 (Confusion matrix as an integration). Let f : Δ_n → Δ_n. Then
+
+conf(f ∘ η, D) = ∫_p ∈ Δ_n p(f(p))^T dν(p).
+
+Proof:
+
+[conf(f ∘ η, D)]_{i,j} = E_{(X,Y) ∼ D}[f_j(η(X)) · I(Y = i)]
+
+= E_{p ∼ ν}E_{(X,Y) ∼ D}[f_j(p) · I(Y = i) | η(X) = p]
+
+= E_{p ∼ ν}[p_if_j(p)]
+
+□
+
+Proposition 15 (Sufficiency of conditional probability). Let D be a distribution over X × Y. For any randomized classifier h : X → Δ_n there exists another randomized classifier h' : X → Δ_n such that conf(h, D) = conf(h', D) and h' is such that h'(x) = f(η(x)), for some f : Δ_n → Δ_n.","A Proofs A.1 Proof of Proposition 1 C C Proposition (Convexity of ). is a convex set. D D ∈ C ∈ − ∈ C Proof. Let C , C . Let λ [0, 1]. We show that λC + (1 λ)C . 1 2 C D 1 X →2 D By deﬁnition of , there exists randomized classiﬁers h , h : ∆ such that D 1 2 n C = conf(h , D) 1 1 C = conf(h , D) 2 2 X → Consider the randomized classiﬁer hλ : ∆ deﬁned as n − hλ(x) = λh (x) + (1 λ)h (x) . 1 2 It can be seen that − conf(hλ, D) = λC + (1 λ)C . 1 2 A.2 Proof of Lemma 3 While Lemma 3 is simple to state, its proof is rather intricate and hence we give its proof via several intermediate lemmas and propositions.(cid:90) → Lemma 14 (Confusion matrix as an integration). Let f : ∆ ∆ . Then n n ◦ (cid:62) conf(f η, D) = p(f(p)) dν(p) . ∈ p ∆n (cid:2) (cid:3) Proof. (cid:2) (cid:12) (cid:3) ◦ · (cid:12) conf(f η, D) i,j = E(X,Y(cid:2))∼D[fj(η(cid:3)(X)) 1(Y = i)] · = E ∼ E ∼ f (p) 1(Y = i) η(X) = p p ν (X,Y ) D j = E ∼ p f (p) p ν i j X × Y Proposition 15 (Suﬃciency of conditional probability). Let D be a distribution over . X → (cid:48) X → For any randomized classiﬁer h : ∆ there exists another randomized classiﬁer h : ∆ (cid:48) n(cid:48) (cid:48) → n such that conf(h, D) = conf(h , D) and h is such that h (x) = f(η(x)), for some f : ∆ ∆ . n n 19 ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",57.88092314200003,449,False,False,0.3496296296296296,0.5294117647058824,0.7264957264957265,0.5555555555555556,0.6296296296296297,306,234,
+nontext,Black_Ink__1p0pct__1.tar_1801.00204.gz_artigo2versao3_10_ori,/kaggle/working/oprb_test/nontext/img/Black_Ink__1p0pct__1.tar_1801.00204.gz_artigo2versao3_10_ori.jpg,/kaggle/working/oprb_test/nontext/gt/Black_Ink__1p0pct__1.tar_1801.00204.gz_artigo2versao3_10_ori.txt,108017,Black_Ink,1p0pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"f) If (x, y) ∈ U([|c|^k|a_1|^4, |c|^k|a_1|^4), U = [c, a_1] × [c, a_1], then
+
+\[
+\left\{
+\begin{array}{l}
+a_1 - |c|^k|a_1|^4 ≤ x ≤ a_1 \\
+a_1 - |c|^k|a_1|^4 ≤ y ≤ a_1
+\end{array}
+\right.
+\Longrightarrow 0 ≤ xy - a_1^2 ≤ 2|c|^k|a_1|^5 + |c|^{2k}|a_1|^8,
+\]
+
+i.e. f(U([|c|^k|a_1|^4, |c|^k|a_1|^4)) ⊂ R(2|c|^k|a_1|^5 + |c|^{2k}|a_1|^8, |c|^k|a_1|^4).
+
+Hence, we have that f^(k+1)(z) is in one of the following sets:
+
+1) R(|c|^k|a_1|^5 + |c|^k|a_1|^6 - |c|^{2k}|a_1|^8, |c|^k|a_1|^4 + |c|^k|a_1|^5 - |c|^{2k}|a_1|^7);
+
+2) R(|c|^k|a_1|^5 + 2|c|^k|a_1|^6 - |c|^{2k}|a_1|^8 + |c|^{2k}|a_1|^9 + |c|^{2k}|a_1|^{10} - |c|^{3k}|a_1|^{12}, |c|^k|a_1|^7);
+
+3) R(|c|^k|a_1|^5, |c|^k|a_1|^4);
+
+4) R(2|c|^k|a_1|^5 + |c|^{2k}|a_1|^8, |c|^k|a_1|^4).
+
+If R' is the union of the sets in 1), 2), 3) and 4), then it is not hard to prove that R' ⊂ R(|c|^{k+1}|a_1|^3, |c|^{k+1}|a_1|^3) and we are done.
+
+Definition 2.10. Let Z_0, Z_1, Z_2, Z_3, Z_4 ⊂ R be the sets defined by (see Figure 5)
+
+Z_0 = R(|a_1|^3, |a_1|^3),
+
+Z_1 = Z_1[a_1 + |a_1|^2, 0] × [a_1 - |a_1|^2, a_1],
+
+Z_2 = Z_2[a_1 + |a_1|^3, a_1 + |a_1|^2] × [a_1 - |a_1|^2, a_1 - |a_1|^3],
+
+Z_3 = Z_3[a_1, a_1 + |a_1|^3] × [a_1 - |a_1|^2, a_1 - |a_1|^3] and
+
+Z_4 = Z_4[a_1 + |a_1|^3, a_1 + |a_1|^2] × [a_1 - |a_1|^3, a_1].
+
+Figure 5. The sets Z_0, Z_1, Z_2, Z_3, Z_4.","R DYNAMICS FOR A CLASS OF POLYNOMIAL MAPS IN 2 11 (cid:26) ∈ | | | | | | | | × f) If (x, y) U( c k a 4, c k a 4), U = [c, a ] [c, a ], then 1 1 1 1 − | | | | ≤ ≤ a c k a 4 x a ⇒ ≤ − ≤ | | | | | | | | 1 − | | | 1| ≤ ≤ 1 = 0 xy a2 2 c k a 5 + c 2k a 8, a c k a 4 y a 1 1 1 1 1 1 | | | | | | | | ⊂ | | | | | | | | | | | | i.e. f(U( c k a 4, c k a 4)) R(2 c k a 5 + c 2k a 8, c k a 4). 1 1 1 1 1 Hence, we have that fnk+1(z) is in one of the following sets: | | | | | | | | − | | | | | | | | | | | | − | | | | 1) R( c k a 5 + c k a 6 c 2k a 8, c k a 4 + c k a 5 c 2k a 7); | | | 1| | | |1 | − | | |1 | | |1 | | | |1 | | − |1| | | 2) R( c k a 5 + 2 c k a 6 c 2k a 8 + c 2k a 9 + c 2k a 10 c 3k a 12, | | | | 1 1 1 1 1 1 c k a 5); 1 | | | | | | | | 3) R( c k a 5, c k a 4); | | |1 | | |1 | | | | | | 4) R(2 c k a 5 + c 2k a 8, c k a 4). (cid:48) 1 1 1 If R is the union of the sets in 1), 2), 3) and 4), then it is not hard to (cid:48) ⊂ | | | | | | | | (cid:3) prove that R R( c k+1 a 3, c k+1 a 3) and we are done. 1 1 ⊂ Deﬁnition 2.10. Let Z , Z , Z , Z , Z R be the sets deﬁned by (see 0 1 2 3 4 Figure 5) | | | | Z = R( a 3, a 3), 0 1 | 1| × − | | Z = Z ]a + a 2, 0] [a a 2, a ], 1 1 1 | 1| | 1 | ×1 −1 | | − | | Z = Z [a + a 3, a + a 2] [a a 2, a a 3], 2 2 1 1 | |1 × 1 − | |1 −1 | |1 1 Z = Z [a , a + a 3] [a a 2, a a 3] and 3 3 1 1| | 1 | 1| × 1 −1| | 1 Z = Z [a + a 3, a + a 2] [a a 3, a ]. 4 4 1 1 1 1 1 1 1 Figure 5. The sets Z , Z , Z , Z , Z . 0 1 2 3 4 ##LTFigure## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",44.16130845899988,819,False,False,0.6597560975609756,0.8421052631578947,0.49528301886792453,0.17826825127334464,0.26217228464419473,589,212,
+text,Black_Ink__2p0pct__100.tar_1506.08780.gz_paper_2_ori,/kaggle/working/oprb_test/text/img/Black_Ink__2p0pct__100.tar_1506.08780.gz_paper_2_ori.jpg,/kaggle/working/oprb_test/text/gt/Black_Ink__2p0pct__100.tar_1506.08780.gz_paper_2_ori.txt,108452,Black_Ink,2p0pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"for the vector current, and
+
+\begin{equation}
+G \equiv \frac{1}{N_A} \sum_{s'} \langle \Lambda_b(v,s) | \bar b_\nu \gamma_\mu \gamma_5 c_\nu | \Lambda_c(v,s') \rangle \langle \Lambda_c(v,s') | \bar c_\nu \gamma^\mu \gamma_5 b_\nu | \Lambda_b(v,s) \rangle
+\tag{6}
+\end{equation}
+
+for the axial-vector current.
+
+We use the form factors for the $\Lambda_b \to \Lambda_c$ transitions in the helicity basis, which is introduced in [17]. For the vector current they read
+
+\begin{align}
+\langle \Lambda_c(v',s') | \bar c \gamma_\mu b | \Lambda_b(v,s) \rangle &= \frac{f_0(w)}{\sqrt{2}} \left[ f_0(w) (M_{\Lambda_b} - M_{\Lambda_c}) \frac{q^\mu}{q^2} \right. \\
+&\quad + g_+(w) \frac{M_{\Lambda_b} + M_{\Lambda_c}}{s_+} \left( M_{\Lambda_b} v_\mu + M_{\Lambda_c} v'_\mu - (M_{\Lambda_b}^2 - M_{\Lambda_c}^2) \frac{q^\mu}{q^2} \right) \\
+&\quad + g_\perp(w) \left( \gamma_\mu + \frac{2 M_{\Lambda_b} M_{\Lambda_c}}{s_+} (v_\mu + v'_\mu) \right) \Bigg] u_{\Lambda_b}(v,s) \,,
+\end{align}
+
+and for the axial vector current one has
+
+\begin{align}
+\langle \Lambda_c(v',s') | \bar c \gamma_5 \gamma_\mu b | \Lambda_b(v,s) \rangle &= - \bar u_{\Lambda_c}(v',s') \gamma_5 \left[ g_0(w) (M_{\Lambda_b} + M_{\Lambda_c}) \frac{q^\mu}{q^2} \right. \\
+&\quad + g_+(w) \frac{M_{\Lambda_b} - M_{\Lambda_c}}{s_-} \left( M_{\Lambda_b} v_\mu + M_{\Lambda_c} v'_\mu - (M_{\Lambda_b}^2 - M_{\Lambda_c}^2) \frac{q^\mu}{q^2} \right) \\
+&\quad + g_\perp(w) \left( \gamma_\mu + \frac{2 M_{\Lambda_b} M_{\Lambda_c}}{s_-} (v_\mu - v'_\mu) \right) \Bigg] u_{\Lambda_b}(v,s) \,.
+\end{align}
+
+In terms of the heavy hadron velocities $v$, $v'$ and their scalar products, one finds $q = M_{\Lambda_b} v - M_{\Lambda_c} v'$ and $q^2 = M_{\Lambda_b}^2 + M_{\Lambda_c}^2 - 2 M_{\Lambda_b} M_{\Lambda_c} w$. In addition, we abbreviate
+
+\begin{equation}
+s_\pm = (M_{\Lambda_b} \pm M_{\Lambda_c})^2 - q^2 \,.
+\tag{13}
+\end{equation}
+
+With these definitions we obtain
+
+\begin{align}
+F &= |f_0(w=1)|^2 \,, & \text{and} \\
+G &= \frac{1}{3} \left[ 2 |g_\perp(w=1)|^2 + |g_+(w=1)|^2 \right] \,.
+\tag{14}
+\end{align}
+
+The form factors $f_\lambda$ and $g_\lambda$, $\lambda = 0, +, \perp$, have been recently calculated on the lattice [15], and are published in form of a handful of parameters, including their correlation matrix. Using their results for the form factors, the authors of [15]\footnote{The values shown here are taken from the arXiv version 3.} obtain at the zero recoil point $w=1$:
+
+\begin{equation}
+F = 0.972 \pm 0.058 \,, & \quad \text{and} & G = 0.817 \pm 0.044 \,.
+\tag{16}
+\end{equation}
+
+In the rest of this paper we confront the above lattice results with the constraints obtained form the zero-recoil sum rule","3 for the vector current, and (cid:88) ≡ 1 (cid:104) | | (cid:48) (cid:105) (cid:104) (cid:48) | | (cid:105) G Λ (v, s) ¯b γ γ c Λ (v, s ) Λ (v, s ) c¯ γµγ b Λ (v, s) (6) N b v µ 5 v c c v 5 v b A (cid:48) s for the axial-vector current. → We use the form factors for the Λ Λ transitions in the helicity basis, which is introduced in [17]. For the vector b c current they read (cid:20) (cid:104) (cid:48) (cid:48) | | (cid:105) (cid:48) (cid:48) (cid:18) − qµ (cid:19) Λ (v , s ) c¯γ b Λ (v, s) = u¯ (v , s ) f (w)(M M ) (7) c µ b Λc 0 Λb Λc q2 (cid:18)M + M (cid:19)(cid:21)(cid:48) − − qµ + f (w) Λb Λc M v + M v (M2 M2 ) (8) + s Λb µ Λc µ Λb Λc q2 + − 2M M (cid:48) +f⊥(w) γ Λc Λb (v + v ) u (v, s) , (9) µ s µ µ Λb + and for the axial vector current one has (cid:20) (cid:104) (cid:48) (cid:48) | | (cid:105) − (cid:48) (cid:48) (cid:18) qµ (cid:19) Λ (v , s ) c¯γ γ b Λ (v, s) = u¯ (v , s )γ g (w)(M + M ) (10) c 5 µ b Λc 5 0 Λb Λc q2 − (cid:18)M M (cid:19)(cid:21)(cid:48) − − qµ + g (w) Λb Λc M v + M v (M2 M2 ) (11) + s− Λb µ Λc µ Λb Λc q2 2M M − (cid:48) +g⊥(w) γ + Λc Λb (v v ) u (v, s) . (12) µ s µ µ Λb + (cid:48) (cid:48) − (cid:48) In terms of the heavy hadron velocities v, v and their scalar product w = vv one ﬁnds q = M v M v and − Λb Λc q2 = M2 + M2 2M M w. In addition, we abbreviate Λb Λc Λb Λc ± − s± = (M M )2 q2 . (13) Λb Λc With these deﬁnitions we obtain (cid:2) (cid:3) | | F = f (w = 1) 2 , and (14) 0 1 | | | | G = 2 g⊥(w = 1) 2 + g (w = 1) 2 . (15) 3 + ⊥ The form factors f and g , λ = 0, +, , have been recently calculated on the lattice [15], and are published in form λ λ of a handful of parameters, including their correlation matrix. Using their results for the form factors, the authors of [15]1 obtain at the zero recoil point w = 1: ± ± F = 0.972 0.058 , and G = 0.817 0.044 . (16) In the rest of this paper we confront the above lattice results with the constraints obtained form the zero-recoil sum rule 1 The values shown here are taken from the arXiv version 3. ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",44.16130845899988,1060,False,False,0.8080713280150165,0.7276264591439688,0.49175824175824173,0.34824902723735407,0.40774487471526194,514,364,
