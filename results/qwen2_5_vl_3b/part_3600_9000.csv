@@ -13993,3 +13993,618 @@ With these constants, a simple calculation reveals that Theorem 5 implies that A
 The additive error bound now follows by using the fact that |log det A| ≤ d log(1/δ).
 
 The bound on polynomial degree n in the above theorem is relatively tight, e.g., n = 27 for δ = 0.1 and ε = 0.01. Our bound for m can yield very large numbers for the range of ε and ζ we are interested in. However, numerical experiments revealed that for the matrices we were interested in, the bound is not tight and m ≈ 50 was sufficient for the accuracy levels we required in the experiments.","We provide the following theoretical bound on the sampling number m and the polynomial degree n of Algorithm 2. ∈ Theorem 6 Given ε, ζ (0, 1), consider the following inputs for Algorithm 2: • ∈ R × (cid:0) (cid:0) (cid:1)(cid:1) (cid:16) (cid:17) A d d be a positive deﬁnite matrix with eigenvalues in [a, b] for a, b > 0 • m ≥ 54ε(cid:16)−2(cid:16) log 1 +(cid:17)b 2 log 2 (cid:17) (cid:18)(cid:113) (cid:0) (cid:1)(cid:19) √ a ζ (cid:18) (cid:19) − • n ≥ log 2ε0 2ab+1 1√ log(1+(lbo/ga()1)+lo(ag(/2b+))2(b/a)) = O b log b log √2(b/a)+1−+1 a εa 2(b/a)+1 1 Then, it follows that | − | ≤ ≥ − Pr [ log det A Γ εd] 1 ζ where Γ is the output of Algorithm 2. Proof. The proof of Theorem 6 is straightforward using Theorem 5 with choice of upper bound U, lower bound L and constant ρ for the function log x. Denote δ = a and eigenvalues of A lie in − a+b the interval [δ, 1 δ]. We choose the(cid:115)ellipse region, denoted by E , in the complex plane with foci − (cid:18) (cid:19)− ρ at +1, 1 and its semi-major axis length is 1/(1 δ). Then, √ √ − (cid:16) (cid:17) 1 1 2 − √2 δ + √δ ρ = − + − 1 = − − > 1 1 δ 1 δ 2 δ δ − and log (1 2δ)x+1 is analytic on and inside E in the complex plane. 2 (cid:115)ρ (cid:12) (cid:18) (cid:19)(cid:12) (cid:18) (cid:12) (cid:12)(cid:19) The upper bou(cid:12)nd U can be obtained a(cid:12)s follows: (cid:12) (cid:12) (cid:12) (cid:12) (cid:12) (cid:12) (cid:12) (cid:12) (cid:12) (cid:12) − − (1 2δ) z + 1 ≤ (cid:115) (1 2δ) z + 1 2 m∈ax log m∈a(cid:18)x (cid:12)(cid:12) log (cid:12)(cid:12)(cid:19) + π(cid:18)2 (cid:19) z Eρ 2 z Eρ (cid:12) (cid:12) 2 (cid:12) (cid:12) δ 2 ≤ 2(cid:113) = log − + π2 5 log := U. 2 (1 δ) δ | | | | | | ≤ | | where the inequality in the ﬁrst line holds because log z = log z + i arg (z) (log z )2 + π2 ∈ C for any z and equality in the second line hold(cid:18)s by the(cid:19)maximum-modulus theorem. We also − have the lower bound on log x in [δ, 1 δ] as follows: | | 1 min log x = log − := L (cid:12)(cid:12) (cid:12)(cid:12) [δ,1−δ] 1 δ With these constants, a simple calculation reveals that Theor(cid:12)em 5 impl(cid:12)ies that Algorithm 1 approx- (cid:12) (cid:12) imates log det A with ε/ log(1/δ)-mulitipicative approximation. ≤ The additive error bound now follows by using the fact that log det A d log (1/δ) . The bound on polynomial degree n in the above theorem is relatively tight, e.g., n = 27 for δ = 0.1 and ε = 0.01. Our bound for m can yield very large numbers for the range of ε and ζ we are interested in. However, numerical experiments revealed that for the matrices we were interested ≈ in, the bound is not tight and m 50 was sufﬁcient for the accuracy levels we required in the experiments. 12 ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",99.63483727449966,733,False,False,0.4152791380999021,0.47771836007130125,0.819047619047619,0.6131907308377896,0.7013251783893986,561,420,
+text,Black_Ink__1p0pct__10.tar_1601.04882.gz_Bourdin-Cresson-Greff-Inizan-2010_2_ori,/kaggle/working/oprb_test/text/img/Black_Ink__1p0pct__10.tar_1601.04882.gz_Bourdin-Cresson-Greff-Inizan-2010_2_ori.jpg,/kaggle/working/oprb_test/text/gt/Black_Ink__1p0pct__10.tar_1601.04882.gz_Bourdin-Cresson-Greff-Inizan-2010_2_ori.txt,153322,Black_Ink,1p0pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"Variational integrators of fractional Lagrangian systems in the framework of discrete embeddings
+
+Definition 2 (case σ = −). We call backward finite differences embedding denoted by FDE− the definition of the following elements: the application
+
+disc : C0((a,b),Rd) → (Rd)N+1 q → (q(tk))k=0,...,N
+
+and the discrete operator
+
+Δ− : RdN+1 → RdN Q = (Qk)k=0,...,N → (Qk−Qk−1)k=1,...,N.
+
+Definition 3 (case σ = +). We call forward finite differences embedding denoted by FDE+ the definition of the following elements: the application disc and the discrete operator
+
+Δ+ : RdN+1 → RdN Q = (Qk)k=0,...,N → (Qk−Qk+1)k=0,...,N−1.
+
+Let us notice that the discrete analogous of d/dt in FDEσ is then −σΔτ. We use these notations in order to be uniform with the fractional notations (see Section).
+
+1.2. Direct discrete embeddings
+
+Defining a discrete embedding allows us to define a direct discrete version of a given differential equation:
+
+Definition 4. Let be fixed a discrete embedding as defined in Definition and let E be an ordinary differential equation of unknown q ∈ C0([a,b],Rd) given by:
+
+O(q) = 0,
+
+where O is a differential operator shaped as O = ∑i fi(·)(d/dt)i⊙gi(·) where fi, gi are functions. Then, the direct discrete embedding of E is Ẽ the system of equations of unknown q̃ ∈ (Rd)m given by:
+
+Õ(q̃) = 0.
+
+where Õ is the discretized operator of O given by Õ = ∑i fi(·)Δi⊙gi(·).
+
+As an example, we consider the Newton's equation with friction of unknown q ∈ C0([a,b],Rd) given by:
+
+∀t ∈ [a,b], q̅(t) + q̅′(t) + q(t) = 0.
+
+Then, the direct discrete embedding of NE with respect to FDE− is Ñ the system of equations of unknown Q̃ ∈ (Rd)N+1 given by:","Variational integrators of fractional Lagrangian systems in the framework of discrete embeddings 3 − − Deﬁnition 2 (case σ = ). We call backward ﬁnite diﬀe(cid:16)ren(cid:17)ces embedding denoted by FDE the deﬁnition of the following elements: the application disc : C0([a, b], Rd) −→ Rd N+1 , (cid:55)−→ q (q(t )) k k=0,...,N (cid:16) (cid:17) (cid:16) (cid:17) and the discrete operator (cid:16) (cid:17) ∆− : Rd N+1 −→ Rd N (cid:55)−→ − Q = (Qk)k=0,...,N Qk hQk−1 k=1,..,N . Deﬁnition 3 (case σ = +). We call f(cid:16)orw(cid:17)ard ﬁnite diﬀ(cid:16)ere(cid:17)nces embedding denoted by FDE+ the deﬁnition of the following elements: the application disc and the discrete operator (cid:16) (cid:17) ∆ : Rd N+1 −→ Rd N + (cid:55)−→ − Q = (Qk)k=0,...,N Qk hQk+1 k=0,..,N−1 . − Let us notice that the discrete analogous of d/dt in FDEσ is then σ∆ . We use these σ notations in order to be uniform with the fractional notations (see Section ). 1.2. Direct discrete embeddings Deﬁning a discrete embedding allows us to deﬁne a direct discrete version of a given diﬀerential equation: Deﬁnition 4. Let be ﬁxed a discrete embedding as deﬁned in Deﬁnition 1 and let (E) be an ∈ C ordinary diﬀerential equation of unknown q 0([a, b], Rd) given by: O(q) = 0, (cid:80) (E) · ◦ · where O is a diﬀerential operator shaped as O = i fi( )(d/dt)i gi( ) where fi, gi are functions. Then, the direct discrete embedding of (E) is (E ) the system of equations of ∈ h unknown qh (Rd)m1 given by: Oh(qh) = 0, (cid:80) (Eh) · ◦ · where Oh is the discretized operator of O given by Oh = i fi( )∆i gi( ). ∈ C As an example, we consider the Newton’s equation with friction of unknown q 0([a, b], Rd) given by: ∀ ∈ t [a, b], q¨(t) + q˙(t) + q(t) = 0. (NE) − Then, the direct discrete embedding of (NE) with respect to FDE is (NE ) the system ∈ h of equations of unknown Q (Rd)N+1 given by: ##LTLine## ##LTLine##",22.31592019099935,514,False,False,0.1868766404199475,0.35428571428571426,0.8285714285714286,0.6628571428571428,0.7365079365079363,350,280,
+nontext,Sim__11.tar_1801.04423.gz_paper-1_9_ori,/kaggle/working/oprb_test/nontext/img/Sim__11.tar_1801.04423.gz_paper-1_9_ori.jpg,/kaggle/working/oprb_test/nontext/gt/Sim__11.tar_1801.04423.gz_paper-1_9_ori.txt,153473,Sim,N/A,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"The VHE emission from HBL H 2356-309 during 2004 observation by HESS telescopes is shown along with the rescaling of the EBL-I attenuation factor by a constant F₀ = 2.7 × 10⁻¹² erg cm⁻² s⁻¹ and EBL-I correction to the photohadronic model (α = 2.8 and Aγ = 6.0). The intrinsic fluxes are also shown.
+
+The VHE emission from the HBLs H 2356-309 and 1ES 1101-232 were observed by HESS telescopes during 2004 and 2005. The intrinsic flux can be calculated from the observed one by subtracting the EBL effect. So we use reliable EBL models to calculate the intrinsic flux. For our interpretation of the VHE spectrum, we use two EBL models: EBL-F and EBL-I which are discussed in Sec.. Also, we have to model the emission process in the HBLs. So here we use the photohadronic model of Sahu et al.[31] and input for the photohadronic process comes from the leptonic models which are successful in explaining the double peak structure of the blazars. The detail analysis and results of the HBLs H 2356-309 and 1ES 1101-232 are discussed separately below.","FIG. 4. The VHE emission from HBL H 2356-309 during 2004 observation by HESS telescopes × is shown along with the rescaling of the EBL-I attenuation factor by a constant F = 2.7 0 − − − 10 12 erg cm 2 s 1 and EBL-I correction to the photohadronic model (α = 2.8 and A = 6.0). γ The intrinsic ﬂuxes are also shown. The VHE emission from the HBLs H 2356-309 and 1ES 1101-232 were observed by HESS telescopes during 2004 and 2005. The intrinsic ﬂux can be calculated from the observed one by subtracting the EBL eﬀect. So we use reliable EBL models to calculate the intrinsic ﬂux. For our interpretation of the VHE γ-ray spectrum, we use two EBL models: EBL-F and EBL-I which are discussed in Sec.. Also, we have to model the emission process in the HBLs. So here we use the photohadronic model of Sahu et al.[31] and input for the photohadronic process comes from the leptonic models which are successful in explaining the double peak structure of the blazars. The detail analysis and results of the HBLs H 2356-309 and 1ES 1101-232 are discussed separately below. 10 ##LTFigure## ##LTFigure##",22.31592019099935,317,False,False,0.053881278538812784,0.10152284263959391,0.9726775956284153,0.9035532994923858,0.9368421052631579,197,183,
+nontext,Sim__110.tar_1606.03841.gz_paper_9_ori,/kaggle/working/oprb_test/nontext/img/Sim__110.tar_1606.03841.gz_paper_9_ori.jpg,/kaggle/working/oprb_test/nontext/gt/Sim__110.tar_1606.03841.gz_paper_9_ori.txt,153253,Sim,N/A,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"YAO AND KWOK
+
+(a) GP.
+(b) LSP.
+(c) MCP.
+
+(d) Laplace.
+(e) SCAD.
+
+Figure 1: Decompositions of the regularizers in Table 1 for one-dimensional z (β = 0.5, θ = 1.5).
+
+Proposition 5 Any g in C2 can be decomposed as ŝ(X) + ŝ̅(X), where
+
+$\bar{g}(X) \equiv \mu \sum_{i=1}^{m} \kappa(\sigma_i(X)) - \mu \kappa_0 \| X \|_*$
+
+is concave and 2p-Lipschitz smooth, while $\tilde{g}(X) \equiv \kappa_0 \| X \|_*$ is convex and nonsmooth.
+
+Since $\bar{g}$ is concave and $\tilde{g}$ is convex, the nonconvex regularizer $g = \bar{g} - (-\tilde{g})$ can be viewed as a difference of convex functions (DC) (Hiriart-Urruty, 1985; Lu (2012); Gong et al. (2013); Zhong and Kwok (2014) also relied on DC decompositions of the nonconvex regularizer. However, they do not utilize this in the computational procedures, while we use the DC decomposition to simplify the regularizers. As will be seen, though the DC decomposition of a nonconvex function is not unique in general, the particular one proposed here is crucial for efficient optimization.
+
+4. Example Use Cases
+
+In this section, we provide concrete examples to show how the proposed convexification scheme can be used with various optimization algorithms. An overview is summarized in Table 2.
+
+4.1 Proximal Algorithms
+
+In this section, we provide example applications on using the proximal algorithm for nonconvex structured sparse learning. The proximal algorithm has been commonly used for learning with convex regularizers (Parikh and Boyd, 2013). With a nonconvex regularizer, the underlying proximal step becomes much more challenging. Gong et al. (2013); Li and Lin (2015) and et al.","YAO AND KWOK (a) GP. (b) LSP. (c) MCP. (d) Laplace. (e) SCAD. Figure 1: Decompositions of the regularizers in Table 1 for one-dimensional z (β = 0.5, θ = 1.5). Proposition 5 Any g in C2 can be decom(cid:88)posed as g¯(X) + g˘(X), where m ≡ − (cid:107) (cid:107) g¯(X) µ κ(σ (X)) µκ X ∗ (21) i 0 i=1 ≡ (cid:107) (cid:107) is concave and 2ρ-Lipschitz smooth, while g˘(X) κ X ∗ is convex and nonsmooth. 0 − − Since g¯ is concave and g˘ is convex, the nonconvex regularizer g = g˘ ( g¯) can be viewed as a difference of convex functions (DC) (Hiriart-Urruty, 1985). Lu (2012); Gong et al. (2013); Zhong and Kwok (2014) also relied on DC decompositions of the nonconvex regularizer. However, they do not utilize this in the computational procedures, while we use the DC decomposition to simplify the regularizers. As will be seen, though the DC decomposition of a nonconvex function is not unique in general, the particular one proposed here is crucial for efﬁcient optimization. 4. Example Use Cases In this section, we provide concrete examples to show how the proposed convexiﬁcation scheme can be used with various optimization algorithms. An overview is summarized in Table 2. 4.1 Proximal Algorithms In this section, we provide example applications on using the proximal algorithm for nonconvex structured sparse learning. The proximal algorithm has been commonly used for learning with convex regularizers (Parikh and Boyd, 2013). With a nonconvex regularizer, the underlying proximal step becomes much more challenging. Gong et al. (2013); Li and Lin (2015) and Bot et al. 10 ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure##",65.41814105699996,477,False,False,0.147005444646098,0.18149466192170818,0.8988326848249028,0.8220640569395018,0.858736059479554,281,257,
+text,Sim__110.tar_1507.04521.gz_ContiZwicknagl-preprint_24_ori,/kaggle/working/oprb_test/text/img/Sim__110.tar_1507.04521.gz_ContiZwicknagl-preprint_24_ori.jpg,/kaggle/working/oprb_test/text/gt/Sim__110.tar_1507.04521.gz_ContiZwicknagl-preprint_24_ori.txt,153319,Sim,N/A,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"u(x):=\begin{cases}x_\xi-\sqrt{2}v_{\rm KM}(d(x),x_2)&\text{if }x_2\in(0,1),\\u_0(x)&\text{if }x_2\not\in(0,1)\end{cases}
+
+and
+
+\beta(x):=e_\xi-(\sqrt{2}\partial_2v_{\rm KM}(d(x),x_2))\chi_{\{d(x)\leq T\}}e_2.
+
+We collect some properties of these functions: Since $u_0(x)=x_\xi-\sqrt{2}\theta x_2$, the function $u$ is continuous at $x_2\in\{0,1\}$. For the rest we only need to consider the stripe $x_2\in(0,1)$. Further, $\beta\in\{e_\xi,e_\eta\}$,
+
+$|Du-\beta|(x)=\begin{cases}\sqrt{2}|\partial_1v_{\rm KM}(d(x),x_2)|&\text{if }d(x)\leq T,\\\sqrt{2}|\partial_2v_{\rm KM}(d(x),x_2)|&\text{if }T\leq d(x)\leq 0,\end{cases}$
+
+$|Du-Du_0|=\sqrt{2}|Dv_{\rm KM}(d(x),x_2)-\theta e_2|$ outside $\Omega$. Finally, $|\partial_d\beta|\leq\sqrt{2}|D\partial_2v_{\rm KM}|(d(x),x_2)$ on $\{d(x)<T\}$, $|\partial_d\beta|=0$ on $\{d(x)>T\}$, and $|D\beta|\big(\{d(x)=T\}\big)\leq\theta$. Therefore, by (6.3) (for the case of notation we suppress the constraint $x_2\in(0,1)$ in all domains of integration)
+
+$E(u,\beta)\lesssim\int_{\{d(x)\leq T\}}|\partial_1v_{\rm KM}(d(x),x_2)|^2\,\mathrm dx+\int_{\{T\leq d(x)\leq 0\}}|Dv_{\rm KM}(d(x),x_2)|^2\,\mathrm dx+$
+
+$+\int_{\{d(x)\leq T\}}\varepsilon|D\partial_2v_{\rm KM}(d(x),x_2)|+\mu\int_{\{d(x)>0\}}|Dv_{\rm KM}-\theta e_2|^2\,\mathrm dx+\theta^{3\varepsilon}\lesssim f(\varepsilon,\theta,\mu)+\theta^{3\varepsilon}.$
+
+Step 2: Construction of $v_{\rm KM}$. It remains to choose $v_{\rm KM}$ and $T$ such that (6.2) and (6.3) hold. We consider the various regimes separately and provide functions $v_{\rm KM}$ and parameters $T\leq 0$ that satisfy (6.2) and (6.3). For that, we build on the functions from Section and in particular the proof of Proposition 5.4 with $L=\ell=1$. In each case it is easy to see that the $\theta^{3\varepsilon}$ term is irrelevant.
+
+(i) If $f(\varepsilon,\theta,\mu)=\theta^{2}\big(\varepsilon\mu\big)^{1/2}\ln^{1/2}\big(\frac{1}{\varepsilon\mu}\big)$ we choose $v_{\rm KM}(x):=-u_{lam}(x)+\theta x_2$ and $T:=0$.
+
+(ii) If $f(\varepsilon,\theta,\mu)=\theta^{2}\varepsilon^{2/3}$, we use a modification of the classical branching construction given in [CO05, Section 4.1] with unequal volume fractions and corresponds to the finite branching construction given in [Zwi14, Pf. of Theorem 2]. We use the notation of Section and set $\ell:=1$, $N\sim\varepsilon^{-1/3}$, $h:=1$ and $T:=-3^{-\ell}$ with $I$ given in Remark 5.3. Note that for $\ell=1$, we always find an admissible $I\in\mathbb N$ since $N\geq 1$ and $\theta\leq 1/2$. We define $v_{\rm KM}$ via
+
+$v_{\rm KM}(x):=\begin{cases}-u_B(x)+\theta x_2&\text{if }x_1\leq T,\\\theta x_2-\frac{x_1}{T}u_B(T,x_2)&\text{if }T\leq x_1\leq 0,\\\theta x_2&\text{if }x_1\geq 0.\end{cases}$
+
+By the computations of Section , in particular (5.13), it remains to show
+
+$\int_{(T,0)\times(0,1)}|Dv_{\rm KM}|^2\,\mathrm dx=\int_{(T,0)\times(0,1)}\Big|\frac{u_B(T,x_2)}{T}\Big|^2+|\theta-\frac{x_1}{T}\partial_1u_B(T,x_2)|^2\,\mathrm dx\lesssim\theta^2\varepsilon^{2/3}$","(cid:40) √ − ∈ x 2v (d(x), x ) if x (0, 1), ξ KM 2 2 u(x) := (cid:54)∈ (6.5) u (x) if x (0, 1) 0 2 and √ − β(x) := e ( 2∂ v (d(x), x ))χ{ ≤ }e . (6.6) ξ 2 KM 2 d(x) T 2 √ − We colle∈ct{som}e properties of thes(cid:40)e functions: Since u0(x) = xξ ∈2θx2, the function u∈is{contin}- uous at x 0, 1 . For the rest we only need to consider the stripe x (0, 1). Further, β e , e , 2 2 ξ η √ | | ≤ | − | √2 ∂ v (d(x), x ) if d(x) T, 1 KM 2 Du β (x) = | | ≤ ≤ 2 Dv (d(x), x ) if T d(x) 0, KM 2 √ √ | − | | − | | | ≤ | | { Du Du = 2 Dv (d(x), x ) θe outside Ω. Finally, Dβ 2 D∂ v (d(x), x ) on d(x) < } | | 0 { KM } 2 | |2 { } (cid:46) 2 KM 2 T , Dβ = 0 o(cid:90)n d(x) > T , and Dβ ( d(x) =(cid:90)T ) θ. Therefore, by (6.3) (for the ease of notation ∈ we suppress the constraint x (0, 1) in all domains of integration) 2 (cid:46) (cid:90) | | (cid:90) | | E(u, β) ∂ v (d(x), x ) 2 dx + Dv (d(x), x ) 2 dx+ { ≤ } 1 KM 2 { ≤ ≤ } KM 2 d(x) T T d(x) 0 | | | − | (cid:46) + ε D∂ v (d(x), x ) + µ Dv θe 2 dx + θ3εˆ f(ε, θ, µ)+θ3εˆ. { ≤ } 2 KM 2 { } KM 2 d(x) T d(x)>0 Step 2: Construction of v . It remains to ﬁnd v and T such that (6.2) and (6.3) hold. We consider KM KM ≤ the various regimes separately and provide functions v and parameters T 0 that satisfy (6.2) KM and (6.3). For that, we build on the(cid:0) fu(cid:1)nctions from Section and in particular the proof of Proposition 5.4 with L = (cid:96) = 1. In each case it is easy to see that the θ3εˆ term is irrelevant. − (i) If f(ε, θ, µ) = θ2 (εˆµ)1/2 ln1/2 1 we choose v (x) := u (x) + θx and T := 0. θ2 KM Lam 2 (ii) If f(ε, θ, µ) = θ2εˆ2/3, we use a modiﬁcation of the classical branching construction u , which is a B variant of the branching construction given in [CO05, Section 4.1] with unequal volume fractions and corresponds to the ﬁnite branching construction given in [Zwi14, Pf. of Theorem 2]. We ∼ − − − use the notation of Section and set (cid:96) := 1, N εˆ 1/3, h := 1 and T := 3 I with I given in  ∈ N ≥ ≤ Remark 5.3. Note that for (cid:96) = 1, we always ﬁnd an admissible I since N 1 and θ 1/2.  We deﬁne v via KM − ≤  u (x) + θx if x T, B 2 1 − ≤ ≤ vKM(x) := θx2 xT1 uB(T, x2) if T ≥x1 0, θx if x 0. 2 1 By the computations of Section , in particular (5.13), it remains to show (cid:90) (cid:90) (cid:12) (cid:12) (cid:12) (cid:12) (cid:12) (cid:12) (cid:12) (cid:12) | | u (T, x ) − x (cid:46) Dv 2 dx = B 2 2 + θ 1 ∂ u (T, x ) 2 dx θ2εˆ2/3. × KM × T T 2 B 2 (T,0) (0,1) (T,0) (0,1) 25 ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",65.41814105699996,1272,False,False,0.6845767298028604,0.7272727272727273,0.6347517730496454,0.28548644338118023,0.39383938393839385,627,282,
+nontext,Black_Ink__2p0pct__100.tar_1506.08841.gz_TrianlgesFinal_6_ori,/kaggle/working/oprb_test/nontext/img/Black_Ink__2p0pct__100.tar_1506.08841.gz_TrianlgesFinal_6_ori.jpg,/kaggle/working/oprb_test/nontext/gt/Black_Ink__2p0pct__100.tar_1506.08841.gz_TrianlgesFinal_6_ori.txt,153559,Black_Ink,2p0pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"7
+
+FIG. 7: The contours correspond to lower bounds (in GeV) on DM mass from annihilations into pairs of fermions (tt, bb, ττ, νν). The total annihilation rate is set to 33 times the thermal relic for all three plots. The left image corresponds to R_t = 0, the right to R_t = 3 and the bottom to R_t = 7.
+
+For models with each operator corresponding to independent annihilation channels, this procedure may be iterated for any number of final state annihilation channels. In the next section we will discuss bounds on the parameter space of models where there is not one to one correspondence between operators and annihilation channels. We first discuss the bounds on parameter space visualized on surfaces of fixed total annihilation rates, then discuss the bounds on surfaces of fixed operator coefficients.
+
+CONSTRAINTS IN MODELS WITH INTERFERING CHANNELS
+
+Many examples of models exist in which a single parameter or operator coefficient in the Lagrangian demands Dark Matter annihilation to multiple final state channels. Further there may be multiple operators or parameters in the Lagrangian which contribute to annihilations into the same channel. We will now analyze a model in which both of the previous statements are true. We consider a popular set of effective operator models for collider and indirect","7 FIG. 7: The contours correspond to lower bounds (in GeV) on DM mass from annihilations into pairs of fermions (tt, bb, ττ, νν). The total annihilation rate is set to 33 times the thermal relic for all three plots. The left image corresponds to R = 0, the t right to R = .3 and the bottom to R = .7. t t For models with each operator corresponding to independent annihilation channels, this procedure may be iterated for any number of ﬁnal state annihilation channels. In the next section we will discuss bounds on the parameter space of models where there is not a one to one correspondence between operators and annihilation channels. We ﬁrst discuss the bounds on parameter space visualized on surfaces of ﬁxed total annihilation rate. We will then discuss the bounds on surfaces of ﬁxed operator coeﬃcients. CONSTRAINTS IN MODELS WITH INTERFERING CHANNELS Many examples of models exist in which a single parameter or operator coeﬃcient in the Lagrangian demands Dark Matter annihilation to multiple ﬁnal state channels. Further there may be multiple operators or parameters in the Lagrangian which contribute to annihilations into the same channel. We will now analyze a model in which both of the previous statements are true. We consider a popular set of eﬀective operator models for collider and indirect ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure##",21.91474352450041,270,False,False,0.09867963863794302,0.09130434782608696,0.9720930232558139,0.908695652173913,0.9393258426966291,230,215,
+text,Through_Dust__1p0pct__107.tar_1408.5006.gz_ijms-kendl-preprint_3_ori,/kaggle/working/oprb_test/text/img/Through_Dust__1p0pct__107.tar_1408.5006.gz_ijms-kendl-preprint_3_ori.jpg,/kaggle/working/oprb_test/text/gt/Through_Dust__1p0pct__107.tar_1408.5006.gz_ijms-kendl-preprint_3_ori.txt,153759,Through_Dust,1p0pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"II. GYROFLUID TURBULENCE MODEL INCLUDING IMPURITIES
+
+The present flux-driven 3-d multi-species isothermal gyrofluid turbulence model includes evolution of density profile gradients and dynamically couples the edge pedestal region with a limiter bounded scrape-off layer (SOL).
+
+The model is based on the local gyrofluid electromagnetic model ""GEM3"" by Scott [10, 15] and the SOL (limiter) model by Ribeiro & Scott [16, 17], applying globally consistent geometry [18] with a shifted metric treatment of the coordinates [19]. An Arakawa-Karniadakis numerical scheme [20-22] is used for the computations. The present multi-species code (""TOEFL"") has been cross-verified in the local cold-ion limit with the tokamak edge turbulence standard benchmark case of Falchetto et al. [23], and with the results of finite Larmor radius (warm ion) SOL blob simulations of Madsen [24].
+
+In the local (delta-f) isothermal multi-species gyrofluid model [45], the normalised equations for the fluctuating gyrocenter densities n_s, including evolution of the profile gradients, are:
+
+∂_t n_s + [φ_s, n̂_s] = ∇_||v_|| + κ(φ_s + τ_sn̂_s) + S_{ns}
+
+where the index s denotes the species with s ∈ (e, i) for the main plasma components (electrons and here main deuterium ions) plus one or more additional ion species (s ≡ z). The parallel velocities v_|| and the vector potential A_|| evolve according to
+
+β̂ ∂_t A_|| + μ̂_s (∂_tv_|| + [φ_s, v_||]) = −∇_(||)(φ_s + τ_sn̂_s) + 2μ̂_sτ_sn(v_||) − ĈJ_||.
+
+The gyrocenter densities are coupled to the electrostatic potential φ by the local gyrofluid polarisation equation
+
+∑_s a_s [Γ_1n_s + 1/τ_s(Γ_0 - 1)φ] = 0
+
+and the velocities and current to the parallel component of the fluctuating vector potential by Ampère's equation","II. GYROFLUID TURBULENCE MODEL INCLUDING IMPURITIES The present ﬂux-driven 3-d multi-species isothermal gyroﬂuid turbulence model includes evolution of density proﬁle gradients and dynamically couples the edge pedestal region with a limiter bounded scrape-oﬀ layer (SOL). The model is based on the local gyroﬂuid electromagnetic model “GEM3” by Scott [10, 15] and the SOL (limiter) model by Ribeiro & Scott [16, 17], applying globally consistent geom- etry [18] with a shifted metric treatment of the coordinates [19]. An Arakawa-Karniadakis numerical scheme [20–22] is used for the computations. The present multi-species code (“TOEFL”) has been cross-veriﬁed in the local cold-ion limit with the tokamak edge turbu- lence standard benchmark case of Falchetto et al. [23], and with the results of ﬁnite Larmor radius (warm ion) SOL blob simulations of Madsen [24]. In the local (delta-f) isothermal multi-species gyroﬂuid model [15] the normalised equa- tions for the ﬂuctuating gyrocenter densities n , including evolution of the proﬁle gradients, s are ∇ ∂ n + [φ , n ] = ||v || + κ(φ + τ n ) + S (1) t s s s s s s s ns ∈ where the index s denotes the species with s (e, i) for the main plasma components ≡ (electrons and here main deuterium ions) plus one or more additional ion species (s z). The parallel velocities v|| and the vector potential A|| evolve according to s −∇ − βˆ ∂ A|| + µˆ (∂ v || + [φ , v ||]) = ||(φ + τ n ) + 2µˆ τ κ(v ||) CˆJ||. (2) t s t s s s s s s s s s The gyrocenter densities are coupled to the electrostatic potential φ by the local gyroﬂuid polarisation equation (cid:88) (cid:20) (cid:21) 1 − a Γ n + (Γ 1)φ = 0 (3) s 1s s 0s τ s s and the velocities and current to the parallel component of the ﬂuctuating vector potential by Ampere’s equation 4 ##LTLine##",21.91474352450041,502,False,False,0.11523545706371191,0.31097560975609756,0.862453531598513,0.7073170731707317,0.7772194304857621,328,269,
+text,Through_Dust__2p0pct__107.tar_1705.07287.gz_NLS-aut16-ARX_20_ori,/kaggle/working/oprb_test/text/img/Through_Dust__2p0pct__107.tar_1705.07287.gz_NLS-aut16-ARX_20_ori.jpg,/kaggle/working/oprb_test/text/gt/Through_Dust__2p0pct__107.tar_1705.07287.gz_NLS-aut16-ARX_20_ori.txt,153878,Through_Dust,2p0pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"(i) for any $m=0,\ldots,3$ and any $m$ vector fields
+
+$h_1,\ldots,h_m:\mathbb{T}^d_s\times D_{a,p_1}(r')\times\mathcal{O}\to V_{a,p+\nu},$
+
+one has that the symmetric m-linear map $\overline{d}_0^mF(\Phi)$ satisfies (see 5.27 for the definition of $\mathfrak{U}$):
+
+$(T_m)\cdot\|d_0^mF(\Phi)[h_1,\ldots,h_m]\|_{\mathcal{V},p}\leq(C_{\varepsilon,p_0}(F)+C_{\varepsilon,p_0}(F)\|\Phi\|_{\mathcal{V},p+\nu})\prod_{j=1}^{m-1}\|h_j\|_{\mathcal{V},p_0+\nu}$
+
+$+C_{\varepsilon,p_0}(F)\sum_{j=1}^{m}\|h_j\|_{\mathcal{V},p+\nu}\prod_{j\neq i}\|h_i\|_{\mathcal{V},p_0+\nu}$
+
+for all $(y,w)\in D_{a_1,p_1}(r')$ and $p\leq q$. Here $d_0F$ is the differential of $F$, $\underline{w},\underline{x},\underline{r}$, the variables $\mathfrak{V}:=\{y_1,\ldots,y_d,w\}$ and the norm is the one defined in 5.33.
+
+(ii) For $m=1,2,3$ and given $h_1,\ldots,h_{m-1}$ as in 5.34, consider the linear maps $D_m:V_{a,p+\nu}\to V_{a,p}$ defined by
+
+$h\mapsto D_m[h]:=d_0^mF(\Phi)[h_1,\ldots,h_{m-1};\underline{b}],$
+
+set moreover
+
+$X^p:=H^p(\mathbb{T}^d_s;\mathbb{C}^d\times\ell_{a,y_0})\cap H^{p_0}(\mathbb{T}^d_s;\mathbb{C}^d\times\ell_{a,p})$
+
+and
+
+$Y^p:=H^p(\mathbb{T}^d_s;V_{a,y_0})\cap H^{p_0}(\mathbb{T}^d_s;V_{a,p})$
+
+for $p\geq p_1$. We require
+
+$(T_m)^*\|D_m[v]\|_{\gamma,\mathcal{O},X^{p-\nu}}\leq(C_{\varepsilon,p_0}(F)+C_{\varepsilon,p_0}(F)\|\Phi\|_{\mathcal{V},p+\nu})\prod_{j=1}^{m-1}\|\underline{b}_j\|_{\mathcal{V},p_0+\nu}\|v\|_{\gamma,\mathcal{O};Y^{p_0}}$
+
+$+(C_{\varepsilon,p_0}(F)\sum_{j=1}^{m-2}\|h_j\|_{\mathcal{V},p+\nu}\prod_{j\neq j}\|h_j\|_{\mathcal{V},p_0,p_0}\|v\|_{\gamma,\mathcal{O};Y^{p_0}}$
+
+$+C_{\varepsilon,p_0}(F)\prod_{j=1}^{m}\|h_j\|_{\mathcal{V},p_0+\nu}\|v\|_{\gamma,\mathcal{O};Y^{p}}$
+
+We call $C_{\varepsilon,p}(F)$ the $p$-tameness constants of $F$.
+
+We say that a bounded vector field $F$ is adjoint tame if the conditions $(T_m)\cdot(T_m)^*$ above hold with $\nu=0$.
+
+Remark 5.27. Note that in the definition above appear two regularity indices: 3 being the maximum regularity in $y,w$ and $q$ the one in $\theta$. Note that in the $w-$component the norm $\|\cdot\|_{X^p}$ is equivalent to the norm $\|\cdot\|_{s,a,p}$.
+
+5.2 Normal form decomposition
+
+In this Section we introduce a suitable decomposition of our vector fields.
+
+Definition 5.28 ($\mathcal{N},\mathcal{X},\mathcal{R}-$decomposition).
+
+$\mathcal{N}:=\mathcal{Y}^{(\theta,0)}\oplus\mathcal{Y}^{(w,w)},\quad\mathcal{X}:=\mathcal{Y}^{(y,0)}\oplus\mathcal{Y}^{(y,y)}\oplus\mathcal{Y}^{(y,w)}\oplus\mathcal{Y}^{(w,0)}.$
+
+We then decompose
+
+$\mathcal{W}_{\mathcal{E},p}=C^{\infty}\cap\mathcal{W}_{\mathcal{E},p}^{(1)}:=\mathcal{N}\oplus\mathcal{X}\oplus\mathcal{R}$
+
+where $C^5$ is the set of vector fields with 5)-regularity in $y,w$, $\mathcal{R}$ contains all of $\mathcal{R}_1$ and all the polynomials generated by monomials not in $\mathcal{N}\oplus\mathcal{X}$. We shall denote $\mathbb{P}_\mathcal{R}:=\mathbb{I}-\Pi_N-\Pi_X$ and more generally for $\mathcal{S}=\mathcal{N},\mathcal{X},\mathcal{R}$ we shall denote $\Pi_\mathcal{S}^\perp:=\mathbb{I}-\Pi_\mathcal{S}$.","(i) for any m = 0, . . . , 3 and any m vector ﬁelds × (cid:48) × O → h , . . . , h : Td(cid:48) D (r ) V , (5.34) 1 m s a1,p1 a,p+ν (cid:0) (cid:1) (cid:81) one has that the symmetric m-linear map dmF(Φ) satisﬁes (see (5.27) for the deﬁnition of U): U (cid:80) (cid:81) (cid:107) (cid:107) ≤ (cid:107) (cid:107) (cid:107) (cid:107) (T ) dmF(Φ)[h , . . . , h ] (cid:48) C (F) + C (F) Φ (cid:48) m h (cid:48) m U 1 m (cid:126)v ,p (cid:126)v,p (cid:126)v,p0 (cid:126)v ,p+ν j=1 j (cid:126)v ,p0+ν (cid:107) (cid:107) (cid:107) (cid:107) +C (F) m h (cid:48) (cid:54) h (cid:48) (cid:126)v,p0 j=1 j (cid:126)v ,p+ν i=j i (cid:126)v ,p0+ν ∈ (cid:48) ≤ { } faonrdatlhl e(yn,owr)m iDs tah1e,p1o(nre)daenﬁdnped inq.(5H.e3r3e).dUF is the diﬀerential of F w.r.t. the variables U := y1, . . . , yd, w → (ii) For m = 1, 2, 3 and given h , . . . , h − as in (5.34), consider the linear maps D : V V deﬁned 1 m 1 m a,p+ν a,p by (cid:55)→ h D [h] := dmF(Φ)[h , . . . , h − , h], (5.35) m U 1 m 1 set moreover × ∩ × Xp := Hp(Tds; Cd (cid:96)a,p0) Hp0(Tds; Cd (cid:96)a,p) and ∩ ≥ Y p := Hp(Tds; Va,p0) Hp0(Tds; Va,p) for p p1. We require3 (cid:0) (cid:1) (cid:81) (cid:80) (cid:81) ∗ (cid:107) ∗ (cid:107) ≤ (cid:107) (cid:107) − (cid:107) (cid:107) (cid:107) (cid:107) (T ) D [v] O − C (F)(cid:81)+ C (F) Φ (cid:48) m 1 h (cid:48) v O m m γ, ,Xp ν (cid:126)v,p −(cid:126)v,p0(cid:107) (cid:107) (cid:126)v ,p+ν (cid:107)j=(cid:107)1 j (cid:126)v(cid:107),p(cid:107)0+ν γ, ,Y p0 + C(cid:126)v,p0(F) mj=−12(cid:107)hj(cid:107) (cid:126)v(cid:48),p+ν (cid:107) i(cid:107)(cid:54)=j hi (cid:126)v(cid:48),p0+ν v γ,O,Y p0 (5.36) + C (F) m 1 h (cid:48) v O (cid:126)v,p0 i=1 i (cid:126)v ,p0+ν γ, ,Y p We call C (F) the p-tameness constants of F. (cid:126)v,p ∗ We say that a bounded vector ﬁeld F is adjoint tame if the conditions (T ) -(T ) above hold with ν = 0. m m Remark 5.27. Note that in the deﬁnition above appear two regularity indices: 3 being the maximum regularity − (cid:107) · (cid:107) (cid:107) · (cid:107) in y, w and q the one in θ. Note that in the w component the norm is equivalent to the norm . Xp s,a,p 5.2 Normal form decomposition In this Section we introduce a suitable decomposition of our vector ﬁelds. N X R − Deﬁnition 5.28 (( , , ) decomposition). N V ⊕ V X V ⊕ V ⊕ V ⊕ V := (θ,0) (w,w) , := (y,0) (y,y) (y,w) (w,0). (5.37) We then decompose W ∩ W N ⊕ X ⊕ R = C5 (1) := (cid:126)v,p (cid:126)v,p R R where C5 is the set of vector ﬁelds with (5)-regularity in y, w, contains all of and all the polynomials N ⊕X − − 1 S N X R generated by monomials not in . We shall denote ΠR := 1 ΠN ΠX and more generally for = , , ⊥ − we shall denote ΠS := 1 ΠS. 3We recall that, given a linear operator A : X → Y its adjoint is A∗ : Y ∗ → X∗. Our condition implies that (d F(Φ))∗ is bounded → ⊂ ∗ ⊂ ∗ U from Y1 X1, with Y1 Y and X1 X this is hence a much stronger condition. 21 ##LTLine##",57.556621781500326,1375,False,False,0.7523316062176166,0.7487179487179487,0.6771300448430493,0.25811965811965815,0.3737623762376238,585,223,
+text,Black_Ink__0p5pct__1.tar_1401.0339.gz_paper_6_ori,/kaggle/working/oprb_test/text/img/Black_Ink__0p5pct__1.tar_1401.0339.gz_paper_6_ori.jpg,/kaggle/working/oprb_test/text/gt/Black_Ink__0p5pct__1.tar_1401.0339.gz_paper_6_ori.txt,153927,Black_Ink,0p5pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"Here, μF and pF are defined as in (8) and (9), and α is the so-called interior penalty parameter, which is a positive constant independent of h and p. As usual, we require that α is sufficiently large. Anticipating the result of Theorem 3.4, we state that α > α0 = 2C(1 + λθCΛ/MΛ)2 suffices, where λθ = 1 + |1 + θ| and C is the constant from Lemma 2.4.
+
+The interior penalty hp-DG approximation of (1) is now stated as follows: find uh,p ∈ Vh,p such that
+
+N(uh,p;v) = L(v) ∀ v ∈ Vh,p.
+
+We note that, in the linear case of A(·) = I, with I the d × d identity matrix, and for particular choices of the parameters θ and α, the DG formulation (13) reduces to various well-known DG methods. Notable examples include the symmetric interior penalty method for θ = −1 and α > α0 > 0 (cf. [1]), and the nonsymmetric interior penalty method for θ = 1 and α > 0 (cf. [21]).
+
+Under suitable regularity conditions, one can show that (13) is a consistent approximation of (1).
+
+Lemma 3.1 (Galerkin orthogonality). Assume that (1) has a strong solution u ∈ Hs(Ω) ∩ C0(Ω), s > 3/2. Then,
+
+N(u;v) − N(uh,p;v) = 0 ∀ v ∈ Vh,p.
+
+Proof. Since u ∈ C0(Ω), we have that [u]F = 0 strongly for all F ∈ Fh,0. Moreover, since u satisfies (1a) almost everywhere, we have that ∇ · A(∇u)∇u ∈ L2(Ω). From [6, Lemma 1.24], it then follows that [A(∇u)∇u]F = 0 almost everywhere for all F ∈ Fh,0. Therefore, upon integration by parts, we find that N(u;v) = L(v) for all v ∈ Vh,p, from which we infer the stated result.
+□
+
+For the analysis of the hp-DG approximation (13), we introduce the norms
+
+∥v∥2 := ∑K∈Tk∫K|∇v|2dx + ∫Γh,0,Dσ[∥v∥]2ds, v ∈ V(h,p),
+
+∥v∥+ := ∥v∥2 + ∫Γh,0,Dσ−1[∥∇v∥]2ds, v ∈ V(h,p).
+
+We note that these norms are equivalent on Vh,p for any α > 0. Indeed, by Lemma 2.4 there exists a constant C such that
+
+∥v∥2 ≤ ∥v∥+2 ≤ (1 + Cα−1)∥v∥2 ∀ v ∈ Vh,p.
+
+Next, let X(Γh,0,D) = ΠK∈TkL2(∂K ∩ Γh,0,D) and define the trace operator Ŝσ : V(h,p) → [X(Γh,0,D)]d such that, for K ∈ Tk and F ∈ Fh,K,
+
+(Šσw)|K = {((∇w)|K)F − σ[w] if F ∈ Fh,0, ((∇w)|K)F − σ[n(w)|K − gD) if F ∈ Fh,D.","Here, µ and p are deﬁned as in (8) and (9), and α is the so-called interior penalty F F parameter, which is a positive constant independent of h and p. As usual, we require that α is suﬃciently large. Anticipating the result of Theorem 3.4, we state that α > | | α = 2 C (1 + λ C /M )2 will suﬃce, where λ = 1 + 1 + θ and C is the constant from 0 θ A A θ Lemma 2.4. ∈ The interior penalty hp-DG approximation of (1) is now stated as follows: ﬁnd u h,p V such that h,p ∀ ∈ (13) N(u ; v) = L(v) v V . h,p h,p · × We note that, in the linear case of A( ) = I, with I the d d identity matrix, and for particular choices of the parameters θ and α, the DG formulation (13) reduces to various well-known DG methods. Notable examples include the symmetric interior penalty − method for θ = 1 and α > α > 0 (cf. [1]), and the nonsymmetric interior penalty method 0 for θ = 1 and α > 0 (cf. [21]). Under suitable regularity conditions, one can show that (13) is a consistent approxi- mation of (1). ∈ ∩ Lemma 3.1 (Galerkin orthogonality). Assume that (1) has a strong solution u Hs(Ω) C0(Ω), s > 3/2. Then, − ∀ ∈ (14) N(u; v) N(u ; v) = 0 v V . h,p h,p ∈ | ∈ F Proof. Since u C0(Ω), we have that [[u]] = 0 strongly for all F . Moreover, F ∇ · ∇ ∇ ∈ h,0 since u satisﬁes (1a) almost everywhere, we have that A( u) u L2(Ω). From [6, ∇ ∇ | ∈ F Lemma 1.24], it then follows that [[A( u) u]] = 0 almost everywhere for all F . F ∈ h,0 Therefore, upon integration by parts, we ﬁnd that N(u; v) = L(v) for all v V , from h,p which we infer the stated result. (cid:90) (cid:90) (cid:88) For the analysis of the hp-DG approximation (13), we introduce the norms ||| ||| |∇ (cid:90)| | | ∈ v 2 := v 2 dx + σ [[v]] 2 ds, v V (h, p), ∈T K Γ K h,0,D h ||| ||| ||| ||| − {{|∇ |}} ∈ v 2 := v 2 + σ 1 v 2 ds, v V (h, p). + Γ h,0,D We note that these norms are equivalent on V for any α > 0. Indeed, by Lemma 2.4 h,p there exists a constant C such that ||| ||| ≤ ||| ||| ≤ − ||| ||| ∀ ∈ (15) v 2 v 2 (1 + Cα 1) v 2 v V . + h,p (cid:98) ∩ ∇ → Next, let X(Γ ) = Π ∈T L2(∂K Γ ) and deﬁne the trace operator : V (h, p) h,0,D K(cid:40)∈hT h∈,0F,D σ [X(Γ )]d such that,(cid:12)for K and F , h,0,D (cid:98) (cid:12) h h,K (cid:12) ∇ | | − ∈ F ∇ (( w) ) σ[[w]] if F , K F h,0 ( σ w) = ∇ | | − | − ∈ F K (( w) ) σn(w g ) if F . K F K D h,D 7 ##LTLine## ##LTLine## ##LTLine## ##LTLine##",57.556621781500326,772,False,False,0.25169779286926997,0.44765342960288806,0.8467336683417085,0.6083032490974729,0.707983193277311,554,398,
+text,White_Burnt__1p0pct__101.tar_1705.04506.gz_RBI_Paper_v1.4a_6_ori,/kaggle/working/oprb_test/text/img/White_Burnt__1p0pct__101.tar_1705.04506.gz_RBI_Paper_v1.4a_6_ori.jpg,/kaggle/working/oprb_test/text/gt/White_Burnt__1p0pct__101.tar_1705.04506.gz_RBI_Paper_v1.4a_6_ori.txt,153962,White_Burnt,1p0pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"maintained after treatment discontinuation. In Section 3, we demonstrate the equivalence of RBI and causal model estimates in a simulation study. In Section 4, we illustrate the proposed approach and demonstrate the tipping point analysis with two example data sets. We conclude with summary remarks in Section 5.
+
+2 RBI methods and causal model
+
+Our aim here is to propose a causal model which can be used to impute mean values, and to relate mean imputations from the causal model to the mean imputations denoted under RBI. We start by presenting notation and estimands, and then present the assumptions used in imputation, comparison of the methods, and details of implementation.
+
+2.1 Notation and simplifying assumptions
+
+We consider a two-arm longitudinal RCT with scheduled observation times after randomisation. Let Z denote the randomised treatment arm with Z = a for the active treatment and Z = c for the control treatment. Let Yt denote the outcome at the tth observation time, where t = 0, 1, ..., tmx and t = 0 denotes the baseline observation. Each Yt may be observed or missing; if missing, it is the value of the actual outcome that is experienced by the participant despite being unobserved by the investigators. Let Y = (Y0, ..., Ytmx) denote the vector of all outcomes, with subvectors Y ≤t = (Y0, ..., Yt) for outcomes until time t (including the baseline), and Y >t = (Yt+1, ..., Ytmx) for outcomes after time t. We assume for clarity that the only baseline covariate is the baseline value of the outcome, Y0, but other baseline covariates can be accommodated by replacing Y0 with a baseline covariate vector Y0.
+
+We assume that individuals in both arms may discontinue their ran-","maintained after treatment discontinuation. In Section 3, we demonstrate the equivalence of RBI and causal model estimates in a simulation study. In Section 4, we illustrate the proposed approach and demonstrate the tipping point analysis with two example data sets. We conclude with summary remarks in Section 5. 2 RBI methods and causal model Our aim here is to propose a causal model which can be used to impute missing values, and to relate the mean imputations from the causal model to the mean imputations derived under RBI. We start by presenting nota- tion and estimands, and then present the assumptions used in imputation, a comparison of the methods, and details of implementation. 2.1 Notation and simplifying assumptions We consider a two-arm longitudinal RCT with t scheduled observation max times after randomisation. Let Z denote the randomised treatment arm with Z = a for the active treatment and Z = c for the control treatment. Let Y denote the outcome at the tth observation time, where t = 0, 1, ..., t t max and t = 0 denotes the baseline observation. Each Y may be observed or t missing; if missing, it is the value of the actual outcome that is experienced by the participant despite being unobserved by the investigators. Let Y = (cid:48) (Y , ..., Y ) denote the vector of all outcomes, with subvectors Y ≤ = 0 tmax t (cid:48) (Y , ..., Y ) for outcomes until time t (including the baseline), and Y = 0 t >t (cid:48) (Y , ..., Y ) for outcomes after time t. We assume for clarity that the t+1 tmax only baseline covariate is the baseline value of the outcome, Y , but other 0 baseline covariates can be accommodated by replacing Y with a baseline 0 covariate vector Y . 0 We assume that individuals in both arms may discontinue their ran- 5",44.941235747000064,381,False,False,0.058290888511601587,0.14779874213836477,0.9444444444444444,0.8553459119496856,0.8976897689768977,318,288,
+text,Through_Dust__0p5pct__105.tar_1804.06401.gz_Torres_Santos_FQMT_2_ori,/kaggle/working/oprb_test/text/img/Through_Dust__0p5pct__105.tar_1804.06401.gz_Torres_Santos_FQMT_2_ori.jpg,/kaggle/working/oprb_test/text/gt/Through_Dust__0p5pct__105.tar_1804.06401.gz_Torres_Santos_FQMT_2_ori.txt,154038,Through_Dust,0p5pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"where
+
+\begin{equation}
+\sigma_{n_0}^2 = \sum_\alpha |C_{n_0}^\alpha|^2 (E_\alpha - E_{n_0})^2
+\tag{5}
+\end{equation}
+
+is the energy variance of the initial state and
+
+\begin{equation}
+E_{n_0} - \langle\Psi(0)|H|\Psi(0)\rangle = \sum_\alpha |C_{n_0}^\alpha|^2 E_\alpha
+\tag{6}
+\end{equation}
+
+is its energy. The quadratic decay in Eq. [4] is universal and holds when $t \ll \sigma_{n_0}^{-1}$. Equation [3] can also be written as
+
+\begin{equation}
+W_{n_0}(t) = \left| \int_{E_{low}}^{E_{up}} dE \, e^{-iEt} \rho_{n_0}(E) \right|^2,
+\tag{7}
+\end{equation}
+
+where $E_{low}$ and $E_{up}$ are the lower and upper bounds of the energy spectrum and
+
+\begin{equation}
+\rho_{n_0}(E) \equiv \sum_\alpha |C_{n_0}^\alpha|^2 \delta(E - E_\alpha)
+\tag{8}
+\end{equation}
+
+is the local density of states (LDOS), that is, the energy distribution weighted by the components $|C_{n_0}^\alpha|^2$ of the initial state. Therefore, $W_{n_0}(t)$ is the absolute square of the Fourier transform of the LDOS and $\sigma_{n_0}$ is the width of the LDOS.
+
+(ii) The spin density imbalance [9], [53],
+
+\begin{equation}
+I(t) = \frac{4}{L} \sum_{k=1}^L S_k(0) \langle\Psi(0)|S_k^\dagger(t)|\Psi(0)\rangle,
+\tag{9}
+\end{equation}
+
+is the sum of the correlation in time of the magnetization in the z-direction of each site k. It is equivalent to the density imbalance measured in experiments with cold atoms [11], [12].
+
+IV. POWER-LAW DECAY
+
+Starting the dynamics with an eigenstate of $H_0$ [Eq. [2]] and letting it evolve according to $H$ [Eq. [1]] implies that a very strong perturbation is applied to the system. It is equivalent to suddenly changing the coupling parameter J from 0 to 1. In the limit of very strong perturbation, the LDOS has a shape similar to the density of states [12], which in our case, as mentioned in Sec., is Gaussian. If the energy of the initial state is close to the middle of the spectrum, $E_{low} \sim 0$, the Gaussian LDOS is nearly symmetric, while the proximity of $E_{n_0}$ to the borders of the spectrum gives rise to skewed distributions [13].
+
+The Fourier transform of a Gaussian LDOS leads to the Gaussian decay of the survival probability, $W_{n_0}(t) = \exp(-\sigma_{n_0}^2 t^2)$, as confirmed by our previous works [5], [10], [12], [13]. However, due to the energy bounds $E_{low}$ and $E_{up}$, the decay is not entirely Gaussian, but given by [17], [18]
+
+\begin{equation}
+W_{n_0}(t) = \left| \frac{1}{\mathcal{N}\sqrt{2\pi}\sigma_{n_0}^2} \int_{E_{low}}^{E_{up}} dE \, e^{-iEt} e^{-(E-E_{n_0})^2/2\sigma_{n_0}^2} \right|^2
+\tag{10}
+\end{equation}
+
+\begin{equation}
+= \frac{e^{-\sigma_{n_0}^2 t^2}}{4\mathcal{N}^2} \left[ \text{erf} \left( \frac{E_{n_0} - E_{low} + i\sigma_{n_0}^2 t}{\sqrt{2\sigma_{n_0}^2}} \right) - \text{erf} \left( \frac{E_{n_0} - E_{up} + i\sigma_{n_0}^2 t}{\sqrt{2\sigma_{n_0}^2}} \right) \right]^2,
+\end{equation}
+
+where","3 where (cid:88) | | − σ2 = Cα 2(E E )2 (5) n0 n0 α n0 α is the energy variance of the initial state and (cid:88) (cid:104) | | (cid:105) | | E = Ψ(0) H Ψ(0) = Cα 2E (6) n0 n0 α α (cid:28) − is its energy. The quadratic decay in Eq. (4) is universal and holds when t σ 1. n0 Equation (3) can also be written as (cid:12) (cid:12) (cid:12)(cid:90) (cid:12) (cid:12) (cid:12) (cid:12) (cid:12) (cid:12) (cid:12) 2 Eup − W (t) = dE e iEtρ (E) , (7) n0 n0 Elow where E and E are the lower and upper bound(cid:88)s of the energy spectrum and low up ≡ | | − ρ (E) Cα 2δ(E E ) (8) n0 n0 α α | | is the local density of states (LDOS), that is the energy distribution weighted by the components Cα 2 of the n0 initial state. Therefore, W (t) is the absolute square of the Fourier transform of the LDOS and σ is the width of n0 n0 the LDOS. (ii) The spin density imbalance [52, 53], (cid:88) 4 L (cid:104) | | (cid:105) I(t) = Sz(0) Ψ(0) Sz(t) Ψ(0) , (9) L k k k=1 is the sum of the correlation in time of the magnetization in the z-direction of each site k. It is equivalent to the density imbalance measured in experiments with cold atoms [41, 42]. IV. POWER-LAW DECAY Starting the dynamics with an eigenstate of H [Eq. (2)] and letting it evolve according to H [Eq. (1)] implies that 0 a very strong perturbation is applied to the system. It is equivalent to suddenly changing the coupling parameter J from 0 to 1. In the limit of very strong perturbation, the LDOS has a shape similar to the density of states [12], which in our case, as mentioned in Sec. , is Gaussian. If the energy of the initial state is close to the middle of the spectrum, ∼ E 0, the Gaussian LDOS is nearly symmetric, while the proximity of E to the borders of the spectrum gives n0 n0 rise to skewed distributions [13]. The Fourier transform of a Gaussian LDOS leads to the Gaussian decay of the survival probability, W (t) = − n0 exp( σ2 t2), as conﬁrmed by our previous works [8–10, 12, 13]. However, due to the energy bounds E and E , n0 low up the decay is not entirely Gau(cid:12)ssian, but given by [17, 18] (cid:12) (cid:12) (cid:90) (cid:12) (cid:12) (cid:12) (cid:12) (cid:112) (cid:12) (cid:12) (cid:12) 2 Wn0(t) = N 21πσ(cid:12)(cid:12)(cid:12)(cid:34)2 (cid:32)Eup dE e−iEte−(E−En(cid:33)0)2/2σn20(cid:32) (cid:33)(cid:35)(cid:12)(cid:12)(cid:12) (cid:12) n0 Elow (cid:112) (cid:112) (cid:12) = e−σNn20t2 (cid:12) erf En0 − Elow + iσn20t − erf En0 − Eup + iσn20t (cid:12)2 , (10) 4 2 2σ2 2σ2 n0 n0 where ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",44.941235747000064,1040,False,False,0.4618973561430793,0.4360587002096436,0.7017994858611826,0.5723270440251572,0.6304849884526559,477,389,
+text,Black_Ink__1p0pct__10.tar_1601.04786.gz_main_4_ori,/kaggle/working/oprb_test/text/img/Black_Ink__1p0pct__10.tar_1601.04786.gz_main_4_ori.jpg,/kaggle/working/oprb_test/text/gt/Black_Ink__1p0pct__10.tar_1601.04786.gz_main_4_ori.txt,154051,Black_Ink,1p0pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"Next we want a function that determines what the end behavior of any given subword is in terms of its angle.
+
+Proposition 5. Let w be a word composed of the blocks 0 and 0^i-11. Then a(w) = -a(ξ[i]^{03}(w)). Furthermore, a(w) = a(ξ[i]^{02}(w)).
+
+Proof. Consider the third substitution on each of two basic blocks:
+
+(ξ[i])³(0) = 0^i-100^i-11
+
+(ξ[i])³(0^i-1) = 0^i-1100^i-110^i-110.
+
+Then we can see by processing the words according to the drawing rule that a(ξ[i]^{03}(0)) = -a(0). Similarly, a(ξ[i]^{03}(0^i-1)) = -a(0^i-1). By the additivity of the angle function over concatenation of words when ξ[i] is applied another three times to the sign of the overall angle is again negated. Thus a(ξ[i]^{04}(0)) = a(0) and the same for 0^i-1 as well.
+
+From Table it is clear that as n increases the curve F_n^{[i]} pass through several global shapes. It is clear that their local structure is similar but for the global structure to be the same again it is necessary to consider only when n mod 6 = k. Notice that Proposition gives another reason for considering every sixth curve as well. For purely historical reasons from we consider k = 5 for even i. For odd i we consider k = 3 as it is visually the most similar. Equivalent analyses could be conducted for any choice of k. The following proposition is the first that makes reference to this choice.
+
+Proposition 6. When i is even a(f_6^{[i]}) = -α and when i is odd a(f_{6k+3}^{[i]}) = 0.
+
+Proof. By Proposition a(f_n^{[i]}) = a(f_{n+k}^{[i]}). So a(f_{6k+5}^{[i]}) = a(f_3^{[i]}) = -α for even i and a(f_{6k+3}^{[i]}) = 0 for odd i.
+
+Finally, we verify that there exists no overlap between any two blocks of the five-partite structure for a later proof of Proposition 10.
+
+Definition 3. The bounding box of a given curve F_n^{[i]} is the smallest rectangle enclosing the curve.
+
+Example 1. Refer to Figure 1 depicting F_1^{[2]} where the dotted red rectangle is the bounding box formed by vertices A, B, C, and D.
+
+Proposition 7. Consider for even i F_{6k+5}^{[i]}, and for odd i F_{6k+3}^{[i]}. Then the first and last vertices of these curves are co-located with two adjacent vertices of the bounding box.","HAUSDORFF DIMENSION OF FIBONACCI FRACTALS 5 Next we want a function that determines what the end behavior of any given subword is in terms of its angle. − Proposition 5. Let w be a word composed of the blocks 0 and 0i 11. Then a(w) = − ◦ ◦ a(Ξ[i] 3(w)). Furthermore, a(w) = a(Ξ[i] 6(w)). Proof. Consider the third substitution on each of two basic blocks: − − (Ξ[i])3(0) = 0i 1100i 11 − − − − (Ξ[i])3(0i 11) = 0i 1100i 110i 110. Thus we can see by processing the words according to the drawing rule that a(Ξ[i]◦3(0) = −a(0). Similarly a(Ξ[i]◦3(0i−11)) = −a(0i−11). By the additivity of the angle function over concatenation of words when Ξ[i] is applied another three ◦ times to the sign of the overall angle is again negated. Thus a(Ξ[i] 6(0)) = a(0) − (cid:3) and the same for 0i 11 as well. F From Table 3 it is clear that as n increases the curve [i] pass through several n global shapes. It is clear that their local structure is similar but for the global structure to be the same and for the orientation of the curve to be the same again it is necessary to consider only when n mod 6 = k. Notice that Proposition 5 gives another reason for considering every sixth curve as well. For purely historical reasons from [7] we consider k = 5 for even i. For odd i we consider k = 3 as it is visually the most similar. Equivalent analyses could be conducted for any choice (cid:16) (cid:17) (cid:16) (cid:17) of k. The following proposition is the ﬁrst that makes reference to this choice. − Proposition 6. When i is even a f[i] = α and when i is odd a f[i] = 0. 6k+5 (cid:16) (cid:17) 6k+3 (cid:16) (cid:17) − Proof. By Proposition 5 a(f[i]) = a(f[i] ). So a f[i] = a(f[i]) = α for even i n n+6 6k+5 5 (cid:3) and a f[i] = a(f[i]) = 0 for odd i. 6k+3 3 Finally, we verify that there exists no overlap between any two blocks of the ﬁve-partite structure for a later proof of Proposition 10. F Deﬁnition 3. The bounding box of a given curve [i] is the smallest rectangle n enclosing the curve. F Example 1. Refer to Figure 1 depicting [2] where the dotted red rectangle is the 11 bounding box formed by vertices A, B, C, and D. F F Proposition 7. Consider for even i [i] and for odd i [i] . Then the ﬁrst and 6k+5 6k+3 last vertices of these curves are co-located with two adjacent vertices of the bounding box.",28.368634561500585,671,False,False,0.18409680207433016,0.24553571428571427,0.9234972677595629,0.7544642857142857,0.8304668304668305,448,366,
+text,White_Whitener__1p0pct__104.tar_1507.01224.gz_manuscript_19_ori,/kaggle/working/oprb_test/text/img/White_Whitener__1p0pct__104.tar_1507.01224.gz_manuscript_19_ori.jpg,/kaggle/working/oprb_test/text/gt/White_Whitener__1p0pct__104.tar_1507.01224.gz_manuscript_19_ori.txt,154383,White_Whitener,1p0pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"X - 20
+YEO ET AL.: UV SSI IN NRLSSI AND SATIRE-S
+NRLSSI approach does not conflict with the fact that the record is stable enough to reveal solar cycle modulation throughout its wavelength range.
+We generated similar test reconstructions taking the Nimbus-7/SBUV, NOAA-
+9/SBUV2 and SORCE/SIM records as the reference, not shown here to avoid repetition. As with the test reconstructions based on the UARS records, in each instance, the agreement between measured rotational variability and the regression of the ir deteriorates with wavelength and the reconstructed solar cycle variability is closer to the level in NRLSSI than to that in the UARS/SUSIM record and the Mea11 and SATIRE-S reconstructions.
+4. Summary and Conclusions
+TSI and UV SSI have been measured from space, almost without interruption, since 1978 through a succession of satellite missions. At the same time, models aimed at reconstructing solar irradiance by relating the variability to solar magnetic activity were developed. The NRLSSI and SATIRE-S models provide the most comprehensive, in terms of time and wavelength coverage, reconstructions of TSI and SSI over the period of satellite observation currently available.
+Although considerable progress has been made in the measurement and modelling of solar irradiance variability, there remains controversy over the wavelength dependence of the variation over the solar cycle in the UV, with repercussions on our understanding of the influence of solar irradiance variability on the stratosphere. In this paper, we presented a critical review of solar irradiance variability in the UV since 1978. The emphasis is on the wavelength dependence of solar cycle variability in observations and in the NRLSSI","X - 20 YEO ET AL.: UV SSI IN NRLSSI AND SATIRE-S NRLSSI approach does not conﬂict with the fact that the record is stable enough to reveal solar cycle modulation throughout its wavelength range. We generated similar test reconstructions taking the Nimbus-7/SBUV, NOAA- 9/SBUV2 and SORCE/SIM records as the reference, not shown here to avoid repeti- tion. As with the test reconstructions based on the UARS records, in each instance, the agreement between measured rotational variability and the regression of the index data deteriorates with wavelength and the reconstructed solar cycle variability is much closer to the level in NRLSSI than to that in the UARS/SUSIM record and the Mea11 and SATIRE-S reconstructions. 4. Summary and Conclusions TSI and UV SSI have been measured from space, almost without interruption, since 1978 through a succession of satellite missions. At the same time, models aimed at reconstructing solar irradiance by relating the variability to solar magnetic activity were developed. The NRLSSI and SATIRE-S models provide the most comprehensive, in terms of time and wavelength coverage, reconstructions of TSI and SSI over the period of satellite observation currently available. Although considerable progress has been made in the measurement and modelling of solar irradiance variability, there remains controversy over the wavelength dependence of the variation over the solar cycle in the UV, with repercussions on our understanding of the inﬂuence of solar irradiance variability on the stratosphere. In this paper, we presented a critical review of solar irradiance variability in the UV since 1978. The emphasis is on the wavelength dependence of solar cycle variability in observations and in the NRLSSI D R A F T May 27, 2020, 12:04pm D R A F T",28.368634561500585,354,False,False,0.032474804031354984,0.0673758865248227,0.9924528301886792,0.9326241134751773,0.9616087751371115,282,265,
+text,White_Burnt__0p5pct__101.tar_1408.2271.gz_ricci_limits_94_ori,/kaggle/working/oprb_test/text/img/White_Burnt__0p5pct__101.tar_1408.2271.gz_ricci_limits_94_ori.jpg,/kaggle/working/oprb_test/text/gt/White_Burnt__0p5pct__101.tar_1408.2271.gz_ricci_limits_94_ori.txt,154407,White_Burnt,0p5pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"[45] O. Schnürer, F. Schulze and M. Simon, ""Stability of Euclidean space under Ricci flow"", Comm. Anal. Geom. 16, p. 127-158 (2008)
+
+[46] L. Simon, Lectures on geometric measure theory, Proceedings of the Centre for Mathematical Analysis, Australian National University, Canberra (1983)
+
+[47] M. Simon, ""Deformation of C^0 Riemannian metrics in the direction of their Ricci curvature"", Comm. Anal. Geom. 10, p. 1033-1074 (2002)
+
+[48] M. Simon, ""Ricci flow of almost non-negatively curved three manifolds"", J. Reine Angew. Math. 630, p. 177-217 (2009)
+
+[49] M. Simon, ""Ricci flow of non-collapsed three manifolds whose Ricci curvature is bounded from below"", J. Reine Angew. Math. 662, p. 59-94 (2012)
+
+[50] J. Song and G. Tian, ""The Kähler-Ricci flow through singularities"", preprint, http://lanl.arxiv.org/abs/0909.4898 (2009)
+
+[51] P. Topping, Lectures on the Ricci flow, Cambridge University Press, Cambridge (2006)
+
+[52] P. Topping, ""Ricci flow compactness via pseudolocality, and flows with incomplete initial metrics"", J. Eur. Math. Soc. 12, p. 1429-1451 (2010)
+
+[53] P. Topping, ""Uniqueness and nonuniqueness for Ricci flow on surfaces"", Int. Math. Res. Not. IMRN 2012, p. 2356-2376 (2012)
+
+[54] Y. Wang, ""Smooth approximations of the conical Kähler-Ricci flows"", preprint, http://arxiv.org/abs/1401.5040 (2014)
+
+[55] L.-F. Wu, ""The Ricci flow on 2-orbifolds with positive curvature"", J. Diff. Geom. 33, p. 575-596 (1991)
+
+[56] R. Ye, ""On the l-function and the reduced volume of Perelman Γ"", Trans. Amer. Math. Soc. 360, p. 507-531 (2008)
+
+[57] R. Ye, ""On the l-function and the reduced volume of Perelman Π"", Trans. Amer. Math. Soc. 360, p. 533-544 (2008)
+
+[58] H. Yin, ""Ricci flow on surfaces with conical singularities"", J. Geom. Anal. 20, p. 970-995
+
+[59] H. Yin, ""Ricci flow on surfaces with conical singularities II"", preprint, http://arxiv.org/abs/1305.4355 (2013)
+
+Courant Institute of Mathematical Sciences, 251 Mercer St., New York, NY 10012
+
+Email address: bkbleiner@cims.nyu.edu
+
+Department of Mathematics, University of California at Berkeley, Berkeley, CA 94720
+
+Email address: lott@berkeley.edu","SINGULAR RICCI FLOWS I 95 [45] O. Schnu¨rer, F. Schulze and M. Simon, “Stability of Euclidean space under Ricci ﬂow”, Comm. Anal. Geom. 16, p. 127-158 (2008) [46] L. Simon, Lectures on geometric measure theory, Proceedings of the Centre for Mathematical Analysis, Australian National University, Canberra (1983) [47] M. Simon, “Deformation of C0 Riemannian metrics in the direction of their Ricci curvature”, Comm. Anal. Geom. 10, p. 1033-1074 (2002) [48] M. Simon, “Ricci ﬂow of almost non-negatively curved three manifolds”, J. Reine Angew. Math. 630, p. 177-217 (2009) [49] M. Simon, “Ricci ﬂow of non-collapsed three manifolds whose Ricci curvature is bounded from below”, J. Reine Angew. Math. 662, p. 59-94 (2012) [50] J. Song and G. Tian, “The K¨ahler-Ricci ﬂow through singularities”, preprint, http://lanl.arxiv.org/abs/0909.4898 (2009) [51] P. Topping, Lectures on the Ricci ﬂow, Cambridge University Press, Cam- bridge (2006) [52] P. Topping, “Ricci ﬂow compactness via pseudolocality, and ﬂows with incom- plete initial metrics”, J. Eur. Math. Soc. 12, p. 1429-1451 (2010) [53] P. Topping, “Uniqueness and nonuniqueness for Ricci ﬂow on surfaces”, Int. Math. Res. Not. IMRN 2012, p. 2356-2376 (2012) [54] Y. Wang, “Smooth approximations of the conical K¨ahler-Ricci ﬂows”, preprint, http://arxiv.org/abs/1401.5040 (2014) [55] L.-F. Wu, “The Ricci ﬂow on 2-orbifolds with positive curvature”, J. Diﬀ. Geom. 33, p. 575-596 (1991) [56] R. Ye, “On the l-function and the reduced volume of Perelman I”, Trans. Amer. Math. Soc. 360, p. 507-531 (2008) [57] R. Ye, “On the l-function and the reduced volume of Perelman II”, Trans. Amer. Math. Soc. 360, p. 533-544 (2008) [58] H. Yin, “Ricci ﬂow on surfaces with conical singularities”, J. Geom. Anal. 20, p. 970-995 [59] H. Yin, “Ricci ﬂow on surfaces with conical singularities II”, preprint, http://arxiv.org/abs/1305.4355 (2013) Courant Institute of Mathematical Sciences, 251 Mercer St., New York, NY 10012 Email address: bkleiner@cims.nyu.edu Department of Mathematics, University of California at Berkeley, Berkeley, CA 94720 Email address: lott@berkeley.edu ##LTLine## ##LTLine##",41.53399245699984,825,False,False,0.04267161410018553,0.140625,0.8928571428571429,0.859375,0.8757961783439492,320,308,
+text,White_Whitener__2p0pct__105.tar_1606.01378.gz_JiaPengYang_23_ori,/kaggle/working/oprb_test/text/img/White_Whitener__2p0pct__105.tar_1606.01378.gz_JiaPengYang_23_ori.jpg,/kaggle/working/oprb_test/text/gt/White_Whitener__2p0pct__105.tar_1606.01378.gz_JiaPengYang_23_ori.txt,154426,White_Whitener,2p0pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"This implies that $u = M$ a.e. in $(0,t_0) \times B(x_0,r)$. As in the classical parabolic case [14], the assertion follows by a chaining argument.
+\hfill $\square$
+
+\section{An inverse source problem}
+
+In this section, we focus on an inverse source problem for (1.3) under the assumption that the inhomogeneous term $f$ takes the form of separation of variables. In addition, we add more assumptions on the kernel $k(\cdot,\cdot)$ appeared in the definition of space-nonlocal operator $L$. Specifically speaking, we assume
+
+\begin{equation}
+k(x,y) = \frac{a((x-y)/|x-y|)}{|x-y|^{n+2\beta}}.
+\tag{5.1}
+\end{equation}
+
+Here $a \in L^1(\mathcal{S}^{n-1})$ satisfying $a(\theta) = a(-\theta)$,
+
+\begin{equation}
+0 < \Lambda^{-1} \leq a(\theta) \leq \Lambda,
+\tag{5.2}
+\end{equation}
+
+and
+
+\begin{equation}
+0 < \Lambda^{-1} \leq \inf_{\nu \in \mathcal{S}^{n-1}} \int_{\mathcal{S}^{n-1}} |\nu \cdot \theta|^{2\beta} a(\theta)d\theta
+\tag{5.3}
+\end{equation}
+
+for $\theta \in \mathcal{S}^{n-1}$ with $\Lambda$ are some positive constants (may not be the same as in (1.6) and (1.7)). For notational convenience, denote $\mathcal{R}^p(\beta,\Lambda)$ as the space of all kernels $k$ satisfying the above conditions.
+
+\textit{Remark 5.1}. In this section, we will always assume $k \in \mathcal{R}^p(\beta,\Lambda)$. The reason is that under the weaker assumptions $k \in \mathcal{R}(\beta_0,\Lambda)$, we could not obtain enough regularity for the solutions by some conventional methods. As is well known, regularity issues related to the weak assumptions on kernels are important research subjects and highly relevant to our results. Because this is not the main point of this paper, we will prove our results when $k \in \mathcal{R}^p(\beta,\Lambda)$. And once higher regularity properties for the solutions are available when $k \in \mathcal{R}(\beta_0,\Lambda)$, all results in this section may be extended to this more general setting.
+
+\textbf{Problem 5.2}. Assume $n=2$ or $3$, $\Omega \subset \mathbb{R}^n$ is a bounded Liouville domain. Let $\alpha \in (0,1)$, $\beta_0 \in [\nicefrac{n}{4},1)$, $\beta \in (\beta_0,1)$, $\Lambda > 1$ and $k \in \mathcal{R}^p(\Lambda,\beta_0)$. Let $x_0 \in \Omega$ and $T>0$ be arbitrarily given, and $u$ be the solution to (1.3) with $u_0=0$ and $f(x,t)=\rho(t)g(x)$. Provided that $g(\cdot)$ is known, determine $\rho(t)(0 \leq t \leq T)$ by the single point observation data $u(x_0,t)(0 \leq t \leq T)$.
+
+Similar problems are studied in [15] for a time-fractional and space-integer order diffusion equation. As in [15], the spatial component $g$ simulates e.g. a source of contaminants which may be dangerous. Usually, $g$ is limited to a small region given by $\mathrm{supp}\,g \subset \Omega$. We are required to determine the time-dependent magnitude $\rho$ by the pointwise data $u(x_0,t)(0 \leq t \leq T)$, where $x_0 \notin \mathrm{supp}\,g$ is understood as a monitoring point. For more work about similar problems, we refer to [1, 21, 22].","24 J.X.JIA, J. PENG, AND J. YANG × This implies that u = M a.e. in (0, t ) B(x , r). As in the classical parabolic case 0 0 (cid:3) [14], the assertion follows by a chaining argument. 5. An inverse source problem In this section, we focus on an inverse source problem for (1.3) under the assump- tion that the inhomogeneous term f takes the form of separation of variables. In · · addition, we add more assumptions on the kernel k( , ) appeared in the deﬁnition of space-nonlocal operator L. Speciﬁcally speaking, we assume − | − | a((x y)/ x y ) (5.1) k(x, y) = | − | . x y n+2β ∈ S − − Here a L1( n 1) satisfying a(θ) = a( θ), − ≤ ≤ (5.2) 0 < Λ 1 a(θ) Λ, (cid:90) and − ≤ | · | (5.3) 0 < Λ 1 inf ν θ 2βa(θ)dθ ν∈Sn−1 Sn−1 ∈ S − for θ n 1 with Λ are some positive constants (may not be the same as in R (1.6) and (1.7)). For notational convenience, denote p(β, Λ) as the space of all kernels k satisfying the above conditions. ∈ R Remark 5.1. In this section, we will always assume k p(β, Λ). The reason is that ∈ R under the weaker assumptions k (β , Λ), we could not obtain enough regularity 0 for the solution by some conventional methods. As is well known, regularity issues under weak assumptions on kernels are important research subjects and highly nontrivial. Because this is not the main point of this paper, we will prove our ∈ R results when k p(β, Λ). And once higher regularity properties for the solutions ∈ R are available when k (β , Λ), all results in this section may be adapted to this 0 more general setting. ⊂ R Problem 5.2. Assume n = 2 or 3, Ω n is a bounded Lipschitz domain. Let ∈ ∈ ∈ ∈ R ∈ α (0, 1), β [n/4, 1), β (β , 1), Λ > 1 and k p(Λ, β ). Let x Ω 0 0 0 0 and T > 0 be arbitrarily given, and u be the solution to (1.3) with u = 0 and · ≤ ≤0 f(x, t) = ρ(t)g(x). Provided that g( ) is known, determine ρ(t) (0 t T) by the ≤ ≤ single point observation data u(x , t) (0 t T). 0 Similar problems are studied in [15] for a time-fractional and space-integer order diﬀusion equation. As in [15], the spatial component g simulates e.g. a source of contaminants which may be dangerous. Usually, g is limited to a small region ⊂ given by supp g Ω. We are required to determine the time-dependent magnitude ≤ ≤ ∈ ρ by the pointwise data u(x , t) (0 t T), where x / supp g is understood as a 0 0 monitoring point. For more work about similar problems, we refer to [1, 21, 22]. ##LTLine##",41.53399245699984,958,False,False,0.4219269102990033,0.4418145956607495,0.7033492822966507,0.5798816568047337,0.6356756756756757,507,418,
+text,Through_Dust__1p0pct__107.tar_1507.03003.gz_high_dim_learn_38_ori,/kaggle/working/oprb_test/text/img/Through_Dust__1p0pct__107.tar_1507.03003.gz_high_dim_learn_38_ori.jpg,/kaggle/working/oprb_test/text/gt/Through_Dust__1p0pct__107.tar_1507.03003.gz_high_dim_learn_38_ori.txt,154486,Through_Dust,1p0pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"the centered mean of the positive training examples; and define $\tilde{\nu}_{-1}=\tilde{\mu}_{-1}-\mu_{-1}$ analogously. We observe that
+
+$\begin{aligned}\widehat{\Sigma}_{c}&=\frac{1}{n-2}\left[\sum_{i:y_i=1}(x_i-\hat{\mu}_{+1})(x_i-\hat{\mu}_{+1})^\top+\sum_{i:y_i=-1}(x_i-\hat{\mu}_{-1})(x_i-\hat{\mu}_{-1})^\top\right]\\\ &=\frac{1}{n-2}\left[\sum_{i:y_i=1}(\hat{u}_i-\hat{\nu}_{+1})(u_i-\hat{\nu}_{+1})^\top+\sum_{i:y_i=-1}(\hat{u}_i-\hat{\nu}_{-1})(u_i-\hat{\nu}_{-1})^\top\right]\\\ &\overset{(*)}{=}\frac{1}{n-2}\left[\sum_{i:y_i=1}u_i\hat{u}_i^\top+\sum_{i:y_i=-1}u_iu_i^\top-\frac{n}{2}(\hat{\nu}_{+1}\hat{\nu}_{+1}^\top+\hat{\nu}_{-1}\hat{\nu}_{-1}^\top)\right]\\\ &\overset{(**)}{=}\frac{1}{n-2}\left[\frac{1}{n}\sum_{i:y_i=1}V^\top P\Psi\Sigma^{1/2}\right].\end{aligned}$
+
+where $V$ is the $n\times p$ matrix with each row equal to $\Sigma^{-1/2}u_i$, which are i.i.d. Gaussian vectors with i.i.d. entries of mean 0 and variance 1. Also, $P$ is the projection matrix $I_{p\times p}-2n^{-1}(\epsilon_+e_{+,1}^\top+e_{-,1}e_{-,1}^\top)$, where the vectors $e_{\pm1}$ are the indicator vectors of the training examples with labels $\pm1$. Recalling that $\widehat{\Sigma}=n^{-1}\Sigma^{1/2}V^\top V\Sigma^{1/2}$ is the uncentered, $1/n$-normalized covariance matrix, the difference between $\widehat{\Sigma}$ and $\widehat{\Sigma}_{c}$ is
+
+$\begin{aligned}\widehat{\Sigma}-\widehat{\Sigma}_{c}&=\frac{1}{n}\Sigma^{1/2}V^\top V\Sigma^{1/2}-\frac{n}{n-2}\left[\frac{1}{n}\Sigma^{1/2}V^\top PV\Sigma^{1/2}\right]\\\ &=\frac{2}{n(n-2)}\Sigma^{1/2}V^\top V\Sigma^{1/2}+\frac{1}{n-2}\Sigma^{1/2}V^\top(I_{p\times p}-P)V\Sigma^{1/2}=\Gamma_1+\Gamma_2.\end{aligned}$
+
+It is easy to check that the two error terms $\Gamma_1$ and $\Gamma_2$ are small. Specifically, we can verify that the Frobenius norm $\|\Gamma_1\|_{\mathbb{F}_2}^2\to0$. Therefore, by Corollary A.41 in Bai and Silverstein (2016) it follows that $\Gamma_1$ can be ignored when computing the limit ESD. Further, $I_{p\times p}-P$ is of rank at most two by the definition of $P$. Therefore, by Theorem A.44 in Bai and Silverstein (2010), $\Gamma_2$ does not affect the limit ESD. Putting these together, it follows that $\widehat{\Sigma}_{c}$ has the same ESD as $\widehat{\Sigma}$, the latter exists due to the Marchenko-Pastur theorem given in Equation (3). Therefore, the ESD of $\widehat{\Sigma}_{c}$ converges, with probability 1, to $F$. This finishes the first claim in the Lemma.
+
+Claim 2 then follows immediately by the properties of weak convergence of probability measures, because the Stieltjes transform is a bounded continuous functional of a probability distribution.","− the centered mean of the positive training examples; and deﬁne νˆ−1 = µˆ−1 µ−1 analogously. We(cid:88)observe that (cid:88) (cid:98)   1 − − (cid:62) − − (cid:62) Σ = −  (x µˆ )(x µˆ ) + (x µˆ− )(x µˆ− )  c n 2 (cid:88) i +1 i +1 (cid:88)− i 1 i 1 i:yi=1 i:yi= 1  1 − − (cid:62) − − (cid:62) = −  (u νˆ )(u νˆ ) + (u νˆ− )(u νˆ− ) n 2 (cid:88) i +1 (cid:88)i +1 − i 1 i 1 i:yi=1 i:yi= 1  1 (cid:62) (cid:62) − n (cid:62) (cid:62) = − (cid:20) u u + (cid:21) u u (νˆ νˆ + νˆ− νˆ− ) n 2 i i − i i 2 +1 +1 1 1 i:yi=1 i:yi= 1 n 1 (cid:62) = − Σ1/2V PV Σ1/2 . n 2 n × − where V is the n p matrix with each row equal to Σ 1/2u , which are i.i.d. i Gaussian vectors with i.i.d. entries of mean 0 and variance 1. Also, P is the − − (cid:62) (cid:62) p(cid:98)rojection matrix P = I × 2n 1(e e +e− e− ), where the vectors e± are p p +1 +1 1 1 ± 1 the indicator vectors of(cid:98)the tr(cid:98)aining examples with labels 1. Recalling that − (cid:62) Σ = n 1Σ1/2V V Σ1/2 is the uncentered, 1/n-normalized covariance matrix, the diﬀerence between Σ and Σ is (cid:20) (cid:21) c (cid:98) (cid:98) − 1 (cid:62) − n 1 (cid:62) Σ Σ = Σ1/2V V Σ1/2 − Σ1/2V PV Σ1/2 c n n 2 n 2 (cid:62) 1 (cid:62) − = − Σ1/2V V Σ1/2 + − Σ1/2V (I × P)V Σ1/2 = Γ + Γ . n(n 2) n 2 p p 1 2 It is easy to check that the two error terms Γ and Γ are small. Speciﬁcally, (cid:107) (cid:107) 1→ 2 we can verify that the Frobenius norm Γ 2 0. Therefore, By Corollary 1 Fr A.41 in Bai and Silverstein (2010) it follows that Γ can be ignored when com- − 1 puting the limit ESD. Further, I × P is of rank at most(cid:98)two by the deﬁnition p p of P(cid:98). Therefore, by Theorem A.44 in Bai and Silverstein (2010), Γ does not af- 2 fect the limit ESD. Putting(cid:98)these together, it follows that Σ has the same ESD c as Σ; the latter exists due to the Marchenko-Pastur theorem given in Equation (3). Therefore, the ESD of Σ converges, with probability 1, to F. This ﬁnishes c the ﬁrst claim in the Lemma. Claim 2 then follows immediately by the properties of weak convergence of probability measures, because the Stieltjes transform is a bounded continuous functional of a probability distribution. (cid:104) (cid:105) (cid:16) (cid:17) (cid:98) Therefore, going back to the proof of Lemma 7.3, we obtain using Lemma 7.7, (cid:98) − E − → − 1 that m ( λ) m( λ). Now note that each eigenvalue of Σ + λI × Σc c p p 39 ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",41.19970461200046,976,False,False,0.6755277560594214,0.6520912547528517,0.7949790794979079,0.3612167300380228,0.49673202614379086,526,239,
+nontext,Through_Stamp__111.tar_1507.05337.gz_GrilliEtAl-GeomCoexistence_31_ori,/kaggle/working/oprb_test/nontext/img/Through_Stamp__111.tar_1507.05337.gz_GrilliEtAl-GeomCoexistence_31_ori.jpg,/kaggle/working/oprb_test/nontext/gt/Through_Stamp__111.tar_1507.05337.gz_GrilliEtAl-GeomCoexistence_31_ori.txt,154645,Through_Stamp,N/A,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"32
+
+Supplementary Figure S2: Universality of λ and Ξ in random matrices. The two left panels refer to the eigenvalue with the largest real part λ of the interaction matrix A, while the right ones to the size Ξ of the feasibility domain. We consider different values of the connectance (colors) and different distributions (shape), such that there were multiple combination of connectances and distributions having the same values of E1, E2, and Ec. We computed the averages ⟨λ⟩ and ⟨log(Ξ)⟩ over all realizations of the matrices having the same values of E1, E2, and Ec. If the value of λ and Ξ are universal, then they depend only on E1, E2, and Ec, and therefore their values are equal to the mean: universality holds if λ = ⟨λ⟩ and log(Ξ) = ⟨log(Ξ)⟩. The top panels show that these two quantities are equal and the bottom panels quantify their deviations.
+
+We know that λ is universal, and since Ξ has a similar behavior, we conclude that Ξ is also universal.
+
+S6. MEAN-FIELD APPROXIMATION OF Ξ
+
+The goal of this section is to compute an approximation for Ξ in the limit of large S. The volume Ξ is defined (see section ) as
+
+ξ = 2S Γ(S/2) √det(G) / 2πS/2 ∫Rd u S Θ(u) (Σi,j Giuj)−S/2,
+
+where the matrix G can be obtained from the generators of the polytope (see equations S12 and S32), and therefore","l l l l > </|> <− | X X X X ) (gol >) (gol</|>) (gol<−) (gol| 32 20 1.0 connectance 0.05 0.1 10 0.25 0.8 0.5 0.75 1 0 0.6 interactions −10 (rnd) Normal 0.4 (rnd) 4Corners (+,+) Lognormal (−,−) Lognormal −20 (+,−) Lognormal 0.2 0.2 0.4 0<.6l > 0.8 1.0 −20 −10 <log(X 0)> 10 20 1e+01 1e+01 1e−01 1e−01 1e−03 1e−03 1e−05 1e−05 0.2 0.4 0<.6l > 0.8 1.0 −20 −10 <log(X 0)> 10 20 Supplementary Figure S2: Universality of λ and Ξ in random matrices. The two left panels refer to the eigenvalue with the largest real part λ of the interaction matrix A, while the right ones to the size Ξ of the feasibility domain. We consider (cid:10) (cid:11) (cid:10) (cid:11) diﬀerent values of the connectance (colors) and diﬀerent distributions (shape), such that there were multiple combination of connectances and distributions having the same values of E , E , and E . We computed the averages λ and log(Ξ) over 1 2 c (cid:10) (cid:11) all realizations of the matrices having the same values of E , E , and E . If the value of λ and Ξ are universal, then they (cid:10) (cid:11) 1 2 c depend only on E , E , and E , and therefore their values are equal to the mean: universality holds if λ = λ and 1 2 c log(Ξ) = log(Ξ) . The top panels show that these two quantities are equal and the bottom panels quantify their deviations. We know that λ is universal, and since Ξ has a similar behavior, we conclude that Ξ is also universal. S6. MEAN-FIELD APPROXIMATION OF Ξ The goal of this section is to compute an approximation for Ξ in the limit of large S. The volume Ξ is deﬁned (see section ) as   (cid:112) (cid:90) (cid:89) (cid:88)   − S/2 2S Γ(S/2) det(G) S Ξ = dSu Θ(u ) u G u , (S55) 2πS/2 S i i ij j S i=1 i,j where the matrix G can be obtained from the generators of the polytope (see equations S12 and S32), and therefore ##LTFigure## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",41.19970461200046,350,False,False,0.4558951965065502,0.47146401985111663,0.9191489361702128,0.5359801488833746,0.677115987460815,403,235,
+text,White_Burnt__2p0pct__102.tar_1606.00137.gz_SPLA_8_ori,/kaggle/working/oprb_test/text/img/White_Burnt__2p0pct__102.tar_1606.00137.gz_SPLA_8_ori.jpg,/kaggle/working/oprb_test/text/gt/White_Burnt__2p0pct__102.tar_1606.00137.gz_SPLA_8_ori.txt,155113,White_Burnt,2p0pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"6 Experimentation and Results
+
+Our experimentation aims at showing how the proposed approach is applied to identify the architectural variability and validating the obtained results. To this end, we applied it on two case studies. We select two sets of product variants. These sets are Mobile Media² (MM) and Health Watcher® (HW). We select these products because they were used in many research papers aiming at addressing the problem of migrating product variants into a SPL. Our study considers 8 variants of MM and 10 variants of HW. MM variants manipulate music, video and photo on mobile phones. They are developed starting from the core implementation of MM. Then, the other features are added incrementally for each variant. HW variants are web-based applications that aim at managing health records and customer complaints. The size of each variant of MM and HW, in terms of classes, is shown in Table 2. We utilize ROMANTIC approach [9] to extract architectural components from each variant independently. Then, the components derived from all variants are the input of the clustering algorithm to identify the clustering algorithm to identify the architecture configurations of the products. These are used as a formal context to extract a concept lattice. Then, we extract the core (mandatory) and optional components as well as the dependencies among optional-component.
+
+In order to evaluate the resulted architecture variability, we study the following research questions:
+
+RQ1: Are the identified dependencies correct? This research question goals at measuring the correctness of the identified component dependencies.
+
+RQ2: What is the precision of the recovered architectural variability? This research question focuses on measuring the precision of the resulting architecture variability. This is done by comparing it with a pre-existed architecture variability model.
+
+Table 2. Size of MM variants and HW ones
+
+| Name | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | Avg. |
+|------|---|---|---|---|---|---|---|---|---|----|-----|
+| MM   | 25 | 34 | 36 | 36 | 41 | 50 | 60 | 64 | X | X | 43.25 |
+| HW   | 115 | 120 | 132 | 134 | 136 | 140 | 144 | 148 | 160 | 167 | 136.9 |
+
+Results
+
+Figure 3 shows the results of component extraction independently, in terms of the number of components, for each variant of MM and HW. The results show that classes related to the same functionality are grouped into the same component. The difference in the numbers of the identified components in each variant has resulted from the fact that each variant has a different","6 Experimentation and Results Our experimentation aims at showing how the proposed approach is applied to identify the architectural variability and validating the obtained results. To this end, we applied it on two case studies. We select two sets of product variants. These sets are Mobile Media5 (MM) and Health Watcher6 (HW). We select these products because they were used in many research papers aiming at addressing the problem of migrating product variants into a SPL. Our study considers 8 variants of MM and 10 variants of HW. MM variants manipulate music, video and photo on mobile phones. They are developed starting from the core imple- mentation of MM. Then, the other features are added incrementally for each variant. HW variants are web-based applications that aim at managing health records and customer complaints. The size of each variant of MM and HW, in terms of classes, is shown in Table 2. We utilize ROMANTIC approach [9] to extract architectural components from each variant independently. Then, the components derived from all variants are the input of the clustering algorithm to identify component variants. Next, we identify the architecture conﬁgurations of the products. These are used as a formal context to extract a concept lattice. Then, we extract the core (mandatory) and optional components as well as the dependencies among optional-component. In order to evaluate the resulted architecture variability, we study the fol- lowing research questions: – RQ1: Are the identiﬁed dependencies correct? This research question goals at measuring the correctness of the identiﬁed component dependencies. – RQ2: What is the precision of the recovered architectural vari- ability? This research question focuses on measuring the precision of the resulting architecture variability. This is done by comparing it with a pre- existed architecture variability model. Table 2. Size of MM variants and HW ones Name 1 2 3 4 5 6 7 8 9 10 Avg. MM 25 34 36 36 41 50 60 64 X X 43.25 HW 115 120 132 134 136 140 144 148 160 167 136.9 6.1 Results Table 3 shows the results of component extraction from each variant inde- pendently, in terms of the number of components, for each variant of MM and HW. The results show that classes related to the same functionality are grouped into the same component. The diﬀerence in the numbers of the identiﬁed compo- nents in each variant has resulted from the fact that each variant has a diﬀerent ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",42.43271084300068,595,False,False,0.2292732855680655,0.2383073496659243,0.8778801843317973,0.8485523385300668,0.8629671574178936,449,434,
+nontext,White_Burnt__2p0pct__103.tar_1408.3183.gz_yukawaBeltrami_21_ori,/kaggle/working/oprb_test/nontext/img/White_Burnt__2p0pct__103.tar_1408.3183.gz_yukawaBeltrami_21_ori.jpg,/kaggle/working/oprb_test/nontext/gt/White_Burnt__2p0pct__103.tar_1408.3183.gz_yukawaBeltrami_21_ori.txt,155120,White_Burnt,2p0pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"22
+Kropinski, Nigam, Quife
+Fig. 6 The numerical solution of the Yukawa-Beltrami equation with k = 4 in a 36-ply connected domain. The Dirichlet boundary condition is equal to one on each of the boundaries (black curves)
+volume potentials to form solutions to the forced problem, as is done in [10] for the heat equation in the plane.
+Other future work includes extending the presented methods to other elliptic PDEs such as the Helmholtz or Stokes equations, and also to other two-dimensional manifolds. This will potentially create a new class of methods for solving problems involving scattering or fluid mechanics on the surface of smooth manifolds.
+Acknowledgements Supported in part by grants from the Natural Sciences and Engineering Research Council of Canada; NN gratefully acknowledges support from the Canada Research Chairs Council, Canada.
+1. B.K.: Hybrid Gauss-Trapezoidal Quadrature Rules. SIAM Journal on Scientific Computing 20, 1551–1584 (1999)
+2. Bertalmio, M., Cheng, L.T., Osher, S., Sapiro, G.: Variational Problems and Partial Differential Equations on Implicit Surfaces. Journal of Computational Physics 174(2), 759–780 (2001). DOI 10.1006/jcp.2001.6937. URL http://www.sciencedirect.com/science/article/pii/S0021999101969372
+3. Chapman, D., Grinfeld, M.: Spatio-temporal Pattern Formation on Spherical Surfaces: Numerical Simulation and Application to Solid Tumour Growth. J. Math. Biology 42, 387–423 (2001)
+4. Floater, M.S., Hormann, K.: Surface Parameterization: a Tutorial and Survey. In: N.A. Dodgson, M.A. Floater, M.A. Sabin (eds.) Advances in Multiresolution for Geometric Modelling, Mathematical Imaging and Visualization, pp. 157–186. Springer Berlin Heidelberg (2005). DOI 10.1007/3-540-28681-1_10. https://doi.org/10.1007/3-540-28681-1_10
+5. Gatica, G.N., Hsiao, G.C., Sayas, F.J.: Relaxing the hypothesis of MacCormack’s FEM coupling. Numer. Math. 120(3), 465–487 (2012). DOI 10.1007/s00211-011-0414-z. http://dx.doi.org/10.1007/s00211-011-0414-z
+6. Gemmrich, S., Nigam, S., Steinbach, O.: Boundary Integral Equations for the Laplace-Beltrami Operator. Mathematics and Computation, a Contemporary View 3, 21–37 (2008)
+7. Hackbusch, W.: Integral equations. International Series of Numerical Mathematics, vol. 120. Birkhäuser Verlag, Basel (1995). DOI 10.1007/978-3-038-9215-5. URL http://dx.doi.org/10.1007/978-3-038-9215-5. Theory and numerical treatment. Translated from the German by the author from the 1989 German original
+8. Kropinski, M.C.A., Quife, B.: Fast integral equation methods for the modified Helmholtz equation. Journal of Computational Physics 230, 425–434 (2011)
+9. Kropinski, M.C.A., Nigam, N.: Fast integral equation methods of the Laplace-Beltrami equation on the sphere. Advances in Computational Mathematics 40, 577–596 (2014)
+10. Kropinski, M.C.A., Quife, B.: Fast integral equation methods for Rothe’s Method Applied to the Isotropic Heat Equation. Comput. Math. Appl. 61(9), 2436–2446 (2011)","22 Kropinski, Nigam, Quaife Fig. 6 The numerical solution of the Yukawa-Beltrami equation with k = 4 in a 36-ply connected domain. The Dirichlet boundary condition is equal to one on each of the boundaries (black curves) volume potentials to form solutions to the forced problem, as is done in [10] for the heat equation in the plane. Other future work includes extending the presented methods to other elliptic PDEs such as the Helmholtz or Stokes equations, and also to other two-dimensional manifolds. This will potentially create a new class of methods for solving problems involving scattering or ﬂuid mechanics on the surface of smooth manifolds. Acknowledgements Supported in part by grants from the Natural Sciences and Engineering Research Council of Canada. NN gratefully acknowledges support from the Canada Research Chairs Council, Canada. References 1. Alpert, B.K.: Hybrid Gauss-Trapezoidal Quadrature Rules. SIAM Journal on Scientiﬁc Computing 20, 1551– 1584 (1999) 2. Bertalmio, M., Cheng, L.T., Osher, S., Sapiro, G.: Variational Problems and Partial Diﬀerential Equations on Implicit Surfaces. Journal of Computational Physics 174(2), 759–780 (2001). DOI 10.1006/jcph.2001.6937. URL http://www.sciencedirect.com/science/article/pii/S0021999101969372 3. Chaplain, M., Ganesh, M., Graham, I.: Spatio-temporal Pattern Formation on Spherical Surfaces: Numerical Simulation and Application to Solid Tumour Growth. J. Math. Biology 42, 387–423 (2001) 4. Floater, M.S., Hormann, K.: Surface Parameterization: a Tutorial and Survey. In: N.A. Dodgson, M.S. Floater, M.A. Sabin (eds.) Advances in Multiresolution for Geometric Modelling, Mathematics and Visualization, pp. 157–186. Springer Berlin Heidelberg (2005). DOI 10.1007/3-540-26808-1 9. URL http://dx.doi.org/10.1007/3- 540-26808-1 9 5. Gatica, G.N., Hsiao, G.C., Sayas, F.J.: Relaxing the hypotheses of Bielak-MacCamy’s BEM- FEM coupling. Numer. Math. 120(3), 465–487 (2012). DOI 10.1007/s00211-011-0414-z. URL http://dx.doi.org/10.1007/s00211-011-0414-z 6. Gemmrich, S., Nigam, N., Steinbach, O.: Boundary Integral Equations for the Laplace-Beltrami Operator. Mathematics and Computation, a Contemporary View 3, 21–37 (2008) 7. Hackbusch, W.: Integral equations, International Series of Numerical Mathematics, vol. 120. Birkha¨user Verlag, Basel (1995). DOI 10.1007/978-3-0348-9215-5. URL http://dx.doi.org/10.1007/978-3-0348-9215-5. Theory and numerical treatment, Translated and revised by the author from the 1989 German original 8. Kropinski, M., Quaife, B.: Fast integral equation methods for the modiﬁed Helmholtz equation. Journal of Computational Physics 230, 425–434 (2011) 9. Kropinski, M.C.A., Nigam, N.: Fast integral equation methods of the Laplace-Beltrami equation on the sphere. Advances in Computational Mathematics 40, 577–596 (2014) 10. Kropinski, M.C.A., Quaife, B.: Fast Integral Equation Methods for Rothe’s Method Applied to the Isotropic Heat Equation. Comput. Math. Appl. 61(9), 2436–2446 (2011) ##LTFigure## ##LTFigure## ##LTFigure## ##LTLine## ##LTLine## ##LTLine##",42.43271084300068,998,False,False,0.06360078277886497,0.11138613861386139,0.9304123711340206,0.8935643564356436,0.9116161616161617,404,388,
+nontext,White_Burnt__2p0pct__102.tar_1507.00601.gz_InexSchwarzschild2_9_ori,/kaggle/working/oprb_test/nontext/img/White_Burnt__2p0pct__102.tar_1507.00601.gz_InexSchwarzschild2_9_ori.jpg,/kaggle/working/oprb_test/nontext/gt/White_Burnt__2p0pct__102.tar_1507.00601.gz_InexSchwarzschild2_9_ori.txt,154839,White_Burnt,2p0pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"Hence, any two orbits of T in the chart φ can be connected by a future as well as a past directed timelike curve.
+\(\square\)
+
+2.2 Definitions
+
+This section lays down more terminology used in this paper.
+
+Definition 2.9. Let (M,g) be a time-oriented Lorentzian manifold with a continuous metric g.
+
+1. We define the Lorentzian distance function d(·,·): M × M → [0,∞] by
+
+\[ \tilde{d}(p,q)= \begin{cases} 0 & \text{if } q \notin I^+(p,M) \\ \sup_{\substack{\sigma:[0,1]\to M \text{ future directed} \\ \sigma(0)=p \text{ and } \sigma(1)=q}} \left\{ \int_0^1 \sqrt{-g\left(\dot{\sigma}(s),\dot{\sigma}(s)\right)}\,ds \right\} & \text{if } q \in I^+(p,M) \end{cases} \]
+
+Here, L(σ) := ∫₀¹√−g(̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅�","(cid:0) (cid:1) − × − I+ 0, ( ∆, ∆) ( E, E)d ∆ new E − E E − new E (cid:0) (cid:1) − ∆ − − × − I 0, ( ∆, ∆) ( E, E)d Hence, any two orbits of T in the chart ϕ can be connected (via 0) by a future as well as a past directed timelike curve. 2.2 Deﬁnitions This section lays down more terminology used in this paper. Deﬁnition 2.9. Let (M, g) be a time-oriented Lorentzian manifold with a continuous metric g.  · · × → ∞ 1. We deﬁne the Lorentzian distance function(cid:110)d(cid:82)( , (cid:113)) : M(cid:0) M [0(cid:1), (cid:111)] by ∈ 0 if q / I+(p, M) − ∈ d(p, q) = sup 1 g σ˙ (s), σ˙ (s) ds if q I+(p, M) (cid:113) → 0 (cid:82) σ:(cid:0)[0,1] M futu(cid:1)re directed with σ(0)=p and σ(1)=q − 1 Here, L(σ) := g σ˙ (s), σ˙ (s) ds is also called the Lorentzian length of the timelike curve σ. 0 { | ∈ } 2. We deﬁne the timelike diameter of M by diam (M) := sup d(p, q) p, q M . t ⊆ R Deﬁnition 2.10. Let (M, g) be a time-oriented Lorentzian manifold with a continuous metric, and let I be one of the following intervals (a, b), (a, b], [a, b), or [a, b], where a < b. A future directed timelike curve → ∪ { } ∪ { } γ : I M is said to be future (past) extendible if, and only if, γ can be extended to I b (I a ) as a continuous curve. Otherwise, γ is called future (past) inextendible. Moreover, we call γ inextendible if, and only if, γ is future and past inextendible. Remark 2.11. Note that the notion of future (past) extendibility of timelike curves only requires the ex- tendibility of the timelike curve as a continuous curve. It thus may well happen that a timelike curve is future extendible, but we can not extend it to the future as a timelike curve. Deﬁnition 2.12. Let (M, g) be a time-oriented Lorentzian manifold with a continuous metric. 1. We call a smooth embedded hypersurface Σ of M a Cauchy hypersurface in (M, g) if, and only if, Σ is met exactly once by every inextendible timelike curve. 2. We say that a Lorentzian manifold (M, g) is globally hyperbolic if, and only if, there exists a Cauchy hypersurface Σ in (M, g). 10 ##LTFigure## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",82.34916749950025,320,False,True,0.779520697167756,0.8619909502262444,0.6990291262135923,0.16289592760180996,0.26422018348623855,442,103,
+text,Black_Ink__2p0pct__100.tar_1605.09340.gz_Fourier_multiplier_theorems_arxiv_replaced_16_ori,/kaggle/working/oprb_test/text/img/Black_Ink__2p0pct__100.tar_1605.09340.gz_Fourier_multiplier_theorems_arxiv_replaced_16_ori.jpg,/kaggle/working/oprb_test/text/gt/Black_Ink__2p0pct__100.tar_1605.09340.gz_Fourier_multiplier_theorems_arxiv_replaced_16_ori.txt,155069,Black_Ink,2p0pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"where $c_{1},\ldots,c_{n}\in\mathbb{R}$. Then (3.9) implies
+
+$(1-\varepsilon)\sum_{k=1}^{n}c_{k}|A_{k}|\|x_{k}\|\|y_{k}^{\prime}\|\leq(C+3\varepsilon)\Big(\sum_{k=1}^{n}|c_{k}|^{\tau}|A_{k}|\Big)^{\frac{1}{\tau}}.$
+
+By taking the supremum over all $c_{k}$'s with $\sum_{k=1}^{n}|c_{k}|^{\tau}|A_{k}|\leq 1$ we find
+
+$(1-\varepsilon)\Big\|\zeta(\cdot)\|_{X}\|\eta(\cdot)\|_{Y^{\prime}}\Big\|_{L^{\infty}(\mathbb{R}^{d})}=(1-\varepsilon)\Big(\sum_{k=1}^{n}|A_{k}|\|x_{k}\|^{\tau}\|y_{k}^{\prime}\|^{\tau^{\prime}}\Big)^{\frac{1}{\tau^{\prime}}}\leq(C+3\varepsilon).$
+
+Therefore, using this estimate, the reverse triangle inequality and Hölder's inequality (with $\frac{1}{\tau^{\prime}}=\frac{1}{p^{\prime}}+\frac{1}{q}$), we obtain
+
+$\begin{aligned}\big\|\widehat{f(\cdot)}&\big\|_{X}\big\|\widehat{\eta(\cdot)}\big\|_{Y^{\prime}}\big\|_{L^{\infty}(\mathbb{R}^{d})}\\&\leq\big\|\widehat{f(\cdot)}\big\|_{X}\big\|\widehat{\eta(\cdot)}\big\|_{Y^{\prime}}-\big\|\zeta(\cdot)\big\|_{X}\big\|\widehat{\eta(\cdot)}\big\|_{Y^{\prime}}\big\|_{L^{\infty}(\mathbb{R}^{d})}\\&\quad+\big\|\zeta(\cdot)\big\|_{X}\big\|\widehat{\eta(\cdot)}\big\|_{Y^{\prime}}^{\frac{1}{\tau^{\prime}}}\big\|\zeta(\cdot)\big\|_{X}\big\|\eta(\cdot)\big\|_{Y^{\prime}}\big\|_{L^{\infty}(\mathbb{R}^{d})}+\big\|\big\|\zeta(\cdot)\big\|_{X}\big\|\eta(\cdot)\big\|_{Y^{\prime}}\big\|_{L^{\infty}(\mathbb{R}^{d})}+\frac{C+3\varepsilon}{1-\varepsilon}\\&\leq\big\|\widehat{f(\cdot)}-\zeta(\cdot)\big\|_{X}\big\|\widehat{\eta(\cdot)}\big\|_{Y^{\prime}}\big\|_{L^{\infty}(\mathbb{R}^{d})}+\big\|\big\|\zeta(\cdot)\big\|_{X}\big\|\eta(\cdot)-\widehat{\eta(\cdot)}\big\|_{Y^{\prime}}\big\|_{L^{\infty}(\mathbb{R}^{d})}+\frac{C+3\varepsilon}{1-\varepsilon}\\&\leq\big\|\widehat{f}-\zeta\big\|_{p^{\prime}}\big\|\widehat{g}\big\|_{q}+\big\|\zeta\big\|_{p^{\prime}}\big\|\eta-\widehat{\eta}\big\|_{q}+\frac{C+3\varepsilon}{1-\varepsilon}\\&\leq\varepsilon+(\big\|\widehat{f}-\zeta\big\|_{p^{\prime}}+\big\|\widehat{f}\big\|_{p^{\prime}})\big\|\eta-\widehat{\eta}\big\|_{q}+\frac{C+3\varepsilon}{1-\varepsilon}\leq3\varepsilon+\frac{C+3\varepsilon}{1-\varepsilon}.\end{aligned}$
+
+Letting $\epsilon$ tend to zero yields (3.7) for $\|f\|_{p}=1=\|g\|_{q^{\prime}}$, as was to be shown.
+$\square$
+
+Now we are ready to show that, by letting $Y$ vary, the Fourier multiplier result in Proposition (3.9) characterizes the Fourier type of $X$, and vice versa.
+
+Proposition 3.15. Let $X$ and $Y$ be Banach spaces. Let $\frac{1}{r}=\frac{1}{p}-\frac{1}{q}$ with $p\in[1,2]$, $q\in[2,\infty)$ and $r\in(1,\infty]$. Assume that for all $m\in L^{r}(\mathbb{R}^{d};\mathcal{L}(X,Y))$ the operator $T_{m}:L^{p}(\mathbb{R}^{d};X)\rightarrow L^{q}(\mathbb{R}^{d};Y)$ is bounded.
+
+(1) If $Y=\mathbb{C}$ and $q=2$, then $X$ has Fourier type $p$.
+
+(2) If $X=\mathbb{C}$ and $p=2$, then $Y$ has Fourier type $q^{\prime}$.
+
+(3) If $Y=X^{*}$ and $q=p^{\prime}$, then $X$ has Fourier type $p$.
+
+Proof. By Lemma (3.14) (3.7) holds for some $C\geq0$. Therefore in case (1) we obtain,
+
+$\begin{aligned}\Big\|\big\|\widehat{f(\cdot)}\big\|_{X}\big\|\varphi(\cdot)\big\|\Big\|_{L^{\infty}(\mathbb{R}^{d})}&\leq C\end{aligned}$
+
+where we used the fact that $\mathcal{F}:L^{2}(\mathbb{R}^{d})\rightarrow L^{2}(\mathbb{R}^{d})$ is an isometry. Taking the supremum over all $\|\varphi\|_{L^{2}(\mathbb{R}^{d})}\leq 1$ we see that
+
+$\begin{aligned}\big\|\widehat{f}\big\|_{L^{p^{\prime}}(\mathbb{R}^{d};X)}&\leq C\|f\|_{L^{p}(\mathbb{R}^{d};X)},\end{aligned}$
+
+and hence $X$ has Fourier type $p$. In case (2) we deduce in the same way that $Y^{*}$ has Fourier type $q^{\prime}$ and thus also that $Y$ has Fourier type $q^{\prime}$, by duality.
+
+Finally, for (3) note that $\frac{1}{r^{\prime}}=\frac{2}{p^{\prime}}$. Thus, taking $f=g\in\mathcal{S}(\mathbb{R}^{d};X)$ in (3.7) yields
+
+$\begin{aligned}\|f\|_{L^{p^{\prime}}(\mathbb{R}^{d};X)}^{2}&\leq C\|f\|_{L^{p}(\mathbb{R}^{d};X)}^{2},\end{aligned}$","FOURIER MULTIPLIER THEOREMS INVOLVING TYPE AND COTYPE 17 ∈ R(cid:88) (cid:16) (cid:88) (cid:17) where c , . . . , c . Then (3.9) implies 1 n (1 − ε) n c |A |(cid:107)x (cid:107) (cid:107)y∗(cid:107) ≤ ((cid:80)C + 3ε) n |c |r|A | r1 . k k k k k k k=1 k=1 (cid:13) (cid:13) (cid:16) (cid:88) | | | | ≤ (cid:17) By takin(cid:13)g the supremum o(cid:13)ver all c ’s with n c r A 1 we ﬁnd k k=1 k k − (cid:107) · (cid:107) (cid:107) · (cid:107) − n | |(cid:107) (cid:107) (cid:48)(cid:107) ∗(cid:107) (cid:48) 1(cid:48) ≤ (1 ε) ζ( ) X η( ) Y ∗ Lr(cid:48)(Rd) = (1 ε) Ak xk r yk r r (C + 3ε). k=1 T(cid:13)herefore, using th(cid:13)is estimate, the reverse triangle inequality and H¨older’s inequal- it(cid:13)y ((cid:98)with 1(cid:48)(cid:98)= 1(cid:48) +(cid:13)1), we obtain (cid:13) r p q (cid:13) (cid:107) (cid:13)· (cid:107)(cid:98) (cid:107) · (cid:107)(cid:98) (cid:98) (cid:13) f( )(cid:13)X g( ) Y ∗ Lr(cid:48)(Rd) (cid:13) (cid:13) (cid:13) ≤ (cid:107)(cid:13) · (cid:107) (cid:107) (cid:98)· (cid:107) − (cid:107) · (cid:107) (cid:107) · (cid:107) (cid:13) (cid:13) (cid:13) f( ) X g( ) Y ∗ ζ( ) X g( ) Y ∗ Lr(cid:48)(Rd) (cid:13) (cid:107) · (cid:107) (cid:107) · (cid:107) − (cid:107) (cid:13)· (cid:107) (cid:107) · (cid:13)(cid:107) (cid:107) · (cid:107) (cid:107)(cid:13) · (cid:107) +(cid:13) (cid:98)ζ( ) X g( ) (cid:98)Y ∗ ζ(cid:13)( ) X η( )(cid:13)Y ∗ Lr(cid:48)(Rd) + (cid:98)ζ( ) X (cid:13)η( ) Y ∗ Lr(cid:48)(Rd) ≤ (cid:107) · − · (cid:107) (cid:107) · (cid:107) (cid:107) · (cid:107) (cid:107) · − · (cid:107) C + 3ε (cid:98)f( ) ζ((cid:98)) X g( ) Y ∗ Lr(cid:98)(cid:48)(Rd) + ζ( ) X η( ) g( ) Y ∗ Lr(cid:48)(Rd) + 1 − ε ≤ (cid:107) − (cid:107) (cid:107) (cid:107) (cid:107) (cid:107) (cid:107) − (cid:107) C + 3ε f ζ(cid:98)p(cid:48) g q + ζ(cid:98)p(cid:48) η g(cid:98)q + 1 − ε ≤ (cid:107) − (cid:107) (cid:107) (cid:107) (cid:107) − (cid:107) C + 3ε ≤ C + 3ε ε + ( f ζ (cid:48) + f (cid:48)) η g + − 3ε + − . p p q 1 ε 1 ε (cid:107) (cid:107) (cid:107) (cid:107) (cid:3) Letting (cid:15) tend to zero yields (3.7) for f = 1 = g (cid:48), as was to be shown. p q Now we are ready to show that, by letting Y vary, the Fourier multiplier result in Proposition 3.9 characterizes the Fourier type of X, and vice versa. − ∈ Proposition 3.15. Let X and Y be Banach spaces. Let 1 = 1 1 with p [1, 2], ∈ ∞ ∈ ∞ ∈ Rr Lp q q [2, ) and r (1, ]. Assume that for all m Lr( d; (X, Y )) the operator R → R T : Lp( d; X) Lq( d; Y ) is bounded. m C (1) If Y = and q = 2, then X has Fourier type p. C (cid:48) (2) If X = and p = 2, then Y has Fourier type q . ∗ (cid:48) (3) If Y = X and q = p , then X has Fourier type p. ≥ Proof. By Lemm(cid:13)a 3.14, (3.7) ho(cid:13)lds for some C 0. Therefore in case (1) we obtain, ∈ S R(cid:13) (cid:98) (cid:13) ∈ S R for ﬁxed f ( d; X) and for all ϕ ( d), (cid:107) · (cid:107) | · | ≤ (cid:107) (cid:107) (cid:107) (cid:107) f( ) X ϕ( ) Lr(cid:48)(Rd) C f Lp(Rd;X) ϕ L2(Rd), F R → R where we used the fact that : L2( d) L2( d) is an isometry. Taking the (cid:107) (cid:107) (cid:98)≤ supremum over all ϕ R 1 we see that L2( d) (cid:107) (cid:107) ≤ (cid:107) (cid:107) f (cid:48) R C f R , Lp ( d;X) Lp( d;X) ∗ and hence X has Fourier type p. In case (2) we deduce in the same way that Y (cid:48) (cid:48) has Fourier type q and thus also that Y has Fourier type q , by duality. (cid:98) ∈ S R Finally, for (3) note that 1(cid:48) = 2(cid:48) . Thus, taking f = g ( d; X) in (3.7) yields r p (cid:107) (cid:107) ≤ (cid:107) (cid:107) f 2 (cid:48) R C f 2 R , Lp ( d;X) Lp( d;X) ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",82.34916749950025,1773,False,False,0.8054274084124831,0.7786998616874136,0.7111111111111111,0.22130013831258644,0.33755274261603374,723,225,
+text,Through_Stamp__111.tar_1507.05131.gz_koltchinskii15a_35_ori,/kaggle/working/oprb_test/text/img/Through_Stamp__111.tar_1507.05131.gz_koltchinskii15a_35_ori.jpg,/kaggle/working/oprb_test/text/gt/Through_Stamp__111.tar_1507.05131.gz_koltchinskii15a_35_ori.txt,155238,Through_Stamp,N/A,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"Using bounds (82) for q = 2 and (83), we get from (87) that
+
+\[
+\left\|\tilde{\rho}^{\varepsilon}-\rho\right\|_{1} \leq C \frac{\sigma_{\xi} m^{\frac{3}{2}} r}{\sqrt{n}} \sqrt{\log m} \log (m n) \bigwedge 2,
+\]
+
+which is equivalent to (82) for q = 1. Note that by choosing t = 2 log m + log 2 + 2 (which might have an impact only on the constant), we could make probability bounds in (82) for q = 2 and (83) to be at least 1 - \(\frac{1}{2} m^{-2}\) implying that (88) holds with probability at least \(1-m^{-2}\), as it is claimed in the theorem.
+
+To complete the proof, it is enough to use the interpolation inequality of Lemma 1. It follows that, for q ∈ (1, 2),
+
+\[
+\left\|\tilde{\rho}^{\varepsilon}-\rho\right\|_{q} \leq\left\|\tilde{\rho}^{\varepsilon}-\rho\right\|_{1}^{\frac{2}{q}-1}\left\|\tilde{\rho}^{\varepsilon}-\rho\right\|_{2}^{\frac{2}{q}-\frac{2}{q}} .
+\]
+
+Substituting bound (82) for q = 1 and q = 2 into the last inequality yields the result for an arbitrary q ∈ (1, 2).
+
+Similarly, in the case of trace regression with bounded response (see Assumption 3), minimax rates of Theorem 7 are also attained for the estimator \(\tilde{\rho}^{\varepsilon}\) (up to log factors). In this case, assume that Assumption 3 holds with U = U and, in addition, let us make the following simplifying assumptions:
+
+\[
+U \sqrt{\frac{m \log m}{n}} \lesssim 1 \quad \text { and } \quad \log \log _{2} n \lesssim m \log m .
+\]
+
+For the Pauli basis (U = m\(^{-1/2}\)), the first assumption holds if n ≥ log m. The second assumption does hold unless n is extremely large (n ~ 2\(\exp \{m \log m\}\)). Under these assumptions, we will use the following value of regularization parameter ε :
+
+\[
+\varepsilon:=\frac{U}{\log (m n)} \sqrt{\frac{\log (2 m)}{n m}} .
+\]
+
+The following version of Theorem 21 holds in the bounded regression case (with a similar proof).
+
+Theorem 24 There exists a constant C > 0 such that the following bounds hold for all r = 1, …, m, for all ρ ∈ S\(_{r,m}\) and for all q ∈ [1, 2] with probability at least 1 - m\(^{-2}\) :
+
+\[
+\begin{aligned}
+& \left\|\tilde{\rho}^{\varepsilon}-\rho\right\|_{q} \leq C\left(\frac{U m^{\frac{3}{2}} r^{1 / q}}{\sqrt{n}} \sqrt{\log m} \log ^{(2-q) / q}(m n)\right) \bigwedge\left(\frac{U m^{3 / 2}}{\sqrt{n}}\right)^{1-\frac{1}{4}}\left(\log m\right)^{\frac{1}{2}-\frac{1}{2 q}} \bigwedge 2 \\
+& H^{2}\left(\tilde{\rho}^{\varepsilon}, \rho\right) \leq C \frac{U m^{\frac{3}{2}} r}{\sqrt{n}} \sqrt{\log m} \log (m n) \bigwedge 2
+\end{aligned}
+\]","Koltchinskii and Xia Using bounds (82) for = 2 and (83), we get from (87) that q p ^ 3 kρ˜ε − ρk1 ≤ C σξ√m2 r log m log(mn) 2, (88) n which is equivalent to (82) for = 1 Note that by choosing = 2 log +log 2+2 (which q . t m might have an impact only on the constant), we could make probability bounds in (82) for = 2 and (83) to be at least 1 − 1 −2 implying that (88) holds with probability at least q1 − −2 as it is claimed in the the2omrem. m , To complete the proof, it is enough to use the interpolation inequality of Lemma 1. It ∈ follows that, for (1 2) q , , k − k ≤ k − k2−1k − k2−2 ρ˜ε ρ q ρ˜ε ρ 1q ρ˜ε ρ 2 q . Substituting bound (82) for = 1 and = 2 into the last inequality yields the result for an q q ∈ arbitrary (1 2) q , . Similarly, in the case of trace regression with bounded response (see Assumption 3), minimax rates of Theorem 7 are also attained for the estimator ρ˜ε (up to log factors). In this case, assume that Assumption 3 holds with ¯ = and, in addition, let us make the U U following simplifying assusmptions: log m m (cid:46) 1 and log log (cid:46) log (89) U 2 n m m. n For the Pauli basis (U = m−1/2), the ﬁrst assumption holds if n (cid:38) log m. The sec- ond assumption does hold unless n is extremely large (n ∼ 2exp{mlog m}). Under these s assumptions, we will use the following value of regularization parameter : ε log(2 ) := U m ε log( ) . mn nm The following version of Theorem 21 holds in the bounded regression case (with a similar proof). Theorem 24 There exists a constant 0 such that the following bounds hold for all C > = 1 for all ∈ S and for all ∈ [1 2] with probability at least 1 − −2 : r , . . . , m, ρ q , m r,m (cid:18) (cid:18) (cid:19) (cid:19) p ^ ^ 3 1 3 2 1−1 kρ˜ε − ρkq ≤ C Um√2 r /q log m log(2−q)/q(mn) U√m / q (log m)12−21q 2, (90) n n p ^ 3 H2(ρ˜ε, ρ) ≤ C U√m2 r log m log(mn) 2 (91) n 36 ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",39.16788162800003,919,False,False,0.5156761815629387,0.5044843049327354,0.7146596858638743,0.6121076233183856,0.6594202898550724,446,382,
+text,Through_Stamp__111.tar_1409.0381.gz_marle_9_ori,/kaggle/working/oprb_test/text/img/Through_Stamp__111.tar_1409.0381.gz_marle_9_ori.jpg,/kaggle/working/oprb_test/text/gt/Through_Stamp__111.tar_1409.0381.gz_marle_9_ori.txt,155296,Through_Stamp,N/A,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"or if and only if there exists locally a smooth function (k1, k2) → F(k1, k2) such that
+
+\[
+\overrightarrow{u} \cdot \frac{\partial \overrightarrow{P}}{\partial \mathbf{k}_{1}} = \frac{\partial F}{\partial \mathbf{k}_{1}}, \quad \overrightarrow{u} \cdot \frac{\partial \overrightarrow{P}}{\partial \mathbf{k}_{2}} = \frac{\partial F}{\partial \mathbf{k}_{2}}.
+\]
+
+Let us now look at the necessary and sufficient conditions under which there exists locally, near a given ray of the family, a smooth surface orthogonal to all the neighbouring rays of the family. This surface is the image of a map
+
+\[
+(k_{1}, k_{2}) \mapsto P(k_{1}, k_{2}) + \lambda(k_{1}, k_{2}) \overrightarrow{u}(k_{1}, k_{2}),
+\]
+
+where (k1, k2) → λ(k1, k2) is a smooth function.
+
+This surface is orthogonal to the rays if and only if the function λ is such that
+
+\[
+\overrightarrow{u}(k_{1}, k_{2}) \cdot \mathrm{d}\left(\overrightarrow{P}(k_{1}, k_{2}) + \lambda(k_{1}, k_{2}) \overrightarrow{u}(k_{1}, k_{2})\right) = 0.
+\]
+
+The equalities \(\overrightarrow{u}(k_{1}, k_{2}) \cdot \mathrm{d}\overrightarrow{u}(k_{1}, k_{2}) = 0\) and \(\overrightarrow{u}(k_{1}, k_{2}) \cdot \overrightarrow{u}(k_{1}, k_{2}) = 1\) allow us to write this condition as
+
+\[
+\overrightarrow{u}(k_{1}, k_{2}) \cdot \mathrm{d}\overrightarrow{P}(k_{1}, k_{2}) + \mathrm{d}\lambda(k_{1}, k_{2}) = 0.
+\]
+
+We see that when there exists a smooth function F which satisfies (*), all functions λ = −F + Constant satisfy (**), and conversely when there exists a smooth function λ which satisfies (**), all functions F = −λ + Constant satisfy (*). A rank 2 family of rays is therefore normal if and only if it is a Lagrangian submanifold of L.","10 C.-M. MARLE (cid:55)→ or if and only if there exists locally a smooth function (k , k ) F (k , k ) 1 2 1 2 such that →− →− →− →− · ∂ P ∂F · ∂ P ∂F ∗ u = , u = . ( ) ∂k ∂k ∂k ∂k 1 1 2 2 Let us now look at the necessary and suﬃcient conditions under which there exists locally, near a given ray of the family, a smooth surface orthogonal to all the neighbouring rays of the family. This surface is the image of a map →− (cid:55)→ (k , k ) P (k , k ) + λ(k , k ) u (k , k ) , 1 2 1 2 1 2 1 2 (cid:55)→ where is a smooth function. (k , k ) λ(k , k ) 1 2 1 (cid:16)2 (cid:17) This surface is orhtogonal to the rays if and only if the function is λ such that →− →− →− · u (k , k ) d P (k , k ) + λ(k , k ) u (k , k ) = 0 . 1 2 1 2 1 2 1 2 →− →− →− →− · · The equalities and u (k , k ) d u (k , k ) = 0 u (k , k ) u (k , k ) = 1 1 2 1 2 1 2 1 2 allow us to write this condition as →− →− · ∗∗ u (k , k ) dP (k , k ) + dλ(k , k ) = 0 . ( ) 1 2 1 2 1 2 ∗ We see that when there exists a smooth function which satiﬁes , F ( ) − ∗∗ all functions Constant satisfy , and conversely when there λ = F + ( ) ∗∗ − exists a smooth function which satisﬁes , all functions + λ ( ) F = λ ∗ Constant satisfy . A rank 2 family of rays is therefore normal il and ( ) L only if it is a Lagrangian submanifold of . 6. Malus’ Theorem Since reﬂections and refractions are symplectic diﬀeomorphisms, and since by composing several symplectic diﬀeomorphisms we get again a symplectic diﬀeomorphism, the travel of light rays through an optical device with any number of reﬂecting or refracting smooth surfaces is a symplectic diﬀeomorphism. The image of a Lagrangian submanifold by a symplectic diﬀeomorphism is automatically a Lagrangian submanifold. We therefore can state as a theorem the following result, very remarkable by the fact that no assumption other than their smoothness is made about the shapes of the reﬂecting or refracting surfacesse surfaces. It is only assumed that these surfaces are smooth and that the reﬂections or refractions obey the well-known laws of Optics. ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",39.16788162800003,547,False,False,0.7432808155699722,0.722567287784679,0.6394849785407726,0.3084886128364389,0.4162011173184358,483,233,
+text,Black_Ink__2p0pct__100.tar_1506.08724.gz_monotone_5_ori,/kaggle/working/oprb_test/text/img/Black_Ink__2p0pct__100.tar_1506.08724.gz_monotone_5_ori.jpg,/kaggle/working/oprb_test/text/gt/Black_Ink__2p0pct__100.tar_1506.08724.gz_monotone_5_ori.txt,155162,Black_Ink,2p0pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"this quadratic program is of order 2n, it is a computationally hard problem. The estimator $\hat{\boldsymbol{\mu}}^{Q}$ satisfies the following sharp oracle inequalities.
+
+Theorem 1 Let $\boldsymbol{\mu} \in \mathbb{R}^{n}, n \geq 2$, and assume that the noise vector $\boldsymbol{\xi}$ has distribution $\mathcal{N}(0, \sigma^{2} I_{n \times n})$. There exist absolute constants $c, c' > 0$ such that for all $\delta \in (0, 1/3)$, the estimator $\hat{\boldsymbol{\mu}}^{Q}$ satisfies with probability at least $1 - 3\delta$,
+
+\begin{equation}
+\left\|\hat{\boldsymbol{\mu}}^{Q} - \boldsymbol{\mu}\right\|^{2} \leq \min_{\boldsymbol{u} \in \mathbb{R}^{n}} \left(\left\|\boldsymbol{\mu} - \boldsymbol{u}\right\|^{2} + \frac{c \sigma^{2} k(\boldsymbol{u})}{n} \log \frac{en}{k(\boldsymbol{u})}\right) + \frac{c \sigma^{2} \log(1/\delta)}{n},
+\tag{2.5}
+\end{equation}
+
+and
+
+\begin{equation}
+\left\|\hat{\boldsymbol{\mu}}_{\mu}^{Q} - \boldsymbol{\mu}\right\|^{2} \leq \min_{\boldsymbol{u} \in \mathbb{R}^{n}} \left(\left\|\boldsymbol{\mu} - \boldsymbol{u}\right\|^{2} + \frac{c' \sigma^{2} k(\boldsymbol{u})}{n} \log \frac{en}{k(\boldsymbol{u})}\right).
+\tag{2.6}
+\end{equation}
+
+Proof Let $J \subseteq \{1, ..., n-1\}$. Denote by $d = |J| + 1$ the dimension of the subspace $V_{J}$. Then, the projection estimator $P_{J} \boldsymbol{y}$ satisfies with probability at least $1 - \delta$ (see, for example, Hsu et al. (2012)):
+
+\begin{equation}
+\begin{aligned}
+\left\|P_{J} \boldsymbol{y} - \boldsymbol{\mu}\right\|^{2} & \leq \|P_{J} \boldsymbol{\mu} - \boldsymbol{\mu}\|^{2} + \frac{d + 2 \sqrt{d} \log(1/\delta) + 2 \log(1/\delta)}{n} \\
+& \leq \min_{\boldsymbol{u} \in V_{J}} \left\|\boldsymbol{u} - \boldsymbol{\mu}\right\|^{2} + \frac{2(|J| + 1) + 3 \log(1/\delta)}{n}.
+\end{aligned}
+\tag{2.7}
+\end{equation}
+
+The sharp oracle inequality from Bellec (2014) yields that with probability at least $1 - 2\delta$ for all $J \subseteq \{1, ..., n-1\}$ we have
+
+\begin{equation}
+\left\|\hat{\boldsymbol{\mu}}^{Q} - \boldsymbol{\mu}\right\|^{2} \leq \|P_{J} \boldsymbol{y} - \boldsymbol{\mu}\|^{2} + C \sigma^{2} \log \frac{1}{\pi_{J}} + C \sigma^{2} \log(1/\delta),
+\tag{2.8}
+\end{equation}
+
+for some absolute constant $C > 0$. Combining (2.7) and (2.8) with the union bound and the inequality (cf. (Rigollet and Tsybakov, 2012, (5.4))) $\log(1/\pi_{J}) \leq 2(|J| + 1) \log(en/(|J| + 1)) + 1/2$, we find that with probability at least $1 - 3\delta$,
+
+\begin{equation}
+\begin{aligned}
+\left\|\hat{\boldsymbol{\mu}}^{Q} - \boldsymbol{\mu}\right\|^{2} & \leq \min_{J \subseteq \{1, ..., n-1\}} \min_{\boldsymbol{u} \in V_{J}} \left(\left\|\boldsymbol{\mu} - \boldsymbol{u}\right\|^{2} + \frac{c \sigma^{2} (|J| + 1)}{n} \log \left(\frac{en}{|J| + 1}\right)\right) \\
+& \quad + c \sigma^{2} \log(1/\delta)
+\end{aligned}
+\end{equation}
+
+where $c > 0$ is an absolute constant. Since $|J| + 1 = k(\boldsymbol{u})$ for all $\boldsymbol{u} \in V_{J}$ and $\min_{J \subseteq \{1, ..., n-1\}} \min_{\boldsymbol{u} \in V_{J}} = \min_{\boldsymbol{u} \in \mathbb{R}^{n}}$, the bound (2.5) follows. Finally, (2.6) is obtained from (2.5) by integration.","Bellec and Tsybakov this quadratic program is of order 2n, it is a computationally hard problem. The estimator µˆQ satisﬁes the following sharp oracle inequalities. Theorem 1 Let µ ∈ Rn, n ≥ 2, and assume that the noise vector ξ has distribution N (0, σ2I × ). There exist absolute constants c, c0 > 0 such that for all δ ∈ (0, 1/3), the estimatornµˆn(cid:13)Q satisﬁe(cid:13)s with pro bability at least 1 − 3δ, ! (cid:13) (cid:13) (cid:13) (cid:13) 2 2 ( )) 2 log(1 ) µˆQ − µ ≤ um∈iRnn kµ − uk2 + cσ kn u log ke(nu) + cσ n /δ , (2.5) and ! (cid:13) (cid:13) (cid:13) (cid:13) (cid:13) (cid:13) 2 0 2 ( ) Eµ µˆQ − µ ≤ um∈iRnn kµ − uk2 + c σ nk u log ke(nu) . (2.6) ⊆ { − } | | Proof Let 1 1 . Denote by = + 1 the dimension of the subspace . J , ..., n d J V − J Then, the projection estimator y satisﬁes with probability at least 1 (see, for example, P δ J Hsu et al. (2012)): p + 2 log(1 ) + 2 log(1 ) k y − k2 ≤ k − k2 + d d /δ /δ P µ P µ µ J J n | | 2( + 1) + 3 log(1 ) ≤ min k − k2 + J /δ (2.7) u µ . ∈ u VJ n − The sharp oracle inequality from Bellec (2014) yields that with probability at least 1 2 δ ⊆ { − } for all 1 1 we have J , ..., n (cid:13) (cid:13) (cid:13) (cid:13) (cid:13) (cid:13) 2 1 µˆQ − µ ≤ kP y − µk2 + Cσ2 log + Cσ2 log(1/δ), (2.8) J π J for some absolute constant 0. Combining (2.7) and (2.8) with the union bound and C > ≤ | | | | the inequality (cf. (Rigollet and Tsybakov, 2012, (5.4))) log(1 ) 2( + 1) log( ( + /π J en/ J 1)) + 1/2,(cid:13)we ﬁnd (cid:13)that with probability at least 1 − 3δ, J (cid:18) (cid:19)! (cid:13) (cid:13) (cid:13) (cid:13) 2 2(| | + 1) µˆQ − µ ≤ J⊆{1m,..i.n,n−1} um∈iVnJ kµ − uk2 + cσ Jn log |J|en+ 1 + 2 log(1 ) cσ /δ | | ∈ where c > 0 is an absolute constant. Since J +1 = k(u) for all u V and min ⊆{1 −1} min ∈ = min ∈R , the bound (2.5) follows. Finally, (2.6) is obtained from (J2.5) by inJtegra,.t..i,non. u VJ u n We now discuss some corollaries of Theorem 1. First, it follows that (1.11) is satisﬁed for µˆ = µˆQ, so the remarks after (1.11) apply. Next, in view of (2.6), for the class of monotone 6 ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",60.01641683700018,1265,False,False,0.9384685505925251,0.7172557172557172,0.4726775956284153,0.3596673596673597,0.40850059031877217,481,366,
+text,Through_Dust__1p0pct__107.tar_1507.02937.gz_Quasistatic_mean_4.0_9_ori,/kaggle/working/oprb_test/text/img/Through_Dust__1p0pct__107.tar_1507.02937.gz_Quasistatic_mean_4.0_9_ori.jpg,/kaggle/working/oprb_test/text/gt/Through_Dust__1p0pct__107.tar_1507.02937.gz_Quasistatic_mean_4.0_9_ori.txt,155186,Through_Dust,1p0pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"Next, let γ : [0, 1] → M be a piecewise Hölder continuous curve with exponent η ∈ (0, 1) and T a triangular array
+T = {Tn,k ∈ M : 0 ≤ k ≤ n, n ≥ 1}
+such that, for some C > 0,
+sup0≤t≤1 dC(1)(Tn,ntj),γt ≤ Cn−η.
+Then (T, γ) is a QDS with state space X = S. The rate n−η is related to the regularity of the curve γ in a natural way: it is the optimal rate in the canonical case Tn,k = γkn−1.
+
+We remind the reader that, for every T ∈ M, there exists a unique invariant probability measure μT which is equivalent to m. Below, we will denote
+μ̂t = μ̂ηt.
+
+The proof of the following lemma can be found in [3];
+
+Lemma 3.1. Let f be Lipschitz continuous and μ = m. The map t → μ̂t(f) is piecewise continuous. For any η′ ∈ (0, η) there exists C > 0 such that
+supt∈[0,1] |μ(fn,ntj) − μ̂t(f)| ≤ Cn−η′.
+There exist D > 0 and θ ∈ (0, 1) such that the correlation functions defined in (9) satisfy
+|Lcij(k1, . . . , kl)| ≤ DLθkj+1−kj
+for all integers 2 ≤ ℓ ≤ 4, 1 ≤ j < ℓ and 0 ≤ k1 ≤ · · · ≤ kl.
+
+Remark 3.2. The Lipschitz continuity assumption in the lemma can be relaxed, but this is of little interest for our present purposes; see the result below.
+
+We are now in position to prove the following ergodic theorem for the quasistatic expanding system:
+
+Theorem 3.3. Let f be continuous. Then
+limsupn→∞ supt∈[0,1] |ζn(1n,t) − ζ(t)| = 0
+for almost every x in the sense of Lebesgue. In particular, (μ̂t)t∈[0,1] is the unique physical family of measures for the quasistatic dynamical system in question.
+
+Proof. Let f be Lipschitz continuous and μ = m. Lemma 3.1 shows that the conditions of Theorem 2.2 are satisfied. Hence, (11) holds true for Lipschitz continuous functions. We extend it to all continuous functions. To that end, we argue by approximation. We write ζn(f; x, t) for ζn(x, t) when it is necessary to emphasize which function f is used in","10 MIKKO STENLUND → M ∈ Next, let be a piecewise Hölder continuous curve with exponent γ : [0, 1] η (0, 1) and a triangular array T { ∈ M ≤ ≤ ≥ } T = T : 0 k n, n 1 n,k such that, for some , C > 0 ≤ − sup d (T (cid:98) (cid:99), γ ) Cn η. ≤ ≤ C1 n, nt t 0 t 1 S − Then (T, γ) is a QDS with state space X = . The rate n η is related to the regularity of the curve in a natural way: it is the optimal rate in the canonical case . γ T = γ − n,k kn 1 ∈ M We remind the reader that, for every , there exists a unique invariant probability T measure which is equivalent to . Below, we will denote µˆ m T µˆ = µˆ . t γt The proof of the following lemma can be found in [3]: (cid:55)→ Lemma 3.1. Let f be Lipschitz continuous and µ = m. The map t µˆ (f) is piecewise (cid:48) ∈ t continuous. For any there exists such that η (0, η) C > 0 | − | ≤ − (cid:48) sup µ(f (cid:98) (cid:99)) µˆ (f) Cn η . ∈ n, nt t t [0,1] ∈ There exist and such that the correlation functions deﬁned in (9) satisfy D > 0 ϑ (0, 1) | | ≤ − c(cid:96),j(k , . . . , k ) Dϑkj+1 kj n 1 (cid:96) ≤ ≤ ≤ ≤ ≤ · · · ≤ for all integers , and . 2 (cid:96) 4 1 j < (cid:96) 0 k k 1 (cid:96) Remark 3.2. The Lipschitz continuity assumption in the lemma can be relaxed, but this is of little interest for our present purposes; see the result below. We are now in position to prove the following ergodic theorem for the quasistatic expanding system: Theorem 3.3. Let f be continuous. Then | − | (11) lim sup ζ (x, t) ζ(t) = 0 n→∞ ∈ n t [0,1] for almost every x in the sense of Lebesgue. In particular, (µˆ ) ∈ is the unique physical t t [0,1] family of measures for the quasistatic dynamical system in question. Proof. Let be Lipschitz continuous and . Lemma 3.1 shows that the conditions f µ = m of Theorem 2.2 are satisﬁed. Hence, (11) holds true for Lipschitz continuous functions. We extend it to all continuous functions. To that end, we argue by approximation. We write for when it is necessary to emphasize which function is used in ζ (f; x, t) ζ (x, t) f n n",60.01641683700018,614,False,False,0.25643564356435644,0.4469026548672566,0.8928571428571429,0.7190265486725663,0.7965686274509803,452,364,
