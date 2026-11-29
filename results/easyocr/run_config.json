@@ -1,0 +1,19 @@
+{
+  "environment": "Kaggle",
+  "num_gpus_per_worker": 2,
+  "model": "EasyOCR (CRAFT + english_g2)",
+  "model_category": "OCR Model",
+  "approx_params_millions": 22.16,
+  "reco_batch_size": 16,
+  "latest_part_range": "0-9000",
+  "metrics": {
+    "mean_cer": 0.5993199149029773,
+    "mean_wer": 0.8278913126700144,
+    "mean_token_precision": 0.4384769782594204,
+    "mean_token_recall": 0.30148436006058466,
+    "mean_token_f1": 0.3500633333647903,
+    "mean_latency_sec": 1.4655904179005548,
+    "n_success": 9000,
+    "n_errors": 0
+  }
+}
