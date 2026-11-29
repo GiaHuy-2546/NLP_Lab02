@@ -11905,3 +11905,689 @@ Claim 2: There exists a $K > 0$ such that $\hat{X}(x,k)^{-1}$ exists for all $k 
 \end{equation}
 
 the difference $\Delta(x,k) = A(x,k) - \hat{A}(x,k)$ satisfies","NONLINEAR FOURIER TRANSFORMS 11 We ﬁrst consider [X] . Our ﬁrst goal is to show that Xˆ is well-deﬁned and invertible 2 for k large enough. { } ≥ Claim(cid:40)1. X (x) m+1 are C1 functions of x 0 satisfying j 1 ∈ ∞ ∩ ∞ ∞ (1 + x)nX (x) L1([0, )) L ([0, )), j (cid:48) ∈ ∞ j = 1, . . . , m + 1. (3.27) (1 + x)nX (x) L1([0, )), j Proof of Claim 1. The assumption (3.3) implies | | ≤ C ≥ u(i)(x) , x 0, i = 0, 1, . . . , m. (3.28) (1 + x)n ≥ (cid:90) (cid:12)Indeed, if i = 0(cid:12), 1, . . . , m, and x (cid:12) 0, then (cid:12) (cid:12) (cid:12) (cid:12) (cid:12) ≤ | | x (cid:48) − (cid:48) (cid:48) (cid:48) (cid:48) (1 + x)nu(i)(x) u(i)(0) + n(1 + x )n 1u(i)(x ) + (1 + x )nu(i+1)(x ) dx < C. 0 (3.29)   Let S referto the statement j ∈ − ∞ ∈ − ∞ X(o) Cm+2 j([0, )), X(d) Cm+3 j([0, )), j ∈ ∞ j − (1 + x)n∂iX(o) L1([0, )) for i = 0, 1, . . . , m + 2 j, j ∈ ∞ − (1 + x)n∂iX(d) L1([0, )) for i = 0, 1, . . . , m + 3 j. (cid:90) j (cid:90) (cid:90) By (3.28), ∞ ∞ ∞ (cid:48) (cid:48) ≤ (cid:48) (cid:48) (cid:48) ≤ (cid:48) | (cid:48) | (cid:48) → (1 + x)n+1 u2(x )dx (1 + x )n+1u2(x )dx C (1 + x ) u(x ) dx 0 x x x → ∞ (cid:90) (cid:90) as x . Consequently, an integration by parts yields ∞ ∞ (cid:107) (cid:90) (cid:107) ≤ (cid:90) (cid:48) (cid:48) (1 + x)nX(d) ∞ C (1 + x)n u2(x )dx dx 1 L1([0, )) 0 x ∞ ∞ ≤ (1 + x)n+1 ≤ | | ∞ C + C u2(x)dx C + C (1 + x) u(x) dx < . (3.30) n + 1 0 0 Using the estimate (3.30) and the expression (3.10) for X , we conclude that S holds. 1 ≤ ≤ 1 Similar estimates together with the relations (3.8) imply that if 1 j m and S holds, { } { } j then S also holds. Thus, by induction, S m+1 hold. This shows that X m+1 are j+1 ∈ j j=∞1 j 1 C1 functions satisfying (1 + x)n∂iXj(x) L1([0, )) for i = 0, 1 and j = 1, . . . , m +(cid:53)1. The boundedness of (1 + x)nX (x) follows by an estimate analogous to (3.29). j − ∈ C | | ≥ Claim 2. There exists a K > 0 such that Xˆ(x, k) 1 exists for all k with k K. Moreover, letting(cid:0)A = ikσ + U and (cid:1) 3 − ≥ | | ≥ Aˆ(x, k) = Xˆ (x, k) + ikXˆ(x, k)σ Xˆ(x, k) 1, x 0, k K, (3.31) x 3 − the diﬀerence ∆(x, k) = A(x, k) Aˆ(x, k) satisﬁes ##LTLine## ##LTLine##",49.343389255499915,1192,False,False,0.6834498834498834,0.7223300970873786,0.46458923512747874,0.31844660194174756,0.3778801843317972,515,353,
+text,White_Whitener__1p0pct__104.tar_1606.00924.gz_CIMP-D-15-00804R2_29_ori,/kaggle/working/oprb_test/text/img/White_Whitener__1p0pct__104.tar_1606.00924.gz_CIMP-D-15-00804R2_29_ori.jpg,/kaggle/working/oprb_test/text/gt/White_Whitener__1p0pct__104.tar_1606.00924.gz_CIMP-D-15-00804R2_29_ori.txt,144037,White_Whitener,1p0pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"and solve for $I_N$, or compute $I_N$ from the formula for the total length of the string: $I_N=1-\sum_{i=0}^{N-1}I_i$. The formula for $\beta(\xi)$ depends on the deformation and boundary conditions and is given by (5.22), (5.24), if $\epsilon>0$, $\epsilon=0$ respectively. More generally, for the multi-pole model, $\beta(\xi)$ is given by (5.14).
+
+\textbf{Example 6.2.} Let us now consider the case of $\epsilon=0$, hence $b=b_0+\frac{k}{k+1}$, and let us assume a discrete mass density $\rho=\sum_{j=1}^Nm_j\delta_{x_j}$. For the sake of comparison we consider two cases of boundary conditions: Dirichlet-Dirichlet and Dirichlet-Neumann. We point out that the Dirichlet-Neumann case appeared, somewhat unexpectedly, in the recent work on the modified Camassa-Holm equation [10].
+
+We use the formulas corresponding to the rescaled time (see theorem 5.19 and corollary 5.21).
+
+For the Dirichlet-Neumann case we have
+
+$$G^{DN}(x,y)=-\begin{cases}x,&x<y\\y,&x>y\end{cases}$$
+
+$$b_{-1}=-x,\qquad b_0=-\int_0^1|x-\xi|G^{DN}(x,\xi)\rho(\xi)d\xi=\sum_{x_j<x}(x-x_j)xjm_j+\sum_{x_j>x}(x_j-x)xjm_j.$$
+
+Both $b_{-1},b_0$ satisfy the required boundary conditions $b(0)=0$, $b_{xx}(1)=0$.
+
+For the Dirichlet-Dirichlet case we have
+
+$$G^{DD}(x,y)=-\begin{cases}x(1-y),&x<y\\y(1-x),&x>y\end{cases}$$
+
+$$b_{-1}=-x(1-x),\qquad b_0=-\int_0^1|x-\xi|G^{DD}(x,\xi)\rho(\xi)d\xi=\sum_{x_j<x}(x-x_j)(1-x)xjm_j+\sum_{x_j>x}(x_j-x)x(1-x)xjm_j,$$
+
+Clearly, $b_{-1},b_0$ satisfy the required boundary conditions $b(0)=0$, $b(1)=0$.
+
+In both cases, the explicit form of the evolution equations (with respect to the rescaled time) reads:
+
+$$\dot{x}_l=\sum_{j=1}^N|x_l-x_j|\left[G(x_l,x_j)m_j\right],$$
+
+$$\dot{m}_l=-m_l\left[\sum_{j=1}^N\mathrm{sgn}\left(x_l-x_j\right)G(x_l,x_j)m_j+\sum_{j=1}^N|x_l-x_j|\left<G_x(x,x_j)\right>(x_l)m_j\right],\qquad\mathrm{sgn}(0)=0.$$
+
+with $G$ being an appropriate Green's function.
+
+\section{Acknowledgments}
+
+The authors would like to thank Richard Beals and Xiangke Chang for helpful comments on earlier drafts of the paper, and an anonymous referee for making penetrating comments and for asking questions which led to an essential improvement of the quality of this paper.
+
+This work was supported by the Natural Sciences and Engineering Research Council of Canada","(cid:80) = − − and solve for l , or compute l from the formula for the total length of the string: l 1 N= 1l . The N N N i 0 i formula for β(ζ) depends on the deformation and boundary conditions and is given by (5.22), (5.24), if > = (cid:178) 0, (cid:178) 0 respectively. More generally, for the multi-pole model, β(ζ) is given by (5.14). (cid:80) = = + Example6.2. Let us now consider the case of (cid:178) 0, hence b b b−1 , and let us assume a discrete mass = 0 z density ρ N= m δ . For the sake of comparison we consider two cases of boundary conditions: j 1 j xj Dirichlet-Dirichlet and Dirichlet-Neumann. We point out that the Dirichlet-Neumann case appeared, somewhat unexpectedly, in the recent work on the modiﬁed Camassa-Holm equation [10]. We use the formulas corresponding to the rescaled time (see theorem 5.19 and corollary 5.21). (cid:40) For the Dirichlet-Neumann case we have < = − x, x y (cid:90) GDN(x,y) (cid:88)> (cid:88) y, x y = − = − 1| − | = − + − b− x, b x ξ GDN(x,ξ)ρ(ξ)dξ (x x )x m (x x)xm , 1 0 < j j j > j j 0 xj x xj x = = Both b− ,b satisfy the required boundary conditions b(0) 0, b (1) 0. 1 0 xx (cid:40) For the Dirichlet-Dirichlet case we have − < = − x(1 y), x y (cid:90) GDD(x,y) −(cid:88) > (cid:88) y(1 x), x y = − − = − 1| − | = − − + − − b− x(1 x), b x ξ GDD(x,ξ)ρ(ξ)dξ (x x )(1 x)x m (x x)x(1 x )m , 1 0 < j j j > j j j 0 xj x xj x = = Clearly, b− ,b satisfy the required boundary conditions b(0) 0, b(1) 0. 1 0 In both ca(cid:88)ses(cid:175), the ex(cid:175)plicit form of the evolution equations (with respect to the rescaled time) reads: (cid:175) (cid:175) = N − (cid:195) (cid:33) x˙ x x G(x ,x )m , i = i (cid:88) j i j j (cid:88) (cid:175) (cid:175) j 1 (cid:175) (cid:175) = − N − + N − 〈 〉 = m˙ m sgn(x x )G(x ,x )m x x G (x,x ) (x )m , sgn(0) 0. i i = i j i j j = i j x j i j j 1 j 1 with G being an appropriate Green’s function. 7 Acknowledgments The authors would like to thank Richard Beals and Xiangke Chang for helpful comments on earlier drafts of the paper, and an anonymous referee for making penetrating comments and for asking questions which led to an essential improvement of the quality of this paper. This work was supported by the Natural Sciences and Engineering Research Council of Canada 30 ##LTLine##",31.819204098999762,791,False,False,0.37741652021089633,0.5631469979296067,0.871900826446281,0.43685300207039335,0.5820689655172414,483,242,
+text,Sim__110.tar_1606.03858.gz_SOSdetection_10_ori,/kaggle/working/oprb_test/text/img/Sim__110.tar_1606.03858.gz_SOSdetection_10_ori.jpg,/kaggle/working/oprb_test/text/gt/Sim__110.tar_1606.03858.gz_SOSdetection_10_ori.txt,144341,Sim,N/A,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"We use the same notation as in the main text. We note that Assumption 1.
+
+Assumption 1: μ is a Borel probability measure on R^p with all its moments finite and M_d(μ) is positive definite for a given d ∈ N.
+
+Lemma 2 and Theorem 2 are taken from the literature and we provide a proof for completeness.
+
+Proof of Lemma 1
+
+First we show that the mapping x → Q_{μ,d}(x) does not depend on the choice of a specific basis of R_d[X]. Then we will define the affine invariance property.
+
+Lemma 3: Let w_d(X) be an arbitrary basis of R_d[X] and let R_{μ,d} ∈ R_d[X] be derived in the same way as Q_{μ,d} (see Definition 1), with w_d in place of v_d. Then Q_{μ,d}(x) = R_{μ,d}(x) for all x ∈ R^p.
+
+Proof: w_d is a basis of R_d[X], there is an invertible matrix C ∈ R^(d×s(d)) such that w_d(x) = Cv_d(x). We reproduce the computation of Definition 1 with this new basis. We write N_d(μ) the moment matrix computed with the polynomial basis w_d. We have
+
+N_d(μ) = ∫R^p w_d(x)w_d(x)^T dμ(x)
+
+= ∫R^p Cv_d(x)v_d(x)^TC^T dμ(x)
+
+= C∫R^p v_d(x)v_d(x)^T dμ(x)C^T
+
+= CM_d(μ)C^T,
+
+which leads to N_d(μ)^−1 = C^−TM_d(μ)^−1C^−1. Using Definition 1, for all x ∈ R^p, we have
+
+R_{μ,d}(x) = w_d(x)^TN_d(μ)^−1w_d(x)
+
+= v_d(x)^TC^TN_d(μ)^−1C^−1CN_d(x)
+
+= v_d(x)^TM_d(μ)^−1v_d(x)
+
+= Q_{μ,d}(x),
+
+which concludes the proof.
+Lemma 1: Let μ satisfy Assumption [I] and A ∈ R^(p×p), b ∈ R^p define an invertible affine mapping on R^p. A: x → Ax + b. Then, the push forward measure, defined by μ̂(S) = μ(A^−1(S)) for all Borel sets S ⊂ R^p, satisfies Assumption [I] (with the same d as μ) and for all x ∈ R^p, Q_{μ,d}(x) = Q_{μ,d}(Ax + b).
+
+Proof: Let us first compute M_d(μ̂). For the push forward measure μ̂, it holds that for any μ integrable function f : R^p → R,
+
+∫R^p f(x)dμ̂(x) = ∫R^p f(Ax + b)dμ(x).
+
+By considering polynomial f, we have that μ̂ has all its moments finite and satisfies Assumption [I] with the same d as μ. Furthermore, we have
+
+M_d(μ̂) = ∫R^p v_d(x)v_d(x)^T dμ̂(x) = ∫R^p v_d(Ax + b)v_d(Ax + b)^T dμ(x).
+
+We can deduce the following identity for all x ∈ R^p,
+
+Q_{μ,d}(Ax + b) = v_d(Ax + b)^TM_d(μ̂)^−1v_d(Ax + b).","B Proofs We use the same notation as in the main text. We recall that Assumption 1. Assumption 1 µ is a Borel probability measure on Rp with all its moments ﬁnite and M (µ) is ∈ N d positive deﬁnite for a given d . Lemma 2 and Theorem 2 are taken from the literature and we provide a proof for completeness. B.1 Proof of Lemma 1 (cid:55)→ First we show that the mapping x Q (x) does not depend on the choice of a speciﬁc basis of R µ,d [X]. Then we will deduce the afﬁne invariance property. d Lemma 3 Let w (X) be an arbitrary basis of R [X] and let R ∈ R [X] be derived in the same d d µ,d d ∈ R way as Q (see Deﬁnition 1), with w in place of v . Then Q (x) = R (x) for all x p. µ,d d d µ,d µ,d Proof : Since w is a basis of R [X], there exists an invertible matrix C ∈ Rs(d)×s(d) such that d d w (X) = Cv (X). We reproduce the(cid:90)computation of Deﬁnition 1 with this new basis. We write d d N (µ) the moment matrix computed with the polynomial basis w . We have d d (cid:90) N (µ) = w (x)w (x)T dµ(x) d R d d p (cid:90) = Cv (x)v (x)T CT dµ(x) R d d p = C v (x)v (x)T dµ(x)CT R d d p = CM (µ)CT , d − − − − ∈ R which leads to N (µ) 1 = C T M (µ) 1C 1. Using Deﬁnition 1, for all x p, we have d d − R (x) = w (x)T N (µ) 1w (x) µ,d d d d − − − = v (x)T CT C T M (µ) 1C 1Cv (x) d d d − = v (x)T M (µ) 1v (x) d d d = Q (x), µ,d (cid:3) which concludes the proof. Lemma 1 Let µ satisfy Assumption 1 and A ∈ Rp×p, b ∈ Rp deﬁne an invertible afﬁne mapping on R A → A− p, : x Ax+b. Then, the push foward measure, deﬁned by µ˜(S) = µ( 1(S)) for all Borel sets ⊂ R ∈ R S p, satisﬁes Assumption 1 (with the same d as µ) and for all x p, Q (x) = Q (Ax + b). µ,d µ˜,d Proof : Let us ﬁrst compute M(cid:90) (µ˜). For the push(cid:90)forward measure µ˜, it holds that for any µ integrable R → R d function f : p , f(x)dµ˜(x) = f(Ax + b)dµ(x). R R p p By considering polynomial f, we have that µ˜ has all its moments ﬁnite and satisﬁes Assumption 1 with the same d as µ. F(cid:90)urthermore, we have (cid:90) M (µ˜) = v (x)v (x)T dµ˜(x) = v (Ax + b)v (Ax + b)T dµ(x). (7) d R d d R d d p p ∈ R We can deduce the following identity for all x p, − Q (Ax + b) = v (Ax + b)T M (µ˜) 1 v (Ax + b). (8) µ˜,d d d d 11",31.819204098999762,795,False,False,0.26258992805755393,0.5027624309392266,0.7606382978723404,0.5267034990791897,0.6224156692056582,543,376,
+nontext,Sim__110.tar_1507.04364.gz_GGM_arxiv_v1_35_ori,/kaggle/working/oprb_test/nontext/img/Sim__110.tar_1507.04364.gz_GGM_arxiv_v1_35_ori.jpg,/kaggle/working/oprb_test/nontext/gt/Sim__110.tar_1507.04364.gz_GGM_arxiv_v1_35_ori.txt,144368,Sim,N/A,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"analytic approach which assumed Bμ(UV) = 0, we do not expect that the small corrections to Bμ(UV) for GGM will make any difference to our conclusions.
+
+Figure 16: Histograms showing the changes in mQ3 and mU3 after running them up to the messenger scale using the transfer matrix and then back down to the weak scale using SoftSUSY, for every point in our GGM scan (Mmess = 107, 1011, 1015 GeV).
+
+Figure 17: Histograms of mh and √Bμ(UV) across the entire GGM parameter scan.
+
+B Chargino/neutralino contribution to mh
+
+In this appendix we will delve into the threshold correction to mh from light winos and Higgsinos that greatly reduces the A-term required to achieve mh = 123 GeV in the neighborhood of M2 = 0.
+
+Figure 18 is a plot of −A4 vs M2 for a benchmark point extracted from our grid with Mess = 1011 GeV and (mQ3, mU3) = (1.5, 3.5) TeV. We see A4 varies by ~ 40% for μ > 0 (orange points), yet only varies by ~ 1.5% μ < 0 (blue points). The variation for μ > 0 comes in the form of a sharp decrease in the magnitude of A4 as we move from large M2","analytic approach which assumed B (UV ) = 0, we do not expect that the small corrections to µ B (UV ) from GGM will make any diﬀerence to our conclusions. µ 105 105 104 104 1000 1000 100 100 10 - - 10 δ ( ) 1 δ ( ) 100 0 100 200 50 0 50 100 150 200 m GeV m GeV Q U 3 3 Figure 16: Histograms showing the changes in m and m after running them up to the messenger Q3 U3 scale using the transfer matrix and then back down to the weak scale using SoftSUSY, for every point in our GGM scan (M = 107, 1011, 1015 GeV). mess 105 105 104 104 1000 1000 100 100 10 10 - - 1 ( ) 1 ( ) ( ) 122.8 122.9 123.0 123.1 123.2 123.3 200 100 0 100 200 300 400 μ m GeV h (cid:112) B M GeV mess Figure 17: Histograms of m and B (UV) across the entire GGM parameter scan. h µ B Chargino/neutralino contribution to m h In this appendix we will delve into the threshold correction to m from light winos and Hig- h gsinos that greatly reduces the A-term required to achieve m = 123 GeV in the neighborhood h of M = 0. 2 − Shown in ﬁg. 18 is a plot of A vs M for a benchmark point extracted from our grid t 2 ∼ with M = 1011 GeV and (m , m ) = (1.5, 3.5) TeV. We see that A varies by 40% mess Q3 U3 ∼ t for µ > 0 (orange points), yet only varies by 1.5% for µ < 0 (blue points). The variation for µ > 0 comes in the form of a sharp decrease in the magnitude of A as we move from large M t 2 36 ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",18.431407806999687,318,False,False,0.8854227067146004,0.8182751540041068,0.8916256157635468,0.18583162217659138,0.3075615972812235,974,203,
+text,White_Whitener__2p0pct__105.tar_1408.4188.gz_3authors_final_july2014_11_ori,/kaggle/working/oprb_test/text/img/White_Whitener__2p0pct__105.tar_1408.4188.gz_3authors_final_july2014_11_ori.jpg,/kaggle/working/oprb_test/text/gt/White_Whitener__2p0pct__105.tar_1408.4188.gz_3authors_final_july2014_11_ori.txt,144418,White_Whitener,2p0pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"Remark. In III above, the last part implies immediately that if there is q ≤ h+(α) such that s−(α,q) ∈ X then
+
+{q ∈ C(α,κ) : s−(α,q) ∈ X}
+
+is dense below h+(α) in C(α,κ).
+
+For the rest of this section we will weaken our assumptions on κ, to be precise we will assume only that:
+
+(1) κ is measurable, and U0 is a normal measure on κ, with associated ultrapower map j0: V → M0 = Ult(κ), (2) 2κ = κ+κ and n < m < ω.
+
+(3) F is an ultrafilter on B0 = C(κ, j0(κ))M0 with properties I-III.
+
+We now fix a filter F satisfying properties I-III above, and use F to define a forcing poset P. Conditions in P are pairs (s,h) such that:
+
+(1) s is a lower part.
+
+(2) h is an upper part.
+
+When p = (s,h) we will refer to s as the stem or lower part of p, and to h as the upper part of p.
+
+Suppose that p = (s,h) and q = (s′,h′) are conditions where s = (p0,α1,p1, . . . ,αk,pk) and s′ = (q0,β1,q1, . . . ,βl,pℓ). Then q ≤ p if and only if
+
+(1) αi = βi and qi ≤ pi for 1 ≤ i ≤ k.
+
+(2) βi ∈ dom(h) and qi ≤ h(βi)∗∗∗∗∗∗∗∗∗∗∗∗∗∗∗∗∗∗∗∗∗∗∗∗∗∗∗∗∗∗∗∗∗∗∗∗∗∗∗∗∗∗∗∗∗∗∗∗∗∗∗∗∗∗∗∗∗∗∗∗∗∗∗∗∗∗","12 JAMES CUMMINGS, MIRNA DZˇAMONJA, AND CHARLES MORGAN Remark. In III above, the last part implies immediately that if there ≤ ∈ is q h+(α) such that s(cid:95)(α, q) X then { ∈ C ∈ } q (α, κ) : s(cid:95)(α, q) X C is dense below h+(α) in (α, κ). For the rest of this section we will weaken our assumptions on κ, to be precise we will assume only that: (1) κ is measurable, and U is a normal measure on κ, with associ- 0 −→ ated ultrapower map j : V M = Ult(V, U ). 0 0 0 (2) 2κ = κ+n and n < m < ω. F B C (3) is an ultraﬁlter on = (κ, j (κ))M0 with properties I-III. 0 o F F We now ﬁx a ﬁlter satisfying properties I-III above, and use to P P deﬁne a forcing poset . Conditions in are pairs (s, h) such that: (1) s is a lower part. (2) h is an upper part. When p = (s, h) we will refer to s as the stem or lower part of p, and to h as the upper part of p. (cid:48) (cid:48) Suppose that p = (s, h) and q = (s , h ) are conditions where s = (cid:48) ≤ (p , α , p , . . . , α , p ) and s = (q , β , q , . . . , β , p ). Then q p if and 0 1 1 k k 0 1 1 l l only if ≤ ≤ ≤ (1) α = β and q p for 1 i k. i ∈ i i i ≤ ≤ (2) β dom(h) and q h(β ) for k < i l. i(cid:48) ≤ i i (3) h h. ≤ q is a direct extension of p if q p and in addition k = l. We write ≤∗ q p in this case. P The generic object for is a sequence f , κ , f , κ , f . . . 0 1 1 2 2 where the κ form an increasing and coﬁnal ω-sequence of inaccessible i cardinals less than κ (which will be generic for the Prikry forcing de- C C ﬁned from U ), f is (ω, κ )-generic and f is (κ , κ )-generic for 0 i 1 i i i+1 i > 0. The condition (s, h) where s = (p , α , p , . . . , α , p ) carries the 0 1 1 k k information that ∈ ≤ ≤ (1) κ = α and p f for 1 i k. i ∈ i i i ∈ (2) κ dom(h) and h(κ ) f for i > k. i i i P Lemma 3.1. The forcing poset has the κ+-cc.",18.431407806999687,432,False,True,0.5063500828271673,0.6459627329192547,0.852017937219731,0.39337474120082816,0.538243626062323,483,223,
+nontext,White_Whitener__1p0pct__104.tar_1606.00923.gz_draft_arxiv_3_ori,/kaggle/working/oprb_test/nontext/img/White_Whitener__1p0pct__104.tar_1606.00923.gz_draft_arxiv_3_ori.jpg,/kaggle/working/oprb_test/nontext/gt/White_Whitener__1p0pct__104.tar_1606.00923.gz_draft_arxiv_3_ori.txt,144538,White_Whitener,1p0pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"FIG. 1. (Left) Running of the gauge coupling constants in the standard model. (Right) Running of our benchmark GUTzilla model with 3 pairs of Dirac fermions transforming as (3,2)½.
+
+The coefficient bλ can be written as bλ = -Nχsλcλ, where Nχ is the overall multiplicity of the χ multiplet, cλ is the sum of the Dynkin index, and sλ is the spin factor defined as
+
+sλ = 1/3 × {1/2 (real scalar), 2 (Weyl fermion), 1 (complex scalar), 4 (Dirac fermion).
+
+Unification requires that all three couplings meet at some scale ΛGUT, i.e., αa(ΛGUT) = αGUT. Given that the gauge coupling unification is only dependent on the combination bλa log mχ/ΛGUT at one loop, ΛGUT and α(ΛGUT) are therefore invariant under the transformation,
+
+Nχsλ → nNχsλ mχ → mχ(ΛGUT/mχ)1-1/n,
+
+where n is an arbitrary constant. Using the transformation in Eq. 5, mχ can be raised arbitrarily close to ΛGUT.
+
+More generally, since χ is part of a unified multiplet, the conditions for unification will be modified depending on the mass scale of the multiplet. Let χ ⊕ χ′ be a complete GUT","4 500 320 400 300 U(1) U(1) Y Y 280 300 SU(2) 260 L SU(2) L 200 240 SU(3)C 220 SU(3)C 100 200 0 180 102 104 106 108 1010 1012 1014 1016 1018 1010 1011 1012 1013 1014 1015 1016 1017 1018 µ (GeV) µ (GeV) FIG. 1. (Left) Running of the gauge coupling constants in the standard model. (Right) Running of our benchmark GUTzilla model with 3 pairs of Dirac fermions transforming as (3, 2) . 1 6 (cid:40) 2π = αSa2Mπ(µ) µ < mχ, (3) αa(µ) αSa2Mπ(µ) + bχa log mµχ µ ≥ mχ. The coeﬃcient can be written as , where is the overall multiplicity bχ bχ = −N s c N a a χ χ a χ of the multiplet, is the sum of the Dynkin index, and is the spin factor deﬁned as χ c s a (cid:40) χ real scalar Weyl fermion 1 1/2 ( ), 2 ( ), (4) sχ = × complex scalar Dirac fermion 3 1 ( ), 4 ( ). Uniﬁcation requires that all three couplings meet2 at some scale , i.e. . Λ α (Λ ) = α GUT a GUT GUT Given that the gauge coupling uniﬁcation is only dependent on the combination bχ log mχ at one loop, and are therefore invariant under the transformation,a ΛGUT Λ α(Λ ) GUT GUT (cid:18) (cid:19) − 1 1 ΛGUT n (5) N s → n N s m → m , χ χ χ χ χ χ m χ where is an arbitrary constant. Using the transformation in Eq. 5, can be raised n m χ arbitrarily close to . Λ GUT More generally, since is part of a uniﬁed multiplet, the conditions for uniﬁcation will χ be modiﬁed depending on the mass scale of the multiplet. Let (cid:48) be a complete GUT χ ⊕ χ 2 We do not consider the strong-coupling uniﬁcation scenario [20–22] nor the uniﬁcation involving higher- dimensional operators [23, 24]. )µ(MSα/π2 a )µ(MSα/π2 a ##LTFigure## ##LTFigure## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",27.927956908500164,320,False,False,0.7469208211143695,0.7464788732394366,0.8186813186813187,0.29979879275653926,0.43888070692194403,497,182,
+text,"White_Whitener__2p0pct__105.tar_1804.06097.gz_num_p_t,x__0_ori","/kaggle/working/oprb_test/text/img/White_Whitener__2p0pct__105.tar_1804.06097.gz_num_p_t,x__0_ori.jpg","/kaggle/working/oprb_test/text/gt/White_Whitener__2p0pct__105.tar_1804.06097.gz_num_p_t,x__0_ori.txt",144693,White_Whitener,2p0pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"SPACE-TIME APPROXIMATION OF PARABOLIC SYSTEMS WITH VARIABLE GROWTH
+
+DOMINIC BREIT & PRINCE ROMEO MENSAH
+
+ABSTRACT: We study a parabolic system with p(t,x)-structure under Dirichlet boundary conditions. In particular, we deduce the optimal convergence rate for the error of the gradient of a finite element based space-time approximation. The error is measured in the quasi norm and the result holds if the exponent p(t,x) is (α1,α2)-Hölder continuous.
+
+1. INTRODUCTION
+
+Let Ω ⊂ R^n, n ≥ 2, T > 0 be finite and assume that f : Q → R^N is given where we have set Q := (0,T) × Ω. We are interested in the parabolic p(t,x)-Laplace system
+
+(1.1)
+\begin{cases}
+∂_t u = \text{div} \left( (\kappa + |\nabla u|)^{p(t,x)-2} \nabla u \right) + f & \text{in } Q = (0,T) × Ω, \\
+u = 0 & \text{on } (0,T) × ∂Ω, \\
+u(0,·) = u_0 & \text{in } Ω.
+\end{cases}
+
+with κ ≥ 0 and p : Q → (1,∞) a given continuous function. Problem (1.1) is motivated by a model for electro-rheological fluids [24, 26]. These are smart materials whose viscosity depends on the applied electric field. This is modelled – roughly speaking – via a dependence of the viscosity on the electric field similar to the constitutive relation
+
+eq:stress
+(1.2)
+S (∇u) = S(t,x,∇u) = (κ + |∇u|)^{p(t,x)-2} ∇u
+
+describing the main part in (1.1). One can consider (1.1) as a model problem which one has to understand before turning to the full generalized Navier-Stokes system.
+
+In the last two decades, there has been a huge effort in understanding the functional analytic set-up for problems involving variable exponents resulting for instance in the monograph [16]. Related PDE models have been studied both from a purely mathematical perspective (see, e.g., [2] and [3]) as well as in view of the model for electro-chemical fluids (see, e.g., [1] and [17]). From the analytical point of view, problems such as (1.1) seem to be well-understood. However, as far as the numerical approximation of PDEs involving variable exponents is concerned, there are only a few available results. Recently, a finite-element based approximation of the p(x)-Laplacian
+
+(1.3)
+− div ((κ + |∇u|)^{p(x)-2} ∇u) = f,","SPACE-TIME APPROXIMATION OF PARABOLIC SYSTEMS WITH VARIABLE GROWTH DOMINIC BREIT & PRINCE ROMEO MENSAH Abstract. We study a parabolic system with p(t,x)-structure under Dirichlet boundary conditions. In particular, we deduce the optimal convergence rate for the error of the gradient of a ﬁnite element based space-time approximation. The error is measured in the quasi norm and the result holds if the exponent p(t,x) is (αt,αx)-H¨older continuous. 1. Introduction ⊂ R ≥ → R Let Ω n, n 2, T > 0 be ﬁnite and assume that f : Q N is given where we have × (cid:0) (cid:1) set Q := (0, T) Ω. We are interested in the parabolic p(t, x)-Laplace system   |∇ | − ∇ × ∂ u = div (κ + u )p(t,x) 2 u + f in Q = (0, T) Ω, t × eeqq::hheeaatt (1.1) u = 0 on (0, T) ∂Ω, · u(0, ) = u in Ω. 0 ≥ → ∞ with κ 0 and p : Q (1, ) a given continuous function. Problem (1.1) is motivated by a model for electro-rheological ﬂuids [24, 26]. These are smart materials whose viscosity depends on the applied electric ﬁeld. This is modelled – roughly speaking – via a dependence of the viscosity on the electric ﬁeld similar to the constitutive relation ∇ ∇ |∇ | − ∇ eeqq::ssttrreessss (1.2) S( u) = S(t, x, u) = (κ + u )p(t,x) 2 u describing the main part in (1.1). One can consider (1.1) as a model problem which one has to understand before turning to the full generalized Navier–Stokes system. In the last two decades, there has been a huge eﬀort in understanding the functional analytic set-up for problems involving variable exponents resulting for instance in the monograph [16]. Related PDE models have been studied both from a purely mathematical perspective (see, e.g., [2] and [3]) as well as in view of the model for electro-rheological ﬂuids (see, e.g., [1] and [17]). From the analytical point of view, problems such as (1.1) seem to be well- understood. However, as far as the numerical approximation of PDEs involving variable exponents is concerned, there are only a few available results. Recently, a ﬁnite-element based approximation of the p(x)-La(cid:0)placian (cid:1) − |∇ | − ∇ ppxxllaappllaaccee (1.3) div (κ + u )p(x) 2 u) = f, 1Department of Mathematics, Heriot-Watt University, Edinburgh EH14 4AS, UK. (d.breit@hw.ac.uk, pm27@hw.ac.uk) Date: May 30, 2020. 2010 Mathematics Subject Classiﬁcation. 65N15, 65N30, 35K55, 37M05. Key words and phrases. Parabolic PDEs, Nonlinear Laplace-type systems, Finite element methods, Space- time discretization. 1 ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",27.927956908500164,639,False,False,0.3216245883644347,0.34945054945054943,0.8729281767955801,0.6945054945054945,0.773561811505508,455,362,
+text,Sim__110.tar_1408.6737.gz_iso-new-10_23_ori,/kaggle/working/oprb_test/text/img/Sim__110.tar_1408.6737.gz_iso-new-10_23_ori.jpg,/kaggle/working/oprb_test/text/gt/Sim__110.tar_1408.6737.gz_iso-new-10_23_ori.txt,144719,Sim,N/A,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"Proof. We construct a residual set of LSSE maps in Lip1(K, R^n). For every ε > 0, let Kε denote the ε-neighborhood of K. Let moreover Gε ⊂ Lip1(K, R^n) be the set of short maps f : K → R^n with this property: there exists L < 1 and there exists h : R^n \ Kε → R^n such that Lip(h) ≤ L and
+
+|h(z) - f(y)| ≤ L |z - y| ∀ z ∈ R^n \ Kε, ∀ y ∈ K.
+
+Note that Gε is open in Lip1(K, R^n): indeed, if ∥f' - f∥Cα(K) ≤ (1-L)ε/2, then,
+
+|h(z) - f'(y)| ≤ |h(z) - f(y)| + |f(y) - f'(y)|
+
+≤ L |z - y| + 1 - L/2 · ε ≤ 1/2 · L |z - y|,
+
+thus implying that f' ∈ Gε because 1 + L/2 < 1. On the other hand, Gε is also dense. Indeed, as a consequence of Kirsbraun's theorem all strictly short maps from K to R^n belong to Gε, and the set of strictly short maps in the set of short maps (indeed, given f ∈ Lip1(K, R^n), λf with λ < 1 is strictly short and converges uniformly to f as λ tends to 1).
+
+We show that the residual set
+
+G := ∩ Q≥ε>0 Gε
+
+is made of LSSE maps, thus proving the proposition. Indeed, let g ∈ Gε. By definition, for every εk = 2−k there exists a function hk : R^n \ Kεk → R^n satisfying [7.1]. Let Hk be the Kirsbraun extension (i.e. with optimal Lipschitz constant) of the map
+
+K ∪ (R^n \ Kε) ∋ x → {hk(x) if x ∈ (R^n \ Kεk), g(x) if x ∈ K}.
+
+Note that by [7.1] the maps Hk are short. Set
+
+f := ∑k 2−k Hk.
+
+The function f is a locally strictly short extension of g. Indeed, by construction Lip(f) ≤ 1 and f|K = g. Moreover, for every open set B with B ∩ K = ∅, Lip(f|B) < 1 because Lip(hk) < 1 for every k such that B ⊂ (R^n \ Kεk).
+
+Proof of Theorem [E.3]. Recall from Section that for every xi ≠ xj ∈ Qn and ε, R > 0 the set Eε(xi, xj, B̅R) is defined as
+
+Eε(xi, xj, B̅R) := {h ∈ Lip1(K, R^n) : ∃ f ∈ Fε(xi, xj, B̅R) s.t. f|K = h}.
+
+By Lemma [5.4] and the openness of the restriction map (see [11] Theorem 2.2), Eε(xi, xj, B̅R) are open subsets of Lip1(K, R^n). Moreover, by Proposition [5.1] these sets are also dense.
+
+Let L be the set of LSSE maps g : K → R^n and recall that L is residual in Lip1(K, R^n) by Proposition [7.1]. We claim that every map in the residual set
+
+F := L ∩ ∪x1 ≠ xj ∈ Qn ∪ Q ≥ ε ∪ R ∈ N\{0} Eε(xi, xj, B̅R)
+
+satisfies the conclusion of the theorem, i.e. is the restriction of an isometric map of the entire space.","24 B. KIRCHHEIM, E. SPADARO, L. SZE´KELYHIDI JR. R Proof. We construct a residual set of LSSE maps in Lip (K, n). For every ε > 0, 1 G ⊂ R let K denote the open ε-neighborhood of K. Let moreover Lip (K, n) be ε → R ε 1 the set of short maps f : K n with this property: there exists L < 1 and there R \ → R ≤ exists h : n K n such that Lip(h) L and ε | − | ≤ | − | ∀ ∈ R \ ∀ ∈ (7.1) h(z) f(y) L z y z n K , y K. ε Note that G is open in Lip (K, Rn): indeed, if (cid:107)f(cid:48) − f(cid:107) ≤ (1−L)ε, then, ∈ ε ∈ 1 C0(K) 2 for z / K and y K, we have ε | − (cid:48) | ≤ | − | | − (cid:48) | h(z) f (y) h(z) f(y) + f(y) f (y) − ≤ | − | 1 L ≤ 1 + L| − | L z y + ε z y , 2 2 (cid:48) ∈ G G thus implying that f because 1+L < 1. On the other hand, is also dense. ε 2 ε Indeed, as a consequence of Kirszbraun’s theorem all strictly short maps from K R G to n belong to , and the set of strictly short maps on a compact set is dense ε ∈ R in the set of short maps (indeed, given f Lip (K, n), λ f with λ < 1 is strictly 1 (cid:92) short and converges uniformly to f as λ tends to 1). We show that the residual set G G := ε Q(cid:51) ε>0 ∈ G is made of LSSE maps, thus proving the proposition. Indeed, let g . By − R \ → R deﬁnition, for every ε = 2 k there exists a function h : n K n satisfying k (cid:40) k εk (7.1). Let H be the Kirszbraun extension (i.e. with optimal Lipschitz constant) of k the map ∈ R \ K ∪ (Rn \ K ) (cid:51) x (cid:55)→ hk(x) if x ∈ ( n Kεk), εk g(x) if x K. (cid:88) Note that by (7.1) the maps H are short. Set k − f := 2 kH . k k The function f is a locally strictly short extension of g. Indeed, by construction ≤ | ∩ ∅ Lip(f) 1 and f = g. Moreover, for every open set B with B K = , | K ⊂ R \ (cid:3) Lip(f ) < 1 because Lip(h ) < 1 for every k such that B ( n K ). B k εk (cid:54) ∈ Q Proof of Theorem 2.3. Recall from Section that for every x = x n and ε, R > i j 0 the set E (x , x , B¯ ) is deﬁned as ε i j R E (x , x , B¯ ) := {h ∈ Lip (K, Rn) : ∃ f ∈ F (x , x , B¯ ) s.t. f| = h}. ε i j R 1 ε i j R K By Lemma 3.4 and the openness of the restriction map (see [11, Theorem 2.2]), E (x , x , B¯ ) are open subsets of Lip (K, Rn). Moreover, by Proposition 5.1, ε i j R 1 these sets are also dense. L → R L Let be the set of LSSE m(cid:92)aps g (cid:92): K (cid:92) n and recall that is residual in R Lip (K, n) by Proposition 7.1. We claim that every map in the residual set 1 F L ∩ := E (x , x , B¯ ) ε i j R (cid:54) ∈Q Q(cid:51) ∈N\{ } xi=xj n ε>0 R 0 satisﬁes the conclusion of the theorem, i.e. is the restriction of an isometric map of the entire space. ##LTLine## ##LTLine## ##LTLine## ##LTLine##",35.68951449149972,840,False,False,0.2988636363636364,0.5276532137518685,0.7429718875502008,0.5530642750373692,0.6341045415595544,669,498,
+text,White_Whitener__0p5pct__103.tar_1606.00716.gz_stratif_8_ori,/kaggle/working/oprb_test/text/img/White_Whitener__0p5pct__103.tar_1606.00716.gz_stratif_8_ori.jpg,/kaggle/working/oprb_test/text/gt/White_Whitener__0p5pct__103.tar_1606.00716.gz_stratif_8_ori.txt,144746,White_Whitener,0p5pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"This completes the proof of the lemma.
+
+The question of the recurrence/transience of the vertical component of the random walk is classical. Indeed the vertical component restricted to the subsequence of vertical movements is the random walk on Z with transition probabilities Pn,n+1 = qn and Pn,n+1 = pn, n ∈ Z.
+
+Lemma 3.2
+
+The Markov chain on Z so that Pn,n+1 = pn and Pn,n-1 = qn, n ∈ Z, is recurrent if and only if limn→+∞ v+(n) = +∞ and limn→+∞ v-(n) = +∞.
+
+Proof of the lemma :
+
+Fix N > 1 and let f(k) = Pk(exit [0,N] on the left side), 0 ≤ k ≤ N. The Markov property implies that k → f(k) is harmonic in the interior of this interval. Precisely, for 1 ≤ k ≤ N - 1 :
+
+f(k) = pkf(k + 1) + qkf(k - 1).
+
+Let g(k) = f(k) - f(k - 1). We obtain g(k) = (pk/qk)g(k + 1) and therefore g(k) = ρk-1g(1), 1 ≤ k ≤ N. As a result :
+
+-1 = ∑Nk=1g(k) = -P1(reach 0 at N) ∑N1≤k≤Ng(k-1).
+
+Hence P1(reach 0) = 1 ⇔ limn→+∞ v+(n) = +∞. Iden P-1(reach 0) = 1 ⇔ limn→+∞ v-(n) = +∞. This furnishes the desired result.
+
+The previous criterion can be reformulated using trees. Let us say that a random variable X has the geometric law G(p), 0 < p < 1, if P(X = n) = pn(1-p), n ≥ 0.
+
+Lemma 3.3
+
+Consider the Galton-Watson tree (Zn)n≥1 with Zn = 1 and, independently, the law of the number of children at level n + 1 of an individual at level n ≥ 1 is G(pn). Then this tree is finite almost-surely if and only if limn→+∞ v+(n) = +∞.
+
+Proof of the lemma :
+
+As usual, since {Zn = 0} ⊂ {Zn+1 = 0}, the almost-sure finiteness is equivalent to P(Zn = 0) → 1. Fix 0 < s < 1 and recall that E(sZn + s) ≤ P(Zn = 0) ≤ E(sZn). Taking n ≥ 2 :
+
+E(sZn) = E[(1 - pn-1)Zn-1] = E[(an-1/bn-1 - s)Zn-1].
+
+Iterating (using an-1/(bn-1 - s) in place of s), we obtain the following SP-continued fraction :
+
+E(sZn) = [(a1,b1); (-a2,b2); · · ·; (-an-2,bn-2); (-an-1,bn-1 - s)].
+
+This corresponds to γk = 1 and γ′n = s in lemma 3.1. From lemma 3.1 and relation (3) :","(cid:18) (cid:19) (cid:88) (cid:88) | ρk | = (cid:88) ρ (cid:18)| 1 | − | 1 |(cid:19) | | −1| | B B − k B − B B B − k k 1 k 1 k k k 1 k>n k>n ≤ 1 − (cid:18)1 (cid:19) 1 ρ | |(cid:88) | | · · · | | − | | k B − B a a ( B B ) k 1 k k n+2 n+1 n k>n − ≤ ρ 1 − 1 ≤ v (n + 1) v (n) 1 ≤ v (n) | n|+−1| | | | | | +| | − | +| | | |+ | . B B B − B B B B B 2 n+1 n k 1 k n+1 n n n k>n (cid:3) This completes the proof of the lemma. 3.2 Asymptotical behavior of the vertical component The question of the recurrence/transience of the vertical component of the random walk is classical. Indeed the vertical component restricted to the subsequence of vertical movements is the Z P (cid:48) P (cid:48) ∈ Z random walk on with transition probabilities − = q and = p , n . n,n 1 n n,n+1 n Lemma 3.2 Z P (cid:48) P (cid:48) ∈ Z The Markov chain on so that = p and − = q , n , is recurrent if and only if ∞ n,n+1 n ∞ n,n 1 n lim → ∞ v (n) = + and lim → ∞ v−(n) = + . n + + n + Proof of the lemma : P ≤ ≤ Fix N > 1 and let f(k) = (exit [0, N] on the left side), 0 k N. The Markov property (cid:55)−→ k ≤ ≤ − implies that k f(k) is harmonic in the interior of this interval. Precisely, for 1 k N 1 : (cid:48) (cid:48) − f(k) = p f(k + 1) + q f(k 1). k k − − Let g(k) = f(k) f(k 1). We obtain g(k) = (p /q )g(k + 1) and therefore g(k) = ρ − g(1), ≤ ≤ k k k 1 1 k N. As a result : (cid:88) (cid:88) − N −P 1 = g(k) = (exit [0, N] at N) ρ − . 1 k 1 ≤ ≤ k=1 1 k N P ⇔ ∞ P ⇔ Hence (reach 0) = 1 lim → ∞ v (n) = + . Idem − (reach 0) = 1 lim → ∞ v−(n) = ∞ 1 n + + 1 n + (cid:3) + . This furnishes the desired result. The previous criterion can be reformulated using trees. Let us say that a random variable X G P − ≥ has the geometrical law (p), 0 < p < 1, if (X = n) = pn(1 p), n 0. Lemma 3.3 Consider the Galton-Watson tree (Z+) ≥ with Z+ = 1 and, independently, the law of the number n n 1 ≥1 G (cid:48) of children at level n+1 of an individual at level n 1 is (p ). Then this tree is ﬁnite almost-surely ∞ n if and only if lim → ∞ v (n) = + . n + + Proof of the lemma : { } ⊂ { } P → As usual, since Z+ = 0 Z+ = 0 , the almost-sure ﬁniteness is equivalent to (Z+ = 0) 1. Fix 0 < s < 1 andnrec(cid:16)all th(cid:17)at En(+s(cid:34)1Z(cid:18)n+) − s ≤ P((cid:19)Zn+ =(cid:35)0) ≤ E(cid:34)((cid:18)sZn+). Taki(cid:19)ng n ≥(cid:35) 2 : n E sZn+ = E 1−− p(cid:48)n(cid:48)−1 Zn+−1 = E an−−1 Zn+−1 . 1 sp − b − s n 1 n 1 (cid:16) (cid:17) − Iterating (using a − /(b − s) in place of s), we obtain the following SP-continued fraction : n 1 n 1 E sZn+ = [(a1, b1); (−a2, b2); · · · ; (−an−2, bn−2); (−an−1, bn−1 − s)] . (cid:48) This corresponds to γ = 1 and γ = s in lemma 3.1. From lemma 3.1 and relation (3) : k n 9 ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",35.68951449149972,740,False,False,0.431523642732049,0.6120689655172413,0.7909319899244333,0.4511494252873563,0.5745654162854528,696,397,
+nontext,Black_Ink__2p0pct__100.tar_1408.1605.gz_bfs2D_Dec23_arxiv_13_ori,/kaggle/working/oprb_test/nontext/img/Black_Ink__2p0pct__100.tar_1408.1605.gz_bfs2D_Dec23_arxiv_13_ori.jpg,/kaggle/working/oprb_test/nontext/gt/Black_Ink__2p0pct__100.tar_1408.1605.gz_bfs2D_Dec23_arxiv_13_ori.txt,144847,Black_Ink,2p0pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"Frontier expansion times measured visiting an R-MAT graph with scale=21 using a single GPU and varying the number of edges per GPU thread.
+
+Since this phase processes the vertices received, instead of their adjacency lists, fewer computational resources are required compared to those necessary in the frontier expansion phase.
+
+In the expand communication phase, vertices returned by the fold are grouped by sender in different blocks and thus, before starting processing, they are copied to device memory in contiguous locations.
+
+In the copy, the frontier update kernel is launched with a thread per vertex. Threads are mapped linearly onto the arrays of vertices and each thread is responsible of updating the level and predecessor of its vertex, if unvisited, and to add it to the output array. As in the frontier expansion kernel, we make use of atomic operations in order to synchronize the accesses to the bitmap and the writes to the output buffer. As to the predecessor, since in the fold phase we do not transmit source vertices, the thread, lacking this information, stores the sender processor-column in the predecessor array (the sender saved the predecessor).
+
+After the kernel has completed, the output array is copied to host memory and it is appended to the frontier array.
+
+4 Results
+
+The performances hereafter reported have been obtained on the Piz Daint system belonging to the Centro Svizzero di Calcolo Scientifico (CSCS). Piz Daint is a hybrid Cray XC30 system with 5272 computing nodes in-","Figure 3: Frontier expansion times measured visiting an R-MAT graph with scale=21 using a single GPU and varying the number of edges per GPU thread. Since this phase processes the vertices received, instead of their adja- cency lists, fewer computational resources are required compared to those necessary in the frontier expansion phase. As in the expand communication phase, vertices returned by the fold exchange are grouped by sender in diﬀerent blocks and thus, before starting the processing, they are copied to device memory in contiguous locations. After the copy, the frontier update kernel is launched with a thread per vertex. Threads are mapped linearly onto the arrays of vertices and each thread is responsible of updating the level and predecessor of its vertex, if unvisited, and to add it to the output array. As in the frontier expansion kernel, we make use of atomic operations in order to synchronize the accesses to the bitmap and the writes to the output buﬀer. As to the predecessor, since in the fold phase we do not transmit source vertices, the thread, lacking this information, stores the sender processor-column in the predecessor array (the sender saved the predecessor). After the kernel has completed, the output array is copied to host mem- ory and it is appended to the frontier array. 4 Results The performances hereafter reported have been obtained on the Piz Daint system belonging to the Centro Svizzero di Calcolo Scientiﬁco (CSCS). Piz Daint is a hybrid Cray XC30 system with 5272 computing nodes in- 14 ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",29.620623108499785,299,False,False,0.22239422084623323,0.1597222222222222,0.9877551020408163,0.8402777777777778,0.9080675422138836,288,245,
+text,White_Whitener__1p0pct__104.tar_1507.01671.gz_HypHandle_31_ori,/kaggle/working/oprb_test/text/img/White_Whitener__1p0pct__104.tar_1507.01671.gz_HypHandle_31_ori.jpg,/kaggle/working/oprb_test/text/gt/White_Whitener__1p0pct__104.tar_1507.01671.gz_HypHandle_31_ori.txt,144863,White_Whitener,1p0pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"32
+S. HIROSE AND E. KIN
+
+Figure 22. ηi, ρi,j, ωi,j from left to right. If i < j, then ρi is the braid on the top. If i > j (resp. If i - 1 > j), then ρi,j (resp. ρi,j) are the braids on the bottom.
+
+On the other hand, Brendle-Hatcher [5] showed that π1(SA_n)(= SW2n) is generated by ri, si (i ∈ {1, …, n-1}), tj (j ∈ {1, …, n}). The images of these generators by Γ are in SH2n, and Γ(ηi), Γ(ρij), Γ(ωij) are written by products of these images. Therefore we see that Γ(SW2n) = SH2n. On the other hand, Δ2 = (s_{n-1} ⋅ s_2 s_1 t_j^2)^n is in SW2n, and hence SW2n = Γ−1(SH2n). As a result, Theorem 2.6 holds.
+□
+
+Let SHomeo+(Σg) be the subgroup of Homeo+(Σg) which consists of homeomorphisms on Σg ≃ ∂H̄g that commute with S: ∂H̄g → ∂H̄g. In order to prove Theorem 2.8, Birman-Hilden showed the following.
+
+Proposition A.5 (Theorem 7 in [3]). Let φ1 and φ2 ∈ SHomeo+(Σg) be isotopic in Homeo+(Σg). Then φ1 and φ2 are isotopic in SHomeo+(Σg).
+
+By Proposition A.5, the natural surjection from τ0(SHomeo+(Σg)) to H(Σg) is an isomorphism. Therefore, one can define a homomorphism q: H(Σg) → SB2g+2, see Theorem 2.8.
+
+Recall that SHomeo+(H̄g) is the subgroup of Homeo+(H̄g) which consists of orientation preserving homeomorphisms on H̄g that commute with S: H̄g → H̄g. We have the following which is a version of Pr(A.5).
+
+Proposition A.6. Let φ1 and φ2 ∈ SHomeo+(H̄g) be isotopic in Homeo+(H̄g). Then φ1 and φ2 are isotopic in SHomeo+(H̄g).
+
+Proof. For φ ∈ S, homeo+(H̄g), we define a homeomorphism φ̂ of D3 = H̄g/i by φ̂([x]) = [φ(x)], where [x] is an element of D3 = H̄g/i represented by x ∈ H̄g. By Proposition A.5, there is an isotopy in SHomeo+(Σg) between φ1|∂H̄g and φ2|∂H̄g. This isotopy induces an isotopy between","32 S. HIROSE AND E. KIN Figure 22. η , ρ , ω from left to right. If i < j, then ρ and ω are the braids i i,j i,j − i,j i,j on the top. If i > j (resp. If i 1 > j), then ρ (resp. ω ) are the braids on the i,j i,j bottom. SA On the other hand, Brendle-Hatcher [5] showed that π ( )(= SW ) is generated by r , s ∈ { · · · − } ∈ { · · · } 1 n 2n i i (i 1, , n 1 ), t (1 1, , n ). The images of these generators by Γ are in SH , and Γ(η ), j 2n i Γ(ρ ), Γ(ω ) are written by products of these images. Therefore we see that Γ(SW ) = SH . ij ij · · · − 2n 2n On the other hand, ∆2 = (s − s s t2)n is in SW , and hence SW = Γ 1(SH ). As a result, n 1 2 1 1 2n 2n 2n (cid:3) Theorem 2.6 holds. Let SHomeo (Σ ) be the subgroup of Homeo (Σ ) which consists of the orientation preserving + g (cid:39) H + Sg H → H homeomorphisms on Σ ∂ that commute with : ∂ ∂ . In order to prove Theorem 2.8, g g g g Birman-Hilden showed the following. ∈ Proposition A.5 (Theorem 7 in [3]). Let φ and φ SHomeo (Σ ) be isotopic in Homeo (Σ ). 1 2 + g + g Then φ and φ are isotopic in SHomeo (Σ ). 1 2 + g H By Proposition A.5, the natural surjection from π (SHomeo (Σ )) to (Σ ) is an isomorphism. H 0 → + g g Therefore, one can deﬁne a homomorphism q : (Σ ) SB , see Theorem 2.8. g 2g+2 H H Recall that SHomeo ( ) is the subgroup of Homeo ( ) which consists of orientation preserv- + Hg S H+ →gH ing homeomorphisms on that commute with : . We have the following which is a g g g version of Proposition A.5. ∈ H H Proposition A.6. Let φ and φ SHomeo ( ) be isotopic in Homeo ( ). Then φ and φ 1 2 + g + g 1 2 H are isotopic in SHomeo ( ). + g ∈ H H Proof. For φ SHomeo ( ), we deﬁne a homeomorphism φ of D3 = /ι by φ([x]) = [φ(x)], + g H ∈ H g where [x] is an element of D3 = /ι represented by x . By Proposition A.5, there is an g | | g isotopy in SHomeo (Σ ) between φ H and φ H . This isotopy induces an isotopy between + g 1 ∂ g 2 ∂ g ##LTLine## ##LTLine##",29.620623108499785,690,False,False,0.28504914640455253,0.5532786885245902,0.7396825396825397,0.4774590163934426,0.5803237858032378,488,315,
+text,Through_Stamp__110.tar_1705.08410.gz_main-honnappa-JAP17-final_15_ori,/kaggle/working/oprb_test/text/img/Through_Stamp__110.tar_1705.08410.gz_main-honnappa-JAP17-final_15_ori.jpg,/kaggle/working/oprb_test/text/gt/Through_Stamp__110.tar_1705.08410.gz_main-honnappa-JAP17-final_15_ori.txt,144950,Through_Stamp,N/A,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"that {X^n(t) = S^n(t) - T^n(t), n ≥ 1} satisfies the LDP with rate function J_t as a consequence of the contraction principle (see [18, (2.12)]).
+As an example of the rate function, suppose the service times are exponentially distributed with mean 1. Then, we have
+J_t(y) = inf_{x ∈ [0,1]} {t log (t/x) + (1-t) log (1-t/(1-x)) + t log (t/(x-y)) + (x-y-t)}.
+Some (tedious) algebra shows that J_t(y) is strictly convex, and thus has a unique minimizer, which is the solution to the cubic equation
+x^3 - yx^2 - 2tx + ty = 0.
+Unfortunately, the sole real solution to this cubic equation has a complicated form, which we do not present, but can be found by using a symbolic solver.
+
+4. An LDP for the Workload
+
+Recall that W^n(t) = ∫_0^t X^n(s) ds = sup_{s ≤ t ≤ i} (X^n(t) - X^n(s)). The key difficulty in establishing the LDP for W^n(t) is the fact that while Γ is continuous on the space (D[0,1], U), the latter is not a Polish space. Therefore, it is not possible to directly apply the contraction principle to Γ to establish the LDP. Consider, instead, the continuous process (W^n(t), t ∈ [0,1]), formed by linearly interpolating between the jump levels of W^n; equivalently, W^n = Γ(Γ^n), where Γ^n is the linearly interpolated version of the offered load. We first show that (W^n(t), t ∈ [0,1]) is asymptotically exponentially equivalent to (W^n(t), t ∈ [0,1]). Next, we prove that, for each fixed t ∈ [0,1], (X^n(s), s ∈ [0,t]) satisfies the LDP, via a projective limit. This enables us to prove that W^n(t) satisfies the LDP by invoking the contraction principle with Γ and using the fact that (C[0,t], U) is a Polish space. Finally, by [7, Theorem 4.2.13] the exponential equivalence of the processes implies that W^n(t) satisfies the LDP with the same rate function.
+
+4.1. Exponential Equivalence
+
+We define the linearly interpolated service time process as
+S^n(t) := S^n(t) + (t - ⌊nt⌋/n) ν_{⌊nt⌋+1},","16 Harsha Honnappa { − ≥ } that Xn(t) = Sn(t) Tn(t), n 1 satisﬁes the LDP with rate function J as a t (cid:3) consequence of the contraction principle (see [18, (2.12)]). As an example of the rate function, suppose the service times are exponentially (cid:26) (cid:18) (cid:19) (cid:18) (cid:19) (cid:18) (cid:19) (cid:27) distributed with mean 1. Then, we have − t − 1 t t − − J (y) = inf t log + (1 t) log − + t log − + (x y t) . t x∈[0,1] x 1 x x y Some (tedious) algebra shows that J (y) is strictly convex, and thus has a unique t minimizer, which is the solution to the cubic equation − − x3 yx2 2tx + ty = 0. Unfortunately, the sole real solution to this cubic equation has a complicated form, which we do not present, but can be found by using a symbolic solver. 4. An LDP for the Workload − Recall that Wn(t) = Γ(Xn)(t) = sup ≤ ≤ (Xn(t) Xn(s)). The key diﬃculty 0 s t in establishing the LDP for Wn(t) is the fact that while Γ is continuous on the D U space ( [0, 1], ), the latter is not a Polish space. Therefore, it is not possible to directly apply the contraction principle to Γ to establish the LDP. Consider, instead, ∈ the continuous process (W˜ n(t), t [0, 1]), formed by linearly interpolating between the jump levels of Wn; equivalently, W˜ n = Γ(X˜n), where X˜n is the linearly interpolated ∈ version of the oﬀered load. We ﬁrst show that (W˜ n(t), t [0, 1]) is asymptotically ∈ exponentially equivalent to (Wn(t), t [0, 1]). Next, we prove that, for each ﬁxed ∈ ∈ t [0, 1], (X˜n(s), s [0, t]) satisﬁes the LDP, via a projective limit. This enables us to prove that W˜ n(t) satisﬁes the LDP by invoking the contraction principle with Γ C U and using the fact that ( [0, t], ) is a Polish space. Finally, by [7, Theorem 4.2.13] the exponential equivalence of the processes implies that Wn(t) satisﬁes the LDP with the same rate function. 4.1. Exponential Equivalence (cid:18) (cid:19) We deﬁne the linearly interpolated service time process as (cid:98) (cid:99) − nt S˜n(t) := Sn(t) + t ν(cid:98) (cid:99) , n nt +1 ##LTLine## ##LTLine## ##LTLine## ##LTLine##",24.490308106000157,573,False,False,0.19027181688125894,0.35396039603960394,0.8318318318318318,0.6856435643564357,0.751696065128901,404,333,
+nontext,Through_Stamp__111.tar_1409.0488.gz_Kentucky44_7_ori,/kaggle/working/oprb_test/nontext/img/Through_Stamp__111.tar_1409.0488.gz_Kentucky44_7_ori.jpg,/kaggle/working/oprb_test/nontext/gt/Through_Stamp__111.tar_1409.0488.gz_Kentucky44_7_ori.txt,145012,Through_Stamp,N/A,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"Figure 1. The distribution of the number of summands in Kentucky-2 legal decompositions for 200,000 integers from [0, 10^600).
+
+We split Theorem [1.3] into three parts: a proof of our formula for the mean, a proof of our formula for the variance, and a proof of Gaussian behavior. We isolate the first two as separate propositions; we will prove these after first deriving some useful properties of the generating function of the p_{n,k}'s.
+
+Proposition 3.1. The mean number of summands in the Kentucky-2 legal decompositions for integers in [0, a_{2n+1}) is
+
+\[
+\mu_n = \frac{n}{3} + \frac{2}{9} + O\left(\frac{n}{2^n}\right).
+\]
+
+Proposition 3.2. The variance σ_n^2 of Y_n (from Theorem [1.3]) is
+
+\[
+σ_n^2 = \frac{2n}{27} + \frac{8}{81} + O\left(\frac{n^2}{2^n}\right).
+\]
+
+Recall Y_n is the random variable denoting the number of summands in the unique Kentucky-2 decomposition of an integer chosen uniformly from [0, a_{2n+1}), and p_{n,k} denotes the number of integers in [0, a_{2n+1}) whose legal decomposition contains exactly k summands. The following lemma yields expressions for the mean and variance of Y_n using a generating function for the p_{n,k}'s; in fact, it is this connection of derivatives of the generating function to moments that make the generating function approach so appealing. The proof is standard (see for example [DDKMMV]).
+
+Lemma 3.3. [DDKMMV] Propositions 4.7, 4.8] Let F(x, y) := ∑_{n,k≥0} p_{n,k}x^ny^k be the generating function of p_{n,k}, and let g_n(y) := ∑_{k=0}^n p_{n,k}y^k be the coefficient of x^n in F(x, y). Then the mean of Y_n is","FIGURE 1. The distribution of the number of summands in Kentucky-2 legal decompositions for 200,000 integers from [0, 10600). We split Theorem 1.3 into three parts: a proof of our formula for the mean, a proof of our formula for the variance, and a proof of Gaussian behavior. We isolate the ﬁrst two as separate propositions; we will prove these after ﬁrst deriving some useful properties of the generating function of the p ’s. n,k Proposition 3.1. The mean number of summands in the Kentucky-2 legal decompositions for inte- (cid:16) (cid:17) gers in [0, a ) is 2n+1 n 2 n µ = + + O . (3.1) n 3 9 2n (cid:18) (cid:19) Proposition 3.2. The variance σ2 of Y (from Theorem 1.3) is n n 2n 8 n2 σ2 = + + O . (3.2) n 27 81 2n Recall Y is the random variable denoting the number of summands in the unique Kentucky- n 2 decomposition of an integer chosen uniformly from [0, a ), and p denotes the number 2n+1 n,k of integers in [0, a ) whose legal decomposition contains exactly k summands. The following 2n+1 lemma yields expressions for the mean and variance of Y using a generating function for the p ’s; n n,k in fact, it is this connection of derivatives of the generating function to moments that make the generating function approach so appealing. The proof is standard(cid:80)(see for example [DDKMMV]). (cid:80) Lemma 3.3. [DDKMMV, Propositions 4.7, 4.8] Let F (x, y) := ≥ p xnyk be the generat- n,k 0 n,k ing function of p , and let g (y) := n p yk be the coefﬁcient of xn in F (x, y). Then the n,k n k=0 n,k mean of Y is n 8 ##LTFigure## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",24.490308106000157,491,False,False,0.46035917652212,0.4380165289256198,0.8346774193548387,0.5702479338842975,0.6775777414075287,363,248,
+nontext,White_Whitener__0p5pct__103.tar_1606.00546.gz_elsarticle-template-harv_6_ori,/kaggle/working/oprb_test/nontext/img/White_Whitener__0p5pct__103.tar_1606.00546.gz_elsarticle-template-harv_6_ori.jpg,/kaggle/working/oprb_test/nontext/gt/White_Whitener__0p5pct__103.tar_1606.00546.gz_elsarticle-template-harv_6_ori.txt,145032,White_Whitener,0p5pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"Turbine A to H exhibit a power range of [0; 1500] kW each and write sensor data to log files at a frequency of ten minutes. The observed time frame spans from November 1, 2010 to November 5, 2012, so there are 105984 observations per turbine.
+
+Figure 1: Stylized map of the wind parks investigated.
+
+Table 1 shows descriptive statistics for two of the turbines in the data set. Note that wind power observations may very well be slightly below zero: If wind speeds are below cut-in speed (i.e., there is no hub rotation and thus, no power production), the turbine consumes power for system operation and aviation lights. Also, nacelle and rotor pitch adjustments require appreciable amounts of electricity and are mostly performed during times at which the turbines do not produce power themselves. Thus, some power observations are below zero. Considering the entire data range (from -19 to 1542), the part of values below zero is only about 1% of the range. Thus, we do not consider turbine power consumption to be of much importance. The histograms in Figure 2 support this determination. This also holds true for the very few observations at which the theoretical power maximum of 1500 kW is exceeded. Hence, we stay with the theoretical range assumption of [0; 1500] kW.
+
+The data set possesses a minor number of missing values due to engine error, maintenance shutdown or ice error. About 3% of the data are missing, but the gaps are small: The maximum run length of missing values is 586, which is about 0.007% of the entire data set. Therefore, we easily fill the gaps by","Turbine A to H, exhibit a power range of [0; 1500] kW each and write sensor data to log ﬁles at a frequency of ten minutes. The observed time frame spans from November 1, 2010 to November 5, 2012, so there are 105984 observations per turbine. Figure 1: Stylized map of the wind parks investigated. Table 1 shows descriptive statistics for two of the turbines in the data set. Note that wind power observations may very well be slightly below zero: If wind speeds are below cut-in speed (i.e. there is no hub rotation and thus, no power production), the turbine consumes power for system operation and aviation lights. Also, nacelle and rotor pitch adjustments require appreciable amounts of electricity and are mostly performed during times at which the turbines do not produce power themselves. Thus, some power observations are below zero. Considering the entire data range (from - 19 to 1542), the part of values below zero is only about 1% of the range. Thus, we do not consider turbine power consumption to be of much importance. The histograms in Figure 2 support that determination. This also holds true for the very few observations at which the theoretical power maximum of 1500 kW is exceeded. Hence, we stay with the theoretical range assumption of [0; 1500] kW. The data set possesses a minor number of missing values due to engine error, maintenance shutdown or ice error. About 3% of the data are missing, but the gaps are small: The maximum run length of missing values is 586, which is about 0.007% of the entire data set. Therefore, we easily ﬁll the gaps by 7 ##LTFigure## ##LTLine##",37.17222484099966,372,False,False,0.01933873986275733,0.02888086642599278,0.9853479853479854,0.9711191335740073,0.9781818181818183,277,273,
+text,White_Whitener__1p0pct__104.tar_1507.01261.gz_explicitCorput_2_ori,/kaggle/working/oprb_test/text/img/White_Whitener__1p0pct__104.tar_1507.01261.gz_explicitCorput_2_ori.jpg,/kaggle/working/oprb_test/text/gt/White_Whitener__1p0pct__104.tar_1507.01261.gz_explicitCorput_2_ori.txt,145098,White_Whitener,1p0pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"AN EXPLICIT VAN DER CORPUT ESTIMATE
+
+(6)
+\[
+\left|\sum_{n=N+1}^{N+L} e^{2\pi i f(n)}\right|^{2} \leq (L W^{-1/3} + \eta)(\alpha L + \beta W^{2/3}),
+\]
+
+where
+
+(7)
+\[
+\begin{aligned}
+& \alpha := \alpha(W, \lambda, \eta) = \frac{1}{\eta} + \frac{64 \lambda}{75} \sqrt{\eta + W^{-1/3}} + \frac{\lambda \eta}{W^{1/3}} + \frac{\lambda}{W^{2/3}}, \\
+& \beta := \beta(W, \eta) = \frac{64}{15} \frac{1}{\sqrt{\eta}} + \frac{3}{W^{1/3}}.
+\end{aligned}
+\]
+
+Remarks: Lemma 1.2 is proved in §. This lemma is an explicit version of the process AB in the method. The exponent pairs. The condition \( W > 1 \) in the lemma can be relaxed to \( W > 2/\pi \). The number \( \eta \) will be chosen of size \( \approx 1 \) in our application, Theorem 1.1.
+
+The proof of Theorem 1.1 overlooks cancellation among the \( \approx t^{1/6} \) pieces where Lemma 1.2 is applied. This is the main source of inefficiency in our proof. As far as we know, there is no definitive mechanism to take advantage of this cancellation. Instead, one works with longer pieces, and tries to prove cancellation within each one.
+
+Of course, the bound (4) is asymptotically far from the truth. And even for moderately large values of \( t \), this bound is still probably a substantial overestimate. Evidence for this comes from computations by J. W. Bober and the author, some of which are summarized in [7]. In these computations, several hundred large values of zeta were recorded by computing \( \zeta(1/2 + it) \) at certain special points. The largest value found this way was
+
+(8)
+\[
+|\zeta(1/2 + iT_0)| = 16244.86526 \ldots,
+\]
+
+where \( T_0 = 39246764589894399155251169284104.050622 \ldots \), so \( T_0 \approx 3.9 \times 10^{31} \). (To our knowledge, (8) is the largest value of zeta computed so far.) In comparison, the bound (4) gives \( |\zeta(1/2 + iT_0)| \leq 8448744 \), which is about 521 times larger than (8). Alternatively, one can use the van der Corput bound (20) directly. This gives a bound that is about 507 times larger than our computed value. It should be stressed, though, that (8) was found by searching a thin set of special points, not by an exhaustive search, and so only provides a lower bound for \( \max_{t \in [0, T_0]} |\zeta(1/2 + it)| \).
+
+Proof of Theorem 1.1
+
+For the remainder of the paper, we set
+
+(9)
+\[
+c_0 := 0.63, \quad t_0 := 9.3 \times 10^7.
+\]
+
+Proof: We consider \( t \) over three ranges. In the range \( 0 \leq t \leq 200 \), we use computational bound from Lemma 2.2. In the intermediate range \( 200 \leq t \leq 1 \).","AN EXPLICIT VAN DER CORPUT ESTIMATE 3 (cid:12) (cid:88) (cid:12) (cid:12) (cid:12) (cid:12) (cid:12) N+L 2 ≤ − (6) e2πif(n) (LW 1/3 + η)(αL + βW2/3), n=N+1 where (cid:112) 1 64λ − λη λ α := α(W, λ, η) = + η + W 1/3 + + , η 75 W1/3 W2/3 (7) 64 √1 3 β := β(W, η) = + . 15 η W1/3 § Remarks. Lemma 1.2 is proved in . This lemma is an explicit version of the process AB in the method of exponent pairs. The condition W > 1 in the lemma can be ≈ relaxed to W > 2/π. The number η will be chosen of size 1 in our application, Theorem 1.1. ≈ The proof of Theorem 1.1 completely overlooks cancellation among the t1/6 pieces where Lemma 1.2 is applied. This is the main source of ineﬃciency in our proof. As far as we know, there is no deﬁnitive mechanism to take advantage of this cancellation. Instead, one works with longer pieces, and tries to prove cancellation within each one. Of course, the bound (4) is asymptotically far from the truth. And even for moderately large values of t, this bound is still probably a substantial overestimate. Evidence for this comes from computations by J. W. Bober and the author, some of which are summarized in [7]. In these computations, several hundred large values of zeta were recorded by computing ζ(1/2 + it) at certain special points. The largest value found this way was | | (8) ζ(1/2 + iT ) = 16244.86526 . . . , 0 ≈ × where T = 39246764589894309155251169284104.050622 . . ., so T 3.9 1031. 0 0 (To our knowledge, (8) is the largest value of zeta computed so far.) In comparison, | | ≤ the bound (4) gives ζ(1/2 + iT ) 8448744, which is about 521 times larger than 0 (8). Alternatively, one can use the van der Corput bound (20) directly. This gives a bound that is about 507 times larger than our computed value. It should be stressed, though, that (8) was found by searching a thin set of special points, not by | | an exhaustive search, and so only provides a lower bound for max ∈ ζ(1/2+it) . t [0,T0] 2. Proof of Theorem 1.1 For the remainder of the paper, we set × (9) c := 0.63, t := 9.3 107. 0 0 ≤ ≤ Proof. We consider t over three ranges. In the range 0 t 200, we use the ≤ ≤ computational bound from Lemma 2.2. In the intermediate range 200 t t we 0 ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",37.17222484099966,871,False,False,0.30782608695652175,0.36017897091722595,0.7471526195899773,0.7337807606263982,0.7404063205417606,447,439,
+text,Through_Dust__1p0pct__106.tar_1804.06584.gz_Bend-TOCS_5_ori,/kaggle/working/oprb_test/text/img/Through_Dust__1p0pct__106.tar_1804.06584.gz_Bend-TOCS_5_ori.jpg,/kaggle/working/oprb_test/text/gt/Through_Dust__1p0pct__106.tar_1804.06584.gz_Bend-TOCS_5_ori.txt,145111,Through_Dust,1p0pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"Subclaim 2. For n > 2(k^2k! + 1) & k ≥ 16 we have, 2n^2k^2(n - k)! < (n!(n - 2k + 3)!) / (k!(n - k)!).
+
+Proof. It is sufficient to prove the following simplified inequality.
+
+2n^2k^2k!(n - k)(n - k - 1)...(n - 2k + 4) < n(n - 1)(n - 2)(n - 3)...(n - k + 1)
+
+Observe that (n - k)(n - k - 1)...(n - 2k + 4) < (n - 3)(n - 4)...(n - k + 1), since every term in RHS is greater than the corresponding term in LHS (as k ≥ 16).
+
+Hence it is sufficient to prove the following:
+
+2n^2k^2k! < n(n - 1)(n - 2)
+
+<=> 2k^2k! < n - 3 + 2/n
+
+For n > 2k^2k! + 2, the above inequality is satisfied. This ends the proof of Subclaim 2.
+
+Now we give an upper bound on |∪S∈S̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅�","≥ − − Subclaim 2. For n > 2(k2k!+1) & k 16 we have, 2n2k2(n k)! < n!(n 2−k+3)! k!(n k)! Proof. It is sufﬁcient to prove the following simpliﬁed inequality. − − − − − − − − 2n2k2k!(n k)(n k 1)...(n 2k +4) < n(n 1)(n 2)(n 3)...(n k +1) − − − − − − − Observe that (n k)(n k 1)...(n 2k+4) < (n 3)(n 4)...(n k+1), since every term in RHS is greater than ≥ the corresponding term in LHS (as k 16). Hence it is sufﬁcient to prove the following: − − 2n2k2k! < n(n 1)(n 2) ⇔ − 2 2k2k! < n 3+ n (cid:12) (cid:12) (cid:12) (cid:12) For n > 2k2k!+2, the above inequali(cid:12)ty(cid:83)is sat(cid:12)isﬁed. This ends the proof of Subclaim 2. (cid:12) (cid:12) Now we give a(cid:12)n upper(cid:12)bound on T below. (cid:12)(cid:12) (cid:83) (cid:12)(cid:12) S∈S (cid:0)S (cid:1)(cid:0) (cid:1) (cid:12) (cid:12) ≤ − − ∈ TS 2n2k2(k 3) (cid:100)k(cid:20)/k2(cid:101) nk−3k (cid:21) S S − − = 2n2k2(k 3)(cid:100)k(cid:101)k!(cid:98)! k(cid:99)! (n−2k(+n3)k!)(!k−3)! 2 2 − − = [(cid:0)2n(cid:1)2−k2(n k)!] (cid:100)2k(cid:101)!(cid:98)2kk(cid:99)!!(k−5)! (k−3)(k−(k4)(3n)−2k+3)! < (cid:0)n!((cid:1)n 2−k+3)! − 1− using Subclaims 1 and 2 k!(n k)! (k 4)(n 2k+3)! n 1 = − k (k 4) ≥ < n since k 16 k This completes the proof of the claim and also the observation. − Let T be the k-set whose distance is greater than k 3 from every good k-set in R . Notice that, T is a k-element ∈ A − subset of [n] and hence there exists a vertex B V(Gt) such that N(B) = T. Due to Lemma 5, P(B) has at least 2k 1 bends in R. Recall that k = 2t +16 and therefore P(B) has more than t bends in R. This contradicts our assumption that R is a Bt-VPG representation. Hence, bend(Gt) > t. Combining with Lemma 1 we conclude Theorem 1. We shall again use H , Lemma 5, Observation 1, Observation 2 and the above arguments in Section and Section . n,k (cid:0) (cid:1) Remark 2. In the above discussion we gave a lower bound on the bend number of Kn for each k ∈ N and sufﬁciently large n ∈ N. We can show that bend number of such split graphs is at most 2 n−−1 −k1. In Section , we prove a more k 1 general theorem which gives an upper bound on the bend number of split graphs (Theorem 9). 6 ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",23.310462618999736,352,False,True,0.7948182198077727,0.8671328671328671,0.6577181208053692,0.22843822843822845,0.3391003460207613,429,149,
+nontext,Sim__11.tar_1801.04440.gz_msRAA_2017_0251_R1_9_ori,/kaggle/working/oprb_test/nontext/img/Sim__11.tar_1801.04440.gz_msRAA_2017_0251_R1_9_ori.jpg,/kaggle/working/oprb_test/nontext/gt/Sim__11.tar_1801.04440.gz_msRAA_2017_0251_R1_9_ori.txt,145236,Sim,N/A,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"up by 8 μm emission, which extends well beyond the dense shell but is also related to the considered object. In other words, when we compare wide-scale maps of emission at 8 and 24 μm, we see that 8 μm emission is more extended than 24 μm emission. Thus, we may inadvertently miss some 8 μm emission which is located behind the ring but still to the object, while 24 μm emission is accounted for entirely. On the other hand, due to lower angular resolution at longer wavelengths, some emission at these wavelengths may leak out of the 8 μm-based aperture.
+
+Fig. 3: Flux ratios for 99 HII regions studied in this paper (red bars) and for extragalactic HII complexes studied in Khramtsova et al. (2013) (green bars). A black vertical line indicates a value discriminating between HII regions and planetary nebulae according to Anderson et al. (2012a). The value is also shown in the top right corner of each panel. a) [F21/F1]; b) [F70/F24]; c) [F160/F24]; d) [F160/F70]. All the fluxes from work are used with background subtraction.
+
+As for fluxes, computed by Khramtsova et al. (2013) for extragalactic sources, their differences both from our data and from (2012a) criteria are more significant, especially for [F70/F24] [F160/F24]. This is probably again related to a drastically different spatial scale probed in the work of Khramtsova et al. (2013). Star-forming complexes studied in that paper have typical linear sizes of a few hundred pc. In this case a single aperture includes both numerous individual HII regions and material between them. As we have mentioned above and as it had been pointed earlier in Bendo et al. (2008), emission at 24 μm is more compact than emission at other wavelength, while emission at the far-IR range is more diffuse. Thus, when an aperture corresponds to a large linear scale, we may expect a more significant contribution from emission at 70 and 160 μm. This is why [F70/F24] [F160/F24] flux ratios are greater in the work of Khramtsova et al. (2013) than in the present paper.","10 A. Topchieva et al. up by ionization and shock fronts. At the same time, in nearly all cases we also see a somewhat fainter 8 µm emission, which extends well beyond the dense shell but is also related to the considered object. In other words, when we compare wide-scale maps of emission at 8 and 24 µm, we see that 8 µm emission is more extended than 24 µm emission. Thus, we may inadvertently miss some 8 µm emission which is located beyond the ring but still belongs to the object, while 24 µm emission is accounted for en- tirely. On the other hand, due to lower angular resolution at longer wavelengths, some emission at these wavelengths may leak out of the 8 µm-based aperture. Fig. 3: Flux ratios for 99 HII regions studied in this paper (red bars) and for extragalactic HII complexes studied in Khramtsova et al. (2013) (green bars). A black vertical line indicates a value discriminating between HII regions and planetary nebulae according to Anderson et al. (2012a). The value is also shown in the top right corner of each panel. a) [F /F ]; b) [F /F ]; c) [F /F ]; d) [F /F ]. 24 8 70 24 160 24 160 70 All the ﬂuxes from this work are used with background subtraction. As for ﬂuxes, computed by Khramtsova et al. (2013) for extragalactic sources, their differences both from our data and from Anderson et al. (2012a) criteria are more signiﬁcant, especially for [F /F ] 70 24 [F /F ] ratios. This is probably again related to a drastically different spatial scale probed in the 160 24 work of Khramtsova et al. (2013). Star-forming complexes studied in that paper have typical linear sizes of a few hundred pc. In this case a single aperture includes both numerous individual HII regions and material between them. As we have mentioned above and as it had been found earlier in Bendo et al. (2008), emission at 24 µm is more compact than emission at other wavelength, while emission at the far-IR range is more diffuse. Thus, when an aperture corresponds to a large linear scale, we may expect a more signiﬁcant contribution from emission at 70 and 160 µm. This is why [F /F ] [F /F ] ﬂux 70 24 160 24 ratios are greater in the work of Khramtsova et al. (2013) than in the present paper. ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure##",23.310462618999736,546,False,False,0.13241806908768822,0.1882640586797066,0.967930029154519,0.8117359413202934,0.8829787234042553,409,343,
+text,Sim__110.tar_1408.6894.gz_comp_hypo_2_ori,/kaggle/working/oprb_test/text/img/Sim__110.tar_1408.6894.gz_comp_hypo_2_ori.jpg,/kaggle/working/oprb_test/text/gt/Sim__110.tar_1408.6894.gz_comp_hypo_2_ori.txt,145337,Sim,N/A,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"$\widetilde{I}_{\alpha}(A:B)_{\rho}=\min _{\sigma_{B}} \widetilde{D}_{\alpha}\left(\rho_{AB} \| \rho_{A} \otimes \sigma_{B}\right), \quad \text { for } \quad \alpha>1,$
+
+where $\widetilde{D}_{\alpha}(\rho \| \sigma):=\frac{1}{\alpha-1} \log \operatorname{tr}\left[\left(\sigma^{\frac{1-\alpha}{2 \alpha}} \rho \sigma^{\frac{1-\alpha}{2 \alpha}}\right)^{\alpha}\right]$ is the (sandwiched) Rényi divergence [31, 46]. We obtain
+
+$\lim _{n \rightarrow \infty}\left\{-\frac{1}{n} \log \left(1-\hat{\alpha}_{n}(n R)\right)\right\}=\sup _{s>1}\left\{\frac{s-1}{s}\left(R-\widetilde{I}_{s}(A: B)_{\rho}\right)\right\} .$
+
+Hence, we show that the above composite hypothesis testing problem yields an operational interpretation for different definitions of the Rényi mutual information for the two ranges of $\alpha$, paralleling the observation in [29].
+
+Finally, we also perform a second-order analysis for quantum Stein's lemma [25, 43] and show that the minimal error of the first kind converges to a constant if $\beta_{n}\left(Q_{A^{n} B^{n}}\right) \leq \exp (-n I(A: B)_{\rho}-\sqrt{n} r)$ for some $r \in \mathbb{R}$. Then, for any $r \in \mathbb{R}$, we have
+
+$\lim _{n \rightarrow \infty}\left\{\hat{\alpha}_{n}\left(n I(A: B)_{\rho}+\sqrt{n} r\right)\right\}=\Phi\left(\frac{r}{\sqrt{V(A: B)_{\rho}}}\right),$
+
+where $\Phi$ is the cumulative standard normal (Gaussian) distribution and
+
+$V(A: B)_{\rho}:=\operatorname{tr}\left[\rho_{AB}\left(\log \rho_{AB}-\log \rho_{A} \otimes \rho_{B}-I(A: B)_{\rho}\right)^{2}\right],$
+
+is the mutual information variance.
+
+Analogously, an operational interpretation for conditional Rényi entropies is established by considering the following binary hypotheses testing problem, which is motivated by the task of decoupling of quantum states. The problem is specified by a description of a state $\rho_{AB}$. Given an unknown state on $A$ and $B$, consider the following two hypotheses:
+
+Null Hypothesis: The state is the $n$-fold product of $\rho_{AB}$, namely $\rho_{AB}^{\otimes n}$;
+
+Alternate Hypothesis: The state is uniform on $A^{n}$ and decoupled form $B^{n}$, i.e. it is of the form $\pi_{A}^{\otimes n} \otimes \sigma_{B^{n}}$, where $\pi_{A}$ is the fully mixed state on $A$.
+
+The same analysis as above applied to this problem reveals that the exponents in the quantum Hoeffding bound are determined by the Rényi conditional entropies defined as [42]
+
+$H_{\alpha}^{+}(A|B)_{\rho}=-\min _{\sigma_{B}} D_{\alpha}\left(\rho_{AB} \| \mathbf{1}_{A} \otimes \sigma_{B}\right), \quad \text { for } \quad \alpha \in(0,1),$
+
+and the strong converse exponents are determined by the sandwiched conditional Rényi entropies [31]
+
+$\widetilde{H}_{\alpha}^{+}(A|B)_{\rho}=-\min _{\sigma_{B}} \widetilde{D}_{\alpha}\left(\rho_{AB} \| \mathbf{1}_{A} \otimes \sigma_{B}\right), \quad \text { for } \quad \alpha>1.$","3 (cid:101) (cid:101) (cid:107) ⊗ Iα(A:B)ρ (cid:2)=(cid:0) min Dα(ρA(cid:1)B (cid:3)ρA σB), for α > 1, (6) (cid:101) σB (cid:107) − − where Dα(ρ σ) := α−1 1 log tr σ 12αα ρσ 12αα α is the (sandwiched) R´enyi divergence [31, 46]. We obtain (cid:26) (cid:27) (cid:26) (cid:16) (cid:17)(cid:27) (cid:0) (cid:1) (cid:101) − − 1 − s 1 − lim log 1 αˆ (nR) = sup R I (A : B) . (7) →∞ n s ρ n n s>1 s Hence, we show that the above composite hypothesis testing problem yields an operational interpretation for diﬀerent deﬁnitions of the R´enyi mutual information for the two ranges of α, paralleling the observation in [29]. Finally, we also perform a second-order analysis for quantum Stein’s lemma [25, 43] and show√that ≤ − − the minimal error of the ﬁrst kind converges to a constant if β (Q ) exp( nI(A:B) nr) ∈ R ∈ R n AnBn ρ for some r . Then, for any r , we have (cid:32) (cid:33) (cid:8) (cid:0) (cid:1)(cid:9) (cid:112) √ r lim αˆ nI(A:B) + n r = Φ , (8) →∞ n ρ n V (A:B) ρ where Φ is the cumulative stand(cid:104)ard n(cid:0)ormal (Gaussian) distribution and(cid:1) (cid:105) − ⊗ − 2 V (A:B) := tr ρ log ρ log ρ ρ I(A:B) . (9) ρ AB AB A B ρ is the mutual information variance. Analogously, an operational interpretation for conditional R´enyi entropies is established by considering the following binary hypotheses testing problem, which is motivated by the task of decoupling of quantum states. The problem is speciﬁed by a description of a state ρ . Given an AB unknown state on A and B, consider the following two hypotheses: ⊗ Null Hypothesis: The state is the n-fold product of ρ , namely ρ n . AB AB Alternate Hypothesis: The state is uniform on An and decoupled form Bn, i.e. it is of the form ⊗ ⊗ π n σ , where π is the fully mixed state on A. A Bn A The same analysis as above applied to this problem reveals that the exponents in the quantum Hoeﬀding bound are determined by the R´enyi conditional entropies deﬁned as [42] ↑ | − (cid:107) ⊗ ∈ H (A B) = min D (ρ 1 σ ), for α (0, 1) , (10) α ρ α AB A B σB and the strong converse exponents are determined by the sandwiched conditional R´enyi en- tropies [31] (cid:101) (cid:101) ↑ | − (cid:107) ⊗ H (A B) = min D (ρ 1 σ ), for α > 1 . (11) α ρ α AB A B σB ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",41.31536044049972,957,False,False,0.5674978503869303,0.5526315789473685,0.6377708978328174,0.4517543859649123,0.5288831835686778,456,323,
+text,Sim__11.tar_1801.04304.gz_draft_NLS_cap_vor_new_finition_hsu_ArXiv_7_ori,/kaggle/working/oprb_test/text/img/Sim__11.tar_1801.04304.gz_draft_NLS_cap_vor_new_finition_hsu_ArXiv_7_ori.jpg,/kaggle/working/oprb_test/text/gt/Sim__11.tar_1801.04304.gz_draft_NLS_cap_vor_new_finition_hsu_ArXiv_7_ori.txt,145574,Sim,N/A,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"H.-C. Hsu, C. Kharif, M. Abid and Y.-Y. Chen
+
+Using (2.21) the NLS equation (2.24) is rewritten for the complex envelope a(ξ, τ) as follows
+
+iaτ + αaξξ = γ|a|²a,
+
+where
+
+γ̅ = g²/4ω²(1 + κ/X)²γ
+
+The nonlinear coefficient γ̅ can be written in a more compact form
+
+γ̅ = ω²/(4k²σ²γ)
+
+In this section we consider the stability of a Stokes wave solution of the NLS equation (3.1) to infinitesimal disturbances.
+
+Equation (3.1) admits the following solution
+
+as(τ) = a₀e⁻iγ̅a₀²τ,
+
+with the initial condition a₀.
+
+We consider infinitesimal perturbations to this solution, in amplitude δa(ξ, τ) and in phase δw(ξ, τ)), so that the perturbed solution as' writes
+
+as' = aₜ(1 + δa)eⁱδw,
+
+Substituting this expression in the NLS equation (3.1), linearising and separating between real and imaginary parts, yields to a system of linear coupled partial differential equations with constant coefficients. Then, this system admits solutions of the form
+
+δa = δa₀eⁱ(pξ − Γτ),
+
+δw = δw₀eⁱ(pξ − Γτ),
+
+The necessary and sufficient condition for the existence of non-trivial solutions is
+
+Γ² = αp²(2γ̅a₀² + αp²),
+
+The Stokes wave solution is stable when α(2γ̅a₀² + αp²) ≥ 0 and unstable when α(2γ̅a₀² + αp²) < 0
+
+The growth rate of instability is then
+
+Γi = p(−2γ̅αa₀² − α²p²)¹/₂
+
+We set α = ωα₂/k² and γ̅ = ωk²γ₁, so that α₂ and γ₁ are dimensionless functions of μ = kh, X = σΩ/ω and κ only. The growth rate of instability becomes
+
+Γi = (ωp/k²)(−2γ₁α₀²k⁴ − α₂²p²)¹/₂
+
+The maximal growth rate is obtained for p = √(−γ₁/α₂a₀k²) and its expression is Γimax = √(−γ₁/α₂√γ₁α₂ω(a₀k)²). Note that instability occurs when γ₁ and α₂ have","8 H.-C. Hsu, C. Kharif, M. Abid and Y.-Y. Chen conjugation. Using (2.21) the NLS equation (2.24) is rewritten for the complex envelope ( ) as follows a ξ, τ + = ˜| |2 (3.1) ia αa γ a a, τ ξξ where 2 1 + ˜ = g ( κ )2 γ 4 2 1 + γ ω X The nonlinear coeﬃcient ˜ can be written in a more compact form γ 2 ˜ = ω γ 4 2 2 γ k σ In this section we consider the stability of a Stokes wave solution of the NLS equation (3.1) to inﬁnitesimal disturbances. Equation (3.1) admits the following solution as(τ) = a0e−iγ˜a20τ, (3.2) with the initial condition . a0 We consider inﬁnitesimal perturbations to this solution, in amplitude ( ) and in δ ξ, τ phase ( )), so that the perturbed solution 0 writes a δ ξ, τ a w s a0 = a (1 + δ )eiδw, (3.3) s s a Substituting this expression in the NLS equation (3.1), linearising and separating between real and imaginary parts, yields to a system of linear coupled partial diﬀerential equations with constant coeﬃcients. Then, this system admits solutions of the form δ = δ ei(pξ−Γτ), a a0 δ = δ ei(pξ−Γτ), (3.4) w w0 The necessary and suﬃcient condition for the existence of non-trivial solutions is 2 = 2(2˜ 2 + 2) (3.5) Γ αp γa0 αp , The Stokes wave solution is stable when (2˜ 2 + 2) (cid:62) 0 and unstable when (2˜ 2 + α γa0 αp α γa0 2) 0 αp < The growth rate of instability is then Γi = p(−2γ˜αa20 − α2p2)1/2 We set = 2 and ˜ = 2 ˜ , so that and ˜ are dimensionless functions of α ωα2/k γ ωk γ1 α2 γ1 = , = and only. The growth rate of instability becomes µ kh X σΩ/ω κ p Γi = ωk2p(−2γ˜1α2a20k4 −pα22p2)1/2 (3.6) − The maximal gro√wth rate is obtained for p = γ˜1/α2 a0k2 and its expression is − − = ˜ ˜ ( )2. Note that instability occurs when ˜ and have Γimax γ1/α2 γ1α2 ω a0k γ1 α2 ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",41.31536044049972,577,False,False,0.25331858407079644,0.44562334217506633,0.8351648351648352,0.6047745358090185,0.7015384615384616,377,273,
+text,White_Whitener__0p5pct__103.tar_1804.05315.gz_ms-2017-0269_4_ori,/kaggle/working/oprb_test/text/img/White_Whitener__0p5pct__103.tar_1804.05315.gz_ms-2017-0269_4_ori.jpg,/kaggle/working/oprb_test/text/gt/White_Whitener__0p5pct__103.tar_1804.05315.gz_ms-2017-0269_4_ori.txt,145601,White_Whitener,0p5pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"Evolutionary Status of T Tauri Stars
+Table 3: Masses of T Tauri Stars Estimated Using Tracks
+
+| Star | M12obs | DM94 | Dartmouth2008 | Padova | BCAH15 |
+|------|--------|-------|-----------------|---------|---------|
+|      |        |       |                 |         |         |
+| 1    | 2      | 3     | 4               | 5       | 6       |
+|      |        |       |                 |         |         |
+|      | 7      | 8     | 9               | 10      |         |
+|      | EB+CD2 both components are TTS |         |             |         |
+| RS Cha | 1.89   | 2.0   | 0.069           | 1.79    | 0.053  |
+|      | 1.87   | 2.0   | 7.0             | 1.78    | 4.8     |
+| ASAS  | 1.375  | 1.57  | -0.142          | 1.58    | -0.149 |
+|      | 1.329  | 1.33  | 0.001           | 1.31    | 0.014  |
+| J052821+0338.5 | 1.35   | 1.46  | -0.082        | 1.35   | 0.0     |
+| AK Sco | 1.27   | 1.30  | -0.024         | 1.31    | -0.032 |
+| V1642 Ori | 0.73   | 0.83  | 0.11           | 0.95   | -0.022 |
+| (RX J0529.4+0041) | 0.73   | 0.43  | 0.412         | 0.50   | 0.316  |
+| V1174 Ori | 0.670  | 0.53  | 0.201          | 0.550  | 0.179  |
+| CoRoT | 0.495  | 0.37  | 0.253          | 0.39    | 0.212  |
+| 223992193 | 0.391  | 0.45  | -0.151         | 0.43   | -0.10  |
+| Par 1802 | 0.385  | 0.28  | 0.273          | 0.28   | 0.273  |
+| JW 380 | 0.262  | 0.40  | -0.527         | 0.44   | -0.679 |
+| BM Ori | 0.151  | 0.13  | -0.139         | 0.17   | -0.126 |
+| TY CrA | 2.18   | 2.4   | -0.101          | 2.20   | -0.01  |
+| EK Cep | 1.64   | 1.63  | 0.006           | 1.55   | 0.055  |
+| V773 Tau A | 2.02  | 2.0   | 0.014          | 1.91   | 0.055  |
+| V397 Aur | 1.12   | 1.18  | -0.054         | 1.18   | -0.054 |
+| (NTT 045251+3016) | 0.81  | 0.57  | 0.199         | 0.99   | 0.53   |
+| HD 98800 B | 0.699  | 0.90  | -0.25*         | 0.92   | -0.316 |
+|      | 0.582  | 0.73  | -0.25*         | 0.76   | -0.310 |
+
+Table 4: Mean Errors of Determination of the Masses Using Tracks and Standard Deviations
+
+| Model | M ≤ 0.7M⊙ | M > 0.7M⊙ |
+|-------|------------|-----------|
+| εm    | ε|m|σ | εm    | ε|m|σ |
+| DM94  | -0.08    | 0.261   | 0.292  | 0.028  | 0.115  | 0.190  |
+| Dartmouth2008 | -0.108  | 0.274   | 0.325  | 0.055  | 0.096  | 0.163  |
+| Padova | -0.477   | 0.499   | 0.593  | 0.054  | 0.085  | 0.131  |
+| BCAH15 | -0.065   | 0.262   | 0.303  | 0.081  | 0.133  | 0.210  |","Evolutionary Status of T Tauri Stars 5 Table 3: Masses of T Tauri Stars Estimated Using Tracks Star M DM94 Dartmouth2008 Padova BCAH15 12obs (M(cid:12)) M (M(cid:12)) ε M (M(cid:12)) ε M (M(cid:12)) ε M (M(cid:12)) ε 12 12 12 12 1 2 3 4 5 6 7 8 9 10 EB+CD2 both components are TTS RS Cha 1.89 2.0 0.069 1.79 0.053 1.79 0.053 - - 1.87 2.0 7.0 1.78 4.8 1.77 5.4 - - ASAS 1.375 1.57 -0.142 1.58 -0.149 1.58 -0.149 1.50 -0.091 J052821+0338.5 1.329 1.33 0.001 1.31 0.014 1.27 0.044 1.38 0.038 AK Sco 1.35 1.46 -0.082 1.35 0.0 1.36 -0.007 1.38 -0.022 1.35 1.46 -0.082 1.35 0.0 1.36 -0.007 1.38 -0.022 V1642 Ori 1.27 1.30 -0.024 1.31 -0.032 1.31 -0.032 1.29 -0.016 (RX J0529.4+0041) 0.93 0.92 0.011 0.95 -0.022 0.79 0.15 0.92 0.011 V 1174 Ori 1.009 1.09 -0.08 1.10 -0.09 1.04 -0.031 1.10 -0.09 0.737 0.43 0.412 0.50 0.316 0.69 0.056 0.44 0.398 CoRoT 0.670 0.53 0.201 0.550 0.179 0.70 -0.045 0.51 0.239 223992193 0.495 0.37 0.253 0.39 0.212 0.60 -0.212 0.37 0.253 Par 1802 0.391 0.45 -0.151 0.43 -0.10 0.52 -0.33 0.42 -0.074 0.385 0.28 0.273 0.28 0.273 0.35 0.091 0.27 0.299 JW 380 0.262 0.40 -0.527 0.44 -0.679 0.64 -1.443 0.40 -0.527 0.151 0.13 -0.139 0.17 -0.126 0.36 -1.384 0.17 -0.126 EB+CD2 only second component are TTS BM Ori 5.9 - - - - - - - - 2.18 2.4 -0.101 2.20 -0.01 2.18 0.0 - - TY CrA 3.16 - - - - - - - - 1.64 1.63 0.006 1.55 0.055 1.53 0.067 - - EK Cep 2.02 2.0 0.014 1.91 0.055 1.90 0.059 - - 1.12 1.18 -0.054 1.18 -0.054 1.18 -0.054 1.14 -0.018 VB+CD2 both components are TTS V773 Tau A 1.54 1.64 -0.065 1.55 -0.007 1.53 0.007 - - 1.332 1.35 -0.014 1.35 -0.014 1.30 0.024 1.40 -0.051 V397 Aur 1.45 1.00 0.310 1.01 0.303 0.88 0.393 1.02 0.297 (NTT 045251+3016) 0.81 0.37 0.543 0.39 0.519 0.53 0.346 0.37 0.543 HD 98800 B 0.699 0.90 -0.288 0.92 -0.316 0.81 -0.159 0.86 -0.230 0.582 0.73 -0.259 0.76 -0.310 0.73 -0.259 0.75 -0.293 Table 4: Mean Errors of Determination of the Masses Using Tracks and Standard Deviations ≤ M 0.7M(cid:12) M > 0.7M(cid:12) | | | | Model ε ε σ ε ε σ m m m m DM94 -0.08 0.261 0.292 0.028 0.115 0.190 Dartmouth2008 -0.108 0.274 0.325 0.055 0.096 0.163 Padova -0.477 0.499 0.593 0.054 0.085 0.131 BCAH15 -0.065 0.262 0.303 0.081 0.133 0.210 where M – mass determined from observations, M – mass estimated using tracks. obs HR | | Mean values of errors of mass determination using tracks ε , mean values of absolute errors ε m m and standard deviations σ from mean values are given in Table 4. ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",54.47871465749995,1371,False,False,0.6213553979511426,0.8863157894736842,0.47608695652173916,0.4610526315789474,0.46844919786096256,475,460,
+text,Through_Dust__1p0pct__107.tar_1507.02749.gz_Perfect_Morse_Function_on_SO_n__4_ori,/kaggle/working/oprb_test/text/img/Through_Dust__1p0pct__107.tar_1507.02749.gz_Perfect_Morse_Function_on_SO_n__4_ori.jpg,/kaggle/working/oprb_test/text/gt/Through_Dust__1p0pct__107.tar_1507.02749.gz_Perfect_Morse_Function_on_SO_n__4_ori.txt,145637,Through_Dust,1p0pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"and
+
+\begin{equation}
+\frac{d}{d\theta}f_{C}(B_{12}(\theta)A)|_{\theta=0}=-c_{1}x_{21}+c_{2}x_{12}.
+\tag{3.5}
+\end{equation}
+
+However, by the assumption that $A$ is a critical point of $f_{C}$, we require these derivatives to be zero, i.e.
+
+\begin{align*}
+c_{1}x_{21}-c_{2}x_{12}&=0 \\
+-c_{1}x_{21}+c_{2}x_{12}&=0
+\end{align*}
+
+Solving this system for $x_{12},x_{21}$ gives $x_{12}=x_{21}=0$. We can carry out the similar calculation for $B_{ij}(\theta)$ with $i<j$, where $B_{ij}(\theta)$ is with the entries: $(i,i)=cos\theta$, $(i,j)=-sin\theta$, $(j,i)=sin\theta$ and $(j,j)=cos\theta$. Thus, for the matrix $A$, $x_{ij}=0$ whenever $i\neq j$. So, that is, a critical point of $f_{C}$ is a diagonal matrix. On the other hand $A\in SO(n)$, so we have $AA^{T}=I_{n}$. So each entry on the main diagonal of $A$ must be $\pm 1$.
+
+Conversely, let $A$ be a matrix in the form (3.2). In order to check that $A$ is a critical point, we need to compute the derivative of $f_{C}$. If we could find $n(n-1)/2$ curves $C_{i}$ going through $A$ with velocity vector at $A$ and linearly independent from each other. Since the velocity vector of $C_{i}$ at $A$ plays a role of a local coordinate of $A$, we only need to check that the derivative of $f_{C}(C_{i})$ vanishes to see that $Df(A)=0$. Now, the claim is the curves $C_{i}$'s are in fact $AB_{ij}\theta^{i}$ defined above. Let $\epsilon_{i}=A_{ii}$ where $A_{ii}$ is the $i$-th diagonal entry of $A(\epsilon_{i}=\pm 1)$. Then, the derivative of the matrix $AB_{ij}(\theta)$ at $A$ is (we did for the case $B_{12}$, but it is same for other indices with $i<j$),
+
+\[
+\frac{d}{d\theta}AB_{12}(\theta)|_{\theta=0}=
+\begin{bmatrix}
+0 & -\epsilon_{1} & 0 & \cdots & 0 \\
+\epsilon_{2} & 0 & 0 & \cdots & 0 \\
+0 & 0 & \ddots & & 0 \\
+0 & 0 & & \ddots & 0 \\
+0 & 0 & & & 0
+\end{bmatrix}
+\]
+
+This matrix is regarded as a vector in $\mathbb{R}^{n^{2}}$. By considering all $1\leq i\leq j\leq n$, these matrices (vectors) form a basis for the tangent space $T_{A}SO(n)$.
+
+So, for a given matrix $A$ in the form (3.2), it is easy to compute that, the derivative of $f_{C}$ at $A$ is zero. This means nothing but $A$ is a critical point of $f_{C}$.
+
+After now we know the coordinate system of $SO(n)$ and the critical points of the given function $f_{C}$. It is straightforward to compute the Hessian of $f_{C}$ at $A$. Suppose that $A$ is a critical matrix with diagonal entries $A_{ii}=\epsilon_{i}=\pm 1$. Then, we want to compute
+
+\[
+\frac{\partial^{2}}{\partial\theta\partial\varphi}f_{C}(AB_{\alpha\beta}(\theta)B_{\gamma\delta}(\varphi))|_{\theta=0,\varphi=0}.
+\]","and d | − f (B (θ)A) = c x + c x . (3.5) dθ C 12 θ=0 1 21 2 12 However, by the assumption that A is a critical point of f , we require these C derivatives to be zero. i.e. − c x c x = 0 1 12 2 12 − c x + c x = 0 1 21 2 12 Solving this system for x , x gives x = x = 0. We can carry out the 12 21 12 21 similar calculation for B (θ) with i < j, where B (θ) is with the entries: − ij ij (i, i) = cosθ, (i, j) = sinθ, (j, i) = sinθ and (j, j) = cosθ. Thus, for the matrix (cid:54) A, x = 0 whenever i = j. So, that is, a critical point of f is a diagonal ij ∈ C matrix. On the other hand A SO(n), so we have AAt = I . So each entry on ± n the main diagonal of A must be 1. Conversely, let A be a matrix in the form (3.2). In order to check that A is a critical point, we need to compute the derivative of f . If we could ﬁnd − C n(n 1)/2 curves C going through A with velocity vector at A and linearly i independent from each other. Since the velocity vector of C at A plays a role i of a local coordinate of A, we only need to check that the derivative of f (C ) C i vanishes to see that Df(A) = 0. Now, the claim is the curves C ’s are in fact i AB θ’ s deﬁned above. Let (cid:15) = A where A is the i-th diagonal entry of ij ± i ii ii A((cid:15)i = 1). Then, the derivative of the matrix ABij(θ) at Ais ( we did for the case B , but it is same for other indices with i < j), 12    − · · ·   0 (cid:15) 0 0  1 · · ·  (cid:15) 0 0 0  2  d AB (θ)| =  0 0 ... 0 dθ 12 θ=0 . . . . . . . . . · · · 0 0 0 This matrix is regarded as a vector in Rn2. By considering all 1 ≤ i ≤ j ≤ n, these matrices (vectors) form a basis for the tangent space T SO(n). A So, for a given matrix A in the form (3.2), it is easy to compute that, the derivative of f at A is zero. This means nothing but A is a critical point of C f . C After now, we know the coordinate system of SO(n) and the critical points of the the given function f . It is straightforward to compute the Hessian of f C ±C at A. Suppose that A is a critical matrix with diagonal entries A = (cid:15) = 1. ii i Then, we want to compute ∂2 | f (AB (θ)B (ϕ)) . ∂θ∂ϕ C αβ γδ θ=0,ϕ=0 5 ##LTLine## ##LTLine## ##LTLine##",54.47871465749995,961,False,False,0.4260110294117647,0.49812734082397003,0.7037974683544304,0.5205992509363296,0.5984930032292789,534,395,
+nontext,Black_Ink__1p0pct__10.tar_1401.6160.gz_pivots8-arXiv_9_ori,/kaggle/working/oprb_test/nontext/img/Black_Ink__1p0pct__10.tar_1401.6160.gz_pivots8-arXiv_9_ori.jpg,/kaggle/working/oprb_test/nontext/gt/Black_Ink__1p0pct__10.tar_1401.6160.gz_pivots8-arXiv_9_ori.txt,145655,Black_Ink,1p0pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"Proof of Theorem [X.4]. Let us start with an alternative description of the space L(G). Namely, the surface G is homotopy equivalent to a 4-valent graph Γ on n vertices, obtained from G by contracting each ribbon Ei to the corresponding vertex vi (and the rest to its edges); see Fig.[10].
+
+Figure 10. Contracting a ribbon graph to a 4-graph
+
+Then the four half-edges, starting from a vertex vi, correspond to the four vertices of the corresponding ribbon Ei (considered as a rectangle). Finally, these half-edges are joined if the corresponding vertices of the ribbons are joined by a part of the boundary of a vertex in the ribbon graph.
+
+The homotopy equivalence gives us an identification between H1(Γ; F2) and H1(G; F2). Now, for each ribbon Ei the corresponding summand
+
+φG,Ei(γ):=(γ∩|αi|)⋅ei+∑i(γ∩|βi|)⋅fi
+
+in [1] under this identification corresponds to a map
+
+φΓ,i:H1(Γ; F2)→V,
+
+that counts the “crossing” by a cycle γ ∈ H1(Γ; F2) of the associated αi and βi (see Fig.[10] right).
+
+For any i, denote by Xi the set of half-edges of Γ adjacent to the vertex Pi. Let Ri : H1(Γ; F2) → 2N be the restriction map, sending each cycle γ to the set of half-edges, adjacent to Pi, that it includes (in particular, Ri takes values only in subsets of Xi of even cardinality). It is then straightforward to check the following.
+
+Lemma 3.6.
+
+(i) For any γ ∈ H1(Γ; F2), if Ri(γ) consists of zero or four half-edges, one has φΓ,i(γ) = 0. Otherwise, φΓ,i(γ) ∈ {ei, fi, ci + fi}.
+
+(ii) For any γ, γ′ ∈ H1(Γ; F2), one has φΓ,i(γ) = φΓ,i(γ′) ≠ 0 if and only if Ri(γ) and Ri(γ′) consist of two half-edges each, and either coincide, or are complementary in Xi.
+
+Applying Lemma 3.6 we get that dim Ker φΓ = 1, where φΓ = ∑i φΓ,i is the map that corresponds to φG under the identification between H1(G; F2) and H1(Γ; F2). Indeed, if γ ∈ H1(Γ; F2) one has φΓ(γ) = 0, then for any vertex Pi one has φΓ,i(γ) = 0, and hence γ visits any vertex Pi either by zero, or by all the adjacent half-edges. An induction argument (together with the connectedness","10 VICTOR KLEPTSYN AND EVGENY SMIRNOV where a are the elements of the intersection matrix A(c), and the sum a + a ij F ij ji vanishes in , as this matrix is symmetric. 2 (cid:98) Proof of Theorem 3.4. Let us start with an alternative description of the space L(G). Namely, the surface G is homotopy equivalent to a 4-valent graph Γ on n vertices, obtained from G by contracting each ribbon E to the corresponding i vertex v (and the rest to its edges); see Fig. 10. i β i β i E i α α i i P i Figure 10. Contracting a ribbon graph to a 4-graph Then the four half-edges, starting from a vertex v , correspond to the four vertices i of the corresponding ribbon E (considered as a rectangle). Finally, these half-edges i are joined if the corresponding vertices of the ribbons are joined by a p(cid:98)art of the boundary of a vertex in the ribbon graph. F The homotopy equivalence gives us an ide(cid:88)ntiﬁcation between H (G; ) and F 1 2 H (Γ; ). Now, for each ribbon E the corresponding summand 1 2 i ∩ · ∩ · ϕ (γ) := (γ [α ]) e + (γ [β ]) f G,i i i i i i in (1) under this identiﬁcation corresponds to a map F → ϕ : H (Γ; ) V, Γ,i 1 2 ∈ F that counts the “crossing” by a cycle γ H (Γ; ) of the associated α and β (see 1 2 i i Fig. 10, right). For any i, denote by X the set of half-edges of Γ, adjacent to the vertex P . F → i i Let Ri : H1(Γ; 2) 2Xi be the restriction map, sending each cycle γ to the set of half-edges, adjacent to P , that it includes (in particular, R takes values only in i i subsets of X of even cardinality). It is then straightforward to check the following. i Lemma 3.6. ∈ F (i) For any γ H (Γ; ), if R (γ) consists of zero or four half-edges, one 1 2 i ∈ { } has ϕ (γ) = 0. Otherwise, ϕ (γ) e , f , e + f . Γ,i (cid:48) ∈ F Γ,i i i i i (cid:48) (cid:54) (ii) For any γ, γ H (Γ; ), one has ϕ (γ) = ϕ (γ ) = 0 if and only if (cid:48) 1 2 Γ,i Γ,i R (γ) and R (γ ) consist of two half-edges each, and either co(cid:80)incide, or i i are complementary in X . i (cid:98) Applying Lemma 3.6, we get that dim Ker ϕ = 1, where ϕ = ϕ is Γ Γ Fi Γ,i the map that corresponds to ϕ under the identiﬁcation between H (G; ) and F ∈ G F 1 2 H (Γ; ). Indeed, if for γ H (Γ; ) one has ϕ (γ) = 0, then for any vertex P 1 2 1 2 Γ i one has ϕ (γ) = 0, and hence γ visits any vertex P either by zero, or by all the Γ,i i four adjacent half-edges. An induction argument (together with the connectedness ##LTFigure## ##LTFigure## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",27.796113059000618,630,False,False,0.26980982567353406,0.46265938069216755,0.8260869565217391,0.5537340619307832,0.6630316248636859,549,368,
+nontext,Through_Stamp__111.tar_1409.0594.gz_jl-trp-conj_8_ori,/kaggle/working/oprb_test/nontext/img/Through_Stamp__111.tar_1409.0594.gz_jl-trp-conj_8_ori.jpg,/kaggle/working/oprb_test/nontext/gt/Through_Stamp__111.tar_1409.0594.gz_jl-trp-conj_8_ori.txt,145945,Through_Stamp,N/A,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"Crossing number of an alternating knot and canonical genus
+
+9
+
+Figure 7: C(a1, a2, ..., a2k)
+
+n=2k
+
+Figure 8: Half-twists
+
+3 Proof of Theorem 1.4
+
+In this section, we prove Theorem 1.4. For this purpose, we first prove the following:
+
+Lemma 3.1. Let Li be a (2,i)-torus link, the closure of the braid σi in B2 (with parallel orientation) as shown in Fig. 9; and let Lij = Li ∪ Lj be the connected sum of two torus links Li and Lj with i, j ≥ 2 as shown in Fig. 10. Then
+
+maxdegz Pw2(Lij)(v, z) = 2(i + j) - 3 = 2c(Lij) - 3.
+
+Figure 9: A (2,i)-torus link Li
+
+Proof. For any pair i ≥ 1 and j ≥ 2, let Di,j denote the standard diagram of the doubled link W2(Lij) of the connected sum Li ∪ Lj as shown in the left-hand side of Fig. 11 and we consider another diagram D̅i,j of W2(Li,j), which is obtained from Di,j by isotopy deformations as illustrated in the right-hand side of Fig. 11. For our convenience, for each j ≥ 2 we define D0,j to be the standard diagram of the doubled link W2(Lj) of a (2,j)-torus link Lj and then define D0,j = D0,j ∪ O2, the split union of D0,j and the 2-component trivial link O2. Then maxdegz Pw2(Lij)(v, z) =","Crossing number of an alternating knot and canonical genus 9 · · · a1 a3 a2k−1 · · · − − a2 a2k n=2k · · · a1 a3 a2k−1 a2k+1 · · · − − a2 a2k n=2k+1 Figure 7: C(a , a , . . . , a ) 1 2 n · · · · · · ai = ai<0 ai>0 Figure 8: Half-twists 3 Proof of Theorem 1.4 In this section, we prove Theorem 1.4. For this purpose, we ﬁrst prove the following: ∈ Lemma 3.1. Let L be a (2, i)-torus link, the closure of the braid σi B (with i 1 2 parallel orientation) as shown in Fig. 9, and let L = L (cid:93)L be the connected sum ≥ i,j i j of two torus links L and L with i, j 2 as shown in Fig. 10. Then i j − − max deg P (v, z) = 2(i + j) 3 = 2c(L ) 3. z W2(Li,j) i,j ... i-5 Figure 9: A (2, i)-torus link L i ≥ ≥ Proof. For any pair i 1 and j 2, let D denote the standard diagram of the i,j doubled link W (L ) of the connected sum L as shown in the left-hand side of 2 i,j i,j Fig. 11 and we consider another diagram D˜ of W (L ), which is obtained from i,j 2 i,j D by isotopy deformations as illustrated in the right-hand side of Fig. 11. For our i,j ≥ convenience, for each j 2 we deﬁne D to be the standard diagram of the doubled 0,j (cid:113) link W (L ) of a (2, j)-torus link L and then deﬁne D˜ = D O2, the split 2 j j 0,j 0,j union of D and the 2-component trivial link O2. Then max deg P (v, z) = 0,j z W2(Li,j) ##LTFigure## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",27.796113059000618,388,False,False,0.5876460767946577,0.5893719806763285,0.8222222222222222,0.4468599033816425,0.5790297339593113,414,225,
+nontext,Black_Ink__2p0pct__100.tar_1506.08372.gz_aquila_mzhang_22_ori,/kaggle/working/oprb_test/nontext/img/Black_Ink__2p0pct__100.tar_1506.08372.gz_aquila_mzhang_22_ori.jpg,/kaggle/working/oprb_test/nontext/gt/Black_Ink__2p0pct__100.tar_1506.08372.gz_aquila_mzhang_22_ori.txt,145992,Black_Ink,2p0pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"Fig. 5.--- Histograms of the apparent spectral indices (left panel) and de-reddened spectral indices (right panel) of all YSOs (hatched columns) and H2 flow sources (filled black columns) identified in this paper. The dashed lines show the criteria of YSO classification scheme suggested by Lada (1987).
+
+Fig. 6.--- Infrared nebulae associated with outflow sources. The backgrounds are Ks-band images. North is up and east to the left. The outflow sources are located in the center of panels.
+
+23",Fig. 5.— Histograms of the apparent spectral indices (left panel) and de-reddened spectral indices (right panel) of all YSOs (hatched columns) and H ﬂow sources (ﬁlled black columns) identiﬁed in this paper. 2 The dashed lines show the criteria of YSO classiﬁcation scheme suggested by Lada (1987). − Fig. 6.— Infrared nebulae associated with outﬂow sources. The backgrounds are K band images. North s is up and east to the left. The outﬂow sources are located in the center of panels. 23 ##LTFigure## ##LTFigure## ##LTFigure##,50.39841695149971,122,False,False,0.10131332082551595,0.12941176470588237,0.9487179487179487,0.8705882352941177,0.9079754601226994,85,78,
+text,Sim__110.tar_1408.6761.gz_room_temperature_________7_ori,/kaggle/working/oprb_test/text/img/Sim__110.tar_1408.6761.gz_room_temperature_________7_ori.jpg,/kaggle/working/oprb_test/text/gt/Sim__110.tar_1408.6761.gz_room_temperature_________7_ori.txt,146331,Sim,N/A,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"where $M=-L_{i}-L+1\ldots L$. Since $\langle r\rangle=0.31\mathbf{A}\ll R=3.55\mathbf{A}$ then the expansion at $r>R$ can be omitted. The matrix element of the interaction can be represented as
+
+$\langle\Phi_{k\uparrow\downarrow},\Psi_{p}|\hat{V}|\Psi_{0},\Phi_{0\uparrow\downarrow}\rangle=2e^{2}\sum_{L,M}ABC,$
+
+where
+
+$A=\frac{4\pi}{R}\frac{1}{2L+1}\int_{0}^{\infty}f_{+,J,0}^{+}f_{0,0}e^{2\left(\frac{T}{R}\right)^{L}}dr$
+
+$B=\int Y_{l,\tilde{m}}^{+}Y_{0,0}Y_{L,M}^{+}\sin\theta d\theta d\varphi$
+
+$C=\int Y_{l,m^{'}}^{+}Y_{s,m}Y_{L,M}^{+}\sin\theta d\theta d\varphi d\Phi$
+
+Transitions to states $\vec{l}^{\prime}=6$ for a Cooper pair and to states $2p,3p,4d$ for a helium atom when $\uparrow\downarrow$ magnetic quantum numbers change as $m^{\prime}-m=\tilde{m}=0,\pm1$ give the largest contribution to Eq.(32) . $E_{5,m}-E_{6,m^{\prime}}\approx3.6e\mathbf{V}$, $E_{n,0,0}-E_{n,\tilde{I},\tilde{m}}\approx21e\mathbf{V}$. Calculation shows that $v$ is almost independent of $m$:
+
+$v_{\uparrow\downarrow}(m=0\ldots\pm5)\approx-80\mathbf{k}$,
+
+that indicates the correctness and usability of the spherical wave functions instead of the functions (21) to estimate the potential $v$. Moreover the matrix element $\langle\Phi_{k\uparrow\uparrow},\Psi_{p}|\hat{V}|\Psi_{0},\Phi_{0\uparrow\uparrow}\rangle$ does not depend on $m_{2}$. It is easy to show that each matrix element $\langle\Phi_{[l,m,l^{\prime},m^{\prime}]_{\uparrow\downarrow}},\Psi_{p}|\hat{V}|\Psi_{0},\Phi_{[l,m]_{\uparrow\downarrow}}\rangle$ corresponds to the element $\langle\Phi_{[l,m_{2},l^{\prime},m^{\prime}]_{\uparrow\uparrow}},\Psi_{p}|\hat{V}|\Psi_{0},\Phi_{[l,m_{1},m_{2}]_{\uparrow\uparrow}}\rangle$ where $l^{\prime}=l$, $m^{\prime}-m=m^{\prime}-m_{1}$. Then we can find that
+
+$\langle\Phi_{k\uparrow\downarrow},\Psi_{p}|\hat{V}|\Psi_{0},\Phi_{0\uparrow\downarrow}\rangle=\sqrt{2}\langle\Phi_{k\uparrow\uparrow},\Psi_{p}|\hat{V}|\Psi_{0},\Phi_{0\uparrow\uparrow}\rangle$
+
+for the corresponding matrix elements. Hence we have
+
+$v_{\uparrow\downarrow}=2v_{\uparrow\uparrow}$
+
+Thus a fullerene molecule with excess electrons has a lower energy if the electrons are in the paired state (18) than energy if the electrons are in the state according to Hund's rule (19). For each pair the energy gain is $v=-40\mathbf{k}$ - Eq.(20). The reason of the relation (34) consists in the fact that if electrons are in different $\uparrow\downarrow$'s (with $m_{1}\neq m_{2}$ - Eq.(30)) then the probability amplitude is parted into two mutually orthogonal $\uparrow\downarrow$'s with the weights $1/\sqrt{2}$ each. It should be noted that for symmetric combination with $m_{1}\neq m_{2}$ - a plus sign instead of a minus sign in Eq.(30) the result is the same.
+
+To estimate the energy gap $\Delta$ we can use the continuum approximation (15) instead the Habbard hamiltonian (18). The characteristic frequency of intramolecular $H_{g}$ oscillations can be taken as the effective frequency $\omega$. Let the frequency is $\omega/W=0.1$ where $W=0.5e\mathbf{V}$ is the electron bandwidth. The effective coupling constant $g$ must be such that the critical temperature calculated with Eq.(14) is equal to critical temperature $T_{\mathrm{c}}=19.3\mathbf{k}$ of $\mathrm{K}_{0}\mathrm{Ga}_{6}$. Then we see for $v<0$ the gap tends to zero asymptotically with increasing temperature. Thus the critical temperature is equal to infinity, in practice it is limited by the melting point of the substance.","8 − − (cid:104) (cid:105) (cid:28) where M = L, L + 1 . . . L. Since r = 0.31A R = 3.55A then the expansion at r > R can be omitted. The matrix element of the interaction can be represented as (cid:88) (cid:98) (cid:104) | | (cid:105) Φ ↑↓, Ψ V Ψ , Φ ↑↓ = 2e2 ABC, (32) k p 0 0 L,M where (cid:90) (cid:16) (cid:17) ∞ (cid:90) (cid:101) 4π 1 r L A = f+ f r2 dr R 2L + 1 n,l 0,0 R 0 (cid:90) (cid:101) (cid:101) B = Y + Y Y + sin θdθdϕ l,m 0,0 L,M C = Yl+(cid:48),m(cid:48)Y5,mYL,M sin ΘdΘdΦ (cid:101) (cid:48) (cid:101) Transit(cid:101)ions to states l = 6 for a Cooper pair and to states 2p, 3p, 4d for a helium atom when the magnetic (cid:48) − ± − ≈ quantu−m nu(cid:101)m(cid:101)b≈ers change as m m = m = 0, 1 give the largest contribution to Eq.(32) . E5,m E6,m(cid:48) 3.6eV, E0,0,0 En,l,m 21eV. Calculation shows that υ is almost independent of m: ± ≈ − υ↑↓(m = 0 . . . 5) 80K, (33) (cid:98) that indicates the correctness and us(cid:98)ability of the spherical wave functions instead of the function(cid:98)s (21) to estimate (cid:104) | | (cid:105) the potential υ. Moreover the matrix element Φ ↑↑, Ψ V Ψ , Φ ↑↑ does not depend on m . It is easy to show that (cid:104) | | k (cid:105) p 0 0 (cid:104) 2 | | (cid:105) each matrix element Φ (cid:48) (cid:48) ↑↓, Ψ V Ψ , Φ ↑↓ corresponds to the element Φ (cid:48) (cid:48) ↑↑, Ψ V Ψ , Φ ↑↑ (cid:48) (cid:48) (cid:48) − [l,m,(cid:48)l−,m ] p 0 [l,m] [l,m2,l ,m ] p 0 [l,m1,m2] where l = l , m m = m m . Then we can ﬁnd that 1 (cid:98) (cid:98) √ (cid:104) | | (cid:105) (cid:104) | | (cid:105) Φ ↑↓, Ψ V Ψ , Φ ↑↓ = 2 Φ ↑↑, Ψ V Ψ , Φ ↑↑ (34) k p 0 0 k p 0 0 for the corresponding matrix elements. Hence we have υ↑↓ = 2υ↑↑ (35) Thus a fullerene molecule with excess electrons has a lower energy if the electrons are in the paired state (18) than − energy if the electrons are in the state according to Hund’s rule (19). For each pair the energy gain is υ = 40K - (cid:54) √ Eq.(20). The reason of the relation (34) consists in the fact that if electrons are in in diﬀerent states (with m = m 1 2 - Eq.(30)) then the probability amplitude is parted into two mutually orthogonal parts with the weights 1/ 2 each. (cid:54) It should be noted that for symmetric combination with m = m - a plus sign instead of a minus sign in Eq.(30) the 1 2 result is the same. To estimate the energy gap ∆ we can use the continuum approximation (15) instead the Habbard hamiltonian (18). The characteristic frequency of intramolecular H oscillations can be taken as the eﬀective frequency ω. Let g the frequency is ω/W = 0.1 where W = 0.5eV is the electron bandwidth. The eﬀective coupling constant g must be such that the critical temperature calculated with Eq.(14) is equal to critical temperature Tc = 19.3K of K3C60, then we have g = 0.283. The functions ∆(T) calculated with Eqs.(14,15) are shown in Fig.3. We can see for υ < 0 the gap tends to zero asymptotically with increasing temperature. Thus the critical temperature is equal to inﬁnity, in practice it is limited by the melting point of the substance. ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",50.39841695149971,1192,False,False,0.5299035369774919,0.5179153094462541,0.8389830508474576,0.4837133550488599,0.6136363636363635,614,354,
+text,White_Whitener__0p5pct__103.tar_1705.05534.gz_modcone_2_ori,/kaggle/working/oprb_test/text/img/White_Whitener__0p5pct__103.tar_1705.05534.gz_modcone_2_ori.jpg,/kaggle/working/oprb_test/text/gt/White_Whitener__0p5pct__103.tar_1705.05534.gz_modcone_2_ori.txt,146510,White_Whitener,0p5pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"We suppose throughout that $2k \equiv b^+ - b^- \pmod{4}$. Let $\Gamma'_\infty \subset \mathrm{Mp}_2(\mathbb{Z})$ be the stabilizer of the cusp $\infty$. For every half-integer $k > 2$ the Eisenstein series
+
+\begin{equation}
+E_{k,L}(\tau) = \sum_{(g,\sigma)\in \Gamma'_{\infty}\setminus \Lambda \mathrm{Mp}_2(\mathbb{Z})} \sigma(\tau)^{-2k} \cdot \rho_L(g,\sigma)^{-1} \chi_0
+\tag{1}
+\end{equation}
+
+is a vector-valued modular form in $M_{k,L}$. There are two subspaces
+
+\begin{equation}
+S_{k,L} \subset M^0_{k,L} \subset M_{k,L}
+\end{equation}
+
+of the space of modular forms that are relevant in the sequel, namely the subspace of cusp forms $S_{k,L}$ and the intermediate space $M^0_{k,L}$ of forms whose constant term is supported at the trivial element of $D_L$ only. Following [Pc15] we refer to this space as almost cusp forms. Obviously
+
+\begin{equation}
+M^0_{k,L} = S_{k,L} \oplus \langle E_{k,L} \rangle.
+\tag{2}
+\end{equation}
+
+\textbf{Eisenstein series}. The coefficients of the Fourier expansion of the Eisenstein series
+
+\begin{equation}
+E_{k,L}(\tau) = \sum_{\mu \in D_L} \sum_{m \geq 0} e_{k,L}(m,\mu) q^m \chi_\mu
+\tag{3}
+\end{equation}
+
+have been computed explicitly in [BK01]. First, the $e_{k,L}$ are rational numbers and (compare [Brn16 Proposition 2.1] or [BK01 Theorem 4.6])
+
+\begin{equation}
+(-1)^{(2k-b^++b^-)/4} e_{k,L}(m,\mu) \geq 0.
+\tag{4}
+\end{equation}
+
+The constant term of $E_{k,L}$ is given by $\chi_0 \in \mathbb{C}[D_L]$.
+
+We now specialize to the case $k = (b^+ + b^-)/2 = \operatorname{rank}(L)/2$, which is the relevant case for the geometric application. In this case, the coefficients of the Fourier expansion of the Eisenstein series are given by the following formulas (see [BK01 Theorem 4.6]). For a discriminant $D \in \mathbb{Z} \setminus \{0\}$ we define the Dirichlet character $\chi_D = (\frac{D}{a})$ and the divisor sums with character
+
+\begin{equation}
+\sigma_s(a,\chi) = \sum_{d | a} \chi(d) d^s.
+\end{equation}
+
+For $\mu \in D_L$ we let $d_\mu = \min\{b \in \mathbb{Z}_{>0}: b\mu = 0\}$ be the order of $\mu$. For $m \in \mathbb{Z} + Q(\mu)$ we denote by $N^{L}_{m,\mu}(a)$ the mod-$a$ representation number
+
+\begin{equation}
+N^{L}_{m,\mu}(a) = |\{r \in L/aL: Q(r+\mu) \equiv m \pmod{a}\}|.
+\end{equation}
+
+We will frequently drop the superscript $L$ if it is clear from the context. Moreover, we define
+
+\begin{equation}
+w_p = w_p(m,\mu) = 1 + 2 \operatorname{ord}_p(2d_\mu m).
+\end{equation}
+
+The reason for introducing this is that the normalized representative numbers $p^{\nu(1-2k)} N_{m,\mu}(p^\nu)$ are independent of $\nu$ if $\nu \geq w_p$ (see Hilfssatz 13 in [We89]).
+
+Suppose that $b^+ + b^-$ is even. Then, for $\mu \in D_L$ and $m \in \mathbb{Z} + Q(\mu)$ positive, the coefficients are given by
+
+\begin{equation}
+e_{k,L}(m,\mu) = \frac{(2\pi)^k m^{k-1} (-1)^{b^-/2}}{\sqrt{|L/L| |\Gamma(k)|}} \cdot \frac{1}{L(k,\chi_{4D})} \cdot \varepsilon_{m,\mu}
+\tag{5}
+\end{equation}","CONES OF HEEGNER DIVISORS 3 ≡ − − (cid:48) ⊂ Z We suppose throughout that 2k(cid:88) b+ b (mod 4). Let Γ∞ Mp ( ) be the ∞ 2 stabilizer of the cusp . For every half-integer k > 2 the Eisenstein series − · − E (τ) = σ(τ) 2k ρ (g, σ) 1χ (1) k,L L 0 ∈ (cid:48) \ Z (g,σ) Γ∞ Mp ( ) 2 is a vector-valued modular form in M . There are two subspaces k,L ⊂ ⊂ S M0 M k,L k,L k,L of the space of modular forms that are relevant in the sequel, namely the subspace of cusp forms S and the intermediate space M0 of forms whose constant term k,L k,L is supported at the trivial element of D only. Following [Pet15] we refer to this L space as almost cusp forms. Obviously ⊕ (cid:104) (cid:105) M0 = S E . (2) k,L k,L k,L (cid:88) (cid:88) Eisenstein series. The coeﬃcients of the Fourier expansion of the Eisenstein series E (τ) = e (m, µ)qmχ (3) k,L k,L µ ∈ ≥ µ DL m 0 have been computed explicitly in [BK01]. First, the e are rational numbers and k,L (compare [Bru16, Proposition 2.1] or [BK01, Theorem 4.6]) − − − ≥ ( 1)(2k b++b )/4 e (m, µ) 0 . (4) k,L ∈ C The constant term of E is given by χ [D ]. k,L 0 L− We now specialize to the case k = (b+ + b )/2 = rank(L)/2, which is the relevant case for the geometric application. In this case, the coeﬃcients of Fourier (cid:0) (cid:1) expansion of the Eisenstein series are given by the following formulas (see [BK01, ∈ Z \ { } Theorem 4.6]). For a discriminant D (cid:88) 0 we deﬁne the Dirichlet character χ = D and the divisor sums with character D a σ (a, χ) = χ(d)ds . s | d a ∈ { ∈ Z } ∈ Z For µ D we let d = min b : bµ = 0 be the order of µ. For m +Q(µ) L µ >0 we denote by NL (a) the mod-a representation number m,µ |{ ∈ ≡ }| NL (a) = r L/aL : Q(r + µ) m (mod a) . m,µ We will frequently drop the superscript L if it is clear from the context. Moreover, we deﬁne w = w (m, µ) = 1 + 2ord (2d m) . p p p µ The reason for introducing this is that the normalized representation nunbers − ≥ pν(1 2k)N (pν) are independent of ν if ν w (see Hilfssatz 13 in [Sie35]). m,µ − ∈ p ∈ Z Suppose that b+ + b is even. Then, for µ D and m + Q(µ) positive, the L coeﬃcients are given by (cid:112) − − − (2π)kmk 1( 1)b /2 · 1 · ek,L(m, µ) = |L(cid:48)/L|Γ(k) L(k, χ4D) εm,µ (5) ##LTLine## ##LTLine## ##LTLine## ##LTLine##",46.504073363000316,1090,False,False,0.5711751662971175,0.537525354969574,0.6070528967254408,0.48884381338742394,0.5415730337078652,493,397,
+nontext,White_Whitener__2p0pct__105.tar_1507.01954.gz_Spectra_10_ori,/kaggle/working/oprb_test/nontext/img/White_Whitener__2p0pct__105.tar_1507.01954.gz_Spectra_10_ori.jpg,/kaggle/working/oprb_test/nontext/gt/White_Whitener__2p0pct__105.tar_1507.01954.gz_Spectra_10_ori.txt,146572,White_Whitener,2p0pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"THE SPECTRA OF VOLUME AND DETERMINANT DENSITIES OF LINKS
+
+11
+
+FIGURE 4.1. The pretzel tangle Pℓ,m,n has ℓ, m, and n crossings in the respective twist regions.
+
+4. THE SPECTRUM OF VOLUME DENSITIES
+
+We now turn to the proof that the set of volume densities is dense in [0, v3]. In Lemma 4.1, we prove the existence of tangles whose closures form a geometrically minimal sequence of links, i.e., a sequence of links with volume density approaching 0. On the other hand, Lemma 4.2 produces a sequence of tangles whose closures form a geometrically maximal sequence of links.
+
+The idea of the proof of Theorem 4.3 is to combine geometrically maximal tangles with geometrically minimal tangles via Conway sum. Key to the proof is the fact that hyperbolic volume is additive under belted sum (see Lemma 2.5), and that the crossing number of adequate tangles is additive under Conway sum (see Corollary 2.15). The ratio of geometrically maximal to geometrically minimal tangles may then be controlled so that one may find a sequence of links with volume density approaching any number in the interval [0, v3].
+
+Lemma 4.1. There exists a sequence of strongly alternating tangles {Tm}∞m=1 such that
+lim dvol(N(Tm)) = 0
+and N(Tm) is hyperbolic for all m.
+
+Proof. Let Pℓ,m,n be the pretzel tangle shown in Figure 4.1. It is well-known that many pretzel links are hyperbolic. For example, whenever ℓ, m, n ≥ 7, work of Futer, Kalfagianni, and Purcell [Theorem 1.2] implies that N(Pℓ,m,n) is hyperbolic. Moreover, Pℓ,m,n is strongly alternating whenever ℓ ≥ m, and n ≥ 2. Fix ℓ ≥ 7 and n ≥ 7 and let Km = N(Pℓ,m,n). By work of Lackenby, Agol, and Thurston [12], we know that vol(Km) ≤ 10v3(tw(Km) - 1), where tw(Km) is the number of twist it has in a diagram of Km. In particular, tw(Km) = 3 for ρ"" if m so vol(Km) ≤ 20v3. It follows that
+lim dvol(Km) = lim c(Km)
+m→∞ m→∞
+≤ lim 20v3
+m→∞ ℓ + m + n = 0","THE SPECTRA OF VOLUME AND DETERMINANT DENSITIES OF LINKS 11 (cid:96) m n Figure 4.1. The pretzel tangle P has (cid:96), m, and n crossings in the respective twist regions. (cid:96),m,n 4. The Spectrum of Volume Densities We now turn to the proof that the set of volume densities is dense in [0, v ]. In Lemma 4.1, we prove 8 the existence of tangles whose closures form a geometrically minimal sequence of links, i.e. a sequence links with volume density approaching 0. On the other hand, Lemma 4.2 produces a sequence of tangles whose closures form a geometrically maximal sequence of links. The idea of the proof of Theorem 4.3 is to combine geometrically maximal tangles with geometrically minimal tangles via Conway sum. Key to the proof is the fact that hyperbolic volume is additive under belted sum (see Lemma 2.5), and that the crossing number of adequate tangles is additive under Conway sum (see Corollary 2.15). The ratio of geometrically maximal to geometrically minimal tangles may then be controlled so that one may ﬁnd a sequence of links with volume density approaching any number in the interval [0, v ]. 8 { }∞ Lemma 4.1. There exists a sequence of strongly alternating tangles T such that m m=1 lim d (N(T )) = 0 →∞ vol m m and N(T ) is hyperbolic for all m. m Proof. Let P be the pretzel tangle shown in Figure 4.1. It is well-known that many pretzel links (cid:96),m,n ≥ are hyperbolic. For example, whenever (cid:96), m, n 7, work of Futer, Kalfagianni, and Purcell [8, Theorem 1.2] implies that N(P ) is hyperbolic. Moreover, P is strongly alternating whenever (cid:96), m, and ≥ ≥ (cid:96),m,≥n (cid:96),m,n n 2. Fix (cid:96) 7 and n 7 and let K = N(P ). By work of Lackenby, Agol, and D. Thurston ≤ m − (cid:96),m,n [12], we know that vol(K ) 10v (tw(K ) 1), where tw(K ) is the number of twist regions in a m 3 m m ≤ diagram of K . In particular, tw(K ) = 3 for all values of m so vol(K ) 20v . It follows that m m m 3 vol(K ) ≤ 20v lim d (K ) = lim m lim 3 = 0 m→∞ vol m m→∞ c(Km) m→∞ (cid:96) + m + n (cid:3) ##LTFigure## ##LTLine## ##LTLine##",46.504073363000316,578,False,False,0.16312741312741313,0.2683544303797468,0.9002932551319648,0.7772151898734178,0.8342391304347827,395,341,
