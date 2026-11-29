@@ -5023,3 +5023,899 @@ $\sum_{i=1}^{m}\int_{\Omega}\Psi_{0,\ell}(U^{i}(t_{2}))\leq\int_{\Omega}\bigg{(}
 $\begin{aligned}&\sum_{i=1}^{m}\int_{\Omega}\Psi_{\epsilon,\ell}(U^{i}(t_{2}))+\delta\sum_{i=1}^{m}\int_{t_{1}}^{t_{2}}\int_{\Omega}\left|\nabla U^{i}\right|^{2}+\delta_{0}\sum_{i=1}^{m}\int_{t_{1}}^{t_{2}}\int_{\Omega}\left|\nabla\rho_{\eta}\star U^{i}\right|^{2}\\&\quad\leq\liminf_{(\Delta t,\epsilon)\rightarrow(0,0)}\sum_{i=1}^{m}\int_{\Omega}\Psi_{\epsilon,\ell}(u^{i,n_{2}+1})+\liminf_{(\Delta t,\epsilon)\rightarrow(0,0)}\cdots+\sum_{i=1}^{m}\sum_{k=0}^{n_{2}}\int_{\Omega}\left|\nabla u^{i,k+1}\right|^{2}\\&\quad+\liminf_{(\Delta t,\epsilon)\rightarrow(0,0)}\delta_{0}\Delta t\sum_{i=1}^{m}\sum_{k=0}^{n_{2}}\int_{\Omega}\left|\nabla\rho_{\eta}\star u^{i,k+1}\right|^{2}\\&\quad\leq\sum_{i=1}^{m}\int_{\Omega}\Psi_{\epsilon,\ell}(u_{0}^{i})\leq\sum_{i=1}^{m}\int_{\Omega}\Psi_{0,\ell}(u_{0}^{i}),\end{aligned}$
 
 which is estimate (3.17).","21 we get for t < t (cid:90) (cid:90) 1 2 (cid:90) (cid:90) (cid:90) (cid:90) (cid:90) (cid:12) (cid:12) (cid:12) (cid:12) (cid:12) (cid:12) (cid:88) (cid:12) (cid:12) (cid:12) (cid:12) (cid:12) (cid:12) t2 ∇Ui 2 ≤ t2 ∇Ui 2 ≤ lim inf tn2+1 ∇Ui,∆t 2 = lim inf ∆t n2 |∇ui,k+1|2, → → t1 Ω 0 Ω (∆t,(cid:15)) (0,0) 0 Ω (∆t,(cid:15)) (0,0) k=0 Ω (3.22) and (cid:90) (cid:90) (cid:90) (cid:90) (cid:90) (cid:12) (cid:12) (cid:12) (cid:12) (cid:88) (cid:12) (cid:12) (cid:12) (cid:12) t2 ∇ ≤ t2 ∇ ≤ n2 |∇ | ρ (cid:63) Ui 2 ρ (cid:63) Ui 2 lim inf ∆t ρ (cid:63) ui,k+1 2. (3.23) η η → η t1 Ω 0 Ω (∆t,(cid:15)) (0,0) k=0 Ω → ∈ Moreover, since we have Ui,∆t Ui in L2(0, T ; L2(Ω)), we get that for a.e. t (0, T ) (up to a · → · · → subsequence) Ui,∆t(t, ) Ui(t, ) in L2(Ω). For such t we have (up to a subsequence) Ui,∆t(t, ) · ∈ Ui(t, ) for a.e. in Ω. Moreover, by applying Lemma 5.2 we get that for a.e. t (0, T ) ≤ Ψ (Ui(t)) lim inf Ψ (Ui,∆t(t)). (3.24) 0,(cid:96) → (cid:15),(cid:96) (∆t,(cid:15)) (0,0) Integrating over Ω then applying Fatou’s Lemma we get for a.e. t < t (cid:90) (cid:90) 1 2 (cid:90) (cid:88) (cid:88) (cid:88) m ≤ m ≤ m Ψ (Ui(t )) lim inf Ψ (Ui,∆t(t )) lim inf Ψ (ui,n2+1). (3.25) 0,(cid:96) 2 → (cid:15),(cid:96) 2 → (cid:15),(cid:96) Ω Ω (∆t,(cid:15)) (0,0) (∆t,(cid:15)) (0,0) Ω i=1 i=1 i=1 ∈ (3.22),(3.23) and (3.25) with the entropy estimate (3.11) give us that for a.e. t < t (0, T ) (cid:90) (cid:90) (cid:90) (cid:90) (cid:90) 1 2 (cid:88) (cid:88) (cid:12) (cid:12) (cid:88) (cid:12) (cid:12) (cid:12) (cid:12) (cid:12) (cid:12) m Ψ (cid:88)(Ui(cid:90)(t )) + δ m t2 ∇Ui 2 + δ (cid:88)m (cid:88)t2(cid:90) ∇ρ (cid:63) Ui 2 (cid:15),(cid:96) 2 0 η i=1 Ω i=1 t1 Ω i=1 t1 Ω ≤ m m n2 |∇ | (cid:90) lim inf Ψ(cid:88)((cid:88)ui,n2+1) + lim inf δ∆t ui,k+1 2 → (cid:15),(cid:96) → (∆t,(cid:15)) (0,0) Ω (∆t,(cid:15)) (0,0) Ω i=1 i=1 k=0 m n2 |∇ | (cid:90) (cid:90) +(cid:88) lim inf δ ∆t (cid:88) ρ (cid:63) ui,k+1 2 → 0 η (∆t,(cid:15)) (0,0) Ω i=1 k=0 ≤ m ≤ m Ψ (ui ) Ψ (ui ), (cid:15),(cid:96) 0 0,(cid:96) 0 Ω Ω i=1 i=1 which is estimate (3.17).",47.51359535500001,1158,False,False,0.9200581395348837,0.836272040302267,0.5689655172413793,0.16624685138539042,0.2573099415204678,397,116,
+nontext,Through_Stamp__110.tar_1705.08462.gz_ckaa_preprint_6_ori,/kaggle/working/oprb_test/nontext/img/Through_Stamp__110.tar_1705.08462.gz_ckaa_preprint_6_ori.jpg,/kaggle/working/oprb_test/nontext/gt/Through_Stamp__110.tar_1705.08462.gz_ckaa_preprint_6_ori.txt,120049,Through_Stamp,N/A,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"Figure 2: The effect of varying ν and α on the potential function V for R > 0. The curves V (a) and ∂V/∂R (b) for ν = 0.5 and different values of α. In panel (a) the deeper well corresponds to the stable limit cycle and the peak to the unstable limit cycle; note the asymptote at R = 0 for α > 0. Each extrema in panel (a) corresponds to ∂V/∂R = 0 in panel (b). The saddle node bifurcation curve is shown in the (ν, α)-plane with cusp point marked + in panel (c). The parameter points marked as coloured dots in (c) for ν = 0.5 correspond to the curves in panels (a) and (b); see also the legend. The line ν = 2α is also marked and for ν < 1 this is very close to the bifurcation curve. For ν > 2α there is a well of V near the origin and ∂V/∂R = 0 for three values of R > 0, for ν < 2α there is no well near the origin and ∂V/∂R = 0 only once in R > 0.","(a)0.3 (b)0.6 V 0 ∂V 0 ∂R -0.3 -0.6 0 R0 R0 2 0 R0 R0 2 c R max c R max (c) 1 α = 0 √ 4 3 α = 0.1 9 α α = 0.2 α = 0.3 0 Legend for (a) and (b) 0 0.5 ν 4 2 3 Figure 2: The eﬀect of varying ν and α on the potential function V for R > 0. The curves V (a) and ∂V (b) for ν = 0.5 and diﬀerent values of α. In panel (a) the deeper well corresponds to the ∂R stable limit cycle and the peak to the unstable limit cycle; note the asymptote at R = 0 for α > 0. Each extrema in panel (a) corresponds to ∂V = 0 in panel (b). The saddle node bifurcation curve ∂R is shown in the (ν, α)-plane with cusp point marked + in panel (c). The parameter points marked as coloured dots in (c) for ν = 0.5 correspond to the curves in panels (a) and (b); see also the legend. The line ν = 2α is also marked and for ν < 1 this is very close to the bifurcation curve. For ν > 2α there are is a well of V near the origin and ∂V = 0 for three values of R > 0, for ν < 2α ∂R there is no well near the origin and ∂V = 0 only once in R > 0. ∂R 7 ##LTFigure## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",31.70671772799983,269,False,False,0.5391884380211228,0.421875,0.9788359788359788,0.578125,0.7269155206286837,320,189,
+text,Sim__110.tar_1507.04725.gz_ramanujan_arxiv_v5_11_ori,/kaggle/working/oprb_test/text/img/Sim__110.tar_1507.04725.gz_ramanujan_arxiv_v5_11_ori.jpg,/kaggle/working/oprb_test/text/gt/Sim__110.tar_1507.04725.gz_ramanujan_arxiv_v5_11_ori.txt,120110,Sim,N/A,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"allows one to replace $\sum_{x}|f_i(x)|^2$ by 1 for each $i$, we deduce that
+
+$\max_x\Big\|\frac{P^t(x,\cdot)}{\pi}-1\Big\|_{L^2(\pi)}^2\geq \frac{1}{n}\sum_x\Big\|\frac{P^t(x,\cdot)}{\pi}-1\Big\|_{L^2(\pi)}^2\geq c_{\varepsilon,d}n\Big(\frac{2\sqrt{d-1}-\varepsilon}{d}\Big)^{2t}.$
+
+Consequently,
+
+$t_{\mathrm{MX}}^{(L^2)}(\delta)\geq\frac{\log(n/\delta)}{2\log\big(\frac{d}{4\sqrt{d-1-\varepsilon}}\big)}-O(1).$
+
+The proof now follows from (2.7) as we may choose $\varepsilon(d),\eta(d)>0$ so that the right-hand of (2.9) would be at least $(1+\eta-o(1))\frac{d}{d-2}\log_{d-1}n,$ as needed.
+
+For the general case of $p\in[1,\infty]$, we need the following simple claims.
+
+Claim 2.4. Let G be a d-regular graph on n vertices, and let T_d be the infinite d-regular tree rooted at ξ. For every 1 ≤ p < ∞, SRW on G satisfies
+
+$\|P^t(x,\cdot)/\pi-1\|_{L^p(\pi)}\geq n^{(p-1)/p}\|Q^t(\xi,\cdot)\|_p-1$
+
+for all x,t, where P and Q are the transition kernels of SRW on G and T_d.
+
+Proof. By the triangle inequality w.r.t. $\|\cdot\|_{L^p(\pi)},$
+
+$\|P^t(x,\cdot)/\pi-1\|_{L^p(\pi)}\geq n^{(p-1)/p}\|P^t(x,\cdot)\|_p-1.$
+
+Since $I(\phi,y)=\sum_{\eta\in\phi^{-1}(y)}Q^t(\xi,\eta)$ for every cover map $\phi:V(T_d)\to V(G)$ with $\phi(\xi)=x$, using the fact $(\sum_{i=1}^ka_i)^p\geq\sum_{i=1}^ka_i^p$ for every $a_1,\ldots,a_k>0$ and p ≥ 1 gives
+
+$(P^t(x,y))^p\geq\sum_{\eta\in\phi^{-1}(y)}(Q^t(\xi,\eta))^p.$
+
+Summing over all y gives $\|P^t(x,\cdot)\|_p\geq\|Q^t(\xi,\cdot)\|_p$, as required.
+
+Claim 2.5. Fix d ≥ 3 and let T_d be the infinite d-regular tree rooted at ξ. There exist constants c1(d),c2(d) > 0 such that, for all k and t,
+
+$c_1(d)\leq\frac{\mathbb{P}_{\xi}(|X_t|=k)}{\frac{1}{t+1}\mathbb{P}\left(Z_t=\frac{kt}{2}\right)}\leq c_2(d)$
+
+where |X_t| is the distance of X_t from its origin ξ, and Z_t ~ Bin(t, d−1/d).","(cid:80) 12 E. LUBETZKY AND Y. PERES (cid:13) (cid:13) | (cid:88)| (cid:13) (cid:13) (cid:16) (cid:17) allow(cid:13)(cid:13)s one to repl(cid:13)(cid:13)ace x fi(x) 2(cid:13)(cid:13)by 1 for eac(cid:13)(cid:13)h i), we deduce √that · · − − P t(x, ) − 2 ≥ 1 P t(x, ) − 2 ≥ 2 d 1 ε 2t max 1 1 c n . ε,d x π L2(π) n π L2(π) d x Consequently, (cid:0) (cid:1) ≥ log(n/δ) − t(mLix2)(δ) 2 log √ −d − O(1) . (2.9) 2 d 1 ε The proof now follows from (2.7) as we may choose ε(d), η(d) > 0 so − that the right-hand of (2.9) would be at least (1 + η o(1)) −d log − n, as d 2 d 1 needed. ∈ ∞ For the general case of p [1, ], we need the following simple claims. T Claim 2.4. Let G be a d-regular graph on n vertices, and let be the ≤ ∞ d inﬁnite d-regular tree rooted at ξ. For every 1 p < , SRW on G satisﬁes (cid:107) · − (cid:107) ≥ − (cid:107) · (cid:107) − P t(x, )/π 1 n(p 1)/p Qt(ξ, ) 1 Lp(π) p T for all x, t, where P and Q are the transition kernels of SRW on G and . d (cid:107) · (cid:107) Proof. By the triangle inequality w.r.t. , Lp(π) (cid:80) (cid:107) · − (cid:107) ≥ − (cid:107) · (cid:107) − P t(x, )/π 1 n(p 1)/p P t(x, ) 1 . L(cid:80)p(π) (cid:80) p T → Since P t(x, y) = ∈ − Qt(ξ, η) for every cover map φ : V ( ) V (G) η φ 1(y) d with φ(ξ) = x, using(cid:0)the fact (cid:1)( k a(cid:88))p ≥(cid:0) k ap(cid:1)for every a , . . . , a > 0 ≥ i=1 i i=1 i 1 k and p 1 gives ≥ P t(x, y) p Qt(ξ, η) p . ∈ − η φ 1(y) (cid:107) · (cid:107) ≥ (cid:107) · (cid:107) (cid:4) Summing over all y gives P t(x, ) Qt(ξ, ) , as required. p p ≥ T Claim 2.5. Fix d 3 and let be the inﬁnite d-regular tree rooted at ξ. d There exist constants c (d), c (d) >(cid:0)0 such th(cid:1)at, for all k and t, 1 2 P |X | ≤ ( = k) ≤ ξ t c1(d) k+1P Z = k+t c2(d) t t 2 |X | X ∼ − where is the distance of from its origin ξ, and Z Bin(t, d 1). t t t d ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",31.70671772799983,808,False,False,0.6160081053698075,0.6872146118721462,0.7731958762886598,0.3424657534246575,0.47468354430379744,438,194,
+nontext,Black_Ink__0p5pct__1.tar_1401.0440.gz_P._Petrov_D._Gogova_8_ori,/kaggle/working/oprb_test/nontext/img/Black_Ink__0p5pct__1.tar_1401.0440.gz_P._Petrov_D._Gogova_8_ori.jpg,/kaggle/working/oprb_test/nontext/gt/Black_Ink__0p5pct__1.tar_1401.0440.gz_P._Petrov_D._Gogova_8_ori.txt,120361,Black_Ink,0p5pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"Table 1: The values of λ and ξ used in the definition of g(θ;λ,ξ).
+
+| R | λ | ξ |
+|---|---|---|
+| 4.7 × 10² | 3.60 | -3.54 |
+| 1.4 × 10³ | 4.27 | -3.96 |
+| 4.1 × 10³ | 5.61 | -6.12 |
+| 1.2 × 10⁴ | 6.69 | -6.29 |
+| 3.6 × 10⁴ | 7.99 | -9.12 |
+| 1.0 × 10⁵ | 9.81 | -14.37 |
+
+Figure 2: Approximation of w simultaneously by w̃₁ and w̃₂ (a) and by w̃₁ (b) for different values of R.
+
+Figure 3: Approximation of w by w̃₁ for higher values of R (left) and by w̃₂ for smaller R (right).
+
+(right). These observations are clear evidences that the scaling behavior of the epitaxial model under consideration is described in asymptotic limit by
+
+w(R,θ) ∼ θ¹/₂,
+
+that is, for θ → ∞ it coincides with the model of random deposition. Further-","R λ ξ 4.7 × 102 3.60 -3.54 1.4 × 103 4.27 -3.96 4.1 × 103 5.61 -6.12 1.2 × 104 6.69 -6.29 3.6 × 104 7.99 -9.12 1.0 × 105 9.81 -14.37 Table 1: The values of λ and ξ used in the deﬁnition of g(θ; λ, ξ). 116600 250 w (θ), R = 3.6×104 ww ((θθ)),, RR == 33..66××110044 w (θ), R = 1.0×105 114400 ww ((θθ)),, RR == 11..00××110055 w˜1(θ) ww ((θθ)),, RR == 33..11××110055 ˜w2 200 w˜2(θ) 112200 ww˜˜11((θθ)) ˜wand1 150 wand˜wwand˜w11 1188000000 w, RR SR 100 MSMS 6600 M RR R 4400 50 2200 0 00 0 5000 10000 15000 20000 25000 30000 35000 00 22000000 44000000 66000000 88000000 1100000000 1122000000 θ [ML] θθ [[MMLL]] Figure 2: Approximation of w simultaneously by w˜ and w˜ (a) and by w˜ 1 2 1 (b) for diﬀerent values of R. 1144 ww ((θθ)),, RR == 99..11××110055 ww ((θθ)),, RR == 44..11××110033 ww ((θθ)),, RR == 22..77××110066 ww ((θθ)),, RR == 11..22××110044 1122 ww ((θθ)),, RR == 77..99××110066 220000 ww ((θθ)),, RR == 33..66××110044 ww˜˜11((θθ)) ww˜˜22((θθ)) ˜w˜w11 1100 ˜w˜w22 dd dd 115500 nn nn aa 88 aa ww ww SRSR 66 SRSR 110000 MM MM RR 44 RR 5500 22 00 00 00 22000000 44000000 66000000 88000000 1100000000 00 55000000 1100000000 1155000000 2200000000 2255000000 θθ [[MMLL]] θθ [[MMLL]] Figure 3: Approximation of w by w˜ for higher values of R (left) and by w˜ 1 2 for smaller R (right). (right). These observations are clear evidences that the scaling behavior of the epitaxial model under consideration is described in asymptotic limit by w(R, θ) ∼ θ1/2, (12) that is, for θ → ∞ it coincides with the model of random deposition. Further- 9 ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",27.892943896000133,313,False,False,0.7551355792933443,0.7684210526315789,0.7692307692307693,0.3157894736842105,0.4477611940298507,380,156,
+text,Sim__110.tar_1606.03635.gz_dftalgs-revised-stripped_23_ori,/kaggle/working/oprb_test/text/img/Sim__110.tar_1606.03635.gz_dftalgs-revised-stripped_23_ori.jpg,/kaggle/working/oprb_test/text/gt/Sim__110.tar_1606.03635.gz_dftalgs-revised-stripped_23_ori.txt,120368,Sim,N/A,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"So consider forming the number (b1, b2, . . . , bk) by starting with A0 and adding in the numbers Ajbj one at a time. Let Si denote the sum ∑j=0Ajbj, so S0 = A0 and Ss = f(bk1, . . . , bk). We check that for any i, we have
+
+(6.1)
+
+vb(Si) ≤ ∑j=0(|logb Aj| + 1) - 1.
+
+Before proceeding further, we observe that if for some i we have vb(Ai+1bj+i) > vb(Si), then by assumption, for all j > i, vb(Ajbj) ≥ vb(Ai+1bj+i) > vb(Si). Now in general, if vb(n) < vb(m), then vb(n + m) = vb(n). So we can see by induction that for all j ≥ i, vb(Sj) = vb(Si): This is true for j = i, and if it is true for j, then vb(Sj) = vb(Si) < vb(Ajbj) and so vb(Sj+1) = vb(Sj).
+
+So let h be the smallest i such that vb(Ai+1bj+i) > vb(Si). (If no such i exists, take h = s.) Then we first prove that Equation (6.1) holds for i ≤ h.
+
+In the case that i ≤ h, we will in fact prove the stronger statement that
+
+[logb Si] ≤ ∑j=0(|logb Aj| + 1) - 1;
+
+this is stronger as in general it is true that vb(n) ≤ [logb n]. For i = 0 this is immediate. So suppose that this is true for i and we want to check it for i + 1, with i + 1 ≤ h. Since i + 1 ≤ h, we have that vb(Ai+1bj+i) ≤ vb(Si). From this we can conclude the inequality
+
+[logb(Ai+1bj+i)] = ℓi+1 + [logb Ai+1]
+
+≤ vb(Ai+1bj+i) + [logb Ai+1] ≤ vb(Si) + [logb Ai+1].
+
+Now, we also know that
+
+[logb Si+1] ≤ max{[logb Si], [logb(Ai+1bj+i)]} + 1.
+
+And we can observe using above that
+
+[logb(Ai+1bj+i)] + 1 ≤ [logb Si] + [logb Ai+1] + 1 ≤ ∑j=0(|logb Aj| + 1) - 1.
+
+We also know that
+
+[logb Si] + 1 ≤ ∑j=0(|logb Aj| + 1) ≤ ∑j=0(|logb Aj| + 1) - 1,
+
+as [logb Ai+1] + 1 ≥ 1. So we can conclude using Equation (6.2) that
+
+[logb Si+1] ≤ ∑j=0(|logb Aj| + 1) - 1,
+
+as desired.","24 HARRY ALTMAN (cid:80) So consider forming the number f(bk1, . . . , bkr) by starting with A0 and adding in the numbers Aib(cid:96)i one at a time. Let Si denote the sum ij=0 Ajb(cid:96)j, so S0 = A0 and Ss = f(bk1, . . . , bkr). We check(cid:88)that for any i, we have ≤ i (cid:98) (cid:99) − (6.1) v (S ) ( log A + 1) 1. b i b j j=0 Before proceeding further, we observe that if for s≥ome i we have vb(Ai+1b(cid:96)i+1) > vb(Si), then by assumption, for all j > i, vb(Ajb(cid:96)j) vb(Ai+1b(cid:96)i+1) > vb(Si). Now in general, if v (n) < v (m), then v (n + m) = v (n). So we can see by induction ≥b b b b that for all j i, v (S ) = v (S ): This is true for j = i, and if it is true for j, then b j b i vb(Sj) = vb(Si) < vb(Ajb(cid:96)j) and so vb(Sj+1) = vb(Si). So let h be the smallest i such that vb(Ai+1b(cid:96)i+1) > vb(Si). (I≤f no such i exists, take h = s.) Then we ﬁrst prove that Equation (6.1) holds for i h. ≤ (cid:88) In the case that i h, we will in fact prove the stronger statement that (cid:98) (cid:99) ≤ i (cid:98) (cid:99) − log S ( log A + 1) 1; b i b j j=0 ≤ (cid:98) (cid:99) this is stronger as in general it is true that v (n) log n . For i = 0 this is b b immediate. So suppose that this is true for i and we want to check it for i+1, with ≤ ≤ ≤ i + 1 h. Since i + 1 h, we have that vb(Ai+1b(cid:96)i+1) vb(Si). From this we can conclude the inequality (cid:98) (cid:99) (cid:98) (cid:99) log (A b(cid:96)i+1) = (cid:96) + log A b i+1 i+1 b i+1 ≤ (cid:98) (cid:99) ≤ (cid:98) (cid:99) v (A b(cid:96)i+1) + log A v (S ) + log A . b i+1 b i+1 b i b i+1 Now, we also know that (cid:98) (cid:99) ≤ {(cid:98) (cid:99) (cid:98) (cid:99)} (6.2) log S max log S , log (A b(cid:96)i+1) + 1. b i+1 b i b i+1 (cid:88) And we can observe using above that (cid:98) (cid:99) ≤ (cid:98) (cid:99) (cid:98) (cid:99) ≤ i+1 (cid:98) (cid:99) − log (A b(cid:96)i+1) + 1 log S + log A + 1 ( log A + 1) 1. b i+1 b i b i+1 b j j=0 (cid:88) (cid:88) We also know that (cid:98) (cid:99) ≤ i (cid:98) (cid:99) ≤ i+1 (cid:98) (cid:99) − log S + 1 ( log A + 1) ( log A + 1) 1, b i b j b j j=0 j=0 (cid:98) (cid:99) ≥ (cid:88) as log A + 1 1. So we can conclude using Equation (6.2) that b i+1 (cid:98) (cid:99) ≤ i+1 (cid:98) (cid:99) − log S ( log A + 1) 1, b i+1 b j j=0 as desired.",27.892943896000133,684,False,False,0.39650655021834064,0.4931506849315068,0.7890410958904109,0.5636007827788649,0.6575342465753424,511,365,
+nontext,White_Burnt__1p0pct__102.tar_1408.2958.gz_Amor_Rumelo_rev_2_17_ori,/kaggle/working/oprb_test/nontext/img/White_Burnt__1p0pct__102.tar_1408.2958.gz_Amor_Rumelo_rev_2_17_ori.jpg,/kaggle/working/oprb_test/nontext/gt/White_Burnt__1p0pct__102.tar_1408.2958.gz_Amor_Rumelo_rev_2_17_ori.txt,120399,White_Burnt,1p0pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!,"FIG. 4. Precise contour-mapping of the red blood cell membrane. Fringes in red blood cell ghosts (a) and intact red blood cells (b, d, e) from multiplanar excitation of ﬂuorescence at the standing- wave antinodes. The cells were stained with the membrane-speciﬁc dyes DiI (a and b), DiO (d) or DiI(5) (e), and mounted on top of a mirror using 4 % BSA in PBS (n=1.34) to match the average refractive index of the membrane. Using an excitation wavelength of 488 nm for DiO, the axial resolution from the full width at half maximum of the high-intensity excitation light at the ≈ antinodes is λ/4n 90 nm. Control specimens of red blood cell ghosts (c) and intact red blood cells (f ) mounted on ordinary non-reﬂective glass microscope slides emit ﬂuorescence only at the outline of the cell. Scale bar=5 µm. 18 ##LTFigure##",41.20834736049983,128,False,True,1.0,1.0,0.0,0.0,0.0,143,1,
+text,White_Burnt__0p5pct__101.tar_1408.1804.gz_ttsliverv6_3_ori,/kaggle/working/oprb_test/text/img/White_Burnt__0p5pct__101.tar_1408.1804.gz_ttsliverv6_3_ori.jpg,/kaggle/working/oprb_test/text/gt/White_Burnt__0p5pct__101.tar_1408.1804.gz_ttsliverv6_3_ori.txt,120443,White_Burnt,0p5pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"U = 1 + λcB, U^(-1) = 1 - (λ / (1 + λ))cB.
+
+The deformed generator for this solution is found to be
+
+K' = K + λ(cKB + BKc).
+
+It is not difficult to see that an n-th power of K' becomes
+
+K'^n = (1 + λ)^(n-1) {K^n + λ(BK^n c + cK^n B)}.
+
+Therefore, a function of K' defined by a power series also satisfies
+
+f(K') = (1 + λ)^{-1} {f(K_λ) + λ(Bf(K_λ)c + cf(K_λ)B)}
+
+where K_λ = (1 + λ)K. The formulas (3.11) and (3.12) can also be explained by a gauge transformation U since it acts on K, B and c in very simple manner,
+
+UKU^(-1) = (1 + λ)c, UCU^(-1) = (1 + λ)c, UBU^(-1) = (B / (1 + λ))
+
+In order to evaluate the gauge invariant overlap, we apply (3.13) to the last term of (2.6) to obtain
+
+Tr [V(1 + K')c] = Tr [UV(1 + K_λ)^(-1)cUU^(-1)]
+
+= (1 + λ)^(-1)Tr [U^(-1)VU(1 + K_λ)^(-1)c],
+
+where K_λ = (1 + λ)K. The quantity U^(-1)VU = U^(-1)c(i∞)c(-i∞)V_XU can be calculated by using [cB, c(i∞)c(-i∞)] = cc(-i∞) - cc(+∞):
+
+U^(-1)VU = V - (λ / (1 + λ))c(c(-i∞) - c(i∞))V_X.
+
+The second term of (3.16) does not contribute to the trace (3.15) because of it collides with another c in the trace. Therefore the trace reduces to
+
+(1 + λ)^(-1)Tr [(1 + K_λ)^(-1)c] = Tr [(1 + K)c].
+
+Here the (1 + λ)^(-1) factor in front of the trace and the λ dependence of K_λ in the left hand side of (3.17) are absorbed into scaling of the correlation function on the cylinder. The obtained trace is just the gauge invariant observable for the Erler-Schnabl solution. This cancels first term of (2.6), and then the gauge invariant trace |Ψ⟩ vanishes as expected.","− − λ U = 1 + λcB, U 1 = 1 cB. (3.9) 1 + λ The deformed generator for this solution is found to be (cid:48) K = K + λ(cKB + BKc). (3.10) (cid:48) It is not diﬃcult to see that a n-th power of K becomes (cid:48) − { } K n = (1 + λ)n 1 Kn + λ(BKnc + cKnB) . (3.11) (cid:48) Therefore, a function of K deﬁned by a power series also satisﬁes (cid:48) 1 { } f(K ) = f(K ) + λ(Bf(K )c + cf(K )B) (3.12) λ λ λ 1 + λ where K = (1 + λ)K. The formulas (3.11) and (3.12) can also be explained by a gauge λ transformation U since it acts on K, B and c in very simple manner, (cid:48) − K − − B UKU 1 = , UcU 1 = (1 + λ)c, UBU 1 = . (3.13) 1 + λ 1 + λ In order to evaluate the gauge invariant overlap, we apply (3.13) to the last term of (2.6) to obtain (cid:20) (cid:21) (cid:20) (cid:21) 1 1(cid:20) − − (cid:21) Tr V (cid:48) c = Tr V U U 1cUU 1 (3.14) 1 + K 1 + K λ − − 1 = (1 + λ) 1Tr U 1V U c , (3.15) 1 + K λ − − ∞ − ∞ where K = (1 + λ)K. The quantity U 1V U = U 1c(i )c( i )V U can be calculated λ ∞ − ∞ − ∞ − ∞ X by using [cB, c(i )c( i )] = cc( i ) cc(+ ): − − λ − ∞ − ∞ U 1V U = V c(c( i ) c(i ))V . (3.16) X 1 + λ The second term of (3.16) does not contribute to the trace (3.15) because of it collides with (cid:20) (cid:21) (cid:20) (cid:21) another c in the trace. Therefore the trace reduces to − 1 1 (1 + λ) 1Tr c = Tr c . (3.17) 1 + K 1 + K λ − Here the (1 + λ) 1 factor in front of the trace and the λ dependence of K in the left hand λ side of (3.17) are absorbed into scaling of the correlation function on the cylinder. The obtained trace is just the gauge invariant observable for the Erler-Schnabl solution. This cancels ﬁrst term of (2.6), and then the gauge invariant observable Tr [Ψ] vanishes as expected. V 4 ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",41.20834736049983,582,False,False,0.33007069059271343,0.47674418604651164,0.7878787878787878,0.5441860465116279,0.6437414030261348,430,297,
+text,Through_Stamp__111.tar_1507.05185.gz_sparse-learning-arxiv_10_ori,/kaggle/working/oprb_test/text/img/Through_Stamp__111.tar_1507.05185.gz_sparse-learning-arxiv_10_ori.jpg,/kaggle/working/oprb_test/text/gt/Through_Stamp__111.tar_1507.05185.gz_sparse-learning-arxiv_10_ori.txt,120240,Through_Stamp,N/A,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"and
+
+\[
+\mathbf{w}_* = \arg \min_{\mathbf{w} \in \mathbb{R}^n} \frac{1}{2n} \|X\mathbf{w} - \mathbf{y}\|_2^2 + \frac{\lambda}{2} \|\mathbf{w}\|_2^2 + \tau \|\mathbf{w}\|_1
+\]
+
+By optimality of $\tilde{\mathbf{w}}_*$ and the strong convexity of $F(\mathbf{w})$, for any $g \in \partial \|\mathbf{w}_*\|_1$ we have
+
+\begin{equation}
+0 \geq F(\tilde{\mathbf{w}}_*) - F(\mathbf{w}_*) \geq (\tilde{\mathbf{w}}_* - \mathbf{w}_*)^\top \left( \frac{1}{n} \tilde{X}^\top \tilde{X} \mathbf{w}_* - \frac{1}{n} \tilde{X}^\top \tilde{\mathbf{y}} + \lambda \mathbf{w}_* \right) + (\tau + \sigma)(\tilde{\mathbf{w}}_* - \mathbf{w}_*)^\top g
+\end{equation}
+
+\begin{equation}
++ \frac{\lambda}{2} \|\tilde{\mathbf{w}}_* - \mathbf{w}_*\|_2^2
+\tag{10}
+\end{equation}
+
+By the optimality condition of $\mathbf{w}_*$, there exists $h \in \partial \|\mathbf{w}_*\|_1$ such that
+
+\begin{equation}
+\frac{1}{n} X^\top X \mathbf{w}_* - \frac{1}{n} X^\top \mathbf{y} + \lambda \mathbf{w}_* + \tau h = 0
+\tag{11}
+\end{equation}
+
+By utilizing the above equation in (10), we have
+
+\begin{equation}
+0 \geq (\tilde{\mathbf{w}}_* - \mathbf{w}_*)^\top \mathbf{q} + (\tilde{\mathbf{w}}_* - \mathbf{w}_*)^\top [(\tau + \sigma)g - \tau h] + \frac{\lambda}{2} \|\tilde{\mathbf{w}}_* - \mathbf{w}_*\|_2^2
+\tag{12}
+\end{equation}
+
+Let $\mathcal{S}$ denote the support set of $\mathbf{w}_*$ and $\mathcal{S}_c$ denote its complement set. Since $g$ could be any subgradient of $\|\mathbf{w}\|_1$ at $\mathbf{w}_*$, we define $g$ as $g_i = \begin{cases} h_i, & i \in \mathcal{S} \\ sign(\tilde{w}_{si}), & i \in \mathcal{S}_c \end{cases}$. Then we have
+
+\begin{align}
+(\tilde{\mathbf{w}}_* - \mathbf{w}_*)^\top [(\tau + \sigma)g - \tau h] &= \sum_{i \in \mathcal{S}} (\tilde{w}_{si} - w_{si})(\sigma h_i) + \sum_{i \in \mathcal{S}_c} (\tilde{w}_{si} - w_{si})(\sigma sign(\tilde{w}_{si}) + \tau(sign(\tilde{w}_{si}) - h_i)) \\
+&\geq -\sigma \|[ \tilde{\mathbf{w}}_* - \mathbf{w}_* ]_S \|_1 + \sum_{i \in \mathcal{S}_c} \sigma sign(\tilde{w}_{si}) \tilde{w}_{si} + \sum_{i \in \mathcal{S}_c} \tau(sign(\tilde{w}_{si}) - h_i) \tilde{w}_{si} \\
+&\geq -\sigma \|[ \tilde{\mathbf{w}}_* - \mathbf{w}_* ]_S \|_1 + \sigma \|[ \tilde{\mathbf{w}}_* ]_{S_c} \|_1
+\end{align}
+
+where the last inequality uses $|h_i| \leq 1$ and $\sum_{i \in \mathcal{S}_c} (sign(\tilde{w}_{si}) - h_i) \tilde{w}_{si} \geq 0$. Combining the above inequality with (12), we have
+
+\begin{equation}
+0 \geq -\| \tilde{\mathbf{w}}_* - \mathbf{w}_* \|_1 \|\mathbf{q}\|_\infty - \sigma \|[ \tilde{\mathbf{w}}_* - \mathbf{w}_* ]_S \|_1 + \sigma \|[ \tilde{\mathbf{w}}_* ]_{S_c} \|_1 + \frac{\lambda}{2} \|\tilde{\mathbf{w}}_* - \mathbf{w}}_* - \mathbf{w}_* \|_1 \|\mathbf{q}\|_\infty + \|\|\tilde{\mathbf{w}}}__* - \mathbf{w}_* ]_S \|_1 + \sigma \|\tilde{\mathbf{w}}}__* ]_{S_c} \|_1 + \frac{\lambda}{2} \|\tilde{\mathbf{w}}_* - \mathbf{w}_*\|_2^2
+\end{equation}
+
+By splitting $\| \tilde{\mathbf{w}}_* - \mathbf{w}_* \|_1 = \| [\tilde{\mathbf{w}}_* - \mathbf{w}_* ]_S \|_1 + \| [\tilde{\mathbf{w}}_* - \mathbf{w}_* ]_{S_c} \|_1$ and reorganizing the above inequality we have
+
+\begin{equation}
+\frac{\lambda}{2} \|\tilde{\mathbf{w}}_* - \mathbf{w}_*\|_2^2 + (\sigma - \|\mathbf{q}\|_\infty) \|[ \tilde{\mathbf{w}}_* ]_{S^c} \|_1 \leq (\sigma + \|\mathbf{q}\|_\infty) \|[ \tilde{\mathbf{w}}_* - \mathbf{w}_* ]_S \|_1
+\end{equation}
+
+If $\sigma \geq 2 \|\mathbf{q}\|_\infty$, then we have
+
+\begin{align}
+\frac{\lambda}{2} \|\tilde{\mathbf{w}}_* - \mathbf{w}_*\|_2^2 &\leq \frac{3\sigma}{2} \|[ \tilde{\mathbf{w}}_* - \mathbf{w}_* ]_S \|_1 \\
+\|[\tilde{\mathbf{w}}_*]_{S^c}\|_1 &\leq 3 \|[ \tilde{\mathbf{w}}_* - \mathbf{w}_* ]_S \|_1
+\tag{14}
+\end{align}
+
+Note that the inequality (14) hold regardless of the value of $\lambda$. Since
+
+\begin{equation}
+\|[\tilde{\mathbf{w}}_*]_{S^c}\|_1 \leq \sqrt{s} \|[ \tilde{\mathbf{w}}_* - \mathbf{w}_* ]_S \|_2, \text{ and } \|[\tilde{\mathbf{w}}_*]_{S^c}\|_2 \geq \max(\|[ \tilde{\mathbf{w}}_* - \mathbf{w}_* ]_S \|_2, \|[ \tilde{\mathbf{w}}_*]_{S^c}\|_2),
+\end{equation}","and 1 (cid:107) − (cid:107) λ(cid:107) (cid:107) (cid:107) (cid:107) (cid:98) w∗ = arg wm∈iRnd 2n Xw y 22 + 2 w 22 + τ w 1 ∈ (cid:107) (cid:107) By optimality of w∗ and the strong con(cid:18)vexity of F(w), for any g ∂ w(cid:19)∗ 1 we have (cid:98) (cid:98) (cid:98) (cid:98) (cid:98) (cid:98) (cid:98) ≥ − ≥ − (cid:62) 1 (cid:62) − 1 (cid:62) − (cid:62) 0 F(w∗) F(w∗) (w∗ w∗) X Xw∗ X y + λw∗ + (τ + σ)(w∗ w∗) g (cid:98) n n λ(cid:107) − (cid:107) + w∗ w∗ 2 (10) 2 2 ∈ (cid:107) (cid:107) By the optimality condition of w∗, there exists h ∂ w∗ such that 1 1 (cid:62) − 1 (cid:62) X Xw∗ X y + λw∗ + τh = 0 (11) n n By utilizing the above equation in (10), we have (cid:98) (cid:98) (cid:98) ≥ − (cid:62) − (cid:62) − λ(cid:107) − (cid:107) 0 (w∗ w∗) q + (w∗ w∗) [(τ + σ)g τh] + w∗ w∗ 2 (12) 2 2 (cid:26) S S Let denote the support set of w∗ and denote its(cid:98)complement set. Since g could be any sub- c ∈ S gradient of (cid:107)w(cid:107) at w∗, we deﬁn(cid:88)e g as g = hi, (cid:88)i∈ S . Then we have (cid:98) 1 (cid:98) i sign(w∗ ), i (cid:98) (cid:98) (cid:98) i c − (cid:62) − (cid:88)− (cid:88) − − (w∗ w∗) [(τ + σ)g τh] = (w∗ w∗ )(σh ) + (w∗ w∗ )(σsign(w∗ ) + τ(sign(w∗ ) h )) (cid:98) i i (cid:98) i (cid:98) i i (cid:98) i(cid:98) i i ∈S ∈S i i c ≥ − (cid:107) − (cid:107) − σ [w(cid:98)∗ w∗]S 1 + (cid:98)σsign(w∗i)w∗i + τ(sign(w∗i) hi)w∗i ∈S ∈S ≥ − (cid:107) − (cid:107) i (cid:107) c(cid:80) (cid:107) (cid:98) i c (cid:98) σ [w∗ w∗]S + σ [w∗]S 1 c 1 | | ≤ − ≥ where the last inequality uses h 1 and ∈S (sign(w∗ ) h )w∗ 0. Combining the above inequality with (12(cid:98)), we have i (cid:98) i c i (cid:98) i i (cid:98) ≥ − (cid:107) − (cid:107) (cid:107) (cid:107) − (cid:107) − (cid:107) (cid:107) (cid:107) λ(cid:107) − (cid:107) 0 (cid:98) w∗ w∗ (cid:98)q ∞ σ [w∗ (cid:98)w∗]S + σ [w∗]S + w∗ w∗ 2 1 1 c 1 2 2 (cid:107) − (cid:107) (cid:107) − (cid:107) (cid:107) − (cid:107) By splitting w∗ w∗ = [w∗ w∗]S + [w∗ w∗]S and reorganizing the above inequality we have (cid:98) 1 1 (cid:98) c 1 (cid:98) λ(cid:107) − (cid:107) − (cid:107) (cid:107) (cid:107) (cid:107) ≤ (cid:107) (cid:107) (cid:107) − (cid:107) w∗ w∗ 2 + (σ q ∞) [w∗]S (σ + q ∞) [w∗ w∗]S 2 2 c 1 1 ≥ (cid:107) (cid:107) If σ 2 q ∞, then we have (cid:98) (cid:98) λ(cid:107)w∗ (cid:98)− w∗(cid:107)2 ≤ 3σ (cid:107)(cid:98)[w∗ − w∗]S(cid:107) (13) 2 2 2 1 (cid:107) (cid:107) ≤ (cid:107) − (cid:107) [w∗]S 3 [w∗ w∗]S (14) c 1 1 (cid:98) (cid:98) (cid:98) (cid:98) (cid:98) Note that the inequality (14) hold regardless the value of λ. Since √ (cid:107) − (cid:107) ≤ (cid:107) − (cid:107) (cid:107) − (cid:107) ≥ (cid:107) − (cid:107) (cid:107) (cid:107) [w∗ w∗]S s [w∗ w∗]S , and w∗ w∗ max( [w∗ w∗]S , [w∗]S ), 1 2 2 2 c 2 11 ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",94.36879721749983,1864,False,False,1.0635310635310635,0.8381294964028777,0.27472527472527475,0.22482014388489208,0.24727992087042533,556,455,
+nontext,White_Burnt__2p0pct__102.tar_1606.00237.gz_inv-YH-juin-13_5_ori,/kaggle/working/oprb_test/nontext/img/White_Burnt__2p0pct__102.tar_1606.00237.gz_inv-YH-juin-13_5_ori.jpg,/kaggle/working/oprb_test/nontext/gt/White_Burnt__2p0pct__102.tar_1606.00237.gz_inv-YH-juin-13_5_ori.txt,120248,White_Burnt,2p0pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"Let β ∈ Bn and i ∈ {1, . . . , n − 1}. It is immediate to check that the following formulas are satisfied:
+
+(4.1) FJ (1) = 1 and FJ (βσi±1) = 
+{ 
+FJ (β)σk−1 if {i, i + 1} ⊂ J, 
+Fs(J)(β) otherwise,
+where, if {i, i + 1} ⊂ J then the index k is |{j ∈ J | j ≤ i}|. Note that if i ∉ J and i ∉ J then FJ (βσi±1) = FJ (β).
+
+Linking number. Let J ⊂ {1, . . . , n}. In a braid diagram, a crossing is called mixed (with respect to J) whenever it involves a strand with number in J with a strand with number not in J. Let β ∈ Bn and denote by lJ (β) the number of positive mixed crossing minus the number of negative mixed crossing. This gives a well-defined map lJ : Bn → Z.
+
+It is immediate to check that the following formulas are satisfied:
+
+(4.2) lJ (1) = 0 and lJ (βσi±1) = 
+{ 
+lJ (β) if si(J) = J, 
+lJ (β) ± 1 otherwise,
+where β ∈ Bn and i ∈ {1, . . . , n − 1}.
+
+Finally we set, for I = I1 ∪ · · · ∪ Id ∈ Pd(n) and β ∈ Bn,
+
+(4.3) lI (β) := lI1 (β) + · · · + lId (β)
+2
+
+Main result. We are now ready to formulate the main result on the isomorphism.
+
+Theorem 4.1. Let β ∈ Bn. The only non-zero coefficients in Ψd,n (δd,n(β)) are
+Ψd,n(δd,n(β))p(I),I = (uγ)i(I,β)Fi(β) ⊗ · · · ⊗ FId(β),
+where I ∈ Pd(n).
+
+Proof: Let i ∈ {1, . . . , n − 1} and I = I1 ∪ · · · ∪ Id ∈ Pd(n). The formulas in Theorem 2.1 imply that the coefficient Ψi,n(ei)I is equal to 1 if i and i + 1 belong to the same component of I (that is, if si(I) = I). And moreover all other coefficients Ψd,n(ei) are zero. Therefore, the only non-zero coefficients in Ψd,n(δd,n(β)) are","6 L. POULAIN D’ANDECY AND E. WAGNER { } Figure 1. Example of the removing map with J = 1, 2 . ∈ ∈ { − } Let β B and i 1, . . . , n 1 . It is immediate to check that the following n (cid:40) formulas are satisﬁed: ± { } ⊂ (4.1) F (1) = 1 and F (βσ±1) = FJ(β)σk 1 if i, i + 1 J , J J i F (β) otherwise, si(J) { } ⊂ |{ ∈ | ≤ }| ∈ where, if i, i + 1 J then the index k is j J j i . Note that if i / J ∈ ± and i + 1 / J then F (βσ 1) = F (β). J i J ⊂ { } Linking numbers. Let J 1, . . . , n . In a braid diagram, a crossing is called mixed (relative to J) whenever it involves a strand with number in J with a strand ∈ with number not in J. Let β B and denote by l (β) the number of positive n J mixed crossing minus the number of negative mixed crossing. This gives a well- → Z deﬁned map l : B . J n (cid:40) It is immediate to check that the following formulas are satisﬁed: (4.2) lJ(1) = 0 and lJ(βσi±1) = lJ(β) ± if si(J) = J , l (β) 1 otherwise, J ∈ ∈ { − } where β B and i 1, . . . , n 1 . n (cid:116) · · · (cid:116) ∈ P ∈ Finally we set, for I = I I (n) and β B , 1 d d n · · · l (β) + + l (β) (4.3) l (β) := I1 Id . I 2 (cid:0) (cid:1) Main result. We are now ready to formulate the main result on the isomorphism. (cid:0) (cid:1) ∈ Theorem 4.1. Let β B . The only non-zero coeﬃcients in Ψ δ (β) are n d,n d,n ⊗ · · · ⊗ ∈ P Ψd,n δd,n(β) pβ(I),I = (uγ)lI(β)FI1(β) FId(β) , where I (n). d ∈ { − } (cid:116)· · ·(cid:116) ∈ P Proof. Let i 1, . . . , n 1 and I = I I (n). The formulas in Theorem 1 d d (cid:0) (cid:1) 2.1 imply that the coeﬃcient Ψ (e ) is equal to 1 if i and i + 1 belongs to the d,n i I,I same component of I (that is, if s (I) = I)). And moreover all other coeﬃcients of i Ψ (e ) are zero. Therefore, the only non-zero coeﬃcients in Ψ δ (σ ) are d,n i d,n d,n i ##LTFigure## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",94.36879721749983,597,False,False,0.36480908152734776,0.5435244161358811,0.7971428571428572,0.5923566878980892,0.6796589524969548,471,350,
+nontext,Black_Ink__1p0pct__10.tar_1601.04756.gz_improved-sampling-techniques_4_ori,/kaggle/working/oprb_test/nontext/img/Black_Ink__1p0pct__10.tar_1601.04756.gz_improved-sampling-techniques_4_ori.jpg,/kaggle/working/oprb_test/nontext/gt/Black_Ink__1p0pct__10.tar_1601.04756.gz_improved-sampling-techniques_4_ori.txt,120549,Black_Ink,1p0pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"Figure 4: Distribution of the students' data on 13 classes after applying RU.
+No. of Instances
+8
+7
+6
+5
+4
+3
+2
+1
+0
+COS SHC TUP TAS SDW SDP SDD RAM AWL SWP SPQ LOA HDM
+Class Name
+Figure 5: Distribution of the students' 13 classes after applying LRO.
+No. of Instances
+1600
+1200
+800
+400
+0
+COS SHC TUP TAS SDW SDP SDD RAM AWL SWP SPQ LOA HDM
+Class Name
+Figure 6: Distribution of the students' data on 13 classes after applying LRU.",Figure 4: Distribution of the students’ data on 13 classes after applying RU. Figure 5: Distribution of the students’ data on 13 classes after applying LRO. Figure 6: Distribution of the students’ data on 13 classes after applying LRU. ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure##,10.397844453499829,161,False,False,0.7635782747603834,1.3555555555555556,0.39080459770114945,0.7555555555555555,0.5151515151515151,45,87,
+nontext,Through_Dust__1p0pct__107.tar_1408.5301.gz_documentv2_7_ori,/kaggle/working/oprb_test/nontext/img/Through_Dust__1p0pct__107.tar_1408.5301.gz_documentv2_7_ori.jpg,/kaggle/working/oprb_test/nontext/gt/Through_Dust__1p0pct__107.tar_1408.5301.gz_documentv2_7_ori.txt,120740,Through_Dust,1p0pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"a.
+TOA ref.
+b.
+HiRISE image
+C.
+geological context
+d.
+mean slope
+Columbia Hills
+<dark band feature> region
+<bright> region
+<dark linear features> region
+Figure 1: Geological context and studied area: a. CRISM top-of-atmosphere (TOA) central images (FRT#C9FB) at 20nm/pxl at 750 nm, b. CRISM TOA central images overlapped by the associated HiRISE image (PSP_010097_1655_RED), c. CRISM TOA overlapped by the geological context map showing the different units and structures, d. CRISM TOA overlapped by the mean slope map at 1 m derived from HiRISE Digital Terrain Model (DTM) - (DTEEC_001513_1655_001777_1650_U01).","Figure 1: Geological context and studied area: a. CRISM top-of-atmosphere (TOA) central images (FRT#C9FB) at 20m/pxl at 750 nm, b. CRISM TOA central images overlapped by the associated HiRISE image (PSP_010097_1655_RED), c. CRISM TOA overlapped by geological context map showing the diﬀerent units and structures, d. CRISM TOA overlapped by the mean slope map at 1 m derived from HiRISE Digital Terrain Model (DTM) (DTEEC_001513_1655_001777_1650_U01). 8 ##LTFigure## ##LTFigure##",10.397844453499829,211,False,False,0.38958333333333334,0.4411764705882353,0.7032967032967034,0.9411764705882353,0.8050314465408807,68,91,
+nontext,White_Whitener__1p0pct__104.tar_1507.01194.gz_QW-simplicial_34_ori,/kaggle/working/oprb_test/nontext/img/White_Whitener__1p0pct__104.tar_1507.01194.gz_QW-simplicial_34_ori.jpg,/kaggle/working/oprb_test/nontext/gt/White_Whitener__1p0pct__104.tar_1507.01194.gz_QW-simplicial_34_ori.txt,120448,White_Whitener,1p0pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"Figure 13: S-quantum walk on K1 : (a), (b), and on K2 : (c)
+
+Figures (a) and (b) depict probability after 2000 steps of the S-quantum walk on K1 with the weights (3.1) and (3.2), respectively. Figure (c) depicts probability after 2000 steps of the S-quantum walk on K2 with the weight (3.9). In all cases the initial state Ψ0 is given by (3.7) (see also Figure 7).
+
+(a). Initial state Ψ0 moves in two infinite directions as well as staying on the cycle where the starting simplex is located with a positive probability. See also the graph ""cylinder-transmit"" in Figure 15. This is an example of the non-interactive quantum walk.
+
+(b). Initial state Ψ0 moves in two infinite directions as well as staying on the cycle where the starting simplex is located with a positive probability, as in the case of (a). See also the graph ""cylinder-hetero"" in Figure 15.
+
+(c). Localization occurs on the tetrahedron, while localization on the circle observed in the case of K1 is absorbed by the tetrahedron. See also the graphs ""tetra-on"" and ""tetra-off"" in Figure 15.","(a) (b) (c) K K Figure 13: S-quantum walk on : (a), (b), and on : (c) 1 2 Figures (a) and (b) depict probability after 2000 steps of the S-quantum walk on K with the weights (3.1) and (3.2), respectively. Figure (c) depict probability after 1 K 2000 steps of the S-quantum walk on with the weight (3.9). In all cases the initial 2 state Ψ is given by (3.7) (see also Figure 7). 0 (a). Initial state Ψ moves in two inﬁnite directions as well as staying on the cycle 0 where the starting simplex is located with a positive probability. See also the graph “cylinder-transmit” in Figure 15. This is an example of the non-interactive quantum walk. (b). Initial state Ψ moves in two inﬁnite directions as well as staying on the cycle 0 where the starting simplex is located with a positive probability, as in the case of (a). See also the graph “cylinder-hetero” in Figure 15. (c). Localization occurs on the tetrahedron, while localization on the circle observed K in the case of is absorbed by the tetrahedron. See also the graphs “tetra-on” and 1 “tetra-oﬀ” in Figure 15. 35 ##LTFigure## ##LTFigure## ##LTFigure##",24.81127594899999,293,False,False,0.09254267744833783,0.16161616161616163,0.9289617486338798,0.8585858585858586,0.8923884514435695,198,183,
+nontext,Through_Stamp__111.tar_1409.0417.gz_Quasi_satellite_2014_28_ori,/kaggle/working/oprb_test/nontext/img/Through_Stamp__111.tar_1409.0417.gz_Quasi_satellite_2014_28_ori.jpg,/kaggle/working/oprb_test/nontext/gt/Through_Stamp__111.tar_1409.0417.gz_Quasi_satellite_2014_28_ori.txt,120460,Through_Stamp,N/A,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"Quasi-satellite orbits. Perturbative treatment
+
+29
+
+Fig. 17 Phase portrait of the system (16) at ξ = 2.87506, Pλ = 0.96269 (σ = 0.27061). The red line characterises the evolution of w and e in the solution of the equations of motion with the initial conditions corresponding to the current values of the orbital elements of 2004GU9 (marked with the red dot)
+
+The evolutionary equations were used to draw the phase portraits demonstrating in a clear way the secular effects in the asteroid motion (for example, the libration or oscillation of the pericenter).
+
+Some kind of scaling has been found for the accurate dynamics at small inclinations and eccentricities. It has turned out that in this case many properties of the motion (for example, the duration of the QS-region) can be established using the Hill approximation in the restricted circular three-body problem. The excessive symmetry of this approach implies a difficulty for correct description of all possible modes of motion but hopefully it can be overcome after taking into account the high order terms of perturbation theory.
+
+To illustrate the typical rates of the orbital elements' secular evolution, the dynamics of the near-Earth asteroid 2004GU9 was considered. This asteroid will keep its motion in a QS-orbit for the next several hundred years. For better prediction, our model should be improved by taking into account the influence of the other planets (V rates of the orbital element's secular evolution: the the near Earth asteroid 200004GU9 was considered. This asteroid will keep its motion in a QS-orbit for the next several hundred years. For better prediction, our model should be improved by taking into account the influence of the other planets (Venus, Mars, Jupiter, etc), along with the appropriate modification of the averaging procedure.
+
+Acknowledgments
+
+The work was supported in part by the Russian Foundation for Basic Research (projects 13-01-00251 and NSH-2519.2012.1) and by the Presidium of the Russian Academy of Sciences under the scope of the Program 22 ""Fundamental problems of Solar system investigations"". We are grateful to M.A.Vashkovyak and M.Efroimsky for reading the manuscript and useful discussions. We thank also anonymous referees for all their corrections and suggestions.","Quasi-satellite orbits. Perturbative treatment 29 Fig. 17 Phase portrait of the system (16) at ξ = 2.87506,P = 0.96269 ( σ = 0.27061 ). The h red line characterises the evolution of ω and e in the solution of the equations of motion with the initial conditions corresponding to the current values of the orbital elements of 2004GU9 (marked with the red dot) The evolutionary equations were used to draw the phase portraits demonstrat- ing in a clear way the secular eﬀects in the asteroid motion (for example, the libration or oscillation of the pericenter). Some kind of scaling has been found in the asteroid dynamics at small incli- nations and eccentricities. It has turned out that in this case many properties of the motion (for example, the duration of the QS-regime) can be established using the Hill approximation in the restricted circular three-body problem. The exces- sive symmetry of this approximation creates a diﬃculty for correct description of all possible modes of motion, but hopefully it can be overcomed after taking into account the high order terms of perturbation theory. To illustrate the typical rates of the orbital elements’s secular evolution, the dynamics of the near-Earth asteroid 2004GU9 was considered. This asteroid will keep its motion in a QS-orbit for the next several hundred years. For better pre- diction, our model should be improved by taking into account the inﬂuence of the other planets (Venus, Mars, Jupiter, etc), along with the appropriate modiﬁcation of the averaging procedure. Acknowledgments The work was supported in part by the Russian Foundation for Basic Re- search (projects 13-01-00251 and NSh-2519.2012.1) and by the Presidium of the Russian Academy of Sciences under the scope of the Program 22 “Fundamental problems of Solar system investigations”. We are grateful to M.A.Vashkovyak and M.Efroimsky for reading the manuscript and useful discussions. We thank also anonymous referees for all their corrections and suggestions. ##LTFigure## ##LTLine##",24.81127594899999,512,False,False,0.1823587710604559,0.24605678233438485,0.8123249299719888,0.9148264984227129,0.8605341246290802,317,357,
+text,Through_Dust__1p0pct__106.tar_1804.06712.gz_draft_single_33_ori,/kaggle/working/oprb_test/text/img/Through_Dust__1p0pct__106.tar_1804.06712.gz_draft_single_33_ori.jpg,/kaggle/working/oprb_test/text/gt/Through_Dust__1p0pct__106.tar_1804.06712.gz_draft_single_33_ori.txt,120747,Through_Dust,1p0pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"Now applying the properties in (56) and (57), we have the following approximation
+
+Qmn ≈ εmne−(p+1)ξp e−ξ1ξ2K−m−p
+× ξm−1ρm−1(m−1)!.
+
+In order to remove the sum with respect to p, we first rewrite PnD as follows:
+
+Qmn ≈ εmne−(p+1)ξp e−ξ1ξ2K−m−p
+≈ 1ρmεm−1(−1)m−1(m−1)! ξm−1ρm−1(m−1)!
+× ξm−1ρm−1(m−1)! ∑p=0n−1−mcp e−(p+1)ξp e−ξ1ξ2K−m−p.
+
+In order to make Lemma applicable, the sum in PnD can be first rewritten as follows:
+
+Qmn ≈ 1ρmεm−1(−1)m−1(m−1)!
+× (ξ2 − ξ1) ∑t=0n−1−m(n−1−m)t(K−n+1+t)
+= 1ρmεm−1(−1)m−1(m−1)!
+× (ξ2 − ξ1)(n−m−1)!(K−n)!
+= ρ−m,
+
+where step (9) follows by using Lemma 1. Since both the terms in (35) have the same order of m, the proof for the lemma is complete.
+
+REFERENCES
+
+[1] Z. Ding, X. Lei, G. K. Karagiannidis, R. Schober, J. Yuan, and V. Bhargava, ""A survey on non-orthogonal multiple access for 5G networks: Research challenges and future trends,"" IEEE J. Sel. Areas Commun., vol. 35, no. 10, pp. 2181–2195, 2017.","34 Now applying the properties in (56) and (57), we have the following approximation (cid:88) − − − − − Qmn ≈cmn n 1 m cpe−(p+1)ξ(cid:15)ρ e ξρ−1 e−ξρ2 K m p p=0 − − − − × (cid:15)m 1( 1)m 1(m 1)! − − − . ξm 1ρm 1(m 1)! In order to remove the sum with respect to p, we ﬁrst rewrite P˜D as follows: n (cid:88) Qmn ≈cmn (cid:15)mξ−m1−(−1ρ1m)−m1−(1m(m−−1)1!)! n−1−m(cid:88)cpe−(p+1)ξ(cid:15)ρ eK−ξρ−1 −me−−ξpρ2 p=0 − − − − − − − ≈ 1 c (cid:15)m 1( 1)m 1(m 1)! n 1 m ξ ξ ρm mn ξm−1(m − 1)! cp K −2 m −1 p. (84) p=0 In order to make Lemma 1 applicable, the sum in P˜D can be ﬁrst rewritten as follows: n − − − − ≈ 1 c (cid:15)m 1( 1)m(cid:18)1(m 1)! (cid:19) Qmn ρm mn ξm−(cid:88)1(m − 1)! − − − − − × − n 1 m n 1 m ( 1)t (ξ ξ ) − 2 1 t K n + 1 + t t=0 − − − − 1 c (cid:15)m 1( 1)m 1(m 1)! = mn − − (9)ρm ξm 1(m 1)! − − − × − (n m 1)!(K n)! . − (ξ ξ ) − = ρ m, (85) 2 1 (K m)! where step (9) follows by using Lemma 1. Since both the terms in (35) have the same order of m, the proof for the lemma is complete. REFERENCES [1] Z. Ding, X. Lei, G. K. Karagiannidis, R. Schober, J. Yuan, and V. Bhargava, “A survey on non-orthogonal multiple access for 5G networks: Research challenges and future trends,” IEEE J. Sel. Areas Commun., vol. 35, no. 10, pp. 2181 –2195, 2017. ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",57.40844898850014,441,False,False,0.4546070460704607,0.6091205211726385,0.8175675675675675,0.3941368078175896,0.5318681318681319,307,148,
+text,Sim__110.tar_1408.7030.gz_XXX_string_6_ori,/kaggle/working/oprb_test/text/img/Sim__110.tar_1408.7030.gz_XXX_string_6_ori.jpg,/kaggle/working/oprb_test/text/gt/Sim__110.tar_1408.7030.gz_XXX_string_6_ori.txt,120914,Sim,N/A,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"7
+
+TABLE 5: Singular Bethe roots for N = 12, M = 3. There is one solution with one 1-string and one 2-string
+
+| J | I_n | λ | E | Rigged Configuration |
+|---|---|---|---|----------------------|
+| 0 | 0_1 | 0.0 | 6 | [ ] 3 |
+| 1. | 3 | 0.51 | -3.0 | [ ] 4 |
+| 3 | 0_2 | -0.51 | 8 | [ ] 4 |
+
+TABLE V: Singular Bethe roots for N = 12, M = 4. There are four solutions with two 1-strings and one 2-string
+
+| J | I_n | λ | E | Rigged Configuration |
+|---|---|---|---|----------------------|
+| -7/2 | -7/2_1 | -1.1657640741782998 | 4 | [ ] 2 |
+| 7/2 | 7/2_1 | 1.1657640741782998 | -1.6215017698290826 | 6 | [ ] 0 |
+| 5/2 | 0_1 | 0.51 | -0.51 | 6 | [ ] 6 |
+| 7/2 | 0_2 | -0.51 | -5/2 | [ ] 2 |
+| 5/2 | 5/2_1 | -0.55523144483441 | 4 | [ ] 1 |
+| 5/2 | 5/2_1 | 0.51 | -0.51 | 6 | [ ] 5 |
+| 7/2 | 0_2 | -0.51 | -3/2 | [ ] 2 |
+| 5/2 | 3/2_1 | -0.2659137285956084 | 4 | [ ] 2 |
+| 5/2 | 0_1 | 0.51 | -0.51 | 6 | [ ] 4 |
+| 7/2 | 0_2 | -0.51 | -1/2 | [ ] 2 |
+| 5/2 | 1/2_1 | -0.0819935663408453 | 4 | [ ] 3 |
+| 7/2 | 0_2 | -0.51 | -1/2 | [ ] 3 |
+
+TABLE VI: Singular Bethe roots for N = 12, M = 4. There is one solution with one 4-string
+
+| J | I_n | λ | E | Rigged Configuration |
+|---|---|---|---|----------------------|
+| 9/2 | 1.5029764657548981 | 4 | [ ] 2 |
+| 5/2 | 0_1 | 0.51 | -0.51 | 6 | [ ] 3 |
+| 7/2 | 0_2 | -0.51 | -9/2 | [ ] 3 |
+
+TABLE VII: Singular Bethe roots for N = 12, M = 5. There are three solutions with three 1-strings and one 2-string
+
+| J | I_n | λ | E | Rigged Configuration |
+|---|---|---|---|----------------------|
+| 0 | 0_1 | 0.0 | 2 | [ ] 1 |
+| -3 | -3_1 | -0.9168855875745959 | 4 | [ ] 0 |
+| 3 | 3_1 | 0.9168855875745959 | -3.9168598958278036 | 4 | [ ] 2 |
+| 3 | 0_2 | -0.51 | 4 | [ ] 4 |
+| 0 | 0_1 | 0.0 | 2 | [ ] 1 |
+| -2 | -2_1 | -0.4168157878523103 | 4 | [ ] 1 |
+| 2 | 2_1 | 0.4168157878523103 | -5.359963311443925 | 4 | [ ] 2 |
+| 3 | 0_2 | -0.51 | 4 | [ ] 3 |
+| 0 | 0_1 | 0.0 | 2 | [ ] 1 |
+| -1 | -1_1 | -0.1789782217190064 | 4 | [ ] 2 |
+| 1 | 1_1 | 0.1789782217190064 | -6.545681807497121 | 4 | [ ] 2 |
+| 3 | 0_2 | -0.51 | 4 | [ ] 2 |","7 TABLE IV: Singular Bethe roots for N = 12, M = 3. There is one solution with one 1-string and one 2-string J I λ E Rigged Conﬁguration n 0 0 0.0 1 − 6 3 1. 3 0.5i 3.0 3 02 −0.5i 8 4 TABLE V: Singular Bethe roots for N = 12, M = 4. There are four solutions with two 1-strings and one 2-string J I λ E Rigged Conﬁguration − − n − 7/2 7/21 1.165 764 074 178 209 8 4 2 7/2 7/2 1.165 764 074 178 209 8 − 1. 1 1.621 501 769 829 082 6 6 0 5/2 0.5i 0 − 7/2 2 0.5i 6 6 − − − 5/2 5/21 0.535 523 144 483 441 4 2 5/2 5/2 0.535 523 144 483 441 − 2. 1 2.862 943 131 218 868 2 6 1 5/2 0.5i 0 − 7/2 2 0.5i 6 5 − − − 3/2 3/21 0.265 913 728 595 608 4 4 2 3/2 3/2 0.265 913 728 595 608 4 − 3. 1 4.118 080 676 373 112 6 2 5/2 0.5i 0 − 7/2 2 0.5i 6 4 − − − 1/2 1/21 0.081 993 566 340 084 53 4 2 1/2 1/2 0.081 993 566 340 084 53 − 4. 1 4.895 249 800 546 962 6 3 5/2 0.5i 0 − 7/2 2 0.5i 6 3 TABLE VI: Singular Bethe roots for N = 12, M = 4. There is one solution with one 4-string J I λ E Rigged Conﬁguration n 9/2 1.502 976 465 754 898i 5/2 0.5i − 1. 0 − 0.502 224 622 031 976 6 4 2 7/2 4 0.5i − − 9/2 1.502 976 465 754 898i TABLE VII: Singular Bethe roots for N = 12, M = 5. There are three solutions with three 1-strings and one 2-string J I λ E Rigged Conﬁguration n −0 −01 0−.0 2 1 3 3 0.916 885 587 574 595 9 1 − 4 0 1. 3 3 0.916 885 587 574 595 9 3.916 859 895 827 803 6 1 3 0.5i 4 2 0 − 3 2 0.5i 4 4 −0 −01 0−.0 2 1 2 2 0.416 815 787 852 310 3 1 − 4 1 2. 2 2 0.416 815 787 852 310 3 5.359 963 311 144 392 5 1 3 0.5i 4 2 0 − 3 2 0.5i 4 3 −0 −01 0−.0 2 1 1 1 0.178 978 221 719 006 4 1 − 4 2 3. 1 1 0.178 978 221 719 006 4 6.545 681 807 497 121 1 3 0.5i 4 2 0 − 3 2 0.5i 4 2 ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",57.40844898850014,1242,False,False,0.7623931623931623,0.8709677419354839,0.34501845018450183,0.3016129032258065,0.32185886402753877,620,542,
+text,White_Whitener__0p5pct__104.tar_1408.3579.gz_Malomed_minireview_5_ori,/kaggle/working/oprb_test/text/img/White_Whitener__0p5pct__104.tar_1408.3579.gz_Malomed_minireview_5_ori.jpg,/kaggle/working/oprb_test/text/gt/White_Whitener__0p5pct__104.tar_1408.3579.gz_Malomed_minireview_5_ori.txt,121333,White_Whitener,0p5pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"As seen from the expression for A² in Eq. (3) [recall that Eqs. (1) and (17) have opposite signs in front of γ], Eq. (25) with γ > 0 and ε > 0 cannot be solved by a such ansatz similar to that in Eq. (2). As an alternative, such can be replaced by 1/sinh:
+
+U(x) = A [sinh(κ(|x| + ξ^(1/λ) - (1 + iμ)),
+
+where ξ > 0 prevents the singularity. This ansatz yields an exact codimension-one solution to Eq. (25) with b.c. (26), which is valid under a special constraint imposed on coefficients of the system:
+
+Γ₁/Γ₂ - 2Γ₂/Γ⁻³3β/ε.
+
+Parameters of this solution are
+
+ξ = 3γ/2ε, κ² = γΓ²/Γ₁, μ = -(Γ₁/Γ₂), k = γ/(Γ₂/Γ₁ - Γ₁/Γ₂),
+
+ξ = 1/2 √(Γ₁/Γ₂) ln((√Γ₁Γ₂ + √γ)/(√Γ₁Γ₂ - √γ)).
+
+The squared amplitude of the solution is
+
+|U(x=0)|² = (3/2ε)(Γ₁Γ₂ - γ).
+
+The main characteristic of the localized beam is its total power,
+
+P = ∫(-∞)^+∞ |u(x)|² dx.
+
+For the solution given by Eqs. (27)-(30),
+
+P = (3/ε) √Γ₁ (√Γ₁ - √γ/Γ₂).
+
+Obviously, solution (27) exists if it yields |U(x=0)|² > 0 and P > 0, i.e.,
+
+Γ₁ > (Γ₁)ₜₜ ≡ γ/Γ₂.
+
+The meaning of threshold condition (34) is that, to support the stable pinned soliton, the local gain (Γ₁) must be sufficiently large in comparison with the background loss (Γ). It is relevant to mention that, according to Eq. (28), the exact solution given by Eqs. (27), (29), and (30) emerges at threshold (34) in the SDF medium, with β < 0, provided that γ < √2Γ₂². In the opposite case, γ > √2Γ₂², the threshold is realized in the SF medium, with β > 0.
+
+2. Exact results for γ = 0 (no linear background loss)
+
+The above analytical solution admits a nontrivial limit for γ → 0, which implies that the local gain compensates only the nonlinear loss, accounted for by term ~ ε in Eq. (17). In this limit, the pinned state is weakly localized, instead of the exponentially localized one (27):
+
+Uₜ=₀(x) = √(3/(2ε)) (Γ₁/Γ₂)^(1 + iμ)/(|x| + Γ₂⁻¹), k = 0,","6 As seen from the expression for A2 in Eq. (3) [recall that Eqs. (1) and (17) have opposite signs in front of γ], Eq. (25) with γ > 0 and (cid:15) > 0 cannot be solved by a sech ansatz similar to that in Eq. (2). As an alternative, sech can be replaced by 1/ sinh: | | − U(x) = A [sinh (κ ( x + ξ))] (1+iµ) , (27) where ξ > 0 prevents the singularity. This ansatz yields an exact codimension-one solution to Eq. (25) with b.c. (26), which is valid under a special constraint imposed on coeﬃcients of the system: − Γ /Γ 2Γ /Γ = 3β/(cid:15). (28) 1 2 2 1 Parameters of this solution are (cid:18) (cid:19) 3γ Γ −Γ γ Γ − Γ A2 = , κ2 = γ 2 , µ = 1 , k = 2 1 , (29) 2(cid:15) Γ Γ 2 Γ Γ 1 2 1 2 (cid:115) (cid:18) (cid:19) √ √ ξ = 1 Γ1 ln √Γ1Γ2 +− √γ . (30) 2 γΓ Γ Γ γ 2 1 2 The squared amplitude of the solution is | | − U(x = 0) 2 = (3/2(cid:15)) (Γ Γ γ) . (31) 1 2 The main characteristic of the localized beam is it(cid:90)s total power, ∞ + | | P = u(x) 2 dx. (32) −∞ For the solution given by Eqs. (27)-(30), (cid:112) (cid:16)(cid:112) (cid:112) (cid:17) − P = (3/(cid:15)) Γ Γ γ/Γ . (33) 1 1 2 | | Obviously, solution (27) exists if it yields U(x = 0 2 > 0 and P > 0, i.e., ≡ Γ > (Γ ) γ/Γ . (34) 1 1 thr 2 The meaning of threshold condition (34) is that, to support the stable pinned soliton, the local gain (Γ ) must be 1 suﬃciently large in comparison with the background loss, γ. It is relevant to mention that, according to Eq. (28), the √ √ exact solution given by Eqs. (27), (29), and (30) emerges at threshold (34) in the SDF medium, with β < 0, provided that γ < 2Γ2. In the opposite case, γ > 2Γ2, the threshold is realized in the SF medium, with β > 0. 2 2 2. Exact results for γ = 0 (no linear background loss) → The above analytical solution admits a nontrivial limit for γ 0, which implies that the local gain compensates ∼ only the nonlinear loss, accounted for by term (cid:15) in Eq. (17). In this limit, the pinned state is weakly localized, instead of the exponentially localized one (27): (cid:114) (cid:112) (cid:0) (cid:1) 3 Γ /Γ 1 2 Uγ=0(x) = 2(cid:15) |x| + Γ−1 1+iµ , k = 0, (35) 2 ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",31.21378371700007,670,False,False,0.3003384094754653,0.4025157232704403,0.8439306358381503,0.6121593291404612,0.7095990279465371,477,346,
+nontext,Through_Dust__0p5pct__106.tar_1606.02007.gz_ifogsim_8_ori,/kaggle/working/oprb_test/nontext/img/Through_Dust__0p5pct__106.tar_1606.02007.gz_ifogsim_8_ori.jpg,/kaggle/working/oprb_test/nontext/gt/Through_Dust__0p5pct__106.tar_1606.02007.gz_ifogsim_8_ori.txt,121367,Through_Dust,0p5pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"IfoGSIM: A TOOLKIT FOR MODELING AND SIMULATION OF INTERNET OF THINGS
+
+Algorithm 1: Edge-ward module placement
+
+for p ∈ PATHS do Across all paths
+placeList := {};
+for Fog device d ∈ p do leaf-to-root traversal
+for module w ∈ app do
+if all predecessors of w are placed then
+add w to placeList ;
+end
+end
+for module θ ∈ placeList do
+if θ is already placed on device f ∈ p then
+Merge θ with its upstream instance ;
+f := device holding merged instance ;
+while CPUreq ≥ CPUavail do
+f := parent(f) ;
+end
+Place θ on device f ;
+end
+else if CPUreq ≤ CPUavail then
+Place θ on device d ;
+end
+end
+end
+
+View Graph
+
+Figure 7. iFogSim GUI for building network topology.
+
+these entities are connected. As mentioned earlier, this can be achieved either by using the GUI or programmatically using aforementioned iFogSim classes. To model the workload of the system, first we should set the tuple transmit rates of sensor using transmitDistribution (an attribute in Sensor Class). Next step in modeling workload is identifying how much resources","IFOGSIM: A TOOLKIT FOR MODELING AND SIMULATION OF INTERNET OF THINGS 9 Algorithm 1: Edge-ward module placement ∈ for p PATHS do Across all paths {} placeList := ; ∈ for Fog device d p do leaf-to-root traversal ∈ for module w app do if all predecessors of w are placed then add w to placeList ; end end ∈ for module θ placeList do ∈ if θ is already placed on device f p then Merge θ with its upstream instance ; f :=device holding merged instance ; ≥ while CPUreq CPUavail do θ f f := parent(f) ; end Place θ on device f ; end ≤ else if CPUreq CPUavail then θ d Place θ on device d ; end end end end Figure 7. iFogSim GUI for building network topology. these entities are connected. As mentioned earlier, this can be achieved either by using the GUI or programmatically using aforementioned iFogSim classes. To model the workload of the system, ﬁrst we should set the tuple transmit rates of sensor using transmitDistribution (an attribute in Sensor Class). Next step in modeling workload is identifying how much resources ##LTFigure## ##LTFigure## ##LTFigure## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",31.21378371700007,251,False,False,0.1793570219966159,0.19117647058823528,0.9731182795698925,0.8872549019607843,0.9282051282051281,204,186,
+text,Through_Stamp__111.tar_1409.0048.gz_4bp090114_110_ori,/kaggle/working/oprb_test/text/img/Through_Stamp__111.tar_1409.0048.gz_4bp090114_110_ori.jpg,/kaggle/working/oprb_test/text/gt/Through_Stamp__111.tar_1409.0048.gz_4bp090114_110_ori.txt,121266,Through_Stamp,N/A,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"For the first collision $e_3: \frac{1}{2} \to \frac{\sqrt{3}}{2}$.
+
+We want to figure out the Delaunay coordinates $(L,u,G,g)$ for both $Q_3$ and $Q_4$. (Here we replace $\ell$ by $u$ for convenience.) The first collision point is
+
+$(X,Y) = (-\varepsilon_0\varepsilon_1,\varepsilon_0+\varepsilon_1) = \left(-\frac{\sqrt{3}}{4},\frac{1+\sqrt{3}}{2}\right).$
+
+Before collision
+
+$(L,u,G,g)_3^- = \left(1,-\frac{5\pi}{6},\frac{\sqrt{3}}{2},\frac{\pi}{2}\right), \quad (L,u,G,g)_4^- = (1,1.40034,p_1,-\arctan p_1),$
+
+$v_3^- = \left(\frac{-3}{\sqrt{3}+4},\frac{-2}{\sqrt{3}+4}\right) \simeq (-0.523,0.349),$
+
+$v_4^- = \left(1-\frac{2(1+\sqrt{3})}{(4+\sqrt{3})p_1},\frac{4}{(4+\sqrt{3})p_1}\right) \simeq (-0.805,1.322),$
+
+where
+
+$p_1 = \frac{-Y + \sqrt{Y^2+4(X+R)}}{2} = \frac{-(\varepsilon_0+\varepsilon_1)+\sqrt{5+2\varepsilon_0\varepsilon_1}}{2} = 0.52798125.$
+
+After collision
+
+$(L,u,G,g)_3^+ = \left(1,\frac{2\pi}{3},-\frac{1}{2},\frac{\pi}{2}\right), \quad (L,u,G,g)_4^+ = (1,0.515747,-p_2,-\arctan p_2),$
+
+$v_3^+ = \left(\frac{1}{\sqrt{3}+4},\frac{2\sqrt{3}}{\sqrt{3}+4}\right) \simeq (0.174,0.604),$
+
+$v_4^+ = \left(-1+\frac{2(1+\sqrt{3})}{(4+\sqrt{3})p_2},-\frac{4}{(4+\sqrt{3})p_2}\right) \simeq (-1.503,0.368)$
+
+where
+
+$p_2 = \frac{-Y - \sqrt{Y^2+4(X+R)}}{2} = \frac{-(\varepsilon_0+\varepsilon_1)-\sqrt{5+2\varepsilon_0\varepsilon_1}}{2} = -1.894006654.$
+
+For the second collision $e_3: \frac{\sqrt{3}}{2} \to \frac{1}{2}$:
+
+The collision point is $(X,Y) = (\varepsilon_0^2,0) = \left(\frac{1}{4},0\right).$
+
+Before collision
+
+$(L,u,G,g)_3^- = \left(1,-\frac{\pi}{6},-\frac{1}{2},\frac{\pi}{2}\right), \quad (L,u,G,g)_4^- = \left(1,0.20273,\sqrt{2}/2,-\arctan \frac{\sqrt{2}}{2}\right),$
+
+$v_3^- = \left(-\sqrt{3},-2\right), \quad v_4^- = \left(1,2\sqrt{2}\right).$
+
+After collision
+
+$(L,u,G,g)_3^+ = \left(\frac{1}{\sqrt{3}},\frac{\pi}{3},-\frac{1}{2},-\frac{\pi}{2}\right), \quad (L,u,G,g)_4^+ = \left(\frac{1}{\sqrt{3}},-0.45815,\frac{\sqrt{2}}{2},\arctan \frac{\sqrt{6}}{2}\right),$","NONCOLLISION SINGULARITIES IN A PLANAR FOUR-BODY PROBLEM 111 √ 1 → 3 For the ﬁrst collision e : . 3 2 2 We want to ﬁgure out the Delaunay coordina(cid:32)tes (L, u, G, g) f(cid:33)or both Q and Q . 3 4 (Here we replace (cid:96) by u for convenience.) The ﬁrst collision point is √ √ − − 3 1 + 3 (X, Y ) = ( ε ε , ε + ε ) = , . (cid:32) 0 1(cid:33) 0 1 4 2 Before collision √ − −5π 3 − − (L, u, G, g) = 1,(cid:18) , , π/2 ,(cid:19) (L, u, G, g) = (1, 1.40034, p , arctan p ), 3 6 2 4 1 1 − − − (cid:32)√ 3 √ 2 (cid:39) − (cid:33) v = , (0.523, 0.349), 3 3 + 4 3√+ 4 − − 2(1 +√ 3) √4 (cid:39) − v = 1 , ( 0.805, 1.322), 4 (4 + 3)p (4 + 3)p 1 1 (cid:112) where √ − − Y + Y 2 + 4(X + R) (ε + ε ) + 5 + 2ε ε p = = 0 1 0 1 = 0.52798125. 1 (cid:18) 2 (cid:19) 2 After collision 2π −1 − − (L, u, G, g)+ = 1(cid:32), , , π/2 , (cid:33)(L, u, G, g)+ = (1, 0.515747, p , arctan p ), 3 3 2 4 2 2 √ (cid:32)√ 1 √2 3 (cid:39) (cid:33) v+ = , (0.174, 0.604), 3 3 + 4 3 + 4 √ − 2(1 +√ 3) − √4 (cid:39) − v+ = 1 + , ( 1.503, 0.368) 4 (4 + 3)p (4 + 3)p 2 2 (cid:112) where √ − − − − Y Y 2 + 4(X + R) (ε + ε ) 5 + 2ε ε − p = = 0 1 0 1 = 1.894006654. 2 2 √ 2 (cid:18) (cid:19) 3 → 1 For the second collision e : . 3 2 2 1 The collision po(cid:18)int is (X, Y ) = ((cid:19)ε20, 0) = 4, 0 . (cid:32) (cid:33) Before collision √ √ − −π −1 − − 2 (cid:16) (cid:17) (cid:16) (cid:17) (L, u, G, g) = 1, , , π/2 , (L, u, G, g) = 1, 0.20273, 2/2, arctan , 3 6 2 4 2 √ √ − − − − (cid:18) v3 = (cid:19)3, 2 , v4 = 1(cid:32), 2 2 . (cid:33) After collision √ √ √1 π −1 −π √1 − 2 6 (L, u, G, g)+ = , , , , (L, u, G, g)+ = , 0.45815, , arctan , 3 3 3 2 2 4 3 2 2 ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",82.14533898850004,998,False,False,0.8323197219808862,0.8740157480314961,0.4583333333333333,0.12992125984251968,0.20245398773006135,508,144,
+nontext,White_Whitener__0p5pct__103.tar_1804.05349.gz_paper_11_ori,/kaggle/working/oprb_test/nontext/img/White_Whitener__0p5pct__103.tar_1804.05349.gz_paper_11_ori.jpg,/kaggle/working/oprb_test/nontext/gt/White_Whitener__0p5pct__103.tar_1804.05349.gz_paper_11_ori.txt,121293,White_Whitener,0p5pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"Jerry Proficz
+
+(a) 1 + t 2t 3t + 4t 5t + 6t
+process #0
+process #1
+process #2
+process #3
+
+(b) 1 + t 2t 3t + 4t 5t + 6t
+process #0
+process #1
+process #2
+process #3
+
+(c) 1 + t 2t 3t + 4t 5t + 6t
+process #0
+process #1
+process #2
+process #3
+
+(d) 1 + t 2t 3t + 4t 5t + 6t
+process #0
+process #1
+process #2
+process #3
+
+(e) 1 + t 2t 3t + 4t 5t + 6t
+process #0
+process #1
+process #2
+process #3
+
+(f) 1 + t 2t 3t + 4t 5t + 6t
+process #0
+process #1
+process #2
+process #3
+
+(g) 1 + t 2t 3t + 4t 5t + 6t
+process #0
+process #1
+process #2
+process #3
+
+(h) 1 + t 2t 3t + 4t 5t + 6t
+process #0
+process #1
+process #2
+process #3
+
+(i) 1 + t 2t 3t + 4t 5t + 6t
+process #0
+process #1
+process #2
+process #3
+
+(j) 1 + t 2t 3t + 4t 5t + 6t
+process #0
+process #1
+process #2
+process #3
+
+(k) 1 + t 2t 3t + 4t 5t + 6t
+process #0
+process #1
+process #2
+process #3
+
+(l) 1 + t 2t 3t + 4t 5t + 6t
+process #0
+process #1
+process #2
+process #3
+
+(m) 1 + t 2t 3t + 4t 5t + 6t
+process #0
+process #1
+process #2
+process #3
+
+(n) 1 + t 2t 3t + 4t 5t + 6t
+process #0
+process #1
+process #2
+process #3
+
+(o) 1 + t 2t 3t + 4t 5t + 6t
+process #0
+process #1
+process #2
+process #3
+
+(p) 1 + t 2t 3t + 4t 5t + 6t
+process #0
+process #1
+process #2
+process #3
+
+(q) 1 + t 2t 3t + 4t 5t + 6t
+process #0
+process #1
+process #2
+process #3
+
+(r) 1 + t 2t 3t + 4t 5t + 6t
+process #0
+process #1
+process #2
+process #3
+
+(s) 1 + t 2t 3t + 4t 5t + 6t
+process #0
+process #1
+process #2
+process #3
+
+(t) 1 + t 2t 3t + 4t 5t + 6t
+process #0
+process #1
+process #2
+process #3
+
+(u) 1 + t 2t 3t + 4t 5t + 6t
+process #0
+process #1
+process #2
+process #3
+
+(v) 1 + t 2t 3t + 4t 5t + 6t
+process #0
+process #1
+process #2
+process #3
+
+(w) 1 + t 2t 3t + 4t 5t + 6t
+process #0
+process #1
+process #2
+process #3
+
+(x) 1 + t 2t 3t + 4t 5t + 6t
+process #0
+process #1
+process #2
+process #3
+
+(y) 1 + t 2t 3t + 4t 5t + 6t
+process #0
+process #1
+process #2
+process #3
+
+(z) 1 + t 2t 3t + 4t 5t + 6t
+process #0
+process #1
+process #2
+process #3
+
+AA 1 + t 2t 3t + 4t 5t + 6t
+process #0
+process #1
+process #2
+process #3
+
+BB 1 + t 2t 3t + 4t 5t + 6t
+process #0
+process #1
+process #2
+process #3
+
+CC 1 + t 2t 3t + 4t 5t + 6t
+process #0
+process #1
+process #2
+process #3
+
+DD 1 + t 2t 3t + 4t 5t + 6t
+process #0
+process #1
+process #2
+process #3
+
+EE 1 + t 2t 3t + 4t 5t + 6t
+process #0
+process #1
+process #2
+process #3
+
+FF 1 + t 2t 3t + 4t 5t + 6t
+process #0
+process #1
+process #2
+process #3
+
+GG 1 + t 2t 3t + 4t 5t + 6t
+process #0
+process #1
+process #2
+process #3
+
+HH 1 + t 2t 3t + 4t 5t + 6t
+process #0
+process #1
+process #2
+process #3
+
+II 1 + t 2t 3t + 4t 5t + 6t
+process #0
+process #1
+process #2
+process #3
+
+JJ 1 + t 2t 3t + 4t 5t + 6t
+process #0
+process #1
+process #2
+process #3
+
+KK 1 + t 2t 3t + 4t 5t + 6t
+process #0
+process #1
+process #2
+process #3
+
+LL 1 + t 2t 3t + 4t 5t + 6t
+process #0
+process #1
+process #2
+process #3
+
+MM 1 + t 2t 3t + 4t 5t + 6t
+process #0
+process #1
+process #2
+process #3
+
+NN 1 + t 2t 3t + 4t 5t + 6t
+process #0
+process #1
+process #2
+process #3
+
+OO 1 + t 2t 3t + 4t 5t + 6t
+process #0
+process #1
+process #2
+process #3
+
+PP 1 + t 2t 3t + 4t 5t + 6t
+process #0
+process #1
+process #2
+process #3
+
+QQ 1 + t 2t 3t + 4t 5t + 6t
+process #0
+process #1
+process #2
+process #3
+
+RR 1 + t 2t 3t + 4t 5t + 6t
+process #0
+process #1
+process #2
+process #3
+
+SS 1 + t 2t 3t + 4t 5t + 6t
+process #0
+process #1
+data segment) in comparison with all other processes. Using the regular ring reduction, the total time of the execution would be 8τ (see Fig. 8b), while the knowledge of the PAP, performing two additional reduction pre-steps and","12 Jerzy Proﬁcz Fig. 6 Example of (a) linear tree and (b) sorted linear tree (SLT) algorithm executions, showing data distribution between the processes (one square corresponds to one data seg- ment), where process #0 is delayed by 4τ, a solid arrow represents send and reduce a data segment, an empty arrow represents send and override a data segment, and τ is the time of transfer and reduction/overriding of a data segment data segment) in comparison with all other processes. Using the regular ring reduction, the total time of the execution would be 8τ (see Fig. 8b), while the knowledge of the PAP, performing two additional reduction pre-steps and ##LTFigure## ##LTFigure## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",82.14533898850004,1828,False,False,0.7804399057344855,1.732421875,0.04719101123595506,0.08203125,0.05991440798858773,512,890,
+nontext,White_Whitener__0p5pct__103.tar_1705.05424.gz_Attack_Localization_J_SC_v13_10_ori,/kaggle/working/oprb_test/nontext/img/White_Whitener__0p5pct__103.tar_1705.05424.gz_Attack_Localization_J_SC_v13_10_ori.jpg,/kaggle/working/oprb_test/nontext/gt/White_Whitener__0p5pct__103.tar_1705.05424.gz_Attack_Localization_J_SC_v13_10_ori.txt,121378,White_Whitener,0p5pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"Fig. 2: Geometric consistency among the j-th, (N+1)-th and (N+2)-th sensors when j ∈ U.
+Fig. 3: Geometric inconsistency among the j-th, (N+1)-th and (N+2)-th sensors when j ∈ V.
+
+Fig. 4: Geometric illustration of C(θ0, R).
+Fig. 5: Geometric illustration of R(θ0, R, δ).
+Fig. 6: Geometric illustration of B(θ0, R).
+
+R(θ0, R, δ) ≡ {θ ∈ S | R − δ ≤ ||θ − θ0|| ≤ R + δ} .
+
+The region enclosed by the blue boundary in Fig. 5 depicts an example of R(θ0, R, δ). Let B(θ0, R) denote the intersection of S and the ball centered at θ0 and with radius R, i.e.,
+
+B(θ0, R) ≡ {θ ∈ S ||θ − θ0|| ≤ R} .
+
+which is the blue region in Fig. 6.
+
+It is worth mentioning that even though j ∈ U, due to the estimation error with finite K, the three circles centered at the j-th, (N+1)-th and (N+2)-th sensors and with radii D̂j(K), D̂N+1(K) and D̂N+2(K), respectively, typically will not intersect at a common point. Thus, for finite K, checking the geometric","11 Dj Dj Dgj θj θj DN+1 θT DN+2 DN+1 θT DN+2 θN+1 θN+2 θN+1 θN+2 Fig. 2: Geometric consistency among the j-th, Fig. 3: Geometric inconsistency among the j-th, ∈ U ∈ V (N + 1)-th and (N + 2)-th sensors when j . (N + 1)-th and (N + 2)-th sensors when j . C(θ0;R) R(θ0;R;δ) B(θ0;R) R R R δ R+δ θ0 S θ0 S θ0 S θN+1 θN+2 θN+1 θN+2 θN+1 θN+2 Fig. 4: Geometric illustration of Fig. 6: Geometric illustration of Fig. 5: Geometric illustration of C B (θ0, R). R(θ , R, δ). (θ0, R). 0 R (cid:44) { ∈ S | − ≤ (cid:107) − (cid:107) ≤ } (θ , R, δ) θ R δ θ θ R + δ . (30) 0 0 R B The region enclosed by the blue boundary in Fig. 5 depicts an example of (θ , R, δ). Let (θ , R) 0 0 S denote the intersection of and the ball centered at θ and with radius R, i.e., 0 B (cid:44) { ∈ S |(cid:107) − (cid:107) ≤ } (θ , R) θ θ θ R . (31) 0 0 which is the blue region in Fig. 6. ∈ U (cid:98) (cid:98) (cid:98) It is worth mentioning that even though j , due to the estimation error with ﬁnite K, the three circles centered at the j-th, (N + 1)-th and (N + 2)-th sensors and with radii D(K), D(K) and D(K) , j N+1 N+2 respectively, typically will not intersect at a common point. Thus, for ﬁnite K, checking the geometric ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTLine##",15.761343629500061,327,False,False,0.4142746314972847,0.5693430656934306,0.8388888888888889,0.551094890510949,0.6651982378854625,274,180,
+nontext,White_Whitener__1p0pct__104.tar_1705.05948.gz_arXiv_FDR2017_Basu_7_ori,/kaggle/working/oprb_test/nontext/img/White_Whitener__1p0pct__104.tar_1705.05948.gz_arXiv_FDR2017_Basu_7_ori.jpg,/kaggle/working/oprb_test/nontext/gt/White_Whitener__1p0pct__104.tar_1705.05948.gz_arXiv_FDR2017_Basu_7_ori.txt,121425,White_Whitener,1p0pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"Drop bouncing off inclined flowing soap films
+
+(a)
+Pseudo surface
+r_i
+r_0
+|e|
+sqrt(r_i^2 - p^2)
+
+(b)
+e1
+e2
+r_i
+beta
+gamma
+alpha
+p
+sigma
+y
+x
+z
+X
+Y
+Z
+r_s
+
+(c)
+F_B
+F_E
+F_vortex
+F_sigma
+F_W
+theta
+epsilon
+epsilon
+epsilon
+epsilon
+epsilon
+epsilon
+epsilon
+epsilon
+epsilon
+epsilon
+epsilon
+epsilon
+epsilon
+epsilon
+epsilon
+epsilon
+epsilon
+epsilon
+epsilon
+epsilon
+epsilon
+epsilon
+epsilon
+epsilon
+epsilon
+epsilon
+epsilon
+epsilon
+epsilon
+epsilon
+epsilon","Drop bouncing oﬀ inclined ﬂowing soap ﬁlms 8 y (a) x Pseudo surface r i σ r σ i p r  α e r2 − p2 i (b) β e2 r i e 1 y e z x r s (c) F B F E y e x θ F vortex F σ F W Figure 4. Outlines of the idealized deformed geometries of the drop during its impact on a ﬁlm of thickness e ﬂowing along the x-axis. The marked “pseudo surface” stands for the spherical curvature of the deformed drop volume that has impinged into the ﬁlm material. See Section for the related details. (a) Schematic view of the drop deformation on impact. Here, r is the radius of 0 curvature of the original pre impact spherical shape of the droplet. r is the i radius of curvature of the drop volume that impinges into the ﬁlm thickness. (b) Perspective view of a impinged droplet sliced along the ﬁlm plane showing the diﬀerential cross section e − e of the deformed ﬁlm surface used to calculate 1 2 bulk elastic force on the drop. Here r is the radius of the spread outline of the s deformed drop on the ﬁlm plane. (c) Force balance diagram of the quasi-static deformed droplet in contact with the ﬁlm inclined at angle θ to the vertical ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",15.761343629500061,152,False,True,0.7948544346648612,0.9416342412451362,0.2714285714285714,0.07392996108949416,0.11620795107033638,257,70,
+text,Through_Stamp__110.tar_1705.08343.gz_nonzerocoeff_21_ori,/kaggle/working/oprb_test/text/img/Through_Stamp__110.tar_1705.08343.gz_nonzerocoeff_21_ori.jpg,/kaggle/working/oprb_test/text/gt/Through_Stamp__110.tar_1705.08343.gz_nonzerocoeff_21_ori.txt,121932,Through_Stamp,N/A,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"with $n_1 \geq 0$ and $n_2, \ldots, n_k > 0$. Depending on the form of $u \in L_F$, we have a formula to count the number of words $v \in L_F$ such that $\binom{u}{v} > 0$.
+
+Proposition 38. Let $u$ be a non-empty word in $L_F$ of the form $10^{n_1}10^{n_2-1}\cdots 10^{n_2}10^{n_1}$ with $n_1 \geq 0$ and $n_2, \ldots, n_k > 0$. Then
+
+$\# \left\{ v \in L_F \mid \binom{u}{v} > 0 \right\} = (n_1 + 2) \cdot \prod_{j=2}^k (n_j + 1).$
+
+To prove this result, we essentially follow the same ideas as for Corollary 9 but we need to consider the tree of subwords restricted to $L_F$.
+
+For a word $w \in L_F$, the tree $\mathcal{T}_{L_F}(w)$ is given in Definition 3. The factorization $\mathfrak{F}$ of words in $L_F$ has a very particular form (because there is no 11). To refer to the same subtrees as in Definition 6 we stick to the notation of [3] even though the blocks of ones are limited to a single digit
+
+$w = \underbrace{1}_{u_1} \underbrace{0^{n_2}}_{u_2} \underbrace{1}_{u_3} \underbrace{0^{n_4}}_{u_4} \cdots \underbrace{1}_{u_{j-1}} \underbrace{0^{n_{2j}}}_{u_{2j}}$
+
+with $j \geq 1$, $n_2, \ldots, n_{2j-2} \geq 1$ and $n_{2j} \geq 0$. Let $M = M_w$ be such that $w = u_1 u_2 \cdots u_M$ where $u_M$ is the last non-empty block of zeros or the last one.
+
+Example 39. Consider the word $w = 101000100$. With the above notation, $M = 6$. In Figure 9 we have represented the trie of subwords $\mathcal{T}_{L_F}(w)$ in $L_F$ and the subtrees $T_0, \ldots, T_5$. The roots of these subtrees correspond to a prefix of $w$ ending with 1 or 10. Figure 10 illustrates the next proposition. We see how the subtrees are connected to the ""initial"" linear subtree labeled by $w$.
+
+Figure 9. The trie $\mathcal{T}_{L_F}(101000100)$.
+
+Since we are considering the language $L_F$, the analogue of Proposition 7 becomes:","22 JULIEN LEROY, MICHEL RIGO, AND MANON S(cid:0)TI(cid:1)PULANTI ≥ ∈ with n 0 and n , . . . , n > 0. Depending on the form of u L , we have a 1 2 k ∈ F formula to count the number of words v L such that u > 0. F v · · · Propos≥ition 38. L(cid:26)et u be a no(cid:18)n-e(cid:19)mpty(cid:27)word in LF of t(cid:89)he form 10nk10nk−1 10n210n1 with n 0 and n , . . . , n > 0. Then 1 2 k ∈ | u · k # v L > 0 = (n + 2) (n + 1). F v 1 j j=2 To prove this result, we essentially follow the same ideas as for Corollary 9 but we need to consider the tree of subwords restricted to L . ∈ T F For a word w L , the tree (w) is given in Deﬁnition 3. The factorization F LF (3) of words in L has a very particular form (because there is no 11). To refer to F the same subtrees as in Deﬁnition 6, we stick to the notation of (3) even though the blocks of ones are limited(cid:124)(cid:123)t(cid:122)o(cid:125) (cid:124)a(cid:123)s(cid:122)i(cid:125)n(cid:124)g(cid:123)le(cid:122)(cid:125)d(cid:124)i(cid:123)g(cid:122)it(cid:125) (cid:124)(cid:123)(cid:122)(cid:125) (cid:124)(cid:123)(cid:122)(cid:125) · · · w = 1 0n2 1 0n4 1 0n2j ≥ ≥u1 u2 u3 ≥u4 u2j−1 u2j with j 1, n , . . . , n − 1 and n 0. Let M = M be such that w = · · · 2 2j 2 2j w u u u where u is the last non-empty block of zeroes or the last one. 1 2 M M Example 39. Consider the word w = 101000100. With the above notation, M = 6. T In Figure 9, we have represented the trie of subwords (w) in L and the subtrees LF F T , . . . , T . The roots of these subtrees correspond to a preﬁx of w ending with 1 0 5 or 10. Figure 10 illustrates the next proposition. We see how the subtrees are treeF1-eps-converted-to.pdf T Figure 9. The trie (101000100). LF connected to the “initial” linear subtree labeled by w. treeF2-eps-converted-to.pdf T Figure 10. The trie (101000100). LF Since we are considering the language L , the analogue of Proposition 7 becomes: F ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",30.64837330850014,688,False,False,0.46265664160401004,0.5038167938931297,0.6743421052631579,0.5216284987277354,0.5882352941176471,393,304,
+nontext,White_Burnt__1p0pct__102.tar_1507.00392.gz_dynkingrassmann1_67_ori,/kaggle/working/oprb_test/nontext/img/White_Burnt__1p0pct__102.tar_1507.00392.gz_dynkingrassmann1_67_ori.jpg,/kaggle/working/oprb_test/nontext/gt/White_Burnt__1p0pct__102.tar_1507.00392.gz_dynkingrassmann1_67_ori.txt,121967,White_Burnt,1p0pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"Note that after the reflection, the arrows b and v0 are pointing towards q0, in agreement with the coefficient quiver of the theorem.
+
+After reflecting at q1 (see below), we led to the following situation.
+
+We explain this in detail: let M be the representation whose coefficient quiver is illustrated on the left hand side. Then Mq0 ≅ Mq1 ≅ Mqb ≅ C and therefore (s0M)q0 = coker(Mqb → Mq1 ⊕ Mqb) ≅ C. The coefficient = -1 appears w.r.t. to the following choice of a matrix representation for the projection to the cokernel:
+
+After rescaling the basis elements, we can assume that all coefficients are 1. Since Q is symmetric in the vertices qa and qb, we can exchange a posteriori these vertices and obtain
+
+which agrees with the coefficient quiver of the theorem.
+
+The following situations occur if we continue to apply reflections at the vertices q1, …, qn-5,
+
+Note that after the reflection, the arrow vx is pointing towards qx, in agreement with the coefficient quiver of the theorem.","68 OLIVER LORSCHEID AND THORSTEN WEIST Note that after the reﬂection, the arrows b and v are pointing towards q , in agreement with the 0 0 coefﬁcient quiver of the theorem. ◦ b s • b × b •◦ • •◦ • a a •◦ b s •◦ b a • • ◦ × • a a After reﬂecting at q (see below), we are led to the following situation. 1 • b s • b,−1 v0 0 v0 ◦ × • • ◦ × • • a a We explain this in detail: let M be the representation whose coefﬁcient quiver is illustrated on C the left hand side. Then Mq (cid:39) Mq (cid:39) Mq (cid:39) and therefore (s0M)q = coker(Mq → Mq ⊕ C 0 1 b 0 o 1 Mq ) (cid:39) . The coefﬁcient = −1 appears w.r.t. to the following choice of a matrix representation b (cid:104) (cid:105) for the projection to the cokernel: 1 Mq 1 (cid:47)(cid:47) Mq ⊕ Mq [1 −1] (cid:47)(cid:47) (s0M)q . 0 1 b 0 After rescaling the basis elements, we can assume that all coefﬁcients are 1. Since Q is symmetric in the vertices q and q , we can exchange a posteriori these vertices and obtain a b ◦ b × v 0 • • • a which agrees with the coefﬁcient quiver of the theorem. The following situations occur if we continue to apply reﬂections at the vertices q1,...,qn−5. • v×x−1 ◦ ×vx ◦ sx • vx−1 • ×vx ◦ Note that after the reﬂection, the arrow v is pointing towards q , in agreement with the coefﬁ- x x cient quiver of the theorem. ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",30.64837330850014,236,False,False,0.40886392009987516,0.5197368421052632,0.8662790697674418,0.4901315789473684,0.6260504201680673,304,172,
+text,Through_Stamp__111.tar_1507.04861.gz_FP-DFC16_40_ori,/kaggle/working/oprb_test/text/img/Through_Stamp__111.tar_1507.04861.gz_FP-DFC16_40_ori.jpg,/kaggle/working/oprb_test/text/gt/Through_Stamp__111.tar_1507.04861.gz_FP-DFC16_40_ori.txt,121535,Through_Stamp,N/A,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"and
+
+\begin{align*}
+&\int_{\mathbb{R}^d}\partial_x(\mathcal{B}_{0,m}^*\phi)\,\partial_x\phi\\
+&=\int_{\mathbb{R}^d}\mathcal{B}_{0,m}^*(\partial_x\phi)\,(\partial_x\phi)+\int_{\mathbb{R}^d}\omega\mathcal{C}_{\partial_xm}^1(\phi)\,(\partial_x\phi)+\int_{\mathbb{R}^d}\omega\mathcal{C}_{\partial_xm}^2(\phi)\,(\partial_x\phi)\\
+&+\int_{\mathbb{R}^d}\partial_x\omega\mathcal{C}_m^1(\phi)\,(\partial_x\phi)+\int_{\mathbb{R}^d}\partial_x\omega\mathcal{C}_m^2(\phi)\,(\partial_x\phi)-\int_{\mathbb{R}^d}(\partial_x\phi)^2\\
+&-\int_{\mathbb{R}^d}\partial_x\left(x\cdot\nabla m\overline{}\right)\phi\,(\partial_x\phi)-\int_{\mathbb{R}^d}\mathcal{A}_{0,m}^1(\phi)\,(\partial_x\phi)\\
+&=:J_1+\cdots+J_8.
+\end{align*}
+
+We have from the step 1 of the proof
+
+\[ J_1\leq-\frac{c_0}{4}\|\phi\|_{H^{1+\alpha/2}}^2+b_0\int_{\mathbb{R}^d}(\partial_x\phi)^2. \]
+
+Moreover, we easily obtain that
+
+\[ J_6+J_7+J_8\leq C\left(\int_{\mathbb{R}^d}\phi^2+\int_{\mathbb{R}^d}(\partial_x\phi)^2\right). \]
+
+The term $J_2$ is first separated into two parts:
+
+\[ J_2=\int_{|z|\leq 1}k_0(z)\,\phi(y)\,\widehat{f}_{\partial_xm}(x,x+z)\,\omega(x)\,\partial_x\psi(x)\,dz\,dx \]
+\[ +\int_{|z|\geq 1}k_0(z)\phi(y)\,\widehat{f}_{\partial_xm}(x,x+z)\,\omega(x)\,\partial_x\psi(x)\,dz\,dx \]
+\[ =:J_{21}+J_{22}. \]
+
+where we recall that $\mathcal{T}_{\partial_xm}$ is defined in (4.27). The term $J_{21}$ is treated as $T_{12}$ is the step 1 of the proof. Concerning $J_{22}$, as for $T_{13}$, we split it into two parts:
+
+\[ J_{22}\leq \]
+\[ \int_{|z|\hat{A}\geq 1}k_0(z)\,|\partial_xm|(x+z)-(\partial_xm)(x)|\omega(x)|\,(\phi^2(x+z)+(\partial_x\phi)^2(x))\,dx\,dz \]
+\[ +\int_{1\leq|z|\hat{A}\leq 2}k_0(z)\,|z|\,|\nabla(\partial_xm)(x)|\,\omega(x)\,(\phi^2(x+z)+(\partial_x\phi)^2(x+z))\,dx\,dz \]
+\[ \leq C\int_{|z|\hat{A}\geq 1}k_0(z)\,(\phi^2(x+z)+(\partial_x\phi)^2(x))\,dx\,dz \]
+\[ +C\int_{1\leq|z|\hat{A}\leq 2}k_0(z)\,(\phi^2(x+z)+(\partial_x\phi)^2(x+z))\,dx\,dz, \]
+
+where the second inequality comes from the fact that
+
+\[ |(\partial_xm)(y)-(\partial_xm)(x)|\,\omega(x)\leq C\quad\text{and}\quad |\nabla(\partial_xm)(x)|\,\omega(x)\leq C\quad\forall\,x,\,y\in\mathbb{R}^d \]
+
+because $q<\alpha/2<1$. We hence deduce that
+
+\[ J_2\leq C\left(\int_{\mathbb{R}^d}\phi^2+\int_{\mathbb{R}^d}(\partial_x\phi)^2\right). \]","D(cid:90)ISCRETE, FRACTIONAL & CLASSICAL FOKKER-PLANCK EQUATIONS 41 and (cid:90) (cid:90) (cid:90) B∗ ∂ ( φ) ∂ φ R x 0,m x d (cid:90) (cid:90) (cid:90) B∗ C C = (∂ φ) (∂ φ) + ω 1 (φ) (∂ φ) + ω 2 (φ) (∂ φ) R 0,m x x R ∂xm x R ∂xm x d d d (cid:90) (cid:18)C (cid:19) (cid:90) C − + ∂ ω 1 (φ) (∂ φ) + ∂ ω 2 (φ) (∂ φ) (∂ φ)2 R x m x R x m x R x d · ∇ d d − x m − A(cid:91) ∂ φ (∂ φ) (φ) (∂ φ) x x 0,m x R m R d · · · d =: J1 + + J8. (cid:90) We have from the step 1 of the proof ≤ −c (cid:107) (cid:107) J 0 φ 2 + b (∂ φ)2. 1 4 H˙ 1(cid:18)+(cid:90)α/2 0 (cid:90)R x (cid:19) d Moreover, we easily obtain that ≤ J + J + J C φ2 + (∂ φ)2 . 6 7 8 x (cid:90) R R d d The term J is ﬁrst separated into two parts: 2 (cid:90) T J = k (z) φ(y) (x, x + z) ω(x) ∂ φ(x) dz dx 2 | |≤ 0 ∂xm x z 1 T + k (z)φ(y) (x, x + z) ω(x)∂ φ(x) dz dx | |≥ 0 ∂xm x z 1 =: J + J 21 22 T where we recall that is deﬁned in (4.27). The term J is treated as T ∂xm 21 12 is (cid:90)the step 1 of the proof. Concerning J , as for T , we split it into two parts: 22 13 ≤ J 22 (cid:90) | − | k (z) (∂ m)(x + z) (∂ m)(x) ω(x)(φ2(x + z) + (∂ φ)2(x)) dx dz | | ≥ 0 x x x z Aˆ 1 (cid:90) | | |∇ | + k (z) z (∂ m)(x) ω(x) (φ2(x + z) + (∂ φ)2(x + z)) dx dz ≤| | ≤ 0 x x 1 z Aˆ 2 ≤ (cid:90) C k (z) (φ2(x + z) + (∂ φ)2(x)) dx dz | | ≥ 0 x z Aˆ 1 + C k (z) (φ2(x + z) + (∂ φ)2(x + z)) dx dz, ≤| | ≤ 0 x 1 z Aˆ 2 where the second inequality comes from the fact that | − | ≤ |∇ | ≤ ∀ ∈ R (∂ m)(y) (∂ m)(x) ω(x) C and (∂ m)(x) ω(x) C x, y d x x (cid:18)(cid:90) (cid:90) x (cid:19) because q < α/2 < 1. We hence deduce that ≤ J C φ2 + (∂ φ)2 . 2 x R R d d ##LTLine## ##LTLine##",48.73659791399996,1086,False,False,1.0030674846625767,0.8596491228070176,0.5038759689922481,0.1425438596491228,0.2222222222222222,456,129,
+nontext,Through_Dust__2p0pct__108.tar_1408.5816.gz_epsFinal_13_ori,/kaggle/working/oprb_test/nontext/img/Through_Dust__2p0pct__108.tar_1408.5816.gz_epsFinal_13_ori.jpg,/kaggle/working/oprb_test/nontext/gt/Through_Dust__2p0pct__108.tar_1408.5816.gz_epsFinal_13_ori.txt,121763,Through_Dust,2p0pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"In considering Newtonian stars, the HSE condition follows from the TOV equation with the condition P << ρc^2. Graph 3 shows the maximum P_c/ρc ratio versus α for three choices of β. P_c/ρc are input model parameters, with P_c set by its integer value. From Eq. (15), the integer ratio is
+
+P_c/ρc = (2πGρcR^2)/3 = GM/(2R).
+
+The ratio has a very small upper limit for β and α close to their integer value. This does not preclude choosing smaller values of (α, β) in building fractional models so long as the actual value of P_c/ρc is small and under its limit. The Newtonian fractional models will certainly be useful in describing small deviations from the integer values.
+
+Olsson [21] has discussed equations of state for maximally incompressible neutron stars in the low temperature limit using a stricter Y_s/c limit based on stellar stability. A general relativistic treatment could provide a higher limit parameter range for these fractional spherical objects.
+
+C. Effective g-field","14 FIG. 3: Central Pressure/Central Density vs. α for three choices of β In considering Newtonian stars, the HSE condition follows from the TOV equation with the condition P << ρc2. Graph 3 shows the maximum P /ρ c2 ratio versus α for three c c choices of beta. P /ρ are input model parameters, with P set by its integer value. From c c c Eq. (15), the integer ratio is P 2πGρ R2 GM c c = = . ρ 3 2R c The ratio has a very small upper limit for β and α close to their integer value. This does not preclude choosing smaller values of (α, β) in building fractional models so long as the actual value of P /ρ is small and under its limit. The Newtonian fractional models will certainly c c be useful in describing small deviations from the integer values. Olson [21] has discussed equations of state for maximally incompressible neutron stars in the low temperature limit using a stricter V /c limit based on stellar stability. A general relativistic treatment could s provide a higher limit parameter range for these fractional spherical objects. C. Eﬀective g-ﬁeld ##LTFigure## ##LTFigure## ##LTLine## ##LTLine## ##LTLine##",48.73659791399996,233,False,False,0.17170818505338079,0.2537313432835821,0.9320987654320988,0.7512437810945274,0.8319559228650137,201,162,
