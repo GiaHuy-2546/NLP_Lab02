@@ -1600,3 +1600,711 @@ where Z(x,y) is the depth value of each pixel. From these approximations, the re
 R(Z(x,y) - Z(x-1,y), Z(x,y) - Z(x,y-1))
 
 Using equations [15], [16], and [17], the reflectance equation may also be","∂Z(x, y) q(x, y) = (10) ∂y The ﬁnal function then takes the form ∗ ∗ ∗ ∗ ∗ (cosσ + p(x, y) cosτ sinσ + q(x, y) sinτ sinσ) I(x, y) = ρ ((p(x, y))2 + ((x, y))2 + 1)(1/2) = R(p , q ) (11) x,y x,y Solving this equation for t, p and q essentially corresponds to the general prob- lem of shape from shading. The approximations and solutions for p and q give the reconstructed surface map Z. The necessary parameters are tilt, slant and albedo, and can be estimated as proposed in [20]. These parameters are neces- sary for the Tsai-Shah shape-from shading-approach. The unknown parameters of the 3D reconstruction are the horizontal and vertical gradients of the surface Z, p and q. With discrete approximations, they can be written as follows: − − p(x, y) = Z(x, y) Z(x 1, y) (12) − − q(x, y) = Z(x, y) Z(x, y 1) (13) where Z(x,y) is the depth value of each pixel. From these approximations, the reﬂectance function R(p , q ) can be expressed as x,y x,y − − − − R(Z(x, y) Z(x 1, y), Z(x, y) Z(x, y 1)) (14) Using equations [15], [16], and [17], the reﬂectance equation may also be 18 ##LTLine## ##LTLine##",38.75930165,317,False,False,0.1559383499546691,0.3878504672897196,0.7894736842105263,0.6308411214953271,0.7012987012987013,214,171,
+text,White_Burnt__0p5pct__100.tar_1804.04350.gz_singleshockdec_27_ori,/kaggle/working/oprb_test/text/img/White_Burnt__0p5pct__100.tar_1804.04350.gz_singleshockdec_27_ori.jpg,/kaggle/working/oprb_test/text/gt/White_Burnt__0p5pct__100.tar_1804.04350.gz_singleshockdec_27_ori.txt,94831,White_Burnt,0p5pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"Thus the curve r(·), γ(·, A1, p−) intersect at T ≤ T̅. From (8) and (4) of Lemma 2.4, R(t) = r(t) for t > t0. Hence R(T̅) = r(T̅) = γ(T̅, A1, p−). Therefore from case (i), f′(p−) ∈ [f′(β̅2), f′(β̅1)] which is a contradiction.
+
+(ii): Suppose f′(p−) − ε > f′(β̅1), then b < c(ε) and from convexity of f as in case (i), we can choose ε sufficiently small and t0 large such that
+
+M = max
+q∈[c(0), d(0)]
+
+f(p) − f(q)
+p − q
+≤ f′(p−) − ε,
+
+and for t > t0,
+
+dr
+dt (t) ≤ M ≤ f′(p−) − ε.
+
+Hence
+
+r(t) ≤ R(t0) + (t − t0)(f′(p−) − ε).
+
+Since for t > t0, r(t) = R(t), we have
+
+f′(p−) = lim
+t→∞
+
+R(t) − y(t)
+t
+= lim
+t→∞
+
+r(t) − y(t)
+t
+≤ lim
+t→∞
+
+[R(t0) − y(t)]
+t
++ (1 − t0
+t
+)[f′(p−) − ε]
+
+= f′(p−) − ε,
+
+which is a contradiction. This proves (2.81).
+
+Proof of (α2) follows in a similar way and this proves the lemma.
+
+Next we prove a quantitative result regarding the single shock situation by blow up analysis.
+
+LEMMA 2.6. Let A < B, u±, u̅0, u0 as in (1.6). Let u be the solution of (1.1), (1.2). Also let α1 ≤ α2, β1 ≤ β2 such that
+
+u−(x) ∈ [β2, β̅1]
+if x < A,
+u+(x) ∈ [α1, α2]
+if x > B,","− (cid:48) R(t ) + (T t )(f (p−) + (cid:15)) = γ(T, A , p−) 0 0 1 − (cid:48) = γ(t , A , p−) + (T t )f (p−) 0 1 − 0 γ(t , A , p−) R(t ) 0 1 0 T = t + > t . 0 0 (cid:15) · · ≤ Thus the curve r( ), γ( , A , p−) intersect at T˜ T. From (8) and (4) of Lemma 2.4, 1 R(t) = r(t) for t > t . Hence R(T˜) = r(T˜) = γ(T˜, A , p−). Therefore from case (i), (cid:48) ∈ (cid:48) (cid:48) 0 1 f (p−) [f (β ), f (β )] which is a contradiction. 2 1 (cid:48) − (cid:48) (ii): Suppose f (p−) (cid:15) > f (β ), then b < c((cid:15)) and from convexity of f as in case (i), 1 we can choose (cid:15) suﬃciently small and t large such that 0 − f(p) f(q) ≤ (cid:48) − M = max − f (p−) (cid:15), ∈ p [a,b] p q ∈ q [c(0),d(0)] and for t > t , 0 dr ≤ ≤ (cid:48) − (t) M f (p−) (cid:15). dt Hence ≤ − (cid:48) − r(t) R(t ) + (t t )(f (p−) (cid:15)). 0 0 Since for t > t , r(t) = R(t), we have 0 − (cid:20) − (cid:18) (cid:19) (cid:21) (cid:48) R(t) y(t) r(t) y(t) f (p−) = lim = lim →∞ →∞ t t t t − ≤ R(t ) y(t) − t (cid:48) − lim 0 + 1 0 (f (p−) (cid:15)) →∞ t t t (cid:48) − = f (p−) (cid:15), which is a contradiction. This proves (2.81). Proof of (a ) follows in a similar way and this proves the lemma. 2 Next we prove a quantitative result regarding the single shock situation by blow up analysis. LEMMA 2.6. Let A < B, u±, u¯ , u as in (1.6). Let u be the solution of (1.1), (1.2). Also ≤ ≤ (cid:26) 0 0 let α α , β β such that 1 2 1 2 ∈ u−(x) [β , β ] if x < A, ∈ 2 1 (2.92) u (x) [α , α ] if x > B. + 1 2 28 ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",22.85272785050006,497,False,False,0.45859085290482077,0.6146095717884131,0.7759336099585062,0.47103274559193953,0.5862068965517241,397,241,
+text,White_Burnt__2p0pct__102.tar_1705.05125.gz_eTPR_30_ori,/kaggle/working/oprb_test/text/img/White_Burnt__2p0pct__102.tar_1705.05125.gz_eTPR_30_ori.jpg,/kaggle/working/oprb_test/text/gt/White_Burnt__2p0pct__102.tar_1705.05125.gz_eTPR_30_ori.txt,95040,White_Burnt,2p0pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"- von Mises-inspired kernel:
+
+\[ k_{vm}(\mathbf{u}, \mathbf{v}) = \eta_0 \exp \left( \eta_1 \left( \sum_{l=1}^{p} \cos(u_l - v_l) - p \right) \right), \]
+
+where $\eta_0 > 0$ and $\eta_1 > 0$.
+
+- Rational quadratic kernel:
+
+\[ k_{rq}(\mathbf{u}, \mathbf{v}) = \left( 1 + (20^{1/\lambda} - 1) \sum_{l=1}^{p} \eta_l (u_l - v_l)^2 \right)^{-\lambda}, \]
+
+where $\lambda > 0$ and $\eta_l > 0$, $l = 1, ..., p$.
+
+- Matérn kernel with a known $\alpha$,
+
+\[ k_m(\mathbf{u}, \mathbf{v}) = \frac{1}{\Gamma(\alpha) 2^{\alpha-1}} (\eta_1 \| \mathbf{u} - \mathbf{v} \|)^{\alpha} \mathcal{K}_{\alpha}(\eta_1 \| \mathbf{u} - \mathbf{v} \|), \]
+
+where $\alpha > 0$ and $\mathcal{K}_{\alpha}(\cdot)$ is a modified Bessel function of order $\alpha$. When
+
+\[ k_m(\mathbf{u}, \mathbf{v}) = (1 + \eta_1 (\sum_{l=1}^{p} (u_l - v_l)^2)^{1/2}) \exp \left( -\eta_1 (\sum_{l=1}^{p} (u_l - v_l)^2)^{1/2} \right). \]
+
+Proof of Proposition 2: We show that under the kernel functions $k_{ex}$, $k_{lin}$, and $k_{vm}$, when $\eta_0$ is unknown and estimated, the predictions of $f_1(\mathbf{X}_1)$ and $f_1(\mathbf{u})$ from eTPR models have the same value as those from GPR models. When $\eta_0$ is a constant such as $\eta_0 = 1$, the models under each of above kernels have different predictions to those from GPR models. We take the squared exponential kernel and the rational quadratic kernel as examples to prove the properties.","• von Mises-inspired kernel: (cid:32) (cid:33) (cid:16) (cid:88) (cid:17) p − − k (u, v) = η exp η cos(u v ) p , vm 0 1 l l l=1 where η > 0 and η > 0. 0 1 • Rational quadratic kernel: (cid:32) (cid:33) (cid:88) − p λ − − k (u, v) = 1 + (201/λ 1) η (u v )2 , rq l l l l=1 where λ > 0 and η > 0, l = 1, ..., p. l • Mate´rn kernel: for a known α, 1 (cid:107) − (cid:107) K (cid:107) − (cid:107) km(u, v) = Γ(α)2α−1 (η1 u v )α α(η1 u v ), K · where η > 0 and ( ) is a modiﬁed Bessel function of order α. When 1 α (cid:88) (cid:88) α = 3/2, p p − − − k (u, v) = (1 + η ( (u v )2)1/2) exp ( η ( (u v )2)1/2). m 1 l l 1 l l l=1 l=1 Proof of Proposition 2: We show that under the kernel functions k , k se lin and k , when η is unknown and estimated, the predictions of f (X ) and vm 0 1 1 f (u) from eTPR models have the same values as those from GPR models. 1 When η is a constant such as η = 1, eTPR models under each of above 0 0 kernels have diﬀerent predictions to those from GPR models. We take the squared exponential kernel and the rational quadratic kernel as examples to prove the properties. 31 ##LTLine##",22.85272785050006,543,False,False,0.6079136690647482,0.6015037593984962,0.5339805825242718,0.41353383458646614,0.46610169491525427,266,206,
+text,White_Whitener__2p0pct__105.tar_1705.06108.gz_mpish_17_ori,/kaggle/working/oprb_test/text/img/White_Whitener__2p0pct__105.tar_1705.06108.gz_mpish_17_ori.jpg,/kaggle/working/oprb_test/text/gt/White_Whitener__2p0pct__105.tar_1705.06108.gz_mpish_17_ori.txt,95277,White_Whitener,2p0pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"However
+
+\begin{align*}
+u^*\omega &= \omega(\partial_s u, \partial_t u) ds \wedge dt \\
+&= \omega(\partial_s u, J(u)\partial_s u + X_H(u)) ds \wedge dt \\
+&= \left(-|\partial_s u|^2 + dH(u)(\partial_s u)\right) ds \wedge dt
+\end{align*}
+
+which means we can alternatively write
+
+\[ dd^*\rho = -\left(|\partial_s u|^2 + g(w)\partial_t\rho + f(w)\partial_s\rho + \left(\partial_t(g(w)) + \partial_s(f(w))\right)\rho + \partial_s H(u)\right) ds \wedge dt.
+\]
+
+Since \(dd^*\rho = -\Delta_\rho ds \wedge dt\) we obtain
+
+\[
+\Delta\rho = g(w)\partial_t\rho + f(w)\partial_s\rho + \left(\partial_t(g(w)) + \partial_s(f(w))\right)\rho + \partial_s H(u) + |\partial_s u|^2.
+\]
+
+Next, denoting by \(\langle\cdot,\cdot\rangle\) the metric \(d\lambda(J_{Q'},\cdot,\cdot)\), we have
+
+\begin{align*}
+\langle\partial_s u, X_Q\rangle &= (-J(u)(\partial_t u - X_H(u)), X_Q) \\
+&= (\partial_s u, Y) - \{Q,H\}(u) \\
+&= \left\langle\frac{\partial r}{r}Y,Y\right\rangle - \{Q,H\}(u) \\
+&= \partial_t\rho - g(w)\rho
+\end{align*}
+
+where we used (14) and (15). Similarly
+
+\[
+\langle\partial_s u, Y\rangle = \partial_s\rho - f(w)\rho.
+\]
+
+The norm of \(\partial_s u\) can be estimated from below by its projection onto the \((X_Q,Y)\)-plane, which gives us
+
+\begin{align*}
+|\partial_s u|^2 &\geq \frac{1}{\rho}\langle\partial_s u, X_Q\rangle^2 + \frac{1}{\rho}\langle\partial_s u, Y\rangle^2 \\
+&= \frac{1}{\rho}|\nabla\rho|^2 + \rho\left(g(w)^2 + f(w)^2\right) - 2\left(\partial_t\rho\cdot g(w) + \partial_s\rho\cdot f(w)\right) \\
+&\geq \frac{1}{\rho}|\nabla\rho|^2 - 2\left(\partial_t\rho\cdot g(w) + \partial_s\rho\cdot f(w)\right).
+\end{align*}
+
+From the identity
+
+\[
+\Delta\mu = \frac{1}{\rho}\Delta\rho - \frac{1}{\rho^2}|\nabla\rho|^2,
+\]
+
+and using \(\partial_s H \geq 0\), we obtain from (20) that
+
+\[
+\Delta\mu + k(w)\cdot\nabla\mu \geq \left(\partial_t(f(w)) + \partial_s(g(w))\right),
+\]
+
+which is what we wanted to prove.","However (cid:0) (cid:1) ∗ ∧ u ω(cid:16)= ω(∂ u, ∂ u)ds dt (cid:17) s t ∧ ω ∂ u, J(u)∂ u + X (u) ds dt s s H − | | ∧ ∂ u 2 + dH(u)(∂ u) ds dt (cid:16) s (cid:16) s (cid:17) (cid:17) which means we can alternatively write − | | ∧ ddcρ = ∂ u 2+g(w)∂ ρ+f(w)∂ ρ+ ∂ (g(w))+∂ (f(w)) ρ+∂ H(u) ds dt. s t s t s s − ∧ (cid:16) (cid:17) Since ddcρ = ∆ρds dt we obtain | | ∆ρ = g(w)∂ ρ + f(w)∂ ρ + ∂ (g(w)) + ∂ (f(w)) ρ + ∂ H(u) + ∂ u 2. (20) t s t s s s (cid:104)· ·(cid:105) · · Next, denoting by , the metric dλ(J , ), we have Q (cid:104) (cid:105) (cid:104)− − (cid:105) ∂ u, X = J(u)(∂ u X (u)), X s Q t H Q (cid:104) (cid:105) − { } = ∂ u, Y Q, H (u) t (cid:104)∂ r (cid:105) − { } t = Y, Y Q, H (u) r − = ∂ ρ g(w)ρ t where we used (11) and (15). Similarly (cid:104) (cid:105) − ∂ u, Y = ∂ ρ f(w)ρ. s s The norm of ∂ u can be estimated from below by its projection onto the s (X , Y )-plane, which gives us Q | | ≥ 1 (cid:104) (cid:105)(cid:16) 1 (cid:104) (cid:105) (cid:17) (cid:16) (cid:17) ∂ u 2 ∂ u, X 2 + ∂ u, Y 2 s s Q s ρ ρ 1|∇ | (cid:16) − (cid:17) · · = ρ 2 + ρ g(w)2 + f(w)2 2 ∂ ρ g(w) + ∂ ρ f(w) t s ρ ≥ 1|∇ | − · · ρ 2 2 ∂ ρ g(w) + ∂ ρ f(w) . t s ρ From the identity 1 − 1 |∇ | ∆µ = ∆ρ ρ 2, ρ (cid:16) ρ2 (cid:17) ≥ and using ∂ H 0, we obtain from (20) that s · ∇ ≥ ∆µ + k(w) µ ∂ (f(w)) + ∂ (g(w))) , s t which is what we wanted to prove. 18 ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",38.08674825649996,746,False,False,0.9228070175438596,0.760989010989011,0.4192139737991266,0.26373626373626374,0.32377740303541314,364,229,
+text,White_Burnt__2p0pct__102.tar_1606.00105.gz_rmf_arx_v1_14_ori,/kaggle/working/oprb_test/text/img/White_Burnt__2p0pct__102.tar_1606.00105.gz_rmf_arx_v1_14_ori.jpg,/kaggle/working/oprb_test/text/gt/White_Burnt__2p0pct__102.tar_1606.00105.gz_rmf_arx_v1_14_ori.txt,95349,White_Burnt,2p0pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"\begin{equation}
+(r\,g(r))'=a'(r)\,h(r)+a(r)\,h(r)',\ (r\,g(r))''=a''(r)\,h(r)+2a'(r)\,h'(r)+a(r)\,h(r)''.
+\tag{A11}
+\end{equation}
+
+Then, we shall rewrite equation (A8) in form:
+
+\begin{equation}
+a''\,h\ +\ 2a'\,h'\ +\ a\,h''\ +\ \frac{1}{\varepsilon+m-V}\,\frac{dV}{dr}\left\{a'\,\dot{h}\right\}F\,a\,h=0.
+\tag{A12}
+\end{equation}
+
+Let us transform further as
+
+\begin{equation}
+h''+\left\{2\,\frac{a'}{a}+\frac{V'}{\varepsilon+m-V}\right\}h'+\left\{\frac{a''}{a}+\frac{V'}{\varepsilon+m-V}\,\frac{a'}{a}+F\right\}h=0.
+\tag{A13}
+\end{equation}
+
+From this equation we formulate a new condition for determination of the unknown function $a(r)$:
+
+\begin{equation}
+2\,\frac{a'}{a}+\frac{V'}{\varepsilon+m-V}=0.
+\tag{A14}
+\end{equation}
+
+Then, equation (A13) is transformed to
+
+\begin{equation}
+h''+\left\{\frac{a''}{a}+\frac{V'}{\varepsilon+m-V}\,\frac{a'}{a}+F\right\}h=0.
+\tag{A15}
+\end{equation}
+
+We rewrite it in the final form, introducing the potential function (and taking eq. (A14) into account):
+
+\begin{equation}
+-h''+\bar{V}(r)\,h=0,
+\tag{A16}
+\end{equation}
+
+where
+
+\begin{equation}
+\bar{V}(r)=-\frac{a''}{a}+\frac{1}{2}\left\{\frac{V''}{\varepsilon+m-V}\right\}^2-\frac{V'}{\varepsilon+m-V(r)}\frac{\chi}{r}-\left[\varepsilon-V(r)\right]^2+m^2+\frac{\chi(1+\chi)}{r^2}.
+\tag{A17}
+\end{equation}
+
+From Eq. (A14) we find:
+
+\begin{equation}
+\frac{a''}{a}=\frac{V''}{2\,(\varepsilon+m-V)}-\frac{(V')^2}{4\,(\varepsilon+m-V)^2}.
+\tag{A18}
+\end{equation}
+
+Substituting this formula to eq. (A17), we find:
+
+\begin{equation}
+\bar{V}(r)=\frac{V''}{(\varepsilon+m-V)}+\frac{3\,(V')^2}{4\,(\varepsilon+m-V)^2}-\frac{V'}{\varepsilon+m-V(r)}\frac{\chi}{r}-\left[\varepsilon-V(r)\right]^2+m^2+\frac{\chi(1+\chi)}{r^2}.
+\tag{A19}
+\end{equation}
+
+Now we shall obtain the wave function. From eq. (A14) we find a solution for $a$ (we shall consider case of $a>0$):\footnote{At $\varepsilon+m-V<0$ we have the same formula: $2\,\frac{a'}{a}=(\ln a^2)'=-\frac{V'}{\varepsilon+m-V}=\frac{(V-\varepsilon-m)'}{V-\varepsilon-m}=\left|\ln|V-\varepsilon-m|\right|'$.}","15 (cid:48) (cid:48) (cid:48) (cid:48)(cid:48) (cid:48)(cid:48) (cid:48) (cid:48) (cid:48)(cid:48) (r g(r)) = a (r) h(r) + a(r) h(r) , (r g(r)) = a (r) h(r) + 2a (r) h (r) + a(r) h(r) . (A11) Then, we shall rewrite equation (A8) in form: (cid:110) (cid:111) (cid:48)(cid:48) (cid:48) (cid:48) (cid:48)(cid:48) 1 dV (cid:48) (cid:48) a h + 2a h + a h + − a h + a h + F a h = 0. (A12) ε + m V dr Let us transform further as (cid:110) (cid:111) (cid:110) (cid:111) (cid:48) (cid:48) (cid:48)(cid:48) (cid:48) (cid:48) (cid:48)(cid:48) a V (cid:48) a V a h + 2 + − h + + − + F h = 0. (A13) a ε + m V a ε + m V a From this equation we formulate a new condition for determination of the unknown function a(r): (cid:48) (cid:48) a V 2 + − = 0. (A14) a ε + m V Then, equation (A13) is transformed to (cid:110) (cid:111) (cid:48)(cid:48) (cid:48) (cid:48) (cid:48)(cid:48) a V a h + + − + F h = 0. (A15) a ε + m V a We rewrite it in the ﬁnal form, introducing a new potential function (and taking eq. (A14) into account): − (cid:48)(cid:48) h + V¯ (r) h = 0, (A16) where (cid:110) (cid:111) (cid:2) (cid:3) (cid:48)(cid:48) (cid:48) (cid:48) V¯ (r) = − a + 1 V − 2 − V− χ − ε − V (r) 2 + m2 + χ(1 + χ). (A17) a 2 ε + m V ε + m V (r) r r2 From Eq. (A14) we ﬁnd: (cid:48)(cid:48) (cid:48)(cid:48) (cid:48) a − V − (V )2 = − − . (A18) a 2 (ε + m V ) 4 (ε + m V )2 Substituting this formula to eq. (A17), we ﬁnd: (cid:2) (cid:3) (cid:48)(cid:48) (cid:48) (cid:48) V 3 (V )2 − V χ − − χ(1 + χ) V¯ (r) = − + − − ε V (r) 2 + m2 + . (A19) 2 (ε + m V ) 4 (ε + m V )2 ε + m V (r) r r2 Now we shall obtain the wave function. From eq. (A14) we ﬁnd a solution for a (we shall consider case of a > 0)5: (cid:48) (cid:48) − − (cid:48) − a (cid:48) − V (V ε m) | − − | (cid:48) 5 at ε + m V < 0 we have the same formula: 2 = (lna2) = − = − − = [ln V ε m ] . a ε + m V V ε m ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",38.08674825649996,908,False,False,0.7643020594965675,0.8111587982832618,0.6376811594202898,0.1888412017167382,0.2913907284768212,466,138,
+text,Through_Dust__0p5pct__105.tar_1804.06285.gz_BHM_GIA_0_ori,/kaggle/working/oprb_test/text/img/Through_Dust__0p5pct__105.tar_1804.06285.gz_BHM_GIA_0_ori.jpg,/kaggle/working/oprb_test/text/gt/Through_Dust__0p5pct__105.tar_1804.06285.gz_BHM_GIA_0_ori.txt,95444,Through_Dust,0p5pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"Bayesian model-data synthesis with an application to global Glacio-Isostatic Adjustment
+
+Zhe Sha1,2, Jonathan Rougier2, Maike Schumacher1, and Jonathan Bamber1
+
+1School of Geographical Sciences, University of Bristol
+2School of Mathematics, University of Bristol
+
+Abstract
+
+We introduce a framework for updating large scale geospatial processes using a model-data synthesis method based on Bayesian hierarchical modelling. Two major challenges come from updating large-scale Gaussian process and modelling non-stationarity. To address the first, we adopt the SPDE approach that uses a sparse Gaussian Markov random fields (GMRF) approximation to reduce the computational cost and implement the Bayesian inference by using the INLA method. For non-stationary global processes, we propose two general","Bayesian model-data synthesis with an application to global Glacio-Isostatic Adjustment Zhe Sha1,2, Jonathan Rougier2, Maike Schumacher1, and Jonathan Bamber1 1School of Geographical Sciences, University of Bristol 2School of Mathematics, University of Bristol Abstract We introduce a framework for updating large scale geospatial pro- cesses using a model-data synthesis method based on Bayesian hier- archical modelling. Two major challenges come from updating large- scale Gaussian process and modelling non-stationarity. To address the ﬁrst, we adopt the SPDE approach that uses a sparse Gaussian Markov random ﬁelds (GMRF) approximation to reduce the compu- tational cost and implement the Bayesian inference by using the INLA method. For non-stationary global processes, we propose two general 1",19.786831796499996,162,False,False,0.0112079701120797,0.08035714285714286,0.9626168224299065,0.9196428571428571,0.9406392694063926,112,107,
+text,White_Burnt__0p5pct__100.tar_1804.04350.gz_singleshockdec_7_ori,/kaggle/working/oprb_test/text/img/White_Burnt__0p5pct__100.tar_1804.04350.gz_singleshockdec_7_ori.jpg,/kaggle/working/oprb_test/text/gt/White_Burnt__0p5pct__100.tar_1804.04350.gz_singleshockdec_7_ori.txt,96137,White_Burnt,0p5pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"II. Let (f; C; D) be of convex-concave type triplet and u± satisfies one of the following conditions:
+
+Condition 1:
+
+u+(x) ∈ [β2, β1],
+
+u−(x) ∈ [α1, α2].
+
+For θ ∈ [C, D]
+
+f(θ) > max{Lα1,β1(θ), Lα2,β2(θ), Lα2+β1−β2,β2−(α2−α1)(θ)},
+
+Lα1(β2) > f(β2).
+
+Condition 2:
+
+u+(x) ∈ [α1, α2],
+
+u−(x) ∈ [β2, β1].
+
+For θ ∈ [C, D]
+
+f(θ) < min{Lα1,β1(θ), Lα2,β2(θ), Lα2+β1−β2,β2−(α2−α1)(θ)},
+
+Lβ1(α2) < f(α2).
+
+Then (u−(·), u+(·)) gives rise to a single shock solution (see figure 2, 3).
+
+REMARK 1.2. In the main Theorem, for the case when the (f, C, D) is a convex-convex triplet, one cannot interchange the role of u+(x) and u−(x), see second part of the Theorem 2.2. Whereas for the convex-concave situation, we can interchange the role of u+(x) and u−(x), due to the two different polarity.
+
+REMARK 1.3. In the proof of the main Theorem we have not used the C1 regularity of the flux in (C, D) as Lipschitz regularity is good enough in (C, D).
+
+As an immediate corollary to the main Theorem, we have the following generalization of Liu [30] and Dafermos-Shearer [17].
+
+COROLLARY 1.1. Let α1 = α2 < C ≤ D < β2 = β1. Assume one of the following conditions hold","II. Let (f, C, D) be of convex-concave type triplet and u± satisﬁes one of the following conditions: Condition 1: ∈ u (x) [β , β ], (1.22) + 2 1 ∈ u−(x) [α , α ]. (1.23) 1 2 ∈ For θ [C, D] { } f(θ) > max L (θ), L (θ), L − − − (θ) , (1.24) α1,β1 α2,β2 α2+β1 β2,β2 (α2 α1) L (β ) > f(β ). (1.25) α1 2 2 Condition 2: ∈ u (x) [α , α ]. (1.26) + 1 2 ∈ u−(x) [β , β ]. (1.27) 2 1 ∈ For θ [C, D] { } f(θ) < min L (θ), L (θ), L − − − (θ) , (1.28) α1,β1 α2,β2 α2+β1 β2,β2 (α2 α1) L (α ) < f(α ). (1.29) β1 2 2 · · Then (u−( ), u ( )) gives rise to a single shock solution (see ﬁgure 2, 3). + REMARK 1.2. In the main Theorem, for the case when the (f, C, D) is a convex-convex triplet, one cannot interchange the role of u (x) and u−(x), see second part of the Theorem + 2.2. Whereas for the convex-concave situation, we can interchange the role of u (x) and + u−(x), due to the two diﬀerent polarity. REMARK 1.3. In the proof of the main Theorem we have not used the C1 regularity of the ﬂux in (C, D) as Lipschitz regularity is good enough in (C, D). As an immediate corollary to the main Theorem, we have the following generalization of Liu [30] and Dafermos-Shearer [17]. ≤ COROLLARY 1.1. Let α = α < C D < β = β . Assume one of the following 1 2 2 1 conditions hold 8",19.786831796499996,461,False,False,0.1943127962085308,0.43986254295532645,0.8571428571428571,0.5979381443298969,0.7044534412955465,291,203,
+text,White_Burnt__2p0pct__102.tar_1507.00584.gz_Temperaturausual2_5_ori,/kaggle/working/oprb_test/text/img/White_Burnt__2p0pct__102.tar_1507.00584.gz_Temperaturausual2_5_ori.jpg,/kaggle/working/oprb_test/text/gt/White_Burnt__2p0pct__102.tar_1507.00584.gz_Temperaturausual2_5_ori.txt,96671,White_Burnt,2p0pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"P(n) = lim_{t->∞} 1/t ∫₀^t |⟨n| Ψ(t)⟩|^2 dt . After a straightforward calculation, we obtain the final photon distribution in thermal equilibrium with the atom
+
+P(0) = |a₀⁺|^2 cos²θ₀ + |a₀⁻|^2 sin²θ₀,
+
+P(n) = |aₙ⁺|^2 cos²θₙ + |aₙ⁻|^2 sin²θₙ + |aₙ⁻|^2 sin²θₙ + |aₙ⁻|^2 cos²θₙ-1,
+
+for n ≥ 1. This final photon distribution depends both of the initial state of the atom as well as of the initial photon distribution, {Cₙ|^2}. We can easily calculate the probability of finding the atom in its excited (ground) state, independently of the number of photons in the system, i.e.
+
+Pₑ ≡ lim_{t->∞} 1/t ∫₀^t ∑₀^∞ |⟨n, e| Ψ(t)⟩|^2 dt = ∑₀^∞ |aₙ⁺|^2 cos²θₙ + |aₙ⁻|^2 sin²θₙ,
+
+Pₜ = 1 - Pₑ,
+
+Note that, using Eq.(12),
+
+|aₙ⁺|^2 = N² (Cₙ² cos²θₙ cos²γ/2 + 1/2 CₙCₙ+₁ sin 2θₙ sinγ cosφ + Cₙ+₁² sin²θₙ sin²γ/2),
+
+|aₙ⁻|^2 = N² (Cₙ² sin²θₙ cos²γ/2 - 1/2 CₙCₙ+₁ sin 2θₙ sinγ cosφ + Cₙ+₁² cos²θₙ sin²γ/2),
+
+then, the above probabilities are dependent both of the initial distribution of photons and of the initial state of the atom.","(cid:82) |(cid:104) | (cid:105)| P (n) = lim (cid:55)→∞ 1 t n Ψ(t) 2 . After a straightforward calculation, we obtain t t 0 the ﬁnal photon distribution in thermal equilibrium with the atom | | | −| P (0) = a+ 2cos2 θ + a 2sin2 θ , (14) 0 0 0 0 | | | −| | | | − | P (n) = a+ 2cos2 θ + a 2sin2 θ + a+− 2sin2 θ − + a − 2cos2 θ − , (15) n n n n n 1 n 1 n 1 n 1 ≥ for n 1. This ﬁnal photon distribution depends both of the initial state of {| | } the atom as well as of the initial photon distribution, C 2 . We can easily n calculate the probability of ﬁnding the atom in its excited (ground) state, independently of the number of photons in the system, i.e. (cid:90) (cid:88) (cid:88) ∞ ∞ ≡ 1 t |(cid:104) | (cid:105)| | | | −| P lim n, e Ψ(t) 2 dt = a+ 2cos2 θ + a 2sin2 θ , (16) e t(cid:55)→∞ t 0 n n n n n=0 n=0 − P = 1 P . (17) f e Note that, using Eq.(12), (cid:18) (cid:19) | | N γ 1 γ a+ 2 = 2 C2 cos2 θ cos2 + C C sin 2θ sin γ cos ϕ + C2 sin2 θ sin2 , n n n 2 2 n n+1 n n+1 n 2 (18) (cid:18) (cid:19) | −| N γ − 1 γ a 2 = 2 C2 sin2 θ cos2 C C sin 2θ sin γ cos ϕ + C2 cos2 θ sin2 , n n n 2 2 n n+1 n n+1 n 2 (19) then, the above probabilities are dependent both of the initial distribution of photons and of the initial state of the atom . 6 ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",19.795549915999914,443,False,False,0.4367988032909499,0.6636085626911316,0.6271186440677966,0.3394495412844037,0.44047619047619047,327,177,
+text,Through_Dust__2p0pct__107.tar_1705.07234.gz_Inequality_0415_17_33_ori,/kaggle/working/oprb_test/text/img/Through_Dust__2p0pct__107.tar_1705.07234.gz_Inequality_0415_17_33_ori.jpg,/kaggle/working/oprb_test/text/gt/Through_Dust__2p0pct__107.tar_1705.07234.gz_Inequality_0415_17_33_ori.txt,97004,Through_Dust,2p0pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"[11] Charles Stein, Approximate computation of expectations, Institute of Mathematical Statistics Lecture Notes, 1986.
+[12] Nico van Kampen, Stochastic processes in physics and chemistry (3rd ed), North Holland, 2007.","[11] Charles Stein, Approximate computation of expectations, Institute of Mathematical Statistics Lecture Notes, 1986. [12] Nico van Kampen, Stochastic processes in physics and chemistry (3rd ed), North Hol- land, 2007. 34",19.795549915999914,56,False,False,0.02252252252252252,0.0967741935483871,0.9655172413793104,0.9032258064516129,0.9333333333333333,31,29,
+text,Black_Ink__2p0pct__100.tar_1408.1579.gz_simplesubgroups_arxiv_24_ori,/kaggle/working/oprb_test/text/img/Black_Ink__2p0pct__100.tar_1408.1579.gz_simplesubgroups_arxiv_24_ori.jpg,/kaggle/working/oprb_test/text/gt/Black_Ink__2p0pct__100.tar_1408.1579.gz_simplesubgroups_arxiv_24_ori.txt,96139,Black_Ink,2p0pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"Given $\ell$ in $\{1,\ldots,p\}$, Lemma 4.7 ensures that we may apply Lemma 4.6 to the map $w$ and to the measures with density $2^{i'}\mathbbm{1}_{A_{i'}}$ and $\bigotimes_{\ell'\neq\ell}2^{i'\epsilon}\mathbbm{1}_{A_{i'}}$ and this yields
+
+$\begin{aligned}\delta^{-\frac{d+\sigma}{2}+O(\epsilon)}&\ll\|2^{i'}\mathbbm{1}_{A_{i'}}\|_2\cdot\|\bigotimes_{\ell\neq\ell'}2^{i'\epsilon}\mathbbm{1}_{A_{i'}}\|_1\\&=2^{i}|A_{i_\ell}|^{\frac{1}{2}}\prod_{\ell'\neq\ell}2^{i'\epsilon}|A_{i_{\ell'}}|.\end{aligned}$
+
+Using also that the definition of the $A_i$'s implies that
+
+$2^i|A_i|\ll1\quad\text{and}\quad2^i|A_i|^{\frac{1}{2}}\ll\|\mu_\delta\|_2,$
+
+the above forces
+
+$2^{i\epsilon/2}\geq\delta^{-\frac{d+2}{2}+O(\epsilon)}\quad\text{and}\quad\forall\ell'\neq\ell,\;2^{i'\epsilon}|A_{i_{\ell'}}|\geq\delta^{O(\epsilon)}.$
+
+This must hold for each $\ell$, and therefore, for each $\ell$,
+
+$2^{i_\ell}=\delta^{-d+\sigma+O(\epsilon)}\quad\text{and}\quad2^{i_\ell}|A_{i_\ell}|=\delta^{O(\epsilon)}.$
+
+As the set $A_{i_\ell}$ is a union of balls of radius $\delta$, this shows that
+
+$N(A_{i_\ell},\delta)\gg\delta^{-d}|A_{i_\ell}|\geq\delta^{-\sigma+O(\epsilon)}.$
+
+Moreover, as the measure $\mu$ is $\sigma$-Frostman, we have, for all $\rho\geq\delta$,
+
+$2^{i_\ell}|A_{i_\ell}\cap B(x,\rho)|\ll\mu(B(x,4\rho))\ll\rho^\sigma.$
+
+whence
+
+$N(A_{i_\ell}\cap B(x,\rho),\delta)\ll\delta^{-d}|A_{i_\ell}\cap B(x,\rho)|\leq\rho^{\sigma-\frac{d}{\delta}-O(\epsilon)}.$
+
+Thus, each $A_{i_\ell}$ is a $(\sigma+O(\epsilon))$-set at scale $\delta$, and therefore, so is
+
+$A:=\bigcup_{\ell=1}^pA_{i_\ell}.$
+
+Now let $\varphi$ be the density function of the measure $w_\star(2^{i_1}\mathbbm{1}_{A_{i_1}}\otimes\cdots\otimes2^{i_p}\mathbbm{1}_{A_{i_p}})$. On one hand, by (10), we have
+
+$\|\varphi\|_2^2=\delta^{-d+\sigma+O(\epsilon)}.$
+
+On the other hand, $\mu$ is $\sigma$-Frostman and $\nu$ can be written $\nu_1\star\mu$ for some probability measure $\nu_1$, so that $\nu$ is also $\sigma$-Frostman, which implies
+
+$\|\varphi\|_\infty\leq\delta^{-d+\sigma}.$","(cid:78) { } Given (cid:96) in 1, . . . , p , Lemma 4.7 ensures that we may apply Lemma 4.6 to tthheis myiaepldsw and to the measures with density(cid:79)2i(cid:96)1Ai(cid:96) and (cid:96)(cid:48)(cid:54)=(cid:96) 2i(cid:96)(cid:48)1Ai(cid:48)(cid:96) and δ −d2+σ+O((cid:15)) (cid:28) (cid:107)2i(cid:96)1Ai(cid:96)(cid:107)(cid:89)2 · (cid:107) (cid:54) (cid:48) 2i(cid:96)(cid:48)1Ai(cid:96)(cid:48) (cid:107)1 (cid:96)=(cid:96) | | | | = 2i(cid:96) Ai(cid:96) 12 (cid:48)(cid:54) 2i(cid:96)(cid:48) Ai(cid:96)(cid:48) . (cid:96) =(cid:96) Using also that the deﬁnition of the A ’s implies that i | | (cid:28) | | (cid:28) (cid:107) (cid:107) 2i Ai 1 and 2i Ai 12 µδ 2, the above forces ≥ − ∀ (cid:48) (cid:54) | | ≥ 2i(cid:96)/2 δ d2+σ+O((cid:15)) and (cid:96) = (cid:96), 2i(cid:96)(cid:48) Ai (cid:48) δO((cid:15)). (cid:96) This must hold for each (cid:96), and therefore, for each (cid:96), − | | 2i(cid:96) = δ d+σ+O((cid:15)) and 2i(cid:96) Ai(cid:96) = δO((cid:15)). (11) As the set A is a union of ball of radius δ, this shows that i(cid:96) (cid:29) − | | ≥ − N(A , δ) δ d A δ σ+O((cid:15)). i(cid:96) i(cid:96) ≥ Moreover, as the measure µ is σ-Frostman, we have, for all ρ δ, | ∩ | (cid:28) (cid:28) 2i(cid:96) Ai(cid:96) B(x, ρ) µ(B(x, 4ρ)) ρσ, whence ∩ (cid:28) − | ∩ | ≤ − N(A B(x, ρ), δ) δ d A B(x, ρ) ρσδ O((cid:15))N(A , δ). i(cid:96) i(cid:96) i(cid:96) Thus, each A is a (σ, O((cid:15)))-set at scal(cid:91)e δ, and therefore, so is i(cid:96) p A := A . i(cid:96) (cid:96)=1 ⊗ · · · ⊗ NOonwonleethϕanbde,tbhye (d1e0n)s,itwyefhuanvcetion of the measure w∗(2i11Ai1 2ip1Aip). (cid:107) (cid:107) − ϕ 2 = δ d+σ+O((cid:15)). 2 ∗ On the other hand, µ is σ-Frostman and ν can be written ν µ for some 1 probability measure ν , so that ν is also σ-Frostman, which implies 1 (cid:107) (cid:107) ≤ − ϕ ∞ δ d+σ. 25 ##LTLine## ##LTLine## ##LTLine## ##LTLine##",41.34590880199994,852,False,False,0.7624398073836276,0.7026143790849673,0.6158940397350994,0.30392156862745096,0.4070021881838074,306,151,
+nontext,Through_Stamp__110.tar_1804.08107.gz_BMB-Growth_18_ori,/kaggle/working/oprb_test/nontext/img/Through_Stamp__110.tar_1804.08107.gz_BMB-Growth_18_ori.jpg,/kaggle/working/oprb_test/nontext/gt/Through_Stamp__110.tar_1804.08107.gz_BMB-Growth_18_ori.txt,96334,Through_Stamp,N/A,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!,"Are homeostatic states stable? Dynamical stability in morphoelasticity 19 (cid:0) (cid:1) Fig. 9 Radial function rK R0 for the case of discrete growth γi, computed according to (38). The dashed line represents the case of no deformation r = R0; everything below the dashed line is resorption (“shrinking”), everything above this line is growth (Parameters as in Figure 8). (cid:0) (cid:1) (cid:0) (cid:1) (cid:0) (cid:1) (cid:88) − − − N 1 A2 γ2 γ2 TRR R0 = τRR R0 τRR (A ) + µ i i+1 i (43) K K N N r2 (A ) i=K i i The circumferential stress Tθθ is related to the radial stress TRR through (15). The discrete version of the relationship between TRR and Tθθ is given (cid:0) (cid:1) (cid:0) (cid:1) (cid:0) (cid:1) by Tθθ R0 = TRR R0 + κ R0 , (44) K K K (cid:0) (cid:1) (cid:32) (cid:0) (cid:1) (cid:33) where (cid:0) (cid:1) 2µr2 R0 − γ4 R0 4 κ R0 := K 1 K . (45) K γ2 (R0)2 r4 K K Stress proﬁles corresponding to the growth law (36) are depicted in Figure 10(a) (radial) and Figure 10(b) (circumferential). Average stress. As in the two-layer case, average values for the radial and circumferential stress can be computed exactly. The average radial stress in the K-th layer TRR is (cid:0) (cid:1) K (cid:88) − − − N 1 A2 γ2 γ2 2 − TRR = τRR (A ) + µ i i+1 i + [νrr (A ) νrr (A − )] K N N r2 (A ) ∆2 K K K K 1 i=K i i (46) ##LTFigure## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",41.34590880199994,128,False,True,1.0,1.0,0.0,0.0,0.0,337,1,
+text,Black_Ink__2p0pct__100.tar_1506.08772.gz_CLT_Euler_Integral_16_ori,/kaggle/working/oprb_test/text/img/Black_Ink__2p0pct__100.tar_1506.08772.gz_CLT_Euler_Integral_16_ori.jpg,/kaggle/working/oprb_test/text/gt/Black_Ink__2p0pct__100.tar_1506.08772.gz_CLT_Euler_Integral_16_ori.txt,97929,Black_Ink,2p0pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"Taking expectations yields:
+
+\begin{equation}
+\mathbb{E}\left[\left|\int_{(0,m)^n}\phi_{\sigma^2\mathbf{1}}(\nabla X(\bar{s}))\det(\nabla^2X(\bar{s}))X(\bar{s})d\bar{s}\right|^{(2+\varepsilon)}\right]
+\leq \frac{1}{p}\mathbb{E}\big|(X_{\text{sup}})\big|^{p(2+\varepsilon)} + \frac{1}{q}\mathbb{E}\left[\int_{\mathbb{R}^n}\phi_{\sigma^2\mathbf{1}}(\bar{u})N_{\bar{u}}(\nabla X,(0,m)^n)d\bar{u}\right]^{\eta(2+\varepsilon)}.
+\tag{3.6}
+\end{equation}
+
+$\mathbb{E}\big|(X_{\text{sup}})\big|^{p(2+\varepsilon)}$ is finite due to our assumptions of tameness on $X$, so we focus on the second term in $\boxed{(3.6)}$, viz.
+
+\begin{equation}
+\mathbb{E}\left[\phi_{\sigma^2\mathbf{1}}(\bar{u})N_{\bar{u}}(\nabla X,(0,m)^n)d\bar{u}\right]^{q(2+\varepsilon)}.
+\tag{3.7}
+\end{equation}
+
+Jensen's inequality, applied to the inner integral (and not to the expectation), implies that the above can be bounded by
+
+\begin{equation}
+\mathbb{E}\left[\int_{\mathbb{R}^n}\phi_{\sigma^2\mathbf{1}}(\bar{u})\mathbb{E}\left[N_{\bar{u}}(\nabla X,(0,m)^n)\right]^{(2+\varepsilon)}d\bar{u}\right].
+\end{equation}
+
+Using Tonelli's theorem, this equals
+
+\begin{equation}
+\int_{\mathbb{R}^n}\phi_{\sigma^2\mathbf{1}}(\bar{u})\mathbb{E}\left[N_{\bar{u}}(\nabla X,(0,m)^n)\right]^{\eta(2+\varepsilon)}d\bar{u},
+\end{equation}
+
+and, finally (for $q=1+\varepsilon$) under the assumptions of a tameness we have
+
+\begin{equation}
+\mathbb{E}N_{\bar{u}}(\nabla X,(0,m)^n)^{(2+\varepsilon)}\leq M,
+\end{equation}
+
+and we are done.
+
+For the other faces $J\in\{J\}\backslash\mathcal{I}_n^\circ$, of dimension $d\equiv\dim(J)<n$, we have
+
+\begin{equation}
+\left|\mathbb{E}\left[\int_J\phi_{\sigma^2\mathbf{1}}(\nabla X(\bar{s}))\det(\nabla^2X(\bar{s}))X(\bar{s})\mathbbm{1}_{\{(\nabla X(\bar{s}),\eta_J)\geq 0\}}d\bar{s}\right]^{(2+\varepsilon)}\right|
+\leq \mathbb{E}\left[(X_{\text{sup}})\int_{\mathbb{R}^d}\phi_{\sigma^2\mathbf{1}}(\bar{u})N_{\bar{u}}(\nabla X,J)d\bar{u}\right]^{(2+\varepsilon)},
+\tag{3.8}
+\end{equation}
+
+and can then repeat the same argument as above.","(cid:12)Taking expectations yields (cid:12) (cid:20) (cid:12)(cid:90) (cid:12) (cid:21) (cid:12) (cid:12) (cid:12) (cid:12) (cid:12) (cid:12) E φσ2I(∇X((cid:126)s)) det(∇2(cid:12)X((cid:126)s))X(cid:12) ((cid:126)s)d(cid:126)s (2+ε(cid:20)) (cid:90) (cid:21) (cid:12) (cid:12) (0,m)n ≤ 1E (X ) p(2+ε) + 1E φ ((cid:126)u)N (∇X, (0, m)n)d(cid:126)u q(2+ε). p sup q R σ2I (cid:126)u n (cid:12) (cid:12) (cid:12) (cid:12) (3.6) E p(2+ε) (X ) is ﬁnite due to our assumptions of tameness on X, so we focus on the sup (cid:20) (cid:90) (cid:21) second term in (3.6), viz. E ∇ q(2+ε) φ ((cid:126)u)N ( X, (0, m)n)d(cid:126)u . (3.7) σ2I (cid:126)u R n Jensen’s inequality, whe(cid:20)n(cid:90)applied to the inner integral (and not(cid:21)to the expectation), implies (cid:2) (cid:3) that the above can be bounded by E φ ((cid:126)u) N (∇X, (0, m)n) (2+ε)d(cid:126)u . σ2I (cid:126)u R n (cid:90) (cid:2) (cid:3) Using Tonelli’s theorem, this equals φ ((cid:126)u)E N (∇X, (0, m)n) q(2+ε)d(cid:126)u, σ2I (cid:126)u R n and, ﬁnally (for q = 1 + ε) under the assumptions of a tameness we have E ∇ ≤ N ( X, (0, m)n)(2+ε) M, (cid:126)u and we are done. ∈ { }\ ◦ ≡ For th(cid:12)e other faces J J T , of dimension d dim(J) < n, we (cid:12)have (cid:12) (cid:20) (cid:90) n (cid:21) (cid:12) (cid:12) (cid:12) (cid:12) (cid:12) (cid:12) (cid:12) E φσ2I(∇X((cid:126)s)) det(∇2X((cid:126)s)(cid:20))X((cid:126)s)1{(cid:90)(cid:104)∇X((cid:126)s),ηJ(cid:105)≥0}d(cid:126)s (2+ε) (cid:21) J ≤ E ∇ (2+ε) (X ) φ ((cid:126)u)N ( X, J)d(cid:126)u , (3.8) sup σ2I (cid:126)u R d and can then repeat the same argument as above. 17 ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",40.48014386950001,880,False,False,0.9146268656716418,0.717741935483871,0.5819672131147541,0.2862903225806452,0.38378378378378386,248,122,
+nontext,White_Whitener__1p0pct__104.tar_1606.01000.gz_Eigenfunctions_38_ori,/kaggle/working/oprb_test/nontext/img/White_Whitener__1p0pct__104.tar_1606.01000.gz_Eigenfunctions_38_ori.jpg,/kaggle/working/oprb_test/nontext/gt/White_Whitener__1p0pct__104.tar_1606.01000.gz_Eigenfunctions_38_ori.txt,98110,White_Whitener,1p0pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"Figure 6: Two free chiral multiplets / D^{(1)}_{0,1} defect / type I brane.
+
+SU(2) with additional D3 branes engineering the defect; see Figure 6. In [47] this has been called D^{(1)}_{0,1} defect; it also appeared long before in [87], where it was named type I brane.
+
+Similarly the codimension two defect associated to the spectral curve (3.51) we studied in Section , i.e. a U(1) theory with two chiral multiplets coupled to the SU(2) 5d group, can be obtained from partial Higgsing of the (p,q)-web engineering 5d SU(2) x SU(2), this time moving away an NS5 brane from the (p,q)-web; see Figure 7. This is known as D^{(1)}_{1,0} defect in [47] and type II brane in [87].
+
+Figure 7: U(1) with two chiral multiplets / D^{(1)}_{1,0} defect / type II brane.
+
+It is now clear how to map our gauge theory results to topological strings one. If we denote as Q_1 = e^{-2\pi t_1/\omega_2} the Kähler parameter of the fibre and Q_2 = e^{-2\pi t_2/\omega_2} = m_0Q_1 the Kähler parameter of the base of the local \mathbb{F}_0 engineering 5d SU(2), we have the identification
+
+Q_1 = e^{-2\pi a/\omega_2} = \mu^{-1} \quad , \quad Q_2 = m_0Q_1 = Q_{5d}\mu^{-1}","Figure 6: Two free chiral multiplets / D(1) defect / type I brane. 0,1 SU(2) with additional D3 branes engineering the defect; see Figure 6. In [47] this has been called D(1) defect; it also appeared long before in [87], where it was named type I brane. 0,1 Similarly the codimension two defect associated to the spectral curve (3.51) we studied in Section , i.e. a U(1) theory with two chiral multiplets coupled to the SU(2) 5d group, × can be obtained from partial Higgsing of the (p, q)-web engineering 5d SU(2) SU(2), this time moving away an NS5 brane from the (p, q)-web: see Figure 7. This is known as D(1) 1,0 defect in [47] and type II brane in [87]. Figure 7: U(1) with two chiral multiplets / D(1) defect / type II brane. 1,0 It is now clear how to map our gauge theory results to topological strings one. If we denote as Q = e−2πt1/ω2 the Kahler parameter of the ﬁbre and Q = e−2πt2/ω2 = m Q the 1 2 0 1 Kahler parameter of the base of the local F engineering 5d SU(2), we have the identiﬁcation 0 Q = e−2πa/ω2 = µ−1 , Q = m Q = Q µ−1 (3.76) 1 2 0 1 5d (cid:101) 18As usual, we can bring the second factor at the denominator by analytic continuation in q. – 38 – ##LTFigure## ##LTFigure## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",40.48014386950001,396,False,False,0.3185840707964602,0.3333333333333333,0.8686868686868687,0.6907630522088354,0.7695749440715886,249,198,
+text,Black_Ink__0p5pct__1.tar_1601.00370.gz_BET_paper_26_ori,/kaggle/working/oprb_test/text/img/Black_Ink__0p5pct__1.tar_1601.00370.gz_BET_paper_26_ori.jpg,/kaggle/working/oprb_test/text/gt/Black_Ink__0p5pct__1.tar_1601.00370.gz_BET_paper_26_ori.txt,98211,Black_Ink,0p5pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"and so
+
+\[
+\mathcal{F}_{S}(\{C_{j,t}\},B(x_{0},\rho))=t^{1-n}\mathcal{F}_{S}(\{C_{j}\},B(x_{0},\rho t))=\rho^{n-1}\mathcal{F}_{S}(\{C_{j}\},B(x_{0},1))
+\]
+
+The argument in the proof of Theorem 7.4 implies the existence of a sequence \(\{t_{i}\}\) converging to 0 such that \(\{C_{j,i}\}\) converges to cones \(\{Q_{j}\}\), each with a vertex at \(x_{0}\), and that V-minimize \(\mathcal{F}_{S}\) over \(\mathbb{R}^{n}\).
+
+It remains to prove that \(\{Q_{j}\}\) are cylinders with axes through 0 and \(x_{0}\). This is equivalent to the existence of sets \(\{A_{j}\}\subseteq\mathbb{R}^{n-1}\) such that \(\{Q_{j}\}=\{A_{j}\}\times\mathbb{R}\). Because the \(\{C_{j}\}\) are all cones with vertex at 0, we have \(\langle x,D_{x}C_{j}\rangle=0\) and hence
+
+\[
+aD_{n}\chi_{C_{j}}=-\langle x-x_{0},D_{x}C_{j}\rangle.
+\]
+
+Thus
+
+\[
+|D_{n}\chi_{C_{j}}|\leq\frac{|x-x_{0}|}{|x_{0}|}|D_{x}C_{j}|
+\]
+
+and then
+
+\begin{align}
+\sum_{j=0}^{2}\alpha_{j}\int_{B(x_{0},\rho)}|D_{n}\chi_{C_{j,i}}| &=t^{1-n}\sum_{j=0}^{2}\alpha_{j}\int_{B(x_{0},\rho t)}|D_{n}\chi_{C_{j}}| \\
+&\leq\frac{t^{2-n}\rho}{|x_{0}|}\sum_{j=0}^{2}\alpha_{j}\int_{B(x_{0},\rho t)}|D_{x}C_{j}| \\
+&=\frac{t^{2-n}\rho}{|x_{0}|}\mathcal{F}_{S}(\{C_{j}\},B(x_{0},\rho t)) \\
+&\leq C\frac{\rho^{n}t}{|x_{0}|}.
+\end{align}
+
+Thus
+
+\[
+D_{n}\chi_{Q_{j}}=\lim_{i\to\infty}D_{n}\chi_{C_{j,i}}=0,\quad j=0,1,2.
+\]
+
+However, for almost all \(s<t\), by Theorem 2.6,
+
+\[
+\int_{\mathcal{B}_{R}}|\chi_{Q_{j,s}}-\chi_{Q_{j,t}}|d\mathcal{H}^{n-1}=0
+\]
+
+where \(\chi_{Q_{j,r}}(y)=\chi_{Q_{j}}(y,r)\). This implies the existence of sets \(A_{j}\subseteq\mathbb{R}^{n-1}\) such that for almost all \(r\) and \(s\) we have","and so F { } − F { } − F { } ( C , B(x , ρ)) = t1 n ( C , B(x , ρt)) = ρn 1 ( C , B(x , 1)) (8.3) S j,t 0 S j 0 S j 0 { } The argument in the proof of Theorem 7.4 implies the existence of a sequence t converging { } { } i to 0 such that C converges to cones Q , each with a vertex at x , and that V-minimize F j,i j 0 over IRn. S { } It remains to prove that Q are cylinders with axes through 0 and x . This is equivalent { } ⊆j − { } { } × 0 { } to the existence of sets A IRn 1 such that Q = A IR. Because the C are all j (cid:104) (cid:105) j j j cones with vertex at 0, we have x, Dχ = 0 and hence Cj −(cid:104) − (cid:105) aD χ = x x , Dχ . (8.4) n Cj 0 Cj Thus | − | | | ≤ x x | | D χ | | 0 Dχ (8.5) n Cj x Cj 0 and then (cid:90) (cid:90) (cid:88) (cid:88) 2 2 | | − | | α D χ = t1 n α (cid:90) D χ (8.6) j n Cj,t (cid:88)j n Cj j=0 B(x0,ρ) j=0 B(x0,ρt) − ≤ t2 nρ 2 | | | | α Dχ (8.7) x j Cj 0 j=0 B(x0,ρt) − t2 nρF { } = | | ( C , B(x , ρt)) (8.8) S j 0 x 0 ≤ ρnt C | | . (8.9) x 0 Thus D χ = lim D χ = 0, j = 0, 1, 2. (8.10) n Qj i→∞ n Cj,ti (cid:90) (cid:90) However, for almost all s < t, by Theorem 2.6, | − | H − ≤ | | χ χ d n 1 D χ = 0 (8.11) B Qj,s Qj,t B × n Qj R R (s,t) ⊆ − where χ (y) = χ (y, r). This implies the existence of sets A IRn 1 such that for Qj,r Qj j almost all r and s we have 27 ##LTLine## ##LTLine## ##LTLine## ##LTLine##",32.94280206199994,767,False,False,0.8029520295202952,0.7552083333333334,0.6527777777777778,0.24479166666666666,0.356060606060606,384,144,
+nontext,Black_Ink__0p5pct__1.tar_1401.0542.gz_MarrPostAnnals8_25_ori,/kaggle/working/oprb_test/nontext/img/Black_Ink__0p5pct__1.tar_1401.0542.gz_MarrPostAnnals8_25_ori.jpg,/kaggle/working/oprb_test/nontext/gt/Black_Ink__0p5pct__1.tar_1401.0542.gz_MarrPostAnnals8_25_ori.txt,98235,Black_Ink,0p5pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"Figure 3: The graph of \( h_n - h_{n-1} \), which satisfies \( \Delta(h_n - h_{n-1}) = c_n J_{\alpha_n, \beta_n} \). Note that \( \int_{-\infty}^{\infty} |h_n(x) - h_{n-1}(x)| \, dx = 4c_n \alpha_n (1 + \beta_n) \). For \( n = 1 \) this is the graph of \( h_1 \). \( \overline{h} \) is constructed as an infinite sum of functions of this form.
+
+As an induction step, we will choose real numbers \( c_{n+1} > 0 \), \( 0 < (-1)^{n+1} \beta_{n+1} < \alpha_{n+1} < 1 \), and \( 0 < \sigma_{n+1} < \sigma_n \), such that if \( h_{n+1} \in L^1(\mathbb{R}) \) is defined by
+
+\[ \Delta h_{n+1}(x) = \Delta h_n(x) + c_{n+1} J_{\alpha_{n+1}, \beta_{n+1}}, \]
+
+then
+
+\[ \begin{cases} 
+\Delta (h_{n+1} * G_{\sigma_k}) \left( \pm \sqrt{\sigma_k^2 + 1} \right) > 0 & \text{for } k \text{ odd} \\
+\Delta (h_{n+1} * G_{\sigma_k}) \left( \pm \sqrt{\sigma_k^2 + 1} \right) < 0 & \text{for } k \text{ even}, \quad 1 \leq k \leq n+1.
+\end{cases} \tag{21}
+
+First, note that for any fixed \( \sigma \) (in particular for \( \sigma = \sigma_k \) with \( 1 \leq k \leq n \)), the quantity
+
+\[ \left| J_{\alpha_{n+1}, \beta_{n+1}} * G_{\sigma}(x) \right| \]
+
+is uniformly bounded over all choices of \( \alpha_{n+1} \) and \( \beta_{n+1} \) and all \( x \). Thus for \( c_{n+1} \) sufficiently small, the desired relationships (21) hold for \( k \leq n \) no matter the values of \( \alpha_{n+1} \) and \( \beta_{n+1} \). We choose \( c_{n+1} \) so that this property is satisfied and also \( c_{n+1} < c_n / 2 \).","2c nΑn 1 1 1 1 (cid:90) (cid:45) (cid:45)Αn(cid:45)Βn (cid:45) (cid:43)Αn(cid:45)Βn (cid:45)Αn(cid:43)Βn (cid:43)Αn(cid:43)Βn − − Figure 3: The graph of h h − , which satsiﬁes ∆(h h − ) = c J . ∞ n n 1 n n 1 n αn,βn | − | Note that h (x) h − (x) dx = 4c α (1 + β ). For n = 1 this is the n n 1 n n n −∞ graph of h . h is constructed as an inﬁnite sum of functions of this form. 1 − As an induction step, we will choose real numbers c > 0, 0 < ( 1)n+1β < ∈ nR+1 n+1 α < 1, and 0 < σ < σ , such that if h L1( ) is deﬁned by n+1 n+1 n n+1 ∆h (x) =∆h (x) + c J , n+1 n n+1 αn+1,βn+1 then (cid:16) (cid:112) (cid:17)  (cid:16) (cid:17) (cid:112)  ∗ ± ∆(h G ) σ2 + 1 > 0 for k odd n+1 ∗ σk ± k ≤ ≤ (21) ∆(h G ) σ2 + 1 < 0 for k even, 1 k n + 1. n+1 σk k (cid:12) (cid:12) ≤ ≤ First, note that for any ﬁx(cid:12) ed σ (in particula(cid:12)r for σ = σ with 1 k n), k the quantity ∗ J G (x) αn+1,βn+1 σ is uniformly bounded over all choices of α and β and all x. Thus for n+1 n+1 ≤ c suﬃciently small, the desired relationships (21) hold for k n no matter n+1 the values of α and β . We choose c so that this property is satisﬁed n+1 n+1 n+1 and also c < c /2. n+1 n 26 ##LTFigure## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",32.94280206199994,615,False,False,0.7574102964118564,0.7281879194630873,0.45018450184501846,0.40939597315436244,0.4288224956063269,298,271,
+nontext,Black_Ink__1p0pct__10.tar_1401.6149.gz_ArcaraMiles-BrStabLineBundles_12_ori,/kaggle/working/oprb_test/nontext/img/Black_Ink__1p0pct__10.tar_1401.6149.gz_ArcaraMiles-BrStabLineBundles_12_ori.jpg,/kaggle/working/oprb_test/nontext/gt/Black_Ink__1p0pct__10.tar_1401.6149.gz_ArcaraMiles-BrStabLineBundles_12_ori.txt,98327,Black_Ink,1p0pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"Below is a summary of all possible weakly destabilizing walls (pictures drawn for $d_h < 0$ and $d_g > 0$):
+
+Parabola. When $d_g^2 - d_h^2 = 0$ and $c > 0$.
+
+Ellipse. When $d_g^2 - d_h^2 < 0$ and $c > 0$.
+
+Cone. When $d_g^2 - d_h^2 > 0$ and $c = 0$.
+
+Right Hyperbola. When $d_g^2 - d_h^2 > 0$ and $c > 0$.
+
+Left Hyperbola. When $d_g^2 - d_h^2 > 0$ and $c < 0$.
+
+Figure 2: Parabola
+
+Figure 3: Ellipse
+
+Figure 4: Cone
+
+Figure 5: Right hyperbola
+
+Figure 6: Left hyperbola
+
+We end this section by noting an important geometric property of these walls that will be useful in various proofs later in the paper.
+
+Lemma 4.3. Given two subobjects $E_1$ and $E_2$ of $\mathcal{O}_S$ in $\mathcal{A}$, there exists at most one non-zero value $u_0$ of $u$ such that
+
+$\mathcal{W}(E_1, \mathcal{O}_S) \cap \Pi_{u_0} = \mathcal{W}(E_2, \mathcal{O}_S) \cap \Pi_{u_0},$
+
+unless the two walls coincide everywhere.","Below is a summary of all possible weakly destabilizing walls (pictures drawn for d < 0 and d > 0): h g − Parabola. When d2 d2 = 0 and c > 0. g h − Ellipse. When d2 d2 < 0 and c > 0. g h − Cone. When d2 d2 > 0 and c = 0. g h − Right Hyperbola. When d2 d2 > 0 and c > 0. g h − Left Hyperbola. When d2 d2 > 0 and c < 0. g h Figure 2: Parabola Figure 3: Ellipse Figure 4: Cone Figure 5: Right hyperbola Figure 6: Left hyperbola We end this section by noting an important geometric property of these walls that will be useful in various proofs later in the paper. O A Lemma 4.3. Given two subobjects E and E of in , there exists at 1 2 S most one non-zero value u of u such that 0 W O ∩ W O ∩ (E , ) Π = (E , ) Π , 1 S u0 2 S u0 unless the two walls coincide everywhere. 13 ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure##",29.092003951000038,351,False,False,0.3501199040767386,0.46632124352331605,0.6942675159235668,0.5647668393782384,0.6228571428571429,193,157,
+text,Sim__110.tar_1606.03745.gz_csG-9_arxiv_8_ori,/kaggle/working/oprb_test/text/img/Sim__110.tar_1606.03745.gz_csG-9_arxiv_8_ori.jpg,/kaggle/working/oprb_test/text/gt/Sim__110.tar_1606.03745.gz_csG-9_arxiv_8_ori.txt,98974,Sim,N/A,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"Lemma 3.3. Let c > 0, β > 1 and
+
+I_app(a, b) = ∫₀∞ (s + √4ab + s²)²(β−1) e^(-cs²) ds / √(4ab + s²), a, b > 0.
+
+Then
+
+I_app(a, b)^(βc) ≈ (1 + 4ab)^(β-3/2) / (βc-1).
+
+Proof. Observe that 0 ≤ s ≤ √(4ab + s²). Thus with h(x) and γ = β - 3/2 from Lemma 3.1 we have
+
+2^(-2(β-1))a^(-2(β-1)) ≤ I_app(a, b) / h(4ab) ≤ a^(-2(β-1)).
+
+The assertion follows by Lemma 3.1.
+Proof of Theorem 1.6. By substitution u = (a/b)r we obtain
+
+f(a, b) = (a/b)^(1-β) ∫₀∞ r^(-β+1) e^(-cab[√r - 1/r])² dr / r.
+
+By change of variables from r to 1/r we get
+
+f(a, b) = (a/b)^(1-β) ∫₀∞ r^(-β-1) e^(-cab[√r - 1/r])² dr / r.
+
+Finally, let √r - 1/√r = s/√ab, then (√r - s/√4ab)² = 1 + s²/(4ab). Note that √r > s/√4ab, hence
+
+r = (s/√4ab + √(1 + s²)/(4ab))² = (s + √4ab + s²)² / (4ab),
+
+and
+
+dr = 2(s + √4ab + s²)(1 + s/√4ab + s²) ds / (4ab)
+
+= 2(s + √4ab + s²)² ds / (4ab√4ab + s²)
+
+= 2r ds / √4ab + s².
+
+This gives
+
+f(a, b) = 2∫₀∞ (s + √4ab + s²)²(β-1) e^(-cs²) ds / √(4ab + s²).
+
+By splitting the last integral we have
+
+f(a, b) = 2∫₀∞ (s + √4ab + s²)²(β-1) e^(-cs²) ds / √(4ab + s²)
+
++ 2∫₀∞ (-s + √4ab + s²)²(β-1) e^(-cs²) ds / √(4ab + s²).
+
+Since β > 1 and 0 ≤ -s + √4ab + s² ≤ s + √4ab + s², we have","SHARP GAUSSIAN ESTIMATES 9 (cid:32) (cid:33) (cid:90) Lemma 3.3. Let c > 0, β > 1 and √ − ∞ 2(β 1) − s + 4ab + s2 √e cs2 ds I (a, b) = , a, b > 0 . app 2a 4ab + s2 0 Then − β≈,c (1 + 4ab)β 3/2 Iapp(a, b) − . √ a2(β 1) ≤ ≤ − Proof. Observe that 0 s 4ab + s2. Thus with h(x) and γ = β 3/2 from Lemma 3.1 we have − − − − ≤ I (a, b) ≤ − − (10) 2 2(β 1)a 2(β 1) app a 2(β 1) . h(4ab) (cid:3) The assertion follows by Lemma 3.1. (cid:90) Proof of Theorem 1.6. By substitution u = (a/b)(cid:104)r we ob(cid:105)tain ∞ √ f(a, b) = (a/b)1−β r−β+1e−cab r−√1r 2 dr . (cid:90)0 r By change of variables from r to 1/r we get (cid:104) (cid:105) ∞ √ f(a, b) = (a/b)1−β rβ−1(cid:16)e−cab r−√1r 2 d(cid:17)r . r √ √ √ 0 √ √ − − 2 Finally, we√(cid:16)let r √1/(cid:112)r = s/ ab, t(cid:17)hen (cid:16) r (cid:112)s/ 4ab (cid:17)= 1 + s2/(4ab). Note that r > s/ 4ab, hence √ 2 2 r = s/ 4a(cid:16)b + (cid:112)1 + s2/(4(cid:17)ab(cid:16)) = (cid:112)s + 4ab(cid:17)+ s2 /(4ab) , and (cid:16) (cid:112) (cid:17) (cid:16) (cid:112) (cid:17) dr = 2 s + 4ab + s2 1 + s/ 4ab + s2 ds/(4ab) (cid:112) 2 = 2 s + 4ab + s2 ds/ 4ab 4ab + s2 = 2r ds/ 4ab + s2 . (cid:32) (cid:33) (cid:90) This gives √ − ∞ 2(β 1) − s + 4ab + s2 √e cs2ds f(a, b) = 2 . −∞ 2a 4ab + s2 (cid:32) (cid:33) (cid:90) By splitting the last integral we have √ − ∞ 2(β 1) − s + 4ab + s2 √e cs2ds (cid:32) (cid:33) f(a, b) =(cid:90)2 2a 4ab + s2 0 √ − ∞ − 2(β 1) − s + 4ab + s2 √e cs2ds +2 . 2a 4ab + s2 0 √ √ ≤ − ≤ Since β > 1 and 0 s + 4ab + s2 s + 4ab + s2, we have ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",29.092003951000038,657,False,False,0.6276969392875063,0.6970443349753694,0.5687022900763359,0.3669950738916256,0.4461077844311377,406,262,
+nontext,Sim__110.tar_1408.6888.gz_bmn-arxiv_14_ori,/kaggle/working/oprb_test/nontext/img/Sim__110.tar_1408.6888.gz_bmn-arxiv_14_ori.jpg,/kaggle/working/oprb_test/nontext/gt/Sim__110.tar_1408.6888.gz_bmn-arxiv_14_ori.txt,99268,Sim,N/A,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"The SheriffZ algorithm described below generates the announced coupled killing processes of the original and the augmented process. It simultaneously builds two sequences {e_p}_{p\in\Psi_{(0,t_1)}} and {e'_p}_{p\in Z_0\cup\Psi_{(0,t_1)}}, that will be shown later to coincide with the death sequences of the nonaugmented and augmented systems, respectively. It does so by maintaining the list of zombies and antizombies at all times.
+
+Algorithm 2. SheriffZ (“Sheriff, with zombies”).
+
+Input: Z_0, \Psi_{(0,t_1)}, \{I_{pq}\}_{p,q\in Z_0\cup\Psi_{(0,t_1)}}, \{I_{pq}\}_{p,q\in Z_0\cup\Psi_{(0,t_1)}}, Output: {e_p\in[0,t_1]}\}_{p\in\Psi_{(0,t_1)}}, {e'_p\in[0,t_1]}\}_{p\in Z_0\cup\Psi_{(0,t_1)}}.
+
+1. Initialization:","p (cid:0)(cid:0)(cid:1)(cid:1) (cid:0)(cid:1) q (cid:0)(cid:1) (cid:0)(cid:1) r (cid:0)(cid:0)(cid:1)(cid:1)(cid:0)(cid:0)(cid:1)(cid:1) (cid:0)(cid:1)(cid:0)(cid:1) 0 (cid:0)(cid:1)(cid:0)(cid:1) (cid:0)(cid:1) (cid:0)(cid:1)(cid:0)(cid:1) (cid:0)(cid:1) (cid:0)(cid:1)(cid:0)(cid:1) (cid:0)(cid:1) p (cid:0)(cid:0)(cid:1)(cid:1) (cid:0)(cid:1) q (cid:0)(cid:1) (cid:0)(cid:1)(cid:0)(cid:1) (cid:0)(cid:1) (cid:0)(cid:1)(cid:0)(cid:1) r (cid:0)(cid:0)(cid:1)(cid:1)(cid:0)(cid:0)(cid:1)(cid:1) (cid:0)(cid:1)(cid:0)(cid:1) 0 Figure 1: Two coupled killing processes. Time is on the x axis; space on the y axis. Dots associated with vertical arrows indicate killers. Upper ﬁgure: a killing process with three points. Lower ﬁgure: same process with an added point born at time zero. Colors: black: regular point; red: zombie; green: antizombie. (cid:8) (cid:9) The SheriﬀZ algorithm described below generates the announced cou- pling of the original and the augmented process. It simultaneously builds { } (cid:48) two sequences ep p∈Ψ(0,t1) and ep p∈Z0∪Ψ(0,t1) that will be shown later to coincide with the death sequences of the non-augmented and the augmented systems, respectively. It does so by maintaining the list of zombies and an- tizombies at all times. Algorithm 2. SheriﬀZ (“Sheriﬀ(cid:8), with zom(cid:9)bies”). Z { } { } Input: , Ψ , T ∈Z ∪ , I ∈Z ∪ . 0{ ∈(0,t1) }pq p,q 0 Ψ(0,(cid:48)t1∈) pq p,q 0 Ψ(0,t1) Output: ep [0, t1] p∈∪Ψ(0,t1), ep [0, t1] p∈Z0∪Ψ(0,t1). 1. Initialization: 15 ##LTFigure## ##LTFigure## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",33.012617434999925,249,False,False,0.7486126526082131,0.7339449541284404,0.782051282051282,0.2798165137614679,0.41216216216216217,218,78,
+text,Sim__11.tar_1801.04612.gz_InvPeriodMP_14_ori,/kaggle/working/oprb_test/text/img/Sim__11.tar_1801.04612.gz_InvPeriodMP_14_ori.jpg,/kaggle/working/oprb_test/text/gt/Sim__11.tar_1801.04612.gz_InvPeriodMP_14_ori.txt,99531,Sim,N/A,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"PERIODIC INVERSE SPECTRAL PROBLEM
+
+15
+
+\begin{align}
+\tilde{c}(0,x) &= -\int_a^x 2 \sinh \left( \frac{x-s}{2} \right) \cosh \left( \frac{s-a}{2} \right) d\omega(s) \\
+&= \cosh \left( \frac{x-a}{2} \right) (u(x) - u(a)) \\
+&\quad - \sinh \left( \frac{x-a}{2} \right) \left( 2u'(a) + \int_a^x u(s) ds \right), \quad x \in \mathbb{R}_i,
+\tag{4.6a}
+\end{align}
+
+\begin{align}
+\tilde{c}'(0,x) &= -\int_a^x \cosh \left( \frac{x-s}{2} \right) \cosh \left( \frac{s-a}{2} \right) d\omega(s) \\
+&= \cosh \left( \frac{x-a}{2} \right) \left( u'(x) - u'(a) - \frac{1}{2} \int_a^x u(s) ds \right) \\
+&\quad - \sinh \left( \frac{x-a}{2} \right) \frac{u(x) + u(a)}{2}, \quad x \in \mathbb{R},
+\tag{4.6b}
+\end{align}
+
+\begin{align}
+\tilde{s}(0,x) &= -\int_a^x 2 \sinh \left( \frac{x-s}{2} \right) 2 \sinh \left( \frac{s-a}{2} \right) d\omega(s) \\
+&= 2 \sinh \left( \frac{x-a}{2} \right) (u(x) + u(a)) \\
+&\quad - 2 \cosh \left( \frac{x-a}{2} \right) \int_a^x u(s) ds, \quad x \in \mathbb{R},
+\tag{4.6c}
+\end{align}
+
+\begin{align}
+\tilde{s}'(0,x) &= -\int_a^x \cosh \left( \frac{x-s}{2} \right) 2 \sinh \left( \frac{s-a}{2} \right) d\omega(s) \\
+&= 2 \sinh \left( \frac{x-a}{2} \right) \left( u'(x) - \frac{1}{2} \int_a^x u(s) ds \right) \\
+&\quad - \cosh \left( \frac{x-a}{2} \right) (u(x) - u(a)), \quad x \in \mathbb{R}.
+\tag{4.6d}
+\end{align}
+
+Evaluating the second derivative of (4.1) at zero gives the second trace formula.
+
+Let us mention that we also easily obtain trace formulas for the periodic spectrum and trace formulas for the antiperiodic spectrum alone by using the method employed in the proof of Proposition 4.1.
+
+In a similar manner, we are now going to exploit the product representation to derive further identities that also involve the Dirichlet spectrum.","PERIODIC INVERSE SPECTRAL PROBLEM 15 (cid:90) (cid:18) (cid:19) (cid:18) (cid:19) − − − x(cid:18) (cid:19)x s s a c˙(0, x) = 2 sinh cosh dω(s) 2 2 a − x a (cid:18) − (cid:19) (cid:18) (cid:90) (cid:19) = cosh (u(x) u(a)) (4.6a) 2 − − x a (cid:48) x ∈ R sinh 2u (a) + u(s)ds , x , (cid:90) (cid:18) 2(cid:19) (cid:18) (cid:19) a − − (cid:48) − x(cid:18) (cid:19)x (cid:18) s s a (cid:90) (cid:19) c˙ (0, x) = cosh cosh dω(s) 2 2 a − x a (cid:48) −(cid:18) (cid:48) −(cid:19)1 x = cosh u (x) u (a) u(s)ds (4.6b) 2 2 − a − x a u(x) + u(a) ∈ R sinh , x , (cid:90) (cid:18) (cid:19) 2(cid:18) (cid:19) 2 − − − x (cid:18) (cid:19)x s s a s˙(0, x) = 2 sinh 2 sinh dω(s) 2 2 a − x a (cid:18) (cid:19) (cid:90) = 2 sinh (u(x) + u(a)) (4.6c) 2 − − x a x ∈ R 2 cosh u(s)ds, x , (cid:90) (cid:18) (cid:19) (cid:18) 2 (cid:19) a − − (cid:48) − x (cid:18) x(cid:19) (cid:18)s (cid:90)s a (cid:19) s˙ (0, x) = cosh 2 sinh dω(s) 2 2 a − x a (cid:48) (cid:18)− 1 x(cid:19) = 2 sinh u (x) u(s)ds (4.6d) 2 2 −a − x a − ∈ R cosh (u(x) u(a)) , x . 2 Evaluating the second derivative of (4.1) at zero gives the second trace formula. (cid:3) Let us mention that we also easily obtain trace formulas for the periodic spec- trum and trace formulas for the antiperiodic spectrum alone, by using the method employed in the proof of Proposition 4.1. (cid:18) (cid:19) In a similar manner, we are now going t(cid:89)o exploit the product representation3 − z ∈ C s(z, a + (cid:96)) = 2 sinh((cid:96)/2) 1 , z , (4.7) ∈I κi i to derive further identities that also involve the Dirichlet spectrum. ±∞ 3We employ the convention that a fraction with in the denominator is regarded to be zero. ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",33.012617434999925,733,False,False,0.7596407818277866,0.7747252747252747,0.3614457831325301,0.24725274725274726,0.2936378466557912,364,249,
+text,Black_Ink__2p0pct__100.tar_1408.1214.gz_PAPER_second_revised_9_ori,/kaggle/working/oprb_test/text/img/Black_Ink__2p0pct__100.tar_1408.1214.gz_PAPER_second_revised_9_ori.jpg,/kaggle/working/oprb_test/text/gt/Black_Ink__2p0pct__100.tar_1408.1214.gz_PAPER_second_revised_9_ori.txt,99608,Black_Ink,2p0pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"The continuous method enables us to construct a periodic solution for A ≠ 0. If we consider that the angular velocity changes due to the non-linear terms, the asymptotic solution u(θ, A) and the angular velocity ω of the dynamical system can be expanded as
+
+u(θ, A) = u₀(θ) + Au₁(θ) + A²u₂(θ) + ...
+
+ω = 1 + Aω₁ + A²ω₂ + ...
+
+To construct a uniformly valid solution, we will introduce a stretched variable τ = ωθ, therefore
+
+Substituting equations (22) into (17) we obtain
+
+ω²d²u/dτ² + u = k/h²(1 + 3/2Au²).
+
+Now, under the following conditions
+
+u(0, A) = 1/r_p,
+
+uₜ(0, A) = 0,
+
+u(τ + 2π, A) = u(τ, A),
+
+we insert the series expansion (21) into (23) and equating terms of the same order in A with keeping the terms up to first order of A, we obtain the following:
+
+• The coefficient of A⁰ gives a homogeneous equation in the form
+
+where u₀(0) = 1/r_p, du₀(0)/dτ = 0 and u₀(τ + 2π, A) = u₀(τ, A) with a solution
+
+u₀g(τ) = k/h²(1 + e₀cos τ),
+
+being
+
+r = h²/k/(1 + e₀cos τ).","10 E.I. ABOUELMAGD, J.L.G. GUIRAO, J.A. VERA The continuation method enables us to construct a periodic solution for (cid:54) A = 0. If we consider that the angular velocity changes due to the non– linear terms, the asymptotic solution u(θ, A) and the angular velocity ω of the dynamical system can be expanded as u(θ, A) = u (θ) + Au (θ) + A2u (θ) + . . . (21) 0 1 2 ω = 1 + Aω + A2ω + . . . 1 2 To construct a uniformly valid solution, we will introduce a stretched variable τ = ωθ, therefore d d = ω , dθ dτ (22) d2 d2 = ω2 . dθ2 dτ2 Substituting equations (22) into (17) we obtain d2u k 3 (23) ω2 + u = (1 + Au2). dτ2 h2 2 Now, under the following conditions 1 u(0, A) = , r p u (0, A) = 0, τ u(τ + 2π, A) = u(τ, A), we insert the series expansion (21) into (23) and equating terms of the same order in A with keeping the terms up to ﬁrst order of A, we obtain the following: • The coeﬃcient of A0 gives a homogeneous equation in the form d2u k 0 + u = dτ2 0 h2 where u (0) = 1 , du0(0) = 0 and u (τ + 2π, A) = u (τ, A) with 0 rp dτ 0 0 a solution k (24) u (τ) = (1 + e cos τ), 0g h2 0 being h2/k (25) r = . 1 + e cos τ 0 ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",16.031073583500074,343,False,False,0.31357254290171604,0.4234875444839858,0.8617021276595744,0.5765124555160143,0.6908315565031984,281,188,
+text,Sim__11.tar_1801.04459.gz_Laplace_19_ori,/kaggle/working/oprb_test/text/img/Sim__11.tar_1801.04459.gz_Laplace_19_ori.jpg,/kaggle/working/oprb_test/text/gt/Sim__11.tar_1801.04459.gz_Laplace_19_ori.txt,99648,Sim,N/A,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"Remark 2.19. As stated in Lemma 2.18, the measures ρ and ρ_x are supported by the sets E and E_x where the functions c_xy and e_x: y → c_xy are positive. Hence, we could equally use the formulas
+
+∫∫_V × V c_xy f(x, y) dμ(x) dμ(y) = ∫_E f(x, y) dρ(x, y)
+
+and
+
+∫_V c_xy f(y) dμ(y) = ∫_E_x f(y) dρ_x(y).
+
+Proof of Lemma 2.18. The first assertion is obvious due to the definition of the conductance function c_xy.
+
+To see that (2) holds, we compute for arbitrary functions f and g:
+
+ρ(f(x) ⊗ g(y)) = ∫_E c_xy f(x) g(y) dμ(y) dμ(x)
+= ∫_V f̅ ⊗̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅�","20 SERGEY BEZUGLYI AND PALLE E.T. JORGENSEN Remark 2.19. As stated in Lemma 2.18, the measures ρ and ρ are supported by → x the sets E and E(cid:90)x(cid:90) where the functions cxy and (cid:90)cx : y cxy are positive. Hence, we could equally use the formulas c f(x, y) dµ(x)dµ(y) = f(x, y)dρ(x, y) × xy V V (cid:90) (cid:90) E and c f(y) dµ(y) = f(y)dρ (y). xy x V Ex Proof of Lemma 2.18. The ﬁrst assertion is obvious due to the deﬁnition of the conductance function cxy. (cid:90) To see that (2) holds, we compute for arbitrary functions f and g: (cid:90) ⊗ ρ(f(x) g(y)) = c f(x)g(y) dµ(y)dµ(x) xy E (cid:90) = f(x)ρ (g) dµ(x) x V × ⊗ = (δ ρ )(f g) dµ(x). x x V (cid:90) Similarly, one can show that ⊗ × ⊗ ρ(f(x) g(y)) = (ρy δ )(f g) dµ(y). y V To ﬁnish the proof, we note that the space spanned by cylinder functions is dense in L1(ρ). (cid:90) For (3), we ﬁnd that (cid:90) × ρ(A B) = c χ (x)χ (y) dµ(y)dµ(x) xy A B E = χ (x)ρ (χ ) dµ(x). A x B V (cid:90) On the other hand, since c = c , we have xy yx (cid:90) × ρ(B A) = c χ (y)χ (x) dµ(x)dµ(y) yx A B E = χ (y)ρ (χ ) dµ(y), A y B V and the result follows. Statement (4) of the lemma follows from the disintegration formula used in (2), the assumption about c(x), and from Deﬁnition 2.17.",16.031073583500074,272,False,True,0.6416,0.732824427480916,0.7547169811320755,0.3053435114503817,0.43478260869565216,262,106,
+text,Sim__110.tar_1408.6888.gz_bmn-arxiv_46_ori,/kaggle/working/oprb_test/text/img/Sim__110.tar_1408.6888.gz_bmn-arxiv_46_ori.jpg,/kaggle/working/oprb_test/text/gt/Sim__110.tar_1408.6888.gz_bmn-arxiv_46_ori.txt,99768,Sim,N/A,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"8.2 Bounds and Approximations
+
+Repulsion The result says that in the stationary regime, there are less points (in terms of their f-weight) around a typical point (i.e., under the P^0_T) than around a typical location of the Euclidean plane (i.e., under the stationary probability P). Note that the f-repulsion effect differs from what is usually called repulsion (as in e.g., determinantal point processes).
+
+Theorem 9 (f-repulsion). Under the assumptions of Theorem 7 in the stationary regime,
+
+E ∑_X ∈ Υ f(||X||) ≥ E^0_Y ∑_X ∈ Υ \{0\} f(||X||).
+
+Proof. From [29], in steady state
+
+λaβ_Y = β_TE^0_Y(π^2_Y).
+
+From [15], we also have
+
+λ = β_TE^0_Y(π_Y).
+
+Hence
+
+aβ_TE^0_Y(π_Y) = E^0_Y(π^2_Y) ≥ E^0_Y(π_Y)^2,
+
+which directly gives [58].
+
+First Order Approximation It follows from Theorem 9 that
+
+∫_R^d ρ^{[2]}_{st}(u)f(||u||)du ≤ β^2 ∫_R^d f(||u||)du = β^2a.
+
+This and [52] give the bound:
+
+β ≥ √(λ/a).
+
+This can actually be seen as an approximation of order 1 where one (erroneously) pretends that ρ^{[2]}_{st}(u) = β^2. The first order approximation of the intensity is hence
+
+̂β_1 = √(λ/a)
+
+47","8.2 Bounds and Approximations Repulsion The next result says that in the stationary regime, there are less points (in terms of their f–weight) around a typical point (i.e. under P the 0 ) than around a typical location of the Euclidean plane (i.e. under Υ P the stationary probability ). Note that this f-repulsion eﬀect diﬀers from what is usually called repulsion (as in e.g. determinantal point processes). Theorem 9 (f-repulsion). Under the assumptions of Theorem 7, in the (cid:88) (cid:88) stationary regime, E || || ≥ E || || f( X ) 0 f( X ). (58) Υ ∈ ∈ \{ } X Υ X Υ 0 Proof. From (29), in steady state E λaβ = β 0 (π2 ). Υ Υ Υ Υ From (15), we also have E λ = β 0 (π ). Υ Υ Υ Hence E E ≥ E aβ 0 (π ) = 0 (π2 ) 0 (π )2, Υ Υ Υ Υ Υ Υ Υ which directly gives (58). (cid:90) (cid:90) First Order Approximation It follows from Theorem 9 that (cid:107) (cid:107) ≤ (cid:107) (cid:107) ρ[2](u)f( u )du β2 f( u )du = β2a. (59) R st R d d (cid:114) This and (52) give the bound: ≥ λ β . (60) a This can actually be seen as an approximation of order 1 where one (erroneously) pretends that ρ[2](u) = β2. The ﬁrst order approximation of st the intensity is hence (cid:114) (cid:98) λ β = (61) 1 a 47 ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",16.653910700999973,376,False,False,0.32009345794392524,0.48249027237354086,0.7976878612716763,0.5369649805447471,0.641860465116279,257,173,
+nontext,Black_Ink__2p0pct__100.tar_1506.08739.gz_Repulsion2016_44_ori,/kaggle/working/oprb_test/nontext/img/Black_Ink__2p0pct__100.tar_1506.08739.gz_Repulsion2016_44_ori.jpg,/kaggle/working/oprb_test/nontext/gt/Black_Ink__2p0pct__100.tar_1506.08739.gz_Repulsion2016_44_ori.txt,99890,Black_Ink,2p0pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"FIG. 40: Estimated two-qubit separability probability for the Hilbert-Schmidt case (k = 0) associated with the determinantal inequality |ρPT| > |ρ|, along with 95% confidence limits about 1/2(8/33) = 4/33 ≈ 0.121212.
+
+FIG. 41: Two-qubit separability probability for the random induced measure case of K = 5 (k = 1) associated with the inequality |ρPT| > |ρ|, along with 95% confidence limits about 45/286 ≈ 0.157343, with the complementary probability for |ρ| > |ρPT| > 0 being 61/143 - 45/286 = 7/26 ≈ 0.269231.","sep. prob. 0.1220 0.1215 0.1210 0.1205 r 0.2 0.4 0.6 0.8 FIG. 40: Estimated two-qubit separability probability for the Hilbert-Schmidt case (k = 0) | | | | associated with the determinantal inequality ρPT > ρ , along with 95% conﬁdence limits ≈ about 1( 8 ) = 4 0.121212. 2 33 33 sep. prob. 0.159 0.158 0.157 0.156 r 0.2 0.4 0.6 0.8 FIG. 41: Two-qubit separability probability for the random induced measure case of | | | | K = 5 (k = 1) associated with the inequality ρPT > ρ , along with 95% conﬁdence limits ≈ | | | | about 45 0.157343, with the complementary probability for ρ > ρPT > 0 being 286 − ≈ 61 45 = 7 0.269231. 143 286 26 45 ##LTFigure## ##LTFigure## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",16.653910700999973,199,False,False,0.734253149370126,0.7085201793721974,0.8452380952380952,0.3183856502242152,0.4625407166123779,223,84,
+text,Through_Dust__0p5pct__105.tar_1804.06289.gz_BJM0414_9_ori,/kaggle/working/oprb_test/text/img/Through_Dust__0p5pct__105.tar_1804.06289.gz_BJM0414_9_ori.jpg,/kaggle/working/oprb_test/text/gt/Through_Dust__0p5pct__105.tar_1804.06289.gz_BJM0414_9_ori.txt,100127,Through_Dust,0p5pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"Using (3.10) and (3.12) one easily finds
+
+\[
+\left[\sum_{k=1}^{N-1}\mathcal{H}_{kk+1},T_N(u)\right]=-iL_2(u)\ldots L_N(u)+iL_1(u)\ldots L_{N-1}(u)
+\]
+
+and
+
+\[
+[\mathcal{H}_1,T_N(u)]=K_1\,L_2(u)\ldots L_N(u)\,,\qquad [\mathcal{H}_N,T_N(u)]=L_1(u)\ldots L_{N-1}(u)K_N.
+\]
+
+Adding up all terms one verifies that indeed
+
+\[
+[\mathbb{H}_N,T_N(u)]_{21}=[\mathbb{H}_N,C_N(u)]=0\,.
+\]
+
+It is convenient to consider the operator $B_N(u)$ instead of $C_N(u)$ at the intermediate steps, using the fact that they are unitarily equivalent: The inversion operator $J$ (which is an unitary operator) intertwines $C_N(u)$ and $B_N(u)$. The inversion operator is defined as
+
+\[
+[Jf](z)=z^{-2s}f(-1/z)\,,\qquad ||Jf||^2=||f||^2\,,
+\]
+
+where $||f||^2=\langle f,f\rangle_s$. It intertwines the generators, $JS_0=-S_0J$, $JS_\pm=-S_\mp J$, and as a consequence the following relation for the monodromy matrix holds:
+
+\[
+JT_N(u)J^{-1}=\sigma_2T_N(u)\sigma_2,
+\]
+
+where $\sigma_2$ is the Pauli matrix. Comparing the off-diagonal entries in this relation one gets
+
+\[
+JC_N(u)=-B_N(u)J\,.
+\]
+
+Thus $C_N(u)_s$ and $B_N(u)$ are indeed unitarily equivalent and their eigenfunctions are related to each other by inversion. The Hamiltonian (3.8) transforms under inversion into
+
+\[
+\widetilde{\mathbb{H}}_N\equiv J\mathbb{H}_NJ^{-1}=\widetilde{\mathcal{H}}_1+\sum_{k=1}^{N-1}\mathcal{H}_{kk+1}+\widetilde{\mathcal{H}}_N\,,
+\]","Using (3.10) and (3.12) one easily ﬁnds (cid:104) (cid:88) (cid:105) − N 1 H , T (u) = −iL (u) . . . L (u) + iL (u) . . . L − (u) (3.13) kk+1 N 2 N 1 N 1 k=1 and [H , T (u)] = K L (u) . . . L (u) , [H , T (u)] = L (u) . . . L − (u)K . (3.14) 1 N 1 2 N N N 1 N 1 N Adding up all terms one veriﬁes that indeed H H [ , T (u)] = [ , C (u)] = 0 . (3.15) N N 21 N N It is convenient to consider the operator B (u) instead of C (u) at the intermediate steps, N N using the fact that they are unitarily equivalent: The inversion operator J (which is an unitary operator) intertwines C (u) and B (u). The inversion operator is deﬁned as N N − [Jf](z) = z 2sf(−1/z) , ||Jf||2 = ||f||2 , (3.16) where ||f||2 = (cid:104)f, f(cid:105) . It intertwines the generators, JS = −S J, JS± = −S∓J, and as a s 0 0 consequence the following relation for the monodromy matrix holds: − JT (u)J 1 = σ T (u)σ , (3.17) N 2 N 2 where σ is the Pauli matrix. Comparing the oﬀ-diagonal entries in this relation one gets 2 JC (u) = −B (u)J . (3.18) N N Thus C (u) and B (u) are indeed unitarily equivalent and their eigenfunctions are related to N N each other by inversion. The Hamiltonian (3.8) transforms under inversion into (cid:88) (cid:101) (cid:101) (cid:101) − N 1 H H − ≡J J 1 = H + H + H , (3.19) N N 1 kk+1 N k=1 – 9 –",24.13797671650002,544,False,False,0.42242703533026116,0.6468646864686468,0.722972972972973,0.35313531353135313,0.4745011086474502,303,148,
+text,Through_Stamp__110.tar_1705.08373.gz_ElbMinSch17a_report_11_ori,/kaggle/working/oprb_test/text/img/Through_Stamp__110.tar_1705.08373.gz_ElbMinSch17a_report_11_ori.jpg,/kaggle/working/oprb_test/text/gt/Through_Stamp__110.tar_1705.08373.gz_ElbMinSch17a_report_11_ori.txt,100169,Through_Stamp,N/A,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!,"12 P. Elbau, L. Mindrinos, and O. Scherzer Proposition 4.3. Let the assumptions of Proposition 4.1 and the additional Assumption 4.2 hold. We deﬁne ∈ S v = ω(ϑ + e ), ϑ 2 . Then, the spatial Fourier transform of the matrix-valued function c → ×3 + ψ : R3 C3 3, satisﬁes the equations (cid:104) (cid:16) (cid:16)(cid:16) (cid:17) (cid:17)(cid:17)(cid:105) × × K K† ∈ { } η ϑ ϑ ψ˜(v) + χ [ψ˜](v) + [ψ˜](v)χ p = m˜ (v), j 1, 2 , (27) j 0 0 j j where (cid:90) − 4πρc − − − m˜ j(v) := mj(ω, ϑ) = ω2|fˆ(ω)|2 Mj(l, ρϑ)e iωc (2l ρ(ϑ3 1)) dl. (28) R K K† The operators and (cid:90) are deﬁned by (cid:90) K K† [f](v) := Kz(v; k)f(k) dk, [f](v) := f(k)Ky(v; k) dk. (29) R3 R3 → × (cid:90) (cid:90) for functions f : R3 C3 3, with kernels ω2 − − (cid:104) (cid:105) (cid:104) (cid:105) Kα(ωc (ϑ + e3); k) = c2(2π)3 G(ω, y z)e iωc (z3+ ϑ,y )ei k,α dz dy, α = z, y. Ω Ω Proof: We substitute χˆ, considering Assumption 4.2, and (26) in (23) and we equate the ﬁrst order(cid:2)term(cid:2)s ψ(cid:0) and M to ob(cid:2)tain (cid:3)(cid:1)(cid:3)(cid:3) (cid:2) (cid:2) (cid:2) (cid:3)(cid:3)(cid:3) (cid:90) G∞ − G − G∞ G − ηj ψ p e iωc y3 + χ0pe iωc z3 j (ω, ρϑ) + ηj χ0 ψp e iωc z3 j (ω, ρϑ) 1 − − = c|fˆ(ω)|2 Mj(l, ρϑ)e iωc (2l ρϑ3) dl. (30) R In order to analyse the left hand side of the above equation we consider the deﬁnition (14) and the a(cid:20)n(cid:90)alytic form (12). Then, we rewrite (30) as × × (cid:90) (cid:90) − (cid:104) (cid:105) ηj ϑ (ϑ (ψ(y)p)) e iωc ϑ+e3,y dy Ω (cid:90)ω2(cid:90) × × − − (cid:104) (cid:105) (cid:21) + c2 ϑ (ϑ (χ0G(ω, y z)ψ(z)p)) e iωc (z3+ ϑ,y ) dz dy Ω Ω ω2 × × − − (cid:104) (cid:105) + c2 ϑ (ϑ (ψ(y)G(ω, y z)χ0p)) e iωc (z3+ ϑ,y ) dz dy = mj(ω, ϑ), Ω Ω j ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",24.13797671650002,128,False,True,1.0,1.0,0.0,0.0,0.0,369,1,
+nontext,White_Whitener__0p5pct__103.tar_1705.05620.gz_30240_mb_10_ori,/kaggle/working/oprb_test/nontext/img/White_Whitener__0p5pct__103.tar_1705.05620.gz_30240_mb_10_ori.jpg,/kaggle/working/oprb_test/nontext/gt/White_Whitener__0p5pct__103.tar_1705.05620.gz_30240_mb_10_ori.txt,100535,White_Whitener,0p5pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"J. Frontera-Pons, F. Sureau, J. Bobin, E. Le Floc'h: Unsupervised feature-learning for galaxy SEDs with denoising autoencoders
+
+(a) Star forming - DAE
+(b) Quiescent - DAE
+(c) Star forming - PCA
+(d) Quiescent - PCA
+(e) Star forming - RJNUV
+(f) Quiescent - RJNUV
+
+Fig. 14. Contour plots for different extinction bins on the DAE diagram, on the PCA projection and on the RJ - NUV plane. This figure illustrates the distribution of the extinction range evolution. The values have been color-coded from grey to green for star-forming populations, and from yellow to purple for quiescent galaxies. The contour plots are depicted at 75% of the samples at each bin for the DAE and the RJ - NUV diagrams.
+
+Fig. 15. Histogram of the test set on the DAE diagram built from apparent magnitudes. The proposed DAE diagram is capable of discriminating between star-forming from quiescent galaxies directly from the observed galaxy SEDs.
+
+Article number, page 11 of 11","J. Frontera-Pons, F. Sureau, J. Bobin, E. Le Floc’h: Unsupervised feature-learning for galaxy SEDs with denoising autoencoders (a) Star forming - DAE (b) Quiescent - DAE (c) Star forming - PCA (d) Quiescent - PCA (c) Star forming - RJNUV (d) Quiescent - RJNUV Fig. 14. Contour plots for diﬀerent extinction bins on the DAE dia- gram, on the PCA projection and on the RJ - NUVR plane. This ﬁgure illustrates the distribution of the extinction range evolution. The values have been split over four bins and displayed from grey to green for star- forming populations, and from yellow to purple for quiescent galaxies. The contour plots are depicted at 75% of the samples at each bin for the DAE and the RJ - NUVR diagrams. Fig. 15. Histogram of the test set on the DAE diagram built from ap- parent magnitudes. The proposed DAE diagram is capable of discrim- inating between star-forming from quiescent galaxies directly from the observed galaxy SEDs. Article number, page 11 of 11 ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure##",22.448829314500017,253,False,False,0.12138188608776844,0.14857142857142858,0.9371069182389937,0.8514285714285714,0.8922155688622755,175,159,
+nontext,Through_Stamp__110.tar_1705.08411.gz_Optimal_Dividends_in_the_Dual_Risk_Model_Under_a_Stochastic_Interest_Rate_12_ori,/kaggle/working/oprb_test/nontext/img/Through_Stamp__110.tar_1705.08411.gz_Optimal_Dividends_in_the_Dual_Risk_Model_Under_a_Stochastic_Interest_Rate_12_ori.jpg,/kaggle/working/oprb_test/nontext/gt/Through_Stamp__110.tar_1705.08411.gz_Optimal_Dividends_in_the_Dual_Risk_Model_Under_a_Stochastic_Interest_Rate_12_ori.txt,101017,Through_Stamp,N/A,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"OPTIMAL DIVIDEND IN THE DUAL RISK MODEL
+
+13
+
+Figure 2. Illustration of the barrier strategy in dual risk model, the x axis denote the time evolution. The y axis consists of three components, the red line is the barrier b, the solid line is the surplus, the dashed line is the accumulated dividends. When the surplus is above the threshold, we pay the excess of the surplus. When the surplus is below the threshold, we pay no dividend.
+
+Lemma 5.
+\[
+V(x) = \begin{cases}
+K(e^{s_3 - \beta s(x)}x + s(x)b & x < b \\
+b - F(b) & x \geq b
+\end{cases}
+\]
+solves the HJB equation,
+
+where \( s_3 \), \( s_4 \) are respectively positive and negative solutions of the equation:
+
+\[
+cx^2 + (m + \lambda - \frac{\delta^2}{2} - \beta c)x - \beta(m - \frac{\delta^2}{2}) = 0
+\]
+
+\[
+K = \frac{\lambda}{\beta} \times \frac{1}{(cs_3 + m - \frac{\delta^2}{2})e^{s_3 b} - (cs_4 + m - \frac{\delta^2}{2})e^{s_4 b}}
+\]
+
+\[
+F(x, b) = \frac{\lambda}{\beta} \times \frac{e^{sx_3} - e^{sx_4}}{(cs_3 + m - \frac{\delta^2}{2})e^{s_3 b} - (cs_4 + m - \frac{\delta^2}{2})e^{s_4 b}}, 0 \leq x \leq b
+\]
+
+\[
+b = \frac{1}{s_3 - s_4} \ln \frac{s_4(cs_4 + m - \frac{\delta^2}{2})}{s_3(cs_3 + m - \frac{\delta^2}{2})}
+\]
+
+Proof: We try the Ansatz:
+
+\[
+V(x, r) = e^{-r}F(x, b)
+\]","OPTIMAL DIVIDEND IN THE DUAL RISK MODEL 13 Figure 2. Illustration of the barrier strategy in dual risk model, the x axis denote the time evolution. The y axis consists of three components, the red line is the barrier b, the solid line is the sur- plus, the dashed line is the accumulated dividends. When the surplus is above the threshold, we pay the excess of the surplus. When the surplus is below the threshold, we pay no dividend.   Lemma 5.  − ≤ − K(es3x es4x) x b V (x, r) = e r − x b + F(b, b) x > b solves the HJB equation, where s , s are respectively positive and negative solutions of the equation: 3 4 − δ2 − − − δ2 cx2 + (m + λ βc)x β(m ) = 0 2 2 λ × 1 K = − − − β (cs3 + m δ22 )es3b (cs4 + m δ22 )es4b − λ × es3x es4x ≤ ≤ F(x, b) = − − − , 0 x b β (cs3 + m δ22 )es3b (cs4 + m δ22 )es4b − 1 s (cs + m δ2 ) b = − ln 4 4 − 2 s3 s4 s3(cs3 + m δ22 ) Proof. We try the Ansatz: − V (x, r) = e rF(x, b) (2.2.2) ##LTFigure## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",22.448829314500017,480,False,False,0.5091911764705882,0.5371900826446281,0.6175115207373272,0.5537190082644629,0.5838779956427016,242,217,
