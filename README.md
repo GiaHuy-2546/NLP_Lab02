@@ -4,7 +4,8 @@
 
 ## Cấu trúc thư mục
 - `LabOCR.pdf`: Đặc tả chi tiết đề bài và yêu cầu nộp báo cáo.
-- `OPRB_Qwen2_5_VL_3B_DualAcc_12h.ipynb`: **Notebook chính (Production)** — chạy ở chế độ `Native FP16 + batch=2 + AntiLoop + Time-Guard 11.2h`, hỗ trợ chia khoảng `START_IDX..END_IDX` để **2 tài khoản Kaggle chạy song song trong 1 phiên 12h** (~3.600 – 4.000 ảnh) và tự động đồng bộ/gộp kết quả qua GitHub.
+- `OPRB_Qwen2_5_VL_3B_DualAcc_12h.ipynb`: **Notebook chính (Production)** cho **Model #1 (VLM: Qwen2.5-VL-3B-Instruct)** — chạy ở chế độ `Native FP16 + batch=2 + AntiLoop + Time-Guard 11.2h`, hỗ trợ chia khoảng `START_IDX..END_IDX` để **2 tài khoản Kaggle chạy song song trong 1 phiên 12h** và tự động đồng bộ/gộp kết quả qua GitHub.
+- `OPRB_DocTR_Evaluation.ipynb`: **Model #2 (OCR Model: docTR `db_resnet50` + `crnn_vgg16_bn`)** — pipeline thuần PyTorch đồng nhất 100% tập ảnh, metric và cơ chế GitHub sync (`results/doctr_db_resnet50_crnn/`), chạy trọn bộ 9.000 ảnh trong ~1–2 giờ trên `T4 x2`.
 - `OPRB_Qwen2_5_VL_3B_Fast_Evaluation.ipynb`: Notebook bản thử nghiệm tối ưu FP16 + stratified sharding.
 - `OPRB_Qwen2_5_VL_3B_Sample_Evaluation.ipynb`: Notebook bản thử nghiệm 4-bit NF4 ban đầu.
 - `OPRB_Qwen2_5_VL_3B_Test_Evaluation.ipynb`: Notebook tham khảo gốc của môn học.
