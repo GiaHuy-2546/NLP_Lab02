@@ -6,17 +6,17 @@
   "batch_size_per_gpu": 2,
   "max_image_pixels": 1003520,
   "max_new_tokens": 2048,
-  "latest_part_range": "3600-9000",
+  "latest_part_range": "0-9000",
   "metrics": {
-    "mean_cer": 0.44520416189399725,
-    "mean_wer": 0.504419770521569,
-    "mean_token_precision": 0.8194376900522305,
-    "mean_token_recall": 0.6194601689489854,
-    "mean_token_f1": 0.6863913125223995,
-    "mean_latency_sec": 44.09682061093152,
-    "n_success": 8996,
+    "mean_cer": 0.44530882474296235,
+    "mean_wer": 0.5045474090063072,
+    "mean_token_precision": 0.8194303978996761,
+    "mean_token_recall": 0.6194475026688545,
+    "mean_token_f1": 0.6863816083414621,
+    "mean_latency_sec": 44.110032938351324,
+    "n_success": 9000,
     "n_errors": 0,
-    "n_possibly_truncated": 175,
+    "n_possibly_truncated": 176,
     "n_stopped_by_antiloop": 311
   }
 }
