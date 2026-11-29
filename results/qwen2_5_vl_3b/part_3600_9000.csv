@@ -934,3 +934,669 @@ L_{i}^{(0)}=\frac{1}{(1+y)^{i}}\frac{1-y^{i+1}}{1-y}\text{ where }w=-\frac{1}{y+
     \caption{A schematic picture of Eq. \eqref{eq:41}, identifying $L_{i}^{(0)}$ as the generating function of hard pieces on a linear graph with $i-1$ vertices.}
     \label{fig:10}
 \end{figure}","20 E´RIC FUSY AND EMMANUEL GUITTER i } × w i−1 } i−2 } s eceipd = seceip + sece rah drah ipdr a h 2 2 2 1 1 1 Figure 10. A schematic picture of Eq. (41), identifying L(0) as the gener- i ating function of hard pieces on a linear graph with i − 1 vertices. for i ≥ 1 with H(0) = H(1) = 1. Upon setting 0 0 (cid:18) (cid:19)i(i−1) (cid:18) (cid:19)i(i−1) Y 2 1 Y 2 (39) L(0) ≡ H(0) , L(1) ≡ − H(1) , i P i i Y i 1 P i these equations read Y L(0) = A 1 L(−1) + A Y L(−0) i 0 Y 2 i 1 1 1 i 1 (40) Y L(1) = A 1 L(−1) + A Y (Y + P) L(−0) . i 0 Y i 1 1 1 i 1 Using the ﬁrst line to express L(1) in terms of L(0) and re-injecting the result in the second i i line yields an equation for L(0) only, namely i (cid:18) (cid:19) A Y 2 L(0) = Y 0 + A L(0) + A A 1 P L(−0) i+1 1 Y 1 i 0 1 Y 2 i 1 (cid:0) (cid:1) for i ≥ 1 with L(0) = 1 and L(0) = H(0) = Y A0 + A . Using (32) and setting 0 1 1 1 Y 1 Y 2 w ≡ A A 1 P , 0 1 Y 2 we recover the well-known equation (41) L(0) = L(0) + w L(−0) i+1 i i 1 for i ≥ 1 with L(0) = L(0) = 1, which allows us to interpret L(0) as the generating function 0 1 i of hard pieces on a linear graph with i − 1 vertices (see Fig. 10), with a weight w per piece. The solution of this equation is known to be (see for instance [5] Eq. (6.11)) 1 1 − yi+1 1 (42) L(0) = where w = − − . i (1 + y)i 1 − y y + y 1 + 2 ##LTFigure## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",36.04160809550001,835,False,False,0.7782864617396992,0.7891891891891892,0.6482758620689655,0.25405405405405407,0.3650485436893204,370,145,
+text,White_Whitener__0p5pct__103.tar_1507.01033.gz_Project1Arxiv_36_ori,/kaggle/working/oprb_test/text/img/White_Whitener__0p5pct__103.tar_1507.01033.gz_Project1Arxiv_36_ori.jpg,/kaggle/working/oprb_test/text/gt/White_Whitener__0p5pct__103.tar_1507.01033.gz_Project1Arxiv_36_ori.txt,86910,White_Whitener,0p5pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"Lemma 11. Let l ≥ 1, we have that
+
+sup
+i≥0 , 2≤j≤hn
+E
+[
+|
+Δτ1C,i,j,n
+− Δ
+˜
+τ1C,i,j,n
+|
+l
+]
+= o_p
+(
+αn2l
+)
+
+and
+
+sup
+i≥0 , 2≤j≤hn
+E
+[
+|
+Δτ1C−τ,i,j,n
+− Δ
+˜
+τ1C−+i,j,n
+|
+l
+]
+= o_p
+(
+αn2l
+).
+
+Proof. We introduce the notation o_p^U where U stands for “uniformly in i ≥ 0”, meaning that the sup of the rests is of the given order.
+
+First step: We define
+˜
+ŝh
+n
+=
+sup
+i∈An
+˜
+τ1C,i,hn,n
+.
+We show in this step that
+
+˜
+ŝh
+n
+→ P
+0.
+
+We define the accumulated time of approximated durations, i.e.
+
+˜
+π̂h
+t,n
+=
+∑
+l=i
+˜
+τ1C,l,hn,n
+.
+Using Lemma 7 together with Lemma 8, ∃M > 0 such that
+
+P
+(
+˜
+π̂h
+N̂h,n
+≤ M
+)
+→ 1.
+
+We define Z0
+n
+= 0 and ∀t ∈ [˜
+π̂h
+1,n,˜
+π̂h
+n],
+
+Zt
+n
+=
+Ẑ
+t−1,n
++
+St−1,n
+.
+A slight modification of the proof of Lemma 5 will conclude.
+
+Second step: We show that we can do a localization in the number of observations in the i-th block, i.e., there exists a non-random Mn such that","≥ Lemma 11. Let l 1, we have (cid:20)that (cid:21) (cid:12) (cid:12) (cid:0) (cid:1) (cid:12) (cid:12) (cid:12) (cid:12) E − l sup ∆τ1C ∆τ˜1C = o α2l (59) ≥ ≤ ≤ i,j,n i,j,n p n i 0 , 2 j hn and (cid:20) (cid:21) (cid:12) (cid:12) (cid:0) (cid:1) (cid:12) (cid:12) (cid:12) (cid:12) E − − − l sup ∆τ1C, ,+ ∆τ˜1C, ,+ = o α2l . (60) ≥ ≤ ≤ i,j,n i,j,n p n i 0 , 2 j hn ≥ Proof. We introduce the notation oU where U stands for “uniformly in i 0”, meaning p that the of the rests is of the given order sup First step : We deﬁne s˜h = supτ˜1C . We show in this step that n ∈ i,hn,n i An →P s˜h 0. (61) n We deﬁne the accumulated time of ap(cid:88)proximated durations, i.e. l=i τ˜h = τ˜1C . i,n l,hn,n l=0 (cid:16) (cid:17) ∃ Using Lemma 7 together with Lemma 8, such that M > 0 P ≤ → τ˜h M 1. Nh,n n ∀ ∈ We deﬁne Zn = 0 and t [τ˜h− , τ˜h ], 0 i 1,n i,n − Zn = Zn + Si−1,n . t τ˜h− t τ˜h− i 1,n i 1,n A slight modiﬁcation of the proof of Lemma 5 will conclude. Second step : We show that we can do a localization in the number of observations in the i-th block, i.e. there exists a non-random such that M n 37",18.10182501050008,400,False,False,0.41681574239713776,0.624031007751938,0.6568627450980392,0.5193798449612403,0.5800865800865801,258,204,
+nontext,Black_Ink__1p0pct__10.tar_1401.6524.gz_rescue_effect1_9_ori,/kaggle/working/oprb_test/nontext/img/Black_Ink__1p0pct__10.tar_1401.6524.gz_rescue_effect1_9_ori.jpg,/kaggle/working/oprb_test/nontext/gt/Black_Ink__1p0pct__10.tar_1401.6524.gz_rescue_effect1_9_ori.txt,87076,Black_Ink,1p0pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"10
+FIG. 2. The effect of the dispersal distance and dispersal rate on the mean stationary population size in a spatially explicit model (20 by 20 patches in a square lattice). Simulations of panmictic dispersal (squares, all patches equally likely to receive a dispersing individual) are in excellent agreement with the theory for infinite number of patches (Eq. 6, line). Simulations of dispersal with random direction and exponentially distributed distance (circles and triangles) show that as soon as the mean dispersal distance between demes, the theory is in very good agreement with the simulations. Shown for R = 1.5, α = 0.02, kD = 1, and kE = 10 (environmental recruitment stochasticity). Each simulation data point was estimated from 10,000 independent measurements.","10 20 e z i 15 s n o 6 a l u 10 p Theory o p Panmic6c dispersal e Dispersal dist. = 5 g a 5 Dispersal dist. = 2 r e v Dispersal dist. = 1 A 0 0.001 0.01 0.1 1 Probability of dispersal (m) FIG. 2. The eﬀect of the dispersal distance and dispersal rate on the mean stationary population size in a spatially explicit model (20 by 20 patches in a square lattice). Simulations of panmictic dispersal (squares, all patches equally likely to receive a dispersing individual) are in excellent agreement with the theory for inﬁnite number of patches (Eq. 6, line). Simulations of dispersal with random direction and exponentially distributed distance (circles and triangles) show that as soon as the mean dispersal distance exceeds the distance between demes, the theory is in very good agreement with the simulations. Shown for R = 1.5, α = 0.02, k = 1, and k = 10 (environmental recruitment stochasticity). Each simulation data point was estimated D E from 10,000 independent measurements. ##LTFigure## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",18.10182501050008,186,False,False,0.2661596958174905,0.3370165745856354,0.9836065573770492,0.6629834254143646,0.7920792079207921,181,122,
+text,Through_Dust__1p0pct__107.tar_1408.5330.gz_paper_v3_42_ori,/kaggle/working/oprb_test/text/img/Through_Dust__1p0pct__107.tar_1408.5330.gz_paper_v3_42_ori.jpg,/kaggle/working/oprb_test/text/gt/Through_Dust__1p0pct__107.tar_1408.5330.gz_paper_v3_42_ori.txt,86773,Through_Dust,1p0pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"The result for the F1F2 vertex structure for the direct diagram is given by
+
+\begin{align}
+\mathcal{G}_M &= e^2 \left( (4 M^2 - t) \left( s - M^2 + \frac{t}{2} \right) a_{PPP} + 4 s \left( s - M^2 \right) a_{sss} + 4 t \left( s - M^2 \right) a_{qqq} \right. \\
+&+ \left. \left( -8 M^4 + M^2 (4 s + 3 t) + s (4 s + t) \right) a_{PPP} + 24 \left( s - M^2 \right)^2 a_{c0} + 12 \left( 2 (s - M^2) + t \right) a_{P0} \right. \\
+&+ \left. 2 t \left( 2 (s - M^2) + t \right) a_{PQQ} + \left( -4 M^2 (s + M^2) + 2 s (4 s + t) \right) a_{ssP} \right. \\
+&+ \left. e^2 \left( (s + M^2)^2 t a_p + 2 t s a_s - \left( 4 \left( (s - M^2)^2 + s t \right) - t (M^2 - \frac{t}{4}) \right) a_{pp} \right. \right. \\
+&- \left. \left. \left( 4 (s - M^2)^2 + 3 s t \right) a_{ss} + \left( 8 (s - M^2) - 4 t \right) a_{q0} - \left( 8 (s - M^2)^2 - 7 t s + M^2 t \right) a_{sp} \right), \\
+\mathcal{F}_2 &= e^2 \left( (s + M^2) t a_p + 2 s t a_s - \left( (2 s + M^2) t - \frac{t^2}{4} \right) a_{pp} - 3 s t a_{ss} - 8 t a_{q0} - 6 t s a_{sp} - t^2 a_{qq} \right) \\
+&+ e^2 \left( t \left( 3 M^2 - \frac{3}{4} t \right) a_{PPP} + s t a_{sss} + t \left( 4 s + M^2 \right) a_{ssP} + t (3 s + 4 M^2 - \frac{t}{4}) a_{sPP} \right. \\
+&+ \left. 6 t a_{c0} + 18 t a_{P0} + 3 t^2 a_{PQQ} + t^3 a_{qqq} \right), \\
+\mathcal{F}_3 &= 2 M^2 e^2 \left( 2 (s - M^2) + t \right) a_{pp} + 4 (s - M^2) a_{ss} - 8 a_{q0} + \left( 8 (s - M^2) + t \right) a_{sp} - 4 t a_{qq} \right) \\
+&+ 2 M^2 e^2 \left( (t - 4 M^2) a_{PPP} - 4 s a_{sss} - 4 \left( 2 s + M^2 \right) a_{ssP} + \left( -8 M^2 - 4 s + t \right) a_{sPP} \right. \\
+&- \left. 24 a_{c0} - 24 t a_{P0} - 4 t a_{PQQ} - 4 t a_{qqq} \right).
+\end{align}","43 (cid:18) (cid:19) (cid:0) (cid:1) (cid:0) (cid:1) (cid:0) (cid:1) The result for the F F vertex structure for the direct diagram is given by 1 2 (cid:0) (cid:1) (cid:0) (cid:1) t G = e2( 4M2 − t s − M2 + a + 4s s − M2 a + 4t s − M2 a M PPP sss sqq 2 (cid:0) (cid:1) + (−8M4 + M2(4s + 3t) + s(4s + t))a + 24 s − M2 a + 12 2(s − M2) + t a sPP s0 P0 + 2t 2(s − M2) + t a + (−4M2(s + M2) + 2s(4s + t))a ) Pqq ssP t + e2((s + M2)ta + 2tsa − (4((s − M2)2 + st) − t(M2 − ))a p s pp 4 − (4(s − M2)2 + 3st)a + (8(s − M2) − 4t)a − (8(s − M2)2 − 7ts + M2t)a , ss 00 sp (cid:18) (cid:19) (cid:0) t2 (cid:1) F = e2((s + M2)ta + 2sta − ((2s + M2)t − )a − 3sta − 8ta − 6tsa − t2a ) 2 p s pp ss 00 sp qq 4 3 t + e2(t 3M2 − t a + sta + t 4s + M2 a + t(3s + 4M2 − )a PPP sss ssP sPP 4 4 (cid:0) (cid:1) + 6ta + 18ta + 3t2a + t2a ), s0 P0 Pqq sqq (cid:0) (cid:1) (cid:0) (cid:1) F = 2M2e2(2 2(s − M2) + t a + 4(s − M2)a − 8a + (8(s − M2) + t)a − 4ta ) 3 pp ss 00 sp qq + 2M2e2((t − 4M2)a − 4sa − 4 2s + M2 a + −8M2 − 4s + t a PPP sss ssP sPP − 24a − 24a − 4ta − 4ta ). (C6) s0 P0 Pqq sqq ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",40.74010982249996,903,False,False,0.9902309058614565,1.1107491856677525,0.20408163265306123,0.26058631921824105,0.22889842632331903,307,392,
+nontext,White_Whitener__0p5pct__103.tar_1705.05495.gz_GMMFarXiv_18_ori,/kaggle/working/oprb_test/nontext/img/White_Whitener__0p5pct__103.tar_1705.05495.gz_GMMFarXiv_18_ori.jpg,/kaggle/working/oprb_test/nontext/gt/White_Whitener__0p5pct__103.tar_1705.05495.gz_GMMFarXiv_18_ori.txt,86822,White_Whitener,0p5pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"(a) Predicted, Time t = 1.
+(b) Filtered, Time t = 1.
+(c) Predicted, Time t = 5.
+(d) Filtered, Time t = 5.
+(e) Predicted, Time t = 50.
+(f) Filtered, Time t = 50.
+(g) Predicted, Time t = 80.
+(h) Filtered, Time t = 80.
+Figure 7: The predicted and filtered state densities. In each case, the GMMF density (blue) is compared against the density from a SMC method (red).","(a) Predicated, Time t = 1. (b) Filtered, Time t = 1. (c) Predicted, Time t = 5. (d) Filtered, Time t = 5. (e) Predicted, Time t = 50. (f) Filtered, Time t = 50. (g) Predicted, Time t = 80. (h) Filtered, Time t = 80. Figure 7: The predicted and ﬁltered state densities. In each case, the GMMF density (blue) is compared against the density from a SMC method (red). 19 ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure##",40.74010982249996,128,False,False,0.2288135593220339,0.12195121951219512,0.9863013698630136,0.8780487804878049,0.9290322580645162,82,73,
+nontext,White_Burnt__1p0pct__102.tar_1507.00220.gz_twoStepRanking_16_ori,/kaggle/working/oprb_test/nontext/img/White_Burnt__1p0pct__102.tar_1507.00220.gz_twoStepRanking_16_ori.jpg,/kaggle/working/oprb_test/nontext/gt/White_Burnt__1p0pct__102.tar_1507.00220.gz_twoStepRanking_16_ori.txt,88637,White_Burnt,1p0pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"Figure 6: Quality function assigned for hospital versus average quality across the neighborhood in Figure 4.
+
+Figure 7: Embedding of Ω without back propagation of expert driven hospitals rankings. Coloring comes from quality rating function. Notice that without back propagation the embedding is effectively noise compared to hospital quality.
+
+For the rest of the section, we refer to several simple meta-features for comparison and validation. Row sum ranking refers to a simple ranking function
+
+frow-sum(x) = ∑ix,
+
+where {xi} are the normalized and depolarized features for a given hospital x. Average","Figure 6: Quality function assigned for hospital versus average quality across the neighbor- hood in Figure 4. Figure 7: Embedding of Ω without back propagation of expert driven hospitals rankings. Coloring comes from quality rating function. Notice that without back propagation the embedding is eﬀectively noise compared to hospital quality. For the rest of the section, we refer to several simple meta-features for comparison and validation. Row sum ranking refers to a simple ranking function (cid:88) f − (x) = x , row sum i i { } where x are the normalized and depolarized features for a given hospital x. Average i 17 ##LTFigure## ##LTFigure##",24.69016349100002,119,False,False,0.10291858678955453,0.1792452830188679,0.9560439560439561,0.8207547169811321,0.8832487309644671,106,91,
+text,Black_Ink__0p5pct__1.tar_1601.00325.gz_wea-sta-egs_19_ori,/kaggle/working/oprb_test/text/img/Black_Ink__0p5pct__1.tar_1601.00325.gz_wea-sta-egs_19_ori.jpg,/kaggle/working/oprb_test/text/gt/Black_Ink__0p5pct__1.tar_1601.00325.gz_wea-sta-egs_19_ori.txt,88848,Black_Ink,0p5pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"20
+ALIX DERUELLE AND TOBIAS LAMM
+
+On the other hand, let (\(\phi_k\))_k be any sequence of smooth cut-off functions approximating the constant function 1, then
+
+\[
+\partial_t \int_M \phi_k(y) K(x,t,y,s) d\mu_{g_0(t)}(y) = -\int_M \Delta_{g_0(t)} \phi_k(y) K(x,t,y,s) d\mu_{g_0(t)}(y)
+\]
+\[
+\leq C \sup_{\text{supp}(\phi_k)} |\Delta_{g_0(t)} \phi_k|,
+\]
+
+which implies by letting k tend to +∞,
+
+\[
+\partial_t \int_M K(x,t,y,s) d\mu_{g_0(t)}(y) \geq 0,
+\]
+
+i.e.
+
+\[
+\int_M K(x,t,y,s) d\mu_{g_0(t)}(x) = 1, \quad s < t, \quad y \in M.
+\]
+
+Similarly, one can prove the expected lower bound for \(\int_M K(x,t,y,s) d\mu_{g_0(s)}(y)\).
+
+\(\square\)
+
+Remark 5.2. In particular, proposition [5.1] tells us that the heat semigroup associated to \(\Delta_{g_0(t)} + R_{g_0(t)}\) where (M^n, g_0(t)) is an expanding gradient Ricci soliton with non-negative scalar curvature, is L^1 contractive but not L^∞ contractive unless it is flat.
+
+Proposition 5.3 (On diagonal upper bound : L^2 → L^∞ bound). Let (M^n, g_0(t))_t≥0 be a non collapsed Type III solution of the Ricci flow with nonnegative Ricci curvature, i.e.
+
+\[
+(1+t)|\operatorname{Rm}(g_0(t))|_{g_0(t)} \leq R_0, \quad \operatorname{Ric}(g_0(t)) \geq 0, \quad \operatorname{AVR}(g_0(t)) \geq V_0 > 0, \quad t \geq 0.
+\]
+
+Then,
+
+\[
+0 < K(x,t,y,s) \leq \frac{c(n,V_0,R_0)}{(t-s)^{\frac{n}{2}}}, \quad 0 \leq s < t, \quad x,y \in M.
+\]","20 ALIX DERUELLE AND TOBIAS LAMM (cid:18) (cid:19) ˆ ≥ 1 + t c K(x, t, y, s)dµ (y) , s < t. g0(s) 1 + s M On the other hand, let (φ ) be any sequence of smooth cut-oﬀ functions approximating k k the constant function 1, then ˆ ˆ − ∂ φ (y)K(x, t, y, s)dµ (y) = ∆ φ (y)K(x, t, y, s)dµ (y) t k g0(t) g0(t) k g0(t) M ≤ M | | C sup ∆ φ , g0(t) k supp(φ ) k ∞ which implies by letting k tending to + , ˆ ≥ ∂ K(x, t, y, s)dµ (y) 0, t g0(t) M i.e. ˆ ∈ K(x, t, y, s)dµ (x) = 1, s < t, y M. M g0(t) ´ Similarly, one can prove the expected lower bound for K(x, t, y, s)dµ (y). M g0(s) (cid:3) Remark 5.2. In particular, proposition 5.1 tells us that the heat semigroup associated to ∆ + R , where (Mn, g (t)) is an expanding gradient Ricci soliton with non negative g0(t) g0(t) 0 ∞ scalar curvature, is L1 contractive but not L contractive unless it is ﬂat. → ∞ Proposition 5.3 (On diagonal upper bound : L2 L bound). Let (Mn, g (t)) ≥ be a 0 t 0 non collapsed Type III solution of the Ricci ﬂow with nonnegative Ricci curvature, i.e. | | ≤ ≥ ≥ ≥ (1 + t) Rm(g (t)) R , Ric(g (t)) 0, AVR(g (t)) V > 0, t 0. 0 g0(t) 0 0 0 0 Then, ≤ c(n, V , R ) ≤ ∈ 0 0 0 < K(x, t, y, s) − , 0 s < t, x, y M. n (t s) 2 ##LTLine## ##LTLine## ##LTLine##",24.69016349100002,564,False,False,0.5212418300653595,0.6164383561643836,0.6161616161616161,0.4178082191780822,0.4979591836734694,292,198,
+text,White_Whitener__0p5pct__103.tar_1804.05508.gz_VM_HotSpots_Fluctuations_v1_3_ori,/kaggle/working/oprb_test/text/img/White_Whitener__0p5pct__103.tar_1804.05508.gz_VM_HotSpots_Fluctuations_v1_3_ori.jpg,/kaggle/working/oprb_test/text/gt/White_Whitener__0p5pct__103.tar_1804.05508.gz_VM_HotSpots_Fluctuations_v1_3_ori.txt,87887,White_Whitener,0p5pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"Here, r is the magnitude of r̂. We chose the form of N(x,r) given by the model of Golec-Biernat and Wusthoff [21]:
+
+N(x,r) = (1 - e^(-r²Q_s^2(x)/4)), Q_s^2(x) = Q_0^2(x₀/x)^λ,
+
+with the saturation scale, Q_s(x), given by the parameters λ, x₀ and Q_0^2. For the proton profile in impact-parameter space we use the sum of N_hot hot spots defined by gaussian distributions of width B_hσ, and positions obtained from another gaussian distribution centred at the origin and having a width B_p:
+
+T(̂b) = 1/N_hσ ∑_(i=1)^N_hσ T_hσ(̂b - ̂bi),
+
+with
+
+T_hσ(̂b - ̂bi) = 1/(2πB_hσ)e^(-(̂b - ̂bi)^2/(2B_hσ)).
+
+For nuclei we use the same form for the amplitude as in Eq. [1] but using a dipole-nucleus cross section, which was obtained from the dipole-proton cross section defined above in two approaches [15]. One based on a Glauber-Gribov methodology proposed in [22], denoted GG, and one based on geometric-scaling ideas as proposed in [23], denoted GS.
+
+For the GG case, we have
+
+dσ_dΛ/db = 2[1 - exp(-1/2σ_dp(x,r)T_Λ(̂b))],
+
+while for GS
+
+dσ_i/db = σ_0^Λ[1 - exp(-r²Q_Λ,s^2(x)/4)]T_Λ(̂b).","Here, r is the magnitude of (cid:126)r. We chose the form of N(x, r) given by the model of Golec-Biernat (cid:16)and Wusthoﬀ [21(cid:17)]: − − N(x, r) = 1 e r2Q2s(x)/4 , Q2s(x) = Q20(x0/x)λ, (3) with the saturation scale, Q (x), given by the parameters λ, x and Q2. For s 0 0 the proton proﬁle in impact-parameter space we use the sum of N hot spots hs deﬁned by gaussian distributions of width B , and positions obtained from hs another gaussian distribution centred at the origin and having a width B : (cid:88) p 1 Nhs − T((cid:126)b) = T ((cid:126)b b(cid:126) ), (4) N hs i hs i=1 with Ths((cid:126)b − b(cid:126)i) = 2πB1 e−((cid:126)b2−Bb(cid:126)his)2 . (5) hs For nuclei we use the same form for the amplitude as in Eq. 1, but using a dipole-nucleus cross section, which was obtained from the dipole-proton cross section deﬁned above in two approaches [15]. One based on a Glauber-Gribov methodology proposed in [22], denoted GG, and one based on geometric-scaling ideas as proposed in [23], denoted GS. (cid:20) (cid:18) (cid:19)(cid:21) For the GG case, we have dσ − −1 dA = 2 1 exp σ (x, r)T ((cid:126)b) , (6) d(cid:126)b 2 dp A while for GS (cid:2) (cid:0) (cid:1)(cid:3) dσ − − dA = σA 1 exp r2Q2 (x)/4 T ((cid:126)b), (7) d(cid:126)b 0 A,s A 4 ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",44.84904524500007,393,False,False,0.33860045146726864,0.4279661016949153,0.7848837209302325,0.5720338983050848,0.6617647058823529,236,172,
+text,White_Whitener__0p5pct__103.tar_1705.05527.gz_Rigidity_discrete_beta_ensemble12_56_ori,/kaggle/working/oprb_test/text/img/White_Whitener__0p5pct__103.tar_1705.05527.gz_Rigidity_discrete_beta_ensemble12_56_ori.jpg,/kaggle/working/oprb_test/text/gt/White_Whitener__0p5pct__103.tar_1705.05527.gz_Rigidity_discrete_beta_ensemble12_56_ori.txt,88326,White_Whitener,0p5pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"$V_{N}^{\prime}(u)=V^{\prime}(u)+\mathrm{O}(N^{-1 / 3})=2 \theta P . V . \int_{A}^{B} \frac{\rho_{V}(y)}{u-y} \mathrm{d} x+1_{u \in[A, B]} \mathrm{O}\left(\sqrt{(u-A)(u-B)}\right)+\mathrm{O}(N^{-1 / 3}) .$
+
+where we used assumption 1.7. Therefore, for any $x \in\left[N(A-C(L \ln N)^{1 / 2} N^{-2 / 3+\alpha}), \ell_{L+1}-s L^{-1 / 3} N^{1 / 3}\right]$, we have
+
+$\partial_{x} \ln \hat{w}(x ; L)=-V_{N}^{\prime}\left(\frac{x}{N}\right)+\mathrm{O}\left(\frac{\left(L \ln N\right)^{1 / 2}}{N^{1 / 3+\alpha}}\right)+2 \theta \sum_{j \geq L+1} \frac{1}{x-\bar{\ell}_{j}}+\mathrm{O}\left(\frac{1}{(x-\ell_{j})^{2}}\right)$
+
+We deduce from [29, Lemma C.1] that
+
+$-2 \theta P . V . \int_{A}^{B} \frac{\rho_{V}(y)}{x / N-y}+2 \theta \sum_{j \geq L+C N^{s}} \frac{1}{x-\bar{\ell}_{j}}=\mathrm{O}\left(\frac{L^{1 / 3} N^{a}}{N^{1 / 3}}\right)$
+
+Moreover, since $x \leq \ell_{L+1}-s L^{-1 / 3} N^{1 / 3}$, we have
+
+$\begin{aligned} & 2 \theta \sum_{j=L+1}^{L+C N^{a}} \frac{1}{x-\bar{\ell}_{j}}+2 \theta \sum_{j \geq L+1} \mathrm{O}\left(\frac{1}{(x-\ell_{j})^{2}}\right)=\mathrm{O}\left(\frac{L^{1 / 3} \ln N}{s N^{1 / 3}}\right) . \end{aligned}$
+
+We get the following estimate by combining (4.12), (4.13), (4.14) and (4.15),
+
+$\partial_{x} \ln \hat{w}(x ; L)=\mathrm{O}\left(\frac{L^{1 / 3} N^{a}}{s N^{1 / 3}}\right)$
+
+Therefore, we deduce that
+
+$\frac{\hat{w}\left(\ell_{k} ; L\right)}{\hat{w}\left(x_{k} ; L\right)}=e^{C \sup _{x_{k} \leq x<\ell_{k}}|\partial_{x} \ln \hat{w}(x ; L)||\ell_{k}-x_{k}|}=\exp \left\{\mathrm{O}\left(\frac{L^{1 / 3} N^{a}}{s N^{1 / 3}}\right)\right\},$
+
+where we used that $|\ell_{k}-x_{k}|=\mathrm{O}(1)$.
+
+It follows by combining (4.11) and (4.16) together,
+
+$Z_{L}^{\text {displis }}\left(\ell_{1}, \ell_{2}, \cdots, \ell_{L}\right)=\exp \left\{\mathrm{O}\left(\frac{L^{4 / 3} \ln N}{s N^{1 / 3}}\right)+\mathrm{O}\left(\frac{L^{1 / 3} N^{a}}{s N^{1 / 3}}\right)\right\} Z_{L}^{\text {cont } \text { cont }}\left(x_{1}, x_{2}, \cdots, x_{L}\right)$","(cid:90) (cid:16)(cid:112) (cid:17) (cid:48) (cid:48) − B ρ (y) − − − V (u) = V (u) + O(N 1/3) = 2θP.V. V− dx + 1 (cid:54)∈ O (u A)(u B) + O(N 1/3). (4.12) N u y u [A,B] A ∈ − − − − where we used assumption 1.7. Therefore, for any x [N(A C(L ln N)1/2N 2/3+a), (cid:96) sL 1/3N1/3], L+1 we have (cid:16) (cid:17) (cid:18) (cid:19) (cid:88) (cid:18) (cid:19) − (cid:48) x (L ln N)1/2 1 1 ∂ ln wˆ(x; L) = V + O + 2θ − + O − . (4.13) x N N N1/3+a (cid:62) x (cid:96)j (x (cid:96)j)2 j L+1 We deduce from [29, Lemma C.1] that (cid:90) (cid:18) (cid:19) (cid:88) − B ρ (y) 1 L1/3Na 2θP.V. V − + 2θ − = O , (4.14) A x/N y j(cid:62)L+CNa x (cid:96)j N1/3 (cid:54) − − Moreover, since x (cid:96) sL 1/3N1/3, we have L+1 (cid:18) (cid:19) (cid:18) (cid:19) (cid:88) (cid:88) L+CNa 1 1 L1/3 ln N 2θ − + 2θ O − = O . (4.15) x (cid:96)j (cid:62) (x (cid:96)j)2 sN1/3 j=L+1 j L+1 (cid:18) (cid:19) We get the following estimate by combining (4.12), (4.13), (4.14) and (4.15), L1/3Na ∂ ln wˆ(x; L) = O . x sN1/3 Therefore, we deduce that (cid:26) (cid:18) (cid:19)(cid:27) wˆ((cid:96) ; L) | || − | L1/3Na k = eC supxk(cid:54)x(cid:54)(cid:96)k ∂x lnwˆ(x;L) (cid:96)k xk = exp O , (4.16) wˆ(x ; L) sN1/3 k | − | where we used that (cid:96) x = O(1). k k (cid:26) (cid:18) (cid:19) (cid:18) (cid:19)(cid:27) It follows by combining (4.11) and (4.16) together, P · · · L4/3 ln N L4/3Na P · · · Zdis dis((cid:96) , (cid:96) , , (cid:96) ) = exp O + O Zcont cont(x , x , , x ). L L 1 2 L sN1/3 sN1/3 L L 1 2 L 57 ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",44.84904524500007,950,False,False,0.8714285714285714,0.8580060422960725,0.2783018867924528,0.1782477341389728,0.21731123388581952,331,212,
+nontext,White_Whitener__2p0pct__105.tar_1507.02209.gz_mollwo_ivey_27_ori,/kaggle/working/oprb_test/nontext/img/White_Whitener__2p0pct__105.tar_1507.02209.gz_mollwo_ivey_27_ori.jpg,/kaggle/working/oprb_test/nontext/gt/White_Whitener__2p0pct__105.tar_1507.02209.gz_mollwo_ivey_27_ori.txt,89940,White_Whitener,2p0pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,FIG. 8. (Color online) (a) Position of the first radial node of the ROHF orbital |s| of the F-center electron in its ground state along the [100] crystal direction plotted as a function of anion-cation distance in unrelaxed scaled LiF (dashed red line) and real unrelaxed alkali-halide crystals (solid green line). (b) Same as (a) but root-mean square (rms) radius ⟨s|r2|s⟩1/2.,].u.a[ r 0 5.5 scaled LiF(a) real materials 5 4.5 chlorides 4 fluorides 3.5 3 LiF NaF LiCl KF NaCl KCl 3.5 4 4.5 5 5.5 6 6.5 (a) anion-cation distance a [a.u.] 4.5 scaled LiF(a) real materials 4 u.] s [a. 3.5 chlorides u di a s-r 3 m fluorides r 2.5 LiF NaF LiCl KF NaCl KCl 2 3.5 4 4.5 5 5.5 6 6.5 (b) anion-cation distance a [a.u.] | (cid:105) FIG. 8. (Color online) (a) Position of the ﬁrst radial node of the ROHF orbital s of the F-center electron in its ground state along the [100] crystal direction plotted as a function of anion-cation distance in unrelaxed scaled LiF (dashed red line) and real unrelaxed alkali-halide crystals (solid (cid:104) | | (cid:105) green line). (b) Same as (a) but root-mean square (rms) radius s r2 s 1/2. 28 ##LTFigure## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##,34.794991410999955,110,False,False,0.5874439461883408,0.6217948717948718,0.9672131147540983,0.3782051282051282,0.543778801843318,156,61,
+text,Through_Dust__0p5pct__106.tar_1408.4784.gz_FuzhouWu_EulerEq_Relaxation_29_ori,/kaggle/working/oprb_test/text/img/Through_Dust__0p5pct__106.tar_1408.4784.gz_FuzhouWu_EulerEq_Relaxation_29_ori.jpg,/kaggle/working/oprb_test/text/gt/Through_Dust__0p5pct__106.tar_1408.4784.gz_FuzhouWu_EulerEq_Relaxation_29_ori.txt,90016,Through_Dust,0p5pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"Lemma 5.2. For any given T ∈ (0, +∞), τ ∈ (0, 1], if
+sup_0≤t≤T E[ξ, τv, φ, ζ](t) ≤ ε,
+where 0 < ε ≪ 1, then for ∀t ∈ [0, T],
+d/dt E1[ξ](t) + τ² d/dt E1[v](t) + 2E1[v](t) ≤ C√ε(EX[ξ](t) + E[v](t)).
+Proof. Let (2.1)·(ξ, v), we get
+
+(|ξ|² + τ²|v|²)t + 2k₂ξ·∇v + 2k₂v·∇ξ + 2|v|²
+= -2γk₁ε²∇·v - 2k₁ξ·∇ξ - 2k₁τ²v·∇v·v + 2/ε(1/ε - 1/ε)∇ξ·v.
+
+Integrate (5.3) in R³ and note that ∫R³(ξ·v)dx = 0, we get
+
+d/dt ∫R³ |ξ|² + τ²|v|² dx + 2∫R³ |v|² dx
+= ∫R³ 2γk₁v·∇(ξ²) - 2k₁ξ·∇ξ - 2k₁τ²v·∇v·v + 2/ε(1/ε - 1/ε)∇ξ·v dx
+≤ √ε||∇ξ||L²(R³)||v||L²(R³)) + √ε||v||L²(R³))
+≤ √ε(EX[ξ](t) + E[v](t)).
+
+Apply ∂t^ℓDα to (2.4), where 0 ≤ ℓ ≤ 2, 1 ≤ ℓ + |α| ≤ 4, then eliminate τ from both sides of the equations, we get
+
+{
+(∂t^ℓDαξ)_t + k₂∇·(∂t^ℓDαv)
+= -γk₁∂t^ℓDα(ξ∇v) - k₁∂t^ℓDα(v·∇ξ),
+τ²(∂t^ℓDαv)_t + k₂∇(∂t^ℓDαξ) + ∂t^ℓDαv
+= -k₁τ²∂t^ℓDα(v·∇v) + 1/k₁∂t^ℓDα[(1/ε - 1/ε)∇ξ].
+}
+
+Let (5.5)·(∂t^ℓDαξ, ∂t^ℓDαv), we get:
+
+(|∂t^ℓDαξ|² + τ²|∂t^ℓDαv|²)_t + 2k₂∂t^ℓDαξ·∇(∂t^ℓDαξ)
++ 2|∂t^ℓDαξ|² + 2|∂t^ℓDαv|²
+= -2γk₁(∂t^ℓDαξ)∂t^ℓDα(ξ∇v) - 2k₁(∂t^ℓDαξ)∂t^ℓDα(γv·∇ξ)
+- 2k₁τ²(∂t^ℓDαv)·∂t^ℓDα(v·∇v) + 2/ε(∂t^ℓDαv)·∂t^ℓDα[(1/ε - 1/ε)∇ξ].","∈ ∞ ∈ Lemma 5.2. For any given T (0, + ), τ (0, 1], if E ≤ sup [ξ, τv, φ, ζ](t) (cid:15), ≤ ≤ 0 t T (cid:28) ∀ ∈ where 0 < (cid:15) 1, then for t [0, T], √ d E d E E ≤ E E [ξ](t) + τ2 [v](t) + 2 [v](t) C (cid:15)( [ξ](t) + [v](t)). (5.2) dt 1 dt 1 1 X · Proof. Let (2.1) (ξ, v), we get | | | | ∇ · · ∇ | | ( ξ 2 + τ2 v 2) + 2k ξ v + 2k v ξ + 2 v 2 t 2 2 − ∇ · − · ∇ − · ∇ · − ∇ · (5.3) = 2γk1ξ2 v 2k1ξv ξ 2k1τ(cid:82)2v v v + k21 ((cid:37)1¯ (cid:37)1) ξ v. R ∇ · Integrate (5.3) in 3 and note that (ξv) dx = 0, we get (cid:82) (cid:82) R 3 (cid:82) | | | | | | d ξ 2 + τ2 v 2 dx + 2 v 2 dx dt R R 3 · ∇ − 3 · ∇ − · ∇ · − ∇ · = 2γk v (ξ2) 2k ξv ξ 2k τ2v v v + 2 (1 1) ξ v dx R√ 1 1 √ 1 k1 (cid:37)¯ (cid:37) (cid:46) 3 (cid:107)∇ (cid:107) (cid:107) (cid:107) (cid:107) (cid:107) (cid:15) ξ R v R + (cid:15) v 2 R √ L2( 3) L2( 3) L2( 3) (cid:46) E E (cid:15)( [ξ](t) + [v](t)). X (5.4) D ≤ ≤ ≤ | | ≤ Apply ∂(cid:96) α to (2.1), where 0 (cid:96) 2, 1 (cid:96) + α 4, then eliminate τ t from both sides of the equations, we get   D ∇ · D − D ∇ · − D · ∇  (∂t(cid:96) αξ)t + k2 (∂t(cid:96) αv) = γk1∂t(cid:96) α(ξ v) k1∂t(cid:96) α(v ξ), D ∇ D D τ2(∂(cid:96) αv) + k (∂(cid:96) αξ) + ∂(cid:96) αv t t 2 t t − D · ∇ D − ∇ = k τ2∂(cid:96) α(v v) + 1 ∂(cid:96) α[(1 1) ξ]. 1 t k1 t (cid:37)¯ (cid:37) (5.5) · D D Let (5.5) (∂(cid:96) αξ, ∂(cid:96) αv), we get t t | D | | D | D ∇ · D ( ∂(cid:96) αξ 2 + τ2 ∂(cid:96) αv 2) + 2k ∂(cid:96) αξ (∂(cid:96) αv) t t t 2 t t D · ∇ D | D | +2k ∂(cid:96) αv (∂(cid:96) αξ) + 2 ∂(cid:96) αv 2 2 t t t − D D ∇ · − D D · ∇ (5.6) = 2γk (∂(cid:96) αξ)∂(cid:96) α(ξ v) 2k (∂(cid:96) αξ)∂(cid:96) α(v ξ) 1 t t 1 t t − D · D · ∇ D · D − ∇ 2k τ2(∂(cid:96) αv) ∂(cid:96) α(v v) + 2 (∂(cid:96) αv) ∂(cid:96) α[(1 1) ξ]. 1 t t k1 t t (cid:37)¯ (cid:37) 30 ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",34.794991410999955,798,False,False,0.6494742113169755,0.8428290766208252,0.5434782608695652,0.19646365422396855,0.2886002886002886,509,184,
+text,White_Whitener__1p0pct__104.tar_1606.00866.gz_GSM09_Submitted_05052016_16_ori,/kaggle/working/oprb_test/text/img/White_Whitener__1p0pct__104.tar_1606.00866.gz_GSM09_Submitted_05052016_16_ori.jpg,/kaggle/working/oprb_test/text/gt/White_Whitener__1p0pct__104.tar_1606.00866.gz_GSM09_Submitted_05052016_16_ori.txt,90714,White_Whitener,1p0pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"G(K_c/K_0) = \sum_{\hat{\rho}_i^+ \in \Gamma_+K_c/K_0} (-1)^i \exp \left[ -\frac{1}{2} \left( \frac{\hat{\rho}_i^+}{\hat{\rho}_{th}} \right)^2 \right],
+
+G(-K_c/K_0) = 0, and
+
+\hat{\rho}_i^- = 1 - \exp \left[ -\frac{1}{2} \left( \frac{\hat{\rho}_0^+}{\hat{\rho}_{th}} \right)^2 \right].
+
+since, in this interval, \(\Gamma_+K_c/K_0\) has only one element, \(\hat{\rho}_0^+\).
+
+If \(0 < K_c/K_0 < |\gamma_{min}|\), then Eq. (34) also applies for G(K_c/K_0), G(-K_c/K_0) is given by
+
+G(-K_c/K_0) = \sum_{\hat{\rho}_i^- \in \Gamma_-K_c/K_0} (-1)^i \exp \left[ -\frac{1}{2} \left( \frac{\hat{\rho}_i^-}{\hat{\rho}_{th}} \right)^2 \right],
+
+and
+
+P_c = 1 - \left\{ \sum_{\hat{\rho}_i^+ \in \Gamma_+K_c/K_0} (-1)^i \exp \left[ -\frac{1}{2} \left( \frac{\hat{\rho}_i^+}{\hat{\rho}_{th}} \right)^2 \right] - \sum_{\hat{\rho}_i^- \in \Gamma_-K_c/K_0} (-1)^i \exp \left[ -\frac{1}{2} \left( \frac{\hat{\rho}_i^-}{\hat{\rho}_{th}} \right)^2 \right] \right\}.
+
+Let \(S_{K_c/K_0}\) be the ordered set (\(\hat{\rho}_0^+, \hat{\rho}_0^-, \hat{\rho}_1^+, \hat{\rho}_1^-, \hat{\rho}_2^+, \hat{\rho}_2^-, \hat{\rho}_3^+, \hat{\rho}_3^-\)...), which corresponds to the set formed by the elements of \(\Gamma_+K_c/K_0\) and \(\Gamma_-K_c/K_0\). Denoting the terms of S by \(\hat{\rho}_i\) such that \(\hat{\rho}_0 = \hat{\rho}_0^+\), \(\hat{\rho}_1 = \hat{\rho}_0^-\), \(\hat{\rho}_2 = \hat{\rho}_1^-\), and so on, Eqs (33), (35) and (37) can be written in the more compact form
+
+P_c = \begin{cases}
+0 & 0 < K_0 \leq K_c \\
+1 - \sum_{\hat{\rho}_i \in S_{K_c/K_0}} (-1)^i \exp \left[ -\frac{1}{2} \left( \frac{\hat{\rho}_i}{\hat{\rho}_{th}} \right)^2 \right] & K_c < K_0,
+\end{cases}
+
+where \(S_{K_c/K_0}\) is the set \(\{\hat{\rho}_i\}\), of solutions of \(K_c/K_0 = |J_6(\hat{\rho}_i)|\).","(cid:34) (cid:35) (cid:18) (cid:19) (cid:88) − −1 ρˆ+ 2 G(K /K ) = ( 1)i exp i , (34) c 0 2 ρˆ ∈ th ρˆ+ Γ i +Kc/K0 − G( Kc/K0) = 0, and (cid:34) (cid:18) (cid:19) (cid:35) − −1 ρˆ+ 2 P = 1 exp 0 . (35) c 2 ρˆ th since, in this interval, Γ has only one element, ρˆ+. +Kc/K0 0 • | | − If 0 < K /K < γ , then Eq. (34) also applies for G(K /K ), G( K /K ) is given c 0 min c 0 c 0 by (cid:34) (cid:18) (cid:19) (cid:35) (cid:88) − − − −1 ρˆ 2 G( K /K ) = ( 1)i exp i , (36) c 0 2 ρˆ −∈ th ρˆ Γ− i Kc/K0 and   (cid:34) (cid:35) (cid:34) (cid:35) (cid:18) (cid:19) (cid:18) (cid:19)  (cid:88) (cid:88)    − − − −1 ρˆ+ 2 − − −1 ρˆ 2 P = 1 ( 1)i exp i ( 1)i exp i . c 2 ρˆ 2 ρˆ ∈ th −∈ th ρˆ+ Γ ρˆ Γ− i +Kc/K0 i Kc/K0 (37) − − − − Let S be the ordered set (ρˆ+, ρˆ , ρˆ , ρˆ+, ρˆ+, ρˆ , ρˆ ...), which corresponds to the set Kc/K0 0 0 1 1 2 2 3 formed by the elements of Γ and Γ . Denoting the terms of S by ρˆ such that +Kc/K0 +Kc/K0 i − − ρˆ = ρˆ+, ρˆ = ρˆ , ρˆ = ρˆ , and so on, Eqs (33), (35) and (37) can be written in the more 0 0 1 0 2 1  compact form      ≤ 0 (cid:20) (cid:21) 0 < K K  (cid:80) (cid:16) (cid:17) 0 c   P = (38) c − − − 2 1 ∈ ( 1)i exp 1 ρˆi K < K , ρˆi SKc/K0 2 ρˆth c 0 { } | | where S is the set ρˆ . of solutions of K /K = J (ρˆ ) . Kc/K0 i c 0 0 i 17 ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",34.11384807850004,803,False,False,0.9275158339197748,0.7690217391304348,0.435,0.23641304347826086,0.3063380281690141,368,200,
+text,Sim__110.tar_1408.6855.gz_milne_0_ori,/kaggle/working/oprb_test/text/img/Sim__110.tar_1408.6855.gz_milne_0_ori.jpg,/kaggle/working/oprb_test/text/gt/Sim__110.tar_1408.6855.gz_milne_0_ori.txt,90878,Sim,N/A,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"On the coupling of Galilean-invariant field theory to curved spacetime
+
+Kristian Jensen
+
+C.N. Yang Institute for Theoretical Physics
+
+SUNY Stony Brook, Stony Brook, NY 11794-3840
+
+May 26, 2020
+
+Abstract
+
+We consider the problem of coupling Galilean-invariant quantum field theories to a fixed spacetime. We propose that to do so, one couples to Newton-Cartan geometry and in addition imposes a one-form shift symmetry. This additional symmetry imposes invariance under Galilean boosts, and its Ward identity equates particle number and momentum currents. We show that Newton-Cartan geometry subject to the shift symmetry arises in null reductions of Lorentzian manifolds, and so our proposal is realized for theories which are holographically dual to quantum gravity on Schrödinger spacetimes. We use this null reduction to efficiently form tensorial invariants under the boost and particle number symmetries. We also explore the coupling of Schrödinger-invariant field theories to spacetime, which we argue necessitates the Newton-Cartan analogue of Weyl invariance.","YITP-SB-14-26 On the coupling of Galilean-invariant ﬁeld theory to curved spacetime Kristan Jensen C.N. Yang Institute for Theoretical Physics SUNY Stony Brook, Stony Brook, NY 11794-3840 26 2020 May , Abstract We consider the problem of coupling Galilean-invariant quantum ﬁeld theories to a ﬁxed spacetime. We propose that to do so, one couples to Newton-Cartan geometry and in addition imposes a one-form shift symmetry. This additional symmetry imposes invariance under Galilean boosts, and its Ward identity equates particle number and momentum currents. We show that Newton-Cartan geometry subject to the shift sym- metry arises in null reductions of Lorentzian manifolds, and so our proposal is realized for theories which are holographically dual to quantum gravity on Schrödinger space- times. We use this null reduction to efﬁciently form tensorial invariants under the boost and particle number symmetries. We also explore the coupling of Schrödinger-invariant ﬁeld theories to spacetime, which we argue necessitates the Newton-Cartan analogue of Weyl invariance.",34.11384807850004,247,False,False,0.027803521779425393,0.06369426751592357,0.9738562091503268,0.9490445859872612,0.9612903225806452,157,153,
+text,Through_Dust__1p0pct__107.tar_1507.02749.gz_Perfect_Morse_Function_on_SO_n__3_ori,/kaggle/working/oprb_test/text/img/Through_Dust__1p0pct__107.tar_1507.02749.gz_Perfect_Morse_Function_on_SO_n__3_ori.jpg,/kaggle/working/oprb_test/text/gt/Through_Dust__1p0pct__107.tar_1507.02749.gz_Perfect_Morse_Function_on_SO_n__3_ori.txt,91000,Through_Dust,1p0pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"Now we define a function φ: GLn(R) → Sn(R) by
+
+φ(A) := A′A.
+
+Then, the identity matrix I_n is a regular value of φ [3].
+
+Let C ∈ Sn(R) with entries c_i, with 0 ≤ c_1 < c_2 < ... < c_n fixed real numbers and f_C : SO(n) → R be given by:
+
+f_C(A) := <C, A> = c_1x_{11} + c_2x_{22} + ... + c_nx_{nn},
+
+where A = (x_ij) ∈ SO(n).
+
+Obviously, f_C is a smooth function. Now, we will determine its critical points.
+
+Lemma 3.1 The critical points of the function f_C defined above are:
+
+[±1  0  …  0
+0  ±1  …  …
+…  …  …  0
+0  …  0  ±1]
+
+Proof.
+
+Let A be a critical point of f_C. Then the derivative of f_C at A must be zero. Consider the matrix given by a rotation of first and second coordinate B12(θ) defined by
+
+B12(θ) = 
+|cosθ -sinθ  0  …  0
+sinθ cosθ  0  …  0
+0  0  1  …  …
+…  …  …  …  …
+0  0  …  0  1|
+
+Then, AB12(θ) ∈ SO(n) and the matrix B12(θ) forms a curve on SO(n). Moreover, B12(θ) = A for θ = 0.
+
+By the definition of f_C, and after computing the matrix product, we have
+
+f_C(AB12(θ)) = c_1(x_{11}cosθ + x_{12}sinθ) + c_2(-x_{21}sinθ + x_{22}cosθ) + c_3x_{33} + ... + c_nx_{nn}
+
+By differentiating f in the direction of the velocity vector d/dθ AB12(θ)|θ=0 of the curve AB12(θ) at A, we have
+
+d/dθ f_C(AB12(θ))|θ=0 = c_1x_{12} - c_2x_{21}","R −→ R Now we deﬁne a function ϕ : GL ( ) S ( ) by n n ϕ(A) := AtA. Then, the identity matrix I is a regular value of ϕ [3]. ∈ R n ≤ Let C S ( ) with entries c , with 0 c < c < ... < c ﬁxed real numbers n → R i 1 2 n and f : SO(n) be given by, C f (A) :=< C, A >= c x + c x + ... + c x , (3.1) C 1 11 2 22 n nn ∈ where A = (x ) SO(n). ij Obviously, f is a smooth function. Now, we will determine its critical C points.   Lemma 3.1 The critical points of the function f deﬁned above are: C   ± · · ·   1 0 0     0 ±1 ... ...  (3.2) ... ... ... 0 · · · ± 0 0 1 Proof. Let A be a critical point of f . Then the derivative of f at A must be zero.  C C Consider the matrix given by a rotation of ﬁrst and second coordinate B (θ) 12 deﬁned by    − · · ·  cosθ sinθ 0 0  · · ·  sinθ cosθ 0 0    . . B (θ) = 0 0 1 . . 12 ... ... ... ... · · · 0 0 0 1 ∈ Then, AB (θ) SO(n) and the matrix B (θ) forms a curve on SO(n). More- 12 12 over, B (θ) = A for θ = 0. 12 By the deﬁnition of f , and after computing the matrix product, we have C − · · · f (AB (θ)) = c (x cosθ+x sinθ)+c ( x sinθ+x cosθ)+c x + +c x C 12 1 11 12 2 21 22 3 33 n nn (3.3) | By diﬀerentiating f in the direction of the velocity vector d AB (θ) of dθ 12 θ=0 the curve AB (θ) at A, we have 12 d | − f (AB (θ)) = c x c x (3.4) dθ C 12 θ=0 1 12 2 21 4 ##LTLine## ##LTLine##",21.115256127000066,525,False,False,0.31718061674008813,0.5631578947368421,0.7228915662650602,0.47368421052631576,0.5723370429252782,380,249,
+nontext,White_Burnt__2p0pct__102.tar_1705.04953.gz_WAPSS_Design_GTD_revised_R2_15_ori,/kaggle/working/oprb_test/nontext/img/White_Burnt__2p0pct__102.tar_1705.04953.gz_WAPSS_Design_GTD_revised_R2_15_ori.jpg,/kaggle/working/oprb_test/nontext/gt/White_Burnt__2p0pct__102.tar_1705.04953.gz_WAPSS_Design_GTD_revised_R2_15_ori.txt,91048,White_Burnt,2p0pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"Figure 4: a) Δω24 variation: - - without WAPSS, - · - with full order WAPSS, — with WAPSS reduced order.b) Δω12 variation: - - without WAPSS, - · - with full order WAPSS, — with WAPSS reduced order.(c) Δω24 variation for different delay (Td) in wide-area loop.(d) Δω24 variation for different time-delay (Td) in remote signal.","2x 10−3 2x 10−3 Without WAPSS Without WAPSS 1.5 With WAPSS (Full order) 1.5 With WAPSS (Full order) With WAPSS (Reduced order) With WAPSS (Reduced order) 1 1 0.5 0.5 0 0 −0.5 −0.5 −1 −1 −1.5 −2 −1.50 5 10 15 0 5 Time (Sec) 10 15 Time (sec) (a) (b) x 10−3 x 10−3 2 2 without delay 1.5 without delay 1 TTdd== 2500 mmsseecc 1 TTTddd=== 2510000mmmsseesccec 0.5 0 0 −0.5 −1 −1 −1.5 −20 5 10 15 −20 5 10 15 Time (Sec) Time (Sec) (c) (d) − · − Figure 4: a) ∆ω variation: - - without WAPSS, with full order WAPSS,— with 24 − · − WAPSS reduced order.(b) ∆ω variation: - - without WAPSS, with full order 12 WAPSS,— with WAPSS reduced order.(c) ∆ω variation for diﬀerent delay (T ) in 24 d wide-area loop.(d) ∆ω variation for diﬀerent time-delay (T ) in remote signal. 24 d 16 42ω∆ 42ω∆ 21ω∆ 42ω∆ ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",21.115256127000066,106,False,False,0.9054146675805346,0.90625,0.7368421052631579,0.11931818181818182,0.2053789731051345,352,57,
+nontext,Through_Dust__1p0pct__106.tar_1705.06899.gz_ML_CDS_Proxy_RB_ZL_aXive_version1_45_ori,/kaggle/working/oprb_test/nontext/img/Through_Dust__1p0pct__106.tar_1705.06899.gz_ML_CDS_Proxy_RB_ZL_aXive_version1_45_ori.jpg,/kaggle/working/oprb_test/nontext/gt/Through_Dust__1p0pct__106.tar_1705.06899.gz_ML_CDS_Proxy_RB_ZL_aXive_version1_45_ori.txt,92132,Through_Dust,1p0pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"Figure 18: Decision Tree - Accuracy Rates w.r.t. 'Feature Selections, Tree Sizes z and Impurity Measures (Optimal Tree Size z* = 20)
+
+Classifiers in Decision Tree Family Performance across 6 models w.r.t. to Tree Sizes
+
+Accuracy
+
+0.45 0.50 0.55 0.60 0.65 0.70 0.75 0.80 0.85 0.90 0.95 1.00
+
+Max split
+
+10 15 20 25 30 35 40 45 50 55
+
+Gini Entropy Twining1 Twining2 Twining3 Twining4 Twining5 Twining6 Entropy1 Entropy2 Entropy3 Entropy4 Entropy5 Entropy6
+
+Figure 19: SVM - Performance Statistics across Feature Selections
+
+Classifiers in SVM Family for Accuracy Rates (10-Fold)
+
+Accuracy
+
+0.80 0.85 0.90 0.95 1.00
+
+Model 1
+
+Linear-Accuracy Gaussian-Accuracy Polynomial-Accuracy","Figure 18: Decision Tree - Accuracy Rates w.r.t. Feature Selections, Tree Sizes z and Impurity ∗ Measures (Optimal Tree Size z = 20) Figure 19: SVM - Performance Statistics across Feature Selections 46 ##LTFigure## ##LTFigure##",15.716730166000048,264,False,False,2.0088105726872247,2.1142857142857143,0.28431372549019607,0.8285714285714286,0.4233576642335766,35,102,
+text,White_Whitener__2p0pct__105.tar_1606.01327.gz_envelope_12_ori,/kaggle/working/oprb_test/text/img/White_Whitener__2p0pct__105.tar_1606.01327.gz_envelope_12_ori.jpg,/kaggle/working/oprb_test/text/gt/White_Whitener__2p0pct__105.tar_1606.01327.gz_envelope_12_ori.txt,92399,White_Whitener,2p0pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"When f = ic, we will use notation pC, P C for (11), (12), and (13) respectively. That is
+
+pC(x) := arrC(x) + 1 - α ||x||2,
+P C(x) := ∇pC(x) = αΠC(x) + (1 - α)x
+R C(x) := 2ΠC(x) - x.
+
+We refer to (15) as a relaxed projection, and (16) as a reflection. So, the proximal and projected operators and their relaxed and reflected variants are gradients of functions.
+
+We conclude with the statement that
+
+(x - γ∇f(x)) = (x - γ∇f(x)).
+
+4.2 The Proximal Point Algorithm
+
+The proximal point algorithm solves problems of the form
+
+minimize f(x)
+
+where f : Rn → R ∪ {∞} is proper closed and convex.
+
+The algorithm repeatedly applies the proximal operator of f and is given by
+
+xk+1 = proxf(xk),
+
+where γ > 0 is a parameter. This algorithm is mostly of conceptual interest since it is often as computationally demanding to evaluate the prox as to minimize the function f itself.
+
+Its envelope function, which is called the Moreau envelope [25], is a scaled version of our envelope F in (5). The scaling factor is γ−1 and F in (5) is obtained by letting S1x = ∇f1(x) = x, i.e., P = Id and q = 0, and fz = r∗γf, where rγf is defined in (9). The resulting envelope function fγ is given by
+
+fγ(x) = γ−1F(x) = γ−1(1/2 ||x||2 − r∗γf(x)).","13 When f = ι , we will use notation pα , Pα, and R for (11), (12), and (13) C C C C respectively. That is ∗ − (cid:107) (cid:107) pα (x) := αr (x) + 1 α x 2, (14) C ∇ C 2 − Pα(x) := pα (x) = αΠ (x) + (1 α)x (15) C C − C R (x) := 2Π (x) x. (16) C C We refer to (15) as a relaxed projection, and (16) as a reﬂection. So, the proximal and projected operators and their relaxed and reﬂected variants are gradients of functions. (cid:0) (cid:1) We conclude with the straightforward observation that − ∇ ∇ (cid:107) (cid:107) − (x γ f(x)) = 1 x 2 γf(x) . 2 (cid:107) (cid:107) − That is, the gradient step operator is the gradient of the function 1 x 2 2 γf(x). 4.2 The Proximal Point Algorithm The proximal point algorithm solves problems of the form minimize f(x) R → R ∪ {∞} where f : n is proper closed and convex. The algorithm repeatedly applies the proximal operator of f and is given by xk+1 = prox (xk), (17) γf where γ > 0 is a parameter. This algorithm is mostly of conceptual interest since it is often as computationally demanding to evaluate the prox as to minimize the function f itself. Its envelope function, which is called the Moreau envelope [25], is a scaled − version of our envelope F in (5). The scaling factor is γ 1 and F in (5) is ∇ ∗ obtained by letting S x = f (x) = x, i.e., P = Id and q = 0, and f = r , 1 1 2 γf where rγf is deﬁned in (9). The resulting (cid:0)envelope functio(cid:1)n fγ is given by − − (cid:107) (cid:107) − ∗ fγ(x) = γ 1F(x) = γ 1 1 x 2 r (x) , (18) 2 γf ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",15.716730166000048,388,False,False,0.281590763309814,0.42073170731707316,0.8589743589743589,0.6128048780487805,0.7153024911032028,328,234,
+text,Through_Dust__2p0pct__107.tar_1804.06825.gz_Hawkings_Incompleteness_48_ori,/kaggle/working/oprb_test/text/img/Through_Dust__2p0pct__107.tar_1804.06825.gz_Hawkings_Incompleteness_48_ori.jpg,/kaggle/working/oprb_test/text/gt/Through_Dust__2p0pct__107.tar_1804.06825.gz_Hawkings_Incompleteness_48_ori.txt,91993,Through_Dust,2p0pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"I. Rodnianski and J. Speck
+
+(Border; \(\tilde{I}\)) \(\mathfrak{M}_{\tilde{I}} \simeq t^{A+1} g^{-1} (\partial \partial_{\tilde{I}} g) k,\)
+
+(Junk; \(\tilde{I}\)) \(\mathfrak{M}_{\tilde{I}} \simeq \sum_{\substack{\tilde{I}_1+\tilde{I}_2+\tilde{I}_3=\tilde{I} \\ |\tilde{I}_3| \leq N-1}} t^{A+1} (\partial_{\tilde{I}_1} g^{-1}) (\partial \partial_{\tilde{I}_2} g) \partial_{\tilde{I}_3} k,\)
+
+(Border; \(\tilde{I}\)) \(\overline{\mathfrak{M}} \simeq t^{A+1} (g^{-1})^2 (\partial \partial_{\tilde{I}} g) k,\)
+
+(Junk; \(\tilde{I}\)) \(\overline{\mathfrak{M}} \simeq \sum_{\substack{\tilde{I}_1+\tilde{I}_2+\tilde{I}_3=\tilde{I} \\ |\tilde{I}_3| \leq N-1}} t^{A+1} (\partial_{\tilde{I}_1} g^{-1}) (\partial \partial_{\tilde{I}_2} g^{-1}) (\partial \partial_{\tilde{I}_3} g) \partial_{\tilde{I}_3} k.\)
+
+Moreover, for any constant \(P \geq 0\) and for any spatial multi-index \(\tilde{I}\), the following commuted evolution equations hold:
+
+\[
+\begin{aligned}
+\partial_t (t^{A+P} \partial_e \partial_j g_{ij}) &= \frac{1}{t} \left\{(A + P) \delta^a_j - 2 t k^a_j\right\} (t^{A+P} \partial_e \partial_j g_{ia}) - 2 t^{A+P} n g_{ia} \partial_e \partial_j k^a_j \\
+&\quad + (\text{Border}; P; \tilde{I}) \mathfrak{S}_{eij} + (\text{Junk}; P; \tilde{I}) \mathfrak{S}_{eij}, \\
+\partial_t (t^{A+P} \partial_j k^i_j) &= (A + P - 1) t^{A+P-1} \partial_j k^i_j - t^{A+P} g^{ia} \partial_a \partial_j \partial_j n \\
+&\quad + \frac{1}{2} t^{A+P} n g^{ic} g^{ab} \left\{\partial_a \partial_c \partial_j g_{bj} + \partial_a+P} \partial_i}partial_a \partial_j \partial_j n \\
+&\quad + \frac{1}{2} t^{A+P} n g^{ic} g^{ab} \left\{\partial_c \partial_e \partial_j g_{ib} + \partial_a \partial_j \partial_j g_{bc} - \partial_a \partial_b \partial_j g_{cj} - \partial_c \partial_j \partial_j g_{ab}\right\} \\
+&\quad + (\text{Border}; P; \tilde{I}) \mathfrak{S}^i_j + (\text{Junk}; P; \tilde{I}) \mathfrak{R}^i_j,
+\end{aligned}
+\]
+
+where \(\delta^i_j\) is the standard Kronecker delta,
+
+\[
+\begin{aligned}
+(\text{Border}; P; \tilde{I}) \mathfrak{S}_{eij} &\simeq t^{A+P} (\partial \partial_j n) gk, \\
+(\text{Junk}; P; \tilde{I}) \mathfrak{S}_{eij} &\simeq t^{A+P} (n-1) (\partial \partial_j g) k + \sum_{\substack{\tilde{I}_1+\tilde{I}_2+\tilde{I}_3=\tilde{I} \\ |\tilde{I}_1| \leq |\tilde{I}| - 1}} t^{A+P} (\partial \partial_{\tilde{I}_1} n) (\partial \partial_{\tilde{I}_2} g) \partial_{\tilde{I}_3} k \\
+&\quad + \sum_{\substack{\tilde{I}_1+\tilde{I}_2+\tilde{I}_3=\tilde{I} \\ |\tilde{I}_2| \leq |\tilde{I}| - 1}} t^{A+P} (\partial \partial_{\tilde{I}_1} n) (\partial \partial_{\tilde{I}_2} g) \partial_{\tilde{I}_3} k + \sum_{\substack{\tilde{I}_1+\tilde{I}_2+\tilde{I}_3=\tilde{I} \\ |\tilde{I}_3| \leq |\tilde{I}| - 1}} t^{A+P} (\partial \partial_{\tilde{I}_1} n) (\partial \partial_{\tilde{I}_2} g) \partial \partial_{\tilde{I}_3} k,
+\end{aligned}
+\]","I. Rodnianski and J. Speck 49 ≃ ( ) ( ⃗) ∗ + − ⃗ ≃ ∑ ( )( ) B(order;I⃗)M tA 1g 1 ∂∂+g k, − (7.3a) i I ⃗ ⃗ ⃗ ⃗ +⃗ +⃗ =⃗ Junk;I M tA 1 ∂ g 1 ∂∂ g ∂ k, (7.3b) ̃i ∣⃗ ∣≤ − I1 I2 I3 ( ⃗) ≃∗ I1 +I2(I3− I) ( ) I2 N 1 ⃗ ̃ B(order;I⃗)Mi ≃ tA 1 ∑g 1 2 ∂∂+ g( k, − )( − )( ) (7.3c) I ⃗ ⃗ ⃗ ⃗ Junk;I ⃗ +⃗ +⃗ +⃗ =⃗ Mi tA 1 ∂ g 1 ∂ g 1 ∂∂ g ∂ k. (7.3d) ∣⃗ ∣≤ − I1 I2 I3 I4 I1 I2 I3 I4 I I3 N 1 ⃗ ≥ Moreover, for any constant P 0 and for any spatial multi-index I, the following commuted evolution equations hold: ( ) = {( + ) − } ( ) − + + + ⃗ ⃗ ⃗ +1 + ∂ tA P ∂ ∂ g ( A P ⃗)δa 2t(ka tA⃗)P ∂ ∂ g 2tA P ng ∂ ∂ ka (7.4a) t e I ij t j j e I ia ia e I j ( ) = ( + − ) − + ⃗ Border;P;I H+ − J⃗unk;P;I H+ , ⃗ eij eij + { + − − } ∂ tA P ∂ ki A P+ 1 tA P 1∂ ki tA P gia∂ ∂ ∂ n (7.4b) t I j I ⃗j ⃗a j I ⃗ ⃗ + 1 + ( tA P ng⃗i)cgab ∂( ∂ ∂ g ⃗) ∂ ∂ ∂ g ∂ ∂ ∂ g ∂ ∂ ∂ g 2 a c I bj a j I bc a b I cj c j I ab Border;P;I Ki Junk;P;I Ki , j j where δi is the standard Kronecker delta, j ≃ ( ) ( ⃗) ∗ + ⃗ ≃ ( − )( ) + ∑ ( )( ) B(order;P;I⃗)H tA+P ∂∂ n gk, + (7.5a) eij I ⃗ ⃗ ⃗ ⃗ ⃗ +⃗ +⃗ =⃗ Junk;P;I H tA P n 1 ∂∂ g k tA P ∂∂ n ∂ g ∂ k (7.5b) eij + ∑ (I )( ∣⃗ ∣≤∣⃗∣−) + ∑I1 I2 ( I3 )( ) + I1 I2 I3 I + ⃗ ⃗ ⃗ ⃗ ⃗ ⃗ I1 I 1 ⃗ +⃗ +⃗ =⃗ ⃗ +⃗ +⃗ =⃗ tA P ∂ n ∂∂ g ∂ k tA P ∂ n ∂ g ∂∂ k, ∣⃗ ∣≤∣⃗∣− I1 I2 I3 ∣⃗ ∣≤∣⃗∣− I1 I2 I3 I1 I2 I3 I I1 I2 I3 I I2 I 1 I3 I 1 ##LTLine## ##LTLine##",68.08596188699994,1299,False,False,1.6077554064131245,0.918552036199095,0.18339100346020762,0.11990950226244344,0.14500683994528044,442,289,
+text,White_Burnt__1p0pct__101.tar_1804.04753.gz_univ_1_ori,/kaggle/working/oprb_test/text/img/White_Burnt__1p0pct__101.tar_1804.04753.gz_univ_1_ori.jpg,/kaggle/working/oprb_test/text/gt/White_Burnt__1p0pct__101.tar_1804.04753.gz_univ_1_ori.txt,92086,White_Burnt,1p0pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"Contents
+
+Introduction and summary 3
+
+Argument from symmetry 5
+
+Boundary and horizon coordinates and gauge symmetries 5
+
+Power laws from symmetry 6
+
+Bretakis in AdS symmetry 7
+
+Scaling dimension 8
+
+Charged scalars in AdS with a uniform electric field 9
+
+Birchfield/Neumann conditions and holography 11
+
+Mixed boundary conditions 13
+
+Frequency-independent mixed boundary conditions 14
+
+Principal case I 14
+
+Principal case II 15
+
+Principal case III 15
+
+Supplementary case 15
+
+SO(2,1) near-horizon geometries 16
+
+Charged scalar fields 17
+
+Gravitational and electromagnetic perturbations 18
+
+Full Geometries 19
+
+Separable case 20
+
+Critical frequency 21
+
+Critical tail 22
+
+Far region and off-horizon tail 23
+
+Near region and on-horizon tail 24
+
+Non-separable equations 26
+
+Electromagnetic and gravitational perturbations 26
+
+Summary 27
+
+Example: Extremal Kerr-Newman-AdS 28
+
+Near-horizon geometry 29
+
+Elliptic equation and exponents 30
+
+Matching to the full geometry 30
+
+Critical tail 31
+
+Acknowledgements 32
+
+Extremal planar Reissner-Nordström AdS (RN-AdS) 32
+
+Discrete modes 34
+
+References 34","2 CONTENTS IIn. troduction and summary 3 AIIr.gument from symmetry 5 BAo. undary and horizon coordinates and gauge 5 SBy.mmetries 5 PCo.wer laws from symmetry 6 DAr.etakis instability from symmetry 7 ESc.aling dimension 8 CIIhI.arged scalars in AdS with a uniform electric ﬁeld 9 2 DA.irichlet/Neumann conditions and holography 11 MB.ixed boundary conditions 13 FCr.equency-independent mixed boundary conditions 14 P1.rincipal case I 14 P2.rincipal case II 15 P3.rincipal case III 15 S4.upplementary case 15 ISVO.(2, 1) near-horizon geometries 16 CAh. arged scalar ﬁelds 17 GB.ravitational and electromagnetic perturbations 18 FVu.ll Geometries 19 SAe.parable case 20 CB.ritical frequency 21 CCr.itical tail 22 F1.ar region and oﬀ-horizon tail 23 N2.ear region and on-horizon tail 24 DNo. n-separable equations 26 EE.lectromagnetic and gravitational perturbations 26 FSu. mmary 27 EVxI.ample: Extremal Kerr-Newman-AdS 28 NAe. ar-horizon geometry 29 EBl.liptic equation and exponents 30 MC.atching to the full geometry 30 DCr.itical tail 31 Acknowledgements 32 EAx. tremal planar Reissner-Nordström AdS (RN-AdS) 32 DB.iscrete modes 34 References 34",68.08596188699994,326,False,False,0.09304347826086956,0.2919254658385093,0.76,0.7080745341614907,0.7331189710610932,161,150,
+text,Sim__11.tar_1801.04353.gz_cwb2-arXiv_12_ori,/kaggle/working/oprb_test/text/img/Sim__11.tar_1801.04353.gz_cwb2-arXiv_12_ori.jpg,/kaggle/working/oprb_test/text/gt/Sim__11.tar_1801.04353.gz_cwb2-arXiv_12_ori.txt,92400,Sim,N/A,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"where
+
+\begin{equation}
+\underline{\mathfrak{L}} = \frac{\rho_f}{2} \int_{\Sigma_b} l \times (\tilde{n}_b \times \nabla_b \Phi') \, \nu + \bar{L}_b + \rho_f \int_{\Sigma_f} \Phi' \tilde{n}_f \, \bar{\nu},
+\tag{26}
+\end{equation}
+
+\begin{equation}
+\underline{\mathfrak{A}} = -\frac{\rho_f}{2} \int_{\Sigma_b} l^2 (\tilde{n}_b \times \nabla_b \Phi') \, \nu + \bar{I}\Omega + \rho_f \int_{\Sigma_f} l \times \Phi' \tilde{n}_f \, \bar{\nu},
+\tag{27}
+\end{equation}
+
+4 Variations and Hamiltonian structure in the body-fixed frame.
+
+The total energy function (5) is now written in terms of the variables in the body-fixed frame, keeping in mind the special cases (18) and (19) and the associated assumptions.
+
+Consider the kinetic energy terms first. For $h \equiv (R, r_c)$, let $\Psi_h: \mathbb{R}^3 \to \mathbb{R}^3$ be the map defined by (20).
+
+Using relations (21), (22), and (23),
+
+\begin{equation}
+\int_{\Sigma_f} \Phi(r) \nabla \Phi(r) \cdot n_f(r) \, \nu = \int_{\Psi_h(\Sigma_f)} \Phi(r) \nabla \Phi(r) \cdot n_f(r) \, \nu,
+\end{equation}
+
+\begin{equation}
+= \int_{\Sigma_b} \Phi(\psi_h(l)) \nabla \Phi(\psi_h(l)) \cdot n_b(\psi_h(l)) \, \bar{\nu},
+\tag{change of variables Theorem],
+\end{equation}
+
+\begin{equation}
+= \int_{\Sigma_b} \Phi'(l) R(t) \nabla_b \Phi'(l) \cdot \tilde{n}_b(\psi_h(l)) \, \bar{\nu},
+\tag{using (21) and (23),
+\end{equation}
+
+\begin{equation}
+= \int_{\Sigma_b} \Phi'(l) \nabla_b \Phi'(l) \cdot \tilde{n}_b(l) \, \bar{\nu}.
+\end{equation}
+
+The other fluid kinetic energy term in (8) transforms in a similar way.","where (cid:90) (cid:90) ρ (cid:90) × × ∇ (cid:48) (cid:90) (cid:48) L = f l (n¯ Φ ) ν + L¯ + ρ Φ n¯ ν¯, (26) b b b f f 2 Σ Σ b f −ρ × ∇ (cid:48) × (cid:48) A = f l2 (n¯ Φ ) ν + I¯Ω + ρ l Φ n¯ ν¯, (27) b b f f 2 Σ Σ b f 4 Variations and Hamiltonian structure in the body- ﬁxed frame. The total energy function (8) is now written in terms of the variables in the body-ﬁxed frame, keeping in mind the special case( (18) and (19)) and the asso- ciated assumptions. ≡ R → R Consider the kinetic energy terms ﬁrst. For h (R, r ), let Ψ : 3 3 be c h the map deﬁned by (20). ψ (l) = r. h (cid:90) (cid:90) Using relations (21), (22) and (23), ∇ · (cid:90) ∇ · Φ(r) Φ(r) n (r) ν = Φ(r) Φ(r) n (r) ν, f f Σ Ψ (Σ¯ ) f h f ∇ · = Φ(ψ (l)) Φ(ψ (l)) n (ψ (l)) ν¯, (cid:90) h h b h Σ¯ b [change of variables Theorem], (cid:48) ∇ (cid:48) · = Φ (l)R(t) Φ (l) R(t)n¯ (l) ν¯, (cid:90) b b Σ¯ b [using (21) and (23)], (cid:48) ∇ (cid:48) · = Φ (l) Φ (l) n¯ (l) ν¯, b b Σ¯ b The other ﬂuid kinetic energy term in (8) transforms in a similar way. 13 ##LTLine## ##LTLine##",44.334746182,606,False,False,0.8478057889822596,0.6977611940298507,0.44502617801047123,0.31716417910447764,0.3703703703703704,268,191,
+nontext,Black_Ink__2p0pct__100.tar_1506.08464.gz_Analytical-NSI-Flavor-Diagonal-v2_47_ori,/kaggle/working/oprb_test/nontext/img/Black_Ink__2p0pct__100.tar_1506.08464.gz_Analytical-NSI-Flavor-Diagonal-v2_47_ori.jpg,/kaggle/working/oprb_test/nontext/gt/Black_Ink__2p0pct__100.tar_1506.08464.gz_Analytical-NSI-Flavor-Diagonal-v2_47_ori.txt,93161,Black_Ink,2p0pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"Then,
+
+\begin{equation}
+\begin{split} H_0^{\prime\prime}&=V^{\dagger}\bar{H}_0^{\prime}V\\ &=\begin{bmatrix}\bar{\lambda}_{-}^{\prime}&0&-\bar{a}\bar{c}_{12}^{\prime}c_{13}s_{13}\\ 0&\bar{\lambda}_{+}^{\prime}&-\bar{a}\bar{s}_{12}^{\prime}c_{13}s_{13}\\ -\bar{a}\bar{c}_{12}^{\prime}c_{13}s_{13}&-\bar{a}\bar{s}_{12}^{\prime}c_{13}s_{13}&-\bar{a}s_{13}^{2}+\delta m_{31}^{2}\end{bmatrix}, \end{split}
+\tag{A.7}
+\end{equation}
+
+where
+
+\begin{equation}
+\bar{c}_{12}^{\prime}=\cos\bar{\theta}_{12}^{\prime}\,,\quad\bar{s}_{12}^{\prime}=\sin\bar{\theta}_{12}^{\prime}\,,\quad\bar{\varphi}^{\prime}=\bar{\theta}_{12}+\overline{\varphi}\,,
+\tag{A.8}
+\end{equation}
+
+and
+
+\begin{equation}
+\bar{\lambda}_{\pm}^{\prime}=\frac{(\delta m_{21}^{2}-\bar{a}c_{13}^{2})\pm\sqrt{(\delta m_{21}^{2}+\bar{a}c_{13}^{2})^{2}-4\bar{a}c_{13}^{2}s_{12}^{2}\delta m_{21}^{2}}}{2}.
+\tag{A.9}
+\end{equation}
+
+The angle $\bar{\theta}_{12}^{\prime}=\bar{\theta}_{12}+\overline{\varphi}$ can be calculated directly without calculating $\overline{\varphi}$ via
+
+\begin{equation}
+\tan2\bar{\theta}_{12}^{\prime}=\frac{\delta m_{21}^{2}\sin2\theta_{12}}{\delta m_{21}^{2}\cos2\bar{\theta}_{12}+\bar{a}c_{13}^{2}},
+\qquad(0<\bar{\theta}_{12}^{\prime}\leq\theta_{12})
+\tag{A.10}
+\end{equation}
+
+The dependences of $\bar{\theta}_{12}^{\prime}$ and $\bar{\lambda}_{\pm}^{\prime}$ on $\beta$ are plotted in Fig. 19.
+
+Note that in contrast to the neutrino case, $\bar{\theta}_{12}^{\prime}$ increases monotonically from $\theta_{12}$ to zero as $\beta$ is increased. The $\beta$-dependences of $\bar{c}_{12}^{\prime}=\sin\bar{\theta}_{12}^{\prime}$ and $\bar{c}_{12}^{\prime}=\cos\bar{\theta}_{12}^{\prime}$ are","(cid:200) (cid:144) (cid:200) 2 ∆ Λ gol(cid:45) 13(cid:109) Ε Π Π 2 2 2 1 3Π 3Π 8 8 0 (cid:45)Λ(cid:45)' Π Π (cid:45)1 4 4 Λ(cid:43)' (cid:45)2 Π Θ12 Π 8 8 (cid:45)3 Θ12'(cid:61)Θ12(cid:43)(cid:106) (cid:45)4 0 0 (cid:45)4 (cid:45)3 (cid:45)2 (cid:45)1 0 1 2 (cid:45)4 (cid:45)3 (cid:45)2 (cid:45)1 0 1 2 Β Β (a) (b) (cid:48) − | | (cid:48) Figure 19. (a) The dependence of θ on β = log (a/ δm2 ). (b) The β-dependence of λ±. 12 (cid:15) 31 Then,   (cid:48)(cid:48) † (cid:48) H = V H V  0  0 (cid:48) − (cid:48)  λ− 0 aˆc c s (cid:48) − 1(cid:48) 2 13 13 = 0 λ aˆs c s , − (cid:48) − (cid:48) + − 12 13 13 aˆc c s aˆs c s aˆs2 + δm2 12 13 13 12 13 13 13 31 (A.7) where (cid:48) (cid:48) (cid:48) (cid:48) (cid:48) c = cos θ¯ , s = sin θ¯ , θ¯ = θ + ϕ , (A.8) 12 12 12 12 12 12 (cid:112) and − ± − (cid:48) (δm2 aˆc2 ) (δm2 + aˆc2 )2 4aˆc2 s2 δm2 λ± = 21 13 21 13 13 12 21 . (A.9) 2 (cid:48) The angle θ¯12 = θ12 + ϕ can be calculated directly wi(cid:0)thout calculat(cid:1)ing ϕ via (cid:48) δm2 sin 2θ (cid:48) ≤ tan 2θ¯ = 21 12 , 0 < θ¯ θ . (A.10) 12 δm2 cos 2θ + aˆc2 12 12 21 12 13 (cid:48) (cid:48) The dependences of θ¯ and λ± on β are plotted in Fig. 19. 12 (cid:48) Note that in contrast to the neutrino case, θ¯ decreases monotonically from θ to 12 (cid:48) (cid:48) (cid:48) (cid:48) 12 zero as β is increased. The β-dependences of s = sin θ and c = cos θ are 12 12 12 12 – 47 – ##LTFigure## ##LTFigure## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",44.334746182,749,False,False,0.8910793494332183,0.9303571428571429,0.48148148148148145,0.06964285714285715,0.12168486739469578,560,81,
+text,White_Burnt__0p5pct__100.tar_1705.04106.gz_elas-adaptive0309_8_ori,/kaggle/working/oprb_test/text/img/White_Burnt__0p5pct__100.tar_1705.04106.gz_elas-adaptive0309_8_ori.jpg,/kaggle/working/oprb_test/text/gt/White_Burnt__0p5pct__100.tar_1705.04106.gz_elas-adaptive0309_8_ori.txt,93482,White_Burnt,0p5pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"(3.7) |v - I_h v|_{m,K} \lesssim h_K^{2-m}|v|_{2,S_K}, 0 \leq m \leq 1, \quad \forall K \in \mathcal{T}_h,
+
+(3.8) |v - I_h v|_{m,e} \lesssim h_e^{2-m-\frac{1}{2}}|v|_{2,S_e}, 0 \leq m \leq 1, \quad \forall e \in \mathcal{E}_h,
+
+where S_K = \bigcup\{K_i \in \mathcal{T}_h : K_i \cap \bar{K} \neq \varnothing\}, S_e = \bigcup\{K_i \in \mathcal{T}_h : K_i \cap e \neq \varnothing\}.
+
+Applying the Helmholtz decomposition to the error \tilde{\sigma} - \sigma_h, we have
+
+(3.9) \tilde{\sigma} - \sigma_h = \mathcal{C}\varepsilon(v) + \text{Curl Curl} \phi
+
+and
+
+(3.10) \|\text{Curl Curl} \phi\|_A \leq \|\tilde{\sigma} - \sigma_h\|_A,
+
+where v \in H^1_0(\Omega; \mathbb{R}^2) and \phi \in H^2(\Omega)/P_1(\Omega). By this orthogonal decomposition and the fact div(\tilde{\sigma} - \sigma_h) = 0,
+
+\begin{align*}
+\|\tilde{\sigma} - \sigma_h\|_A^2 &= (A(\tilde{\sigma} - \sigma_h), \mathcal{C}\varepsilon(v) + \text{Curl Curl} \phi) \\
+&= -(div(\tilde{\sigma} - \sigma_h), v) + (A(\tilde{\sigma} - \sigma_h), \text{Curl Curl} \phi) \\
+&= (A(\tilde{\sigma} - \sigma_h), \text{Curl Curl} \phi).
+\end{align*}
+
+Since \text{Curl Curl}(I_h \phi) \in \Sigma_h, by the orthogonality (3.4) and the equation (3.3),
+
+\begin{align*}
+(A(\tilde{\sigma} - \sigma_h), \text{Curl Curl} \phi) &= (A(\tilde{\sigma} - \sigma_h), \text{Curl Curl} (\phi - I_h \phi)) \\
+&= -(A\sigma_h, \text{Curl Curl} (\phi - I_h \phi)).
+\end{align*}
+
+An integration by parts gives
+
+\begin{align*}
+&A\sigma_h, \text{Curl Curl} (\phi - I_h \phi) \\
+&= -\sum_{K \in \mathcal{T}_h} (\text{curl}(A\sigma_h), \text{Curl} (\phi - I_h \phi))_K + \sum_{K \in \mathcal{T}_h} \langle A\sigma_h t, \text{Curl} (\phi - I_h \phi) \rangle_{\partial K} \\
+&= \sum_{K \in \mathcal{T}_h} (\text{curl curl}(A\sigma_h), \phi - I_h \phi)_K + \sum_{K \in \mathcal{T}_h} \langle (A\sigma_h) t, \text{Curl} (\phi - I_h \phi) \rangle_{\partial K} \\
+&- \sum_{K \in \mathcal{T}_h} \langle \text{curl}(A\sigma_h) \cdot t, \phi - I_h \phi \rangle_{\partial K}.
+\end{align*}
+
+The second term of the right hand side can be rewritten as
+
+\begin{align*}
+\sum_{K \in \mathcal{T}_h} \langle A\sigma_h t, \text{Curl} (\phi - I_h \phi) \rangle_{\partial K} &= \sum_{K \in \mathcal{T}_h} \langle (A\sigma_h) t \cdot t, \text{Curl} (\phi - I_h \phi) \cdot t \rangle_{\partial K} \\
+&+ \sum_{K \in \mathcal{T}_h} \langle (A\sigma_h) t \cdot \nu, \text{Curl} (\phi - I_h \phi) \cdot \nu \rangle_{\partial K}
+\end{align*}","A POSTERIORI ERROR ESTIMATE FOR LINEAR ELASTICITY PROBLEMS 9 | − | (cid:46) − | | ≤ ≤ ∀ ∈ T (3.7) v I v h2 m v , 0 m 1, K , h m,K K 2,SK h | − | (cid:46) 2−m−1 | | ≤ ≤ ∀ ∈ E (3.8) v(cid:83) Ihv m,e he(cid:84) 2 v 2,Se, 0 (cid:83)m 1, e (cid:84)h, where S = {K ∈ T : K K¯ (cid:54)= ∅}, S = {K ∈ T : K e (cid:54)= ∅}. K i h i e i −h i Applying the Helmholtz decomposition to the error σ˜ σ , we have h − C (3.9) σ˜ σ = ε(v) + Curl Curl φ h and (cid:107) (cid:107) ≤ (cid:107) − (cid:107) (3.10) Curl Curl φ σ˜ σ , A h A ∈ R ∈ where v H1(Ω; 2) and φ H2(Ω)/P (Ω). By this orthogonal decomposition 0 − 1 and the fact div(σ˜ σ ) = 0, h (cid:107) − (cid:107) − C σ˜ σ 2 = (A(σ˜ σ ), ε(v) + Curl Curl φ) h A h − − − = (div(σ˜ σ ), v) + (A(σ˜ σ ), Curl Curl φ) h h − = (A(σ˜ σ ), Curl Curl φ). h ∈ Since Curl Curl (I φ) Σ , by the orthogonality (3.4) and the equation (3.3), h h − − − (A(σ˜ σ ), Curl Curl φ) = (A(σ˜ σ ), Curl Curl (φ I φ)) h h h − − = (Aσ , Curl Curl (φ I φ)). h h An integration by parts gives (cid:88) (cid:88) − (Aσ , Curl Curl (φ I φ)) h h − − (cid:104) − (cid:105) (cid:88) (cid:88) = (curl(Aσ ), Curl(φ I φ)) + (Aσ )t, Curl(φ I φ) h h K h h ∂K ∈T ∈T K h K h − (cid:104) − (cid:105) (cid:88) (3.11) = (curl curl (Aσ ), φ I φ) + (Aσ )t, Curl(φ I φ) h h K h h ∂K ∈T ∈T K h K h − (cid:104) · − (cid:105) curl(Aσ ) t, φ I φ . h h ∂K ∈T K h (cid:88) (cid:88) The second term of the right hand side can be rewritten as (cid:104) − (cid:105) (cid:104) · − · (cid:105) (cid:88) Aσ t, Curl(φ I φ) = (Aσ )t t, Curl(φ I φ) t h h ∂K h h ∂K ∈T ∈T K h K h (cid:104) · − · (cid:105) + (Aσ t) ν, Curl(φ I φ) ν h h ∂K ∈T K h ##LTLine##",43.55558357699999,1043,False,False,0.9902676399026764,0.8466819221967964,0.24085365853658536,0.18077803203661327,0.20653594771241832,437,328,
+nontext,White_Burnt__1p0pct__101.tar_1804.04477.gz_rhb_mafsar_arXiv_23_ori,/kaggle/working/oprb_test/nontext/img/White_Burnt__1p0pct__101.tar_1804.04477.gz_rhb_mafsar_arXiv_23_ori.jpg,/kaggle/working/oprb_test/nontext/gt/White_Burnt__1p0pct__101.tar_1804.04477.gz_rhb_mafsar_arXiv_23_ori.txt,93557,White_Burnt,1p0pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"24
+AFSAR ET AL.
+log(g)
+1
+3
+5
+600
+5500
+5000
+4500
+Teff
+Figure 8. A T_eff-log g HR diagram for the program stars. The data are taken from Table 3. Gray shaded areas of the plot, those with T_eff > 5500 K or log g > 3.5 are those regions with stars unlikely to be true RHB stars, and thus are of less interest in this study; see text for further discussion.","24 Af¸sar et al. − Figure 8. A T log g HR diagram for the program stars. The data are taken from Table 3. Gray-shaded areas of the plot, those with eﬀ T > 5500 K or log g > 3.5 are those regions with stars unlikely to be true RHB stars, and thus are of less interest in this study; see text eﬀ for further discussion. ##LTFigure## ##LTLine## ##LTLine## ##LTLine##",43.55558357699999,120,False,False,0.2677595628415301,0.3055555555555556,0.8082191780821918,0.8194444444444444,0.8137931034482759,72,73,
+text,White_Burnt__2p0pct__102.tar_1705.05262.gz_osreflection_29_ori,/kaggle/working/oprb_test/text/img/White_Burnt__2p0pct__102.tar_1705.05262.gz_osreflection_29_ori.jpg,/kaggle/working/oprb_test/text/gt/White_Burnt__2p0pct__102.tar_1705.05262.gz_osreflection_29_ori.txt,93576,White_Burnt,2p0pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"Proof. We refer to [1] for details, but the easy implication is as follows: Given C : H1 → H2, and θ be as in (6.2), then
+\[ \left\langle \left( \begin{array}{c} h_1 \\ Ch_1 \end{array} \right), \theta \left( \begin{array}{c} h_1 \\ Ch_1 \end{array} \right) \right\rangle_{\mathscr{H}} = \|h_1\|_{\mathscr{H}_1}^2 - \|Ch_1\|_{\mathscr{H}_2}^2 \geq 0 \]
+iff C is contractive. One checks that the converse implication holds as well.
+\(\Box\)
+
+Theorem 6.2. Let \(\mathscr{H} = \left( \begin{array}{cc} \mathscr{H}_1 & \\ & \mathscr{H}_2 \end{array} \right)\) be as above, and let C : H1 → H2 be a contraction. Set
+\[ \mathscr{H}_+ = \text{Graph}(C), \quad \mathscr{H}_- = \text{Graph}(-C), \]
+\[ \mathscr{H}_0 = \left( \begin{array}{cc} \mathscr{H} & \\ & \mathbf{0} \end{array} \right), \quad \text{and} \quad E_0 = \left( \begin{array}{cc} 1 & 0 \\ 0 & 0 \end{array} \right). \]
+
+Then the Markov property
+
+\[ E_+ E_0 E_- = E_+ E_- \]
+
+holds if and only if C = 0.
+
+Proof. Let E+ be the projections corresponding to the two subspaces \(\mathscr{H}_\pm\) in (6.4). One checks that
+\[ E_+ = \left( \begin{array}{cc} (1 + C^*C)^{-1} & (1 + C^*C)^{-1} C^* \\ C(1 + C^*C)^{-1} & 1 - (1 + CC^*)^{-1} \end{array} \right), \]
+and
+\[ E_- = \left( \begin{array}{cc} (1 + C^*C)^{-1} & -(1 + C^*C)^{-1} C^* \\ -C(1 + C^*C)^{-1} & 1 - (1 + CC^*)^{-1} \end{array} \right). \]
+
+In abbreviated form we have
+\[ E_+ = \left( \begin{array}{cc} P_{11} & P_{12} \\ P_{21} & P_{22} \end{array} \right) \]
+with the operator entries as specified in (6.7), and so
+\[ E_- = \left( \begin{array}{cc} P_{11} & -P_{12} \\ -P_{21} & P_{22} \end{array} \right). \]
+
+A further computation yields
+\[ E_+ E_0 E_- = \left( \begin{array}{cc} P_{11}^2 & -P_{11} P_{12} \\ P_{21} P_{11} & -P_{21} P_{12} \end{array} \right), \]
+and
+\[ E_+ E_- = \left( \begin{array}{cc} P_{11}^2 - P_{12} P_{21} & -P_{11} P_{12} + P_{12} P_{22} \\ P_{21} P_{11} - P_{22} P_{21} & -P_{21} P_{12} + P_{22}^2 \end{array} \right). \]","30 → Proof. We refer to [Jo(cid:28)r0(cid:18)2] for(cid:19)deta(cid:18)ils, bu(cid:19)t(cid:29)the easy implication is as follows: Given C : H 1 H , and θ be as in (6.2), then 2 h h (cid:107) (cid:107) − (cid:107) (cid:107) ≥ 1 , θ 1 = h 2 Ch 2 0 Ch1 Ch1 H 1 H1 1 H2 (cid:3) iﬀ C is contractive. One ch(cid:18)ecks(cid:19)that the converse implication holds as well. (cid:76) H → Theorem 6.2. Let H = 1 be as above, and let C : H H be a contraction. Set 1 2 H2 (cid:32) (cid:33) (cid:18) (cid:19) − H = Graph (C) , H− = Graph ( C) , (6.4) + (cid:76) H 1 1 0 H = , and E = . (6.5) 0 0 0 0 0 Then the Markov property E E E− = E E− (6.6) + 0 + holds if and only if C = 0. Proof. Let E± be the projections corresponding to the two subspaces H± in (6.4). One checks (cid:18) (cid:19) that ∗ − ∗ − ∗ (1 + C C) 1 (1 + C C) 1 C E = ∗ − − ∗ − , (6.7) + C (1 + C C) 1 1 (1 + CC ) 1 (cid:18) (cid:19) and ∗ − − ∗ − ∗ (1 + C C) 1 (1 + C C) 1 C E− = − ∗ − − ∗ − . (6.8) C (1 + C C(cid:18)) 1 1 (cid:19)(1 + CC ) 1 In abbreviated form we have P P E = 11 12 + (cid:18) P P (cid:19) 21 22 with the operator entries as speciﬁed in (6.7), and so − P P E− = − 11 12 . (cid:18) P P (cid:19) 21 22 A further computation yields − P2 P P E(cid:18)E E− = 11 − 11 12 , (cid:19) + 0 P P P P 21 11 21 12 and − − P2 P P P P + P P E E− = 11 −12 21 −11 12 12 22 . + P P P P P P + P2 21 11 22 21 21 12 22",38.75930165,896,False,False,0.8749090909090909,0.7282913165266106,0.40683229813664595,0.36694677871148457,0.38586156111929304,357,322,
+text,Through_Dust__0p5pct__106.tar_1705.06524.gz_elsarticle-template_17_ori,/kaggle/working/oprb_test/text/img/Through_Dust__0p5pct__106.tar_1705.06524.gz_elsarticle-template_17_ori.jpg,/kaggle/working/oprb_test/text/gt/Through_Dust__0p5pct__106.tar_1705.06524.gz_elsarticle-template_17_ori.txt,94259,Through_Dust,0p5pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"q(x,y) = ∂Z(x,y)/∂y
+
+The final function then takes the form
+
+I(x,y) = ρ * (cosσ + p(x,y) * cosτ * sinσ + q(x,y) * sinτ * sinσ) / ((p(x,y))^2 + ((x,y))^2 + 1)^(1/2)
+
+= R(p_{k,y}, q_{k,y})
+
+Solving this equation for t, p and q essentially corresponds to the general problem of shape from shading. The approximations and solutions for p and q give the reconstructed surface map Z. The necessary parameters are tilt, slant and albedo, and can be estimated as proposed in [20]. These parameters are necessary for the Tsai-Shah shape-from-shading approach. The unknown parameters of the 3D reconstruction are the horizontal and vertical gradients of the surface Z, p and q. With discrete approximations, they can be written as follows:
+
+p(x,y) = Z(x,y) - Z(x-1,y)
+
+q(x,y) = Z(x,y) - Z(x,y-1)
+
+where Z(x,y) is the depth value of each pixel. From these approximations, the reflectance function R(p_{k,y}, q_{k,y}) can be expressed as
+
+R(Z(x,y) - Z(x-1,y), Z(x,y) - Z(x,y-1))
+
+Using equations [15], [16], and [17], the reflectance equation may also be","∂Z(x, y) q(x, y) = (10) ∂y The ﬁnal function then takes the form ∗ ∗ ∗ ∗ ∗ (cosσ + p(x, y) cosτ sinσ + q(x, y) sinτ sinσ) I(x, y) = ρ ((p(x, y))2 + ((x, y))2 + 1)(1/2) = R(p , q ) (11) x,y x,y Solving this equation for t, p and q essentially corresponds to the general prob- lem of shape from shading. The approximations and solutions for p and q give the reconstructed surface map Z. The necessary parameters are tilt, slant and albedo, and can be estimated as proposed in [20]. These parameters are neces- sary for the Tsai-Shah shape-from shading-approach. The unknown parameters of the 3D reconstruction are the horizontal and vertical gradients of the surface Z, p and q. With discrete approximations, they can be written as follows: − − p(x, y) = Z(x, y) Z(x 1, y) (12) − − q(x, y) = Z(x, y) Z(x, y 1) (13) where Z(x,y) is the depth value of each pixel. From these approximations, the reﬂectance function R(p , q ) can be expressed as x,y x,y − − − − R(Z(x, y) Z(x 1, y), Z(x, y) Z(x, y 1)) (14) Using equations [15], [16], and [17], the reﬂectance equation may also be 18 ##LTLine## ##LTLine##",38.75930165,317,False,False,0.1559383499546691,0.3878504672897196,0.7894736842105263,0.6308411214953271,0.7012987012987013,214,171,
