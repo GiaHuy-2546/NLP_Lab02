@@ -1,0 +1,21 @@
+{
+  "environment": "Kaggle",
+  "num_gpus_per_worker": 2,
+  "model": "docTR (db_resnet50 + crnn_vgg16_bn)",
+  "model_category": "OCR Model",
+  "approx_params_millions": 41.22,
+  "det_arch": "db_resnet50",
+  "reco_arch": "crnn_vgg16_bn",
+  "batch_size_per_gpu": 4,
+  "latest_part_range": "0-9000",
+  "metrics": {
+    "mean_cer": 0.4128826779632146,
+    "mean_wer": 0.5390653261246036,
+    "mean_token_precision": 0.8090463094261569,
+    "mean_token_recall": 0.658153110969736,
+    "mean_token_f1": 0.7125587445273646,
+    "mean_latency_sec": 0.8586134989616666,
+    "n_success": 9000,
+    "n_errors": 0
+  }
+}
