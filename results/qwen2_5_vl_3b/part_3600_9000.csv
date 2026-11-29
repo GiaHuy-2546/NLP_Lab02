@@ -3653,3 +3653,577 @@ Probability
 20
 J5' Deletions
 Tested on simulated data with a known underlying model Igor converges to the true distribution for different error rates. We show insertion and deletion distributions obtained from 60bp TCR generated samples of various sizes and with various error rates, to underline qualitative differences hidden by the Kullback-Leibler divergence shown in Fig. 3 and Fig. S5.","19 0.25 0.20 Sample size: 0.20 1000 50000 0.15 0.15 5000 100000 10000 true model 0.10 0.10 30000 0.05 0.05 0.00 0.00 0 5 10 15 20 25 30 0 5 10 15 20 25 30 VD Insertions DJ Insertions 0.16 0.25 0.14 0.20 0.12 0.10 0.15 0.08 0.06 0.10 0.04 0.05 0.02 0.00 0.00 −5 0 5 10 15 20 −5 0 5 10 15 20 D5’ Deletions D3’ Deletions 0.20 0.16 0.14 0.15 0.12 0.10 0.10 0.08 0.06 0.05 0.04 0.02 0.00 0.00 −5 0 5 10 15 20 −5 0 5 10 15 20 V3’ Deletions J5’ Deletions FIG. S2: Tested on simulated data with a known underlying model Igor converges to the true distribution for diﬀerent error rates. We show insertion and deletion distributions obtained from 60bp TCR generated samples of various sizes and with various error rates, to underline qualitative diﬀerences hidden by the Kullback-Leibler divergence shown in Fig. 3 and Fig. S5. ytilibaborP ytilibaborP ytilibaborP ytilibaborP ytilibaborP ytilibaborP ##LTFigure## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",18.829617877499913,388,False,False,0.8027693346842283,0.7357954545454546,0.8928571428571429,0.35511363636363635,0.508130081300813,352,140,
+text,White_Whitener__1p0pct__104.tar_1705.06007.gz_Bk-2016-rev_12_ori,/kaggle/working/oprb_test/text/img/White_Whitener__1p0pct__104.tar_1705.06007.gz_Bk-2016-rev_12_ori.jpg,/kaggle/working/oprb_test/text/gt/White_Whitener__1p0pct__104.tar_1705.06007.gz_Bk-2016-rev_12_ori.txt,112702,White_Whitener,1p0pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"For generators of θ-cyclic codes, we have the following result.
+
+Proposition 20. Let C = Ψ−1 k (C1, . . . , C2k) be θ-cyclic codes over Bk, where C1, . . . , C2k are codes over Fp′. If Ci = ⟨gi1(x), . . . , gmi(x)⟩, for all i = 1, . . . , 2k, then
+
+C = ⟨g1i(x), . . . , gmi(x), . . . , g1s(x), . . . , gs(x)⟩
+
+in some sense.
+
+Proof. For any c(x) ∈ C, there exist ci(x) ∈ Ci, where 1 ≤ i ≤ 2k, such that c(x) = Ψ−1 k (c1(x), . . . , c2k(x)). Now, let
+
+cj(x) = ∑m j=1 αkj(x)gjk
+
+for all j = 1, . . . , 2k, then we have
+
+c(x) = vH1(∑m1 k=1 αk1(x)g1k)
+
++ ⋯ + vHs(∑m s k=1 αsk(x)gsk − ∑j∈Hs(∑m j k=1 αkj(x)gjk))
+
++ ⋯ + vH2k(∑m2k k=1 αk2k(x)g2k − ∑j=1s(∑m j k=1 αkj(x)gjk))
+
+as we hope.
+
+For c1 = (c10, . . . , c1n−1), c2 = (c20, . . . , c2n−1) ∈ Bn k, define
+
+⟨c1, c2⟩ = ∑n−1 j=0 c1jc2j
+
+which we call Euclidean product. For a code C ⊆ Bn k, we define C⊥ = {b ∈ Bn k | ⟨b, c⟩ = 0, ∀c ∈ C}. If C ⊆ C⊥, then we call C self-orthogonal, and if C = C⊥, then C called Euclidean self-dual. For a linear Euclidean self-dual code over Bk, we have the characterization below (follows from [5] Theorem 6.4).
+
+Proposition 21. Let C = Ψ−1 k (C1, . . . , C2k). C is a self-dual code over Bk if and only if C1, . . . , C2k are also self-dual codes over Fp′
+
+As an immediate consequence, by applying Theorem 17 and Proposition 21 we have the following result.","For generators of θ-cyclic codes, we have the following result. − 1 Proposition 20. Let C = Ψ (C , . . . , C ) be θ-cyclic codes over B , where C , . . . , C F (cid:104)k 1 2k (cid:105) k 1 2k are codes over . If C = g (x), . . . , g (x) , for all i = 1, . . . , 2k, then pr i 1i mi (cid:104) (cid:105) C = g (x), . . . , g (x), . . . , g (x), . . . , g (x) 11 m1 1s ms in some sense. ∈ ∈ ≤ ≤ Proof. For any c(x) C, there exist c (x) C , where 1 i 2k, such that − i i c(x) = Ψ 1(c (x), . . . , c (x)). Now, let (cid:88) k 1 2k mj c (x) = α (x)g j kj jk k=1 (cid:32) (cid:33) for all j = 1, . . . , 2k, then(cid:88)we have m1   (cid:32) (cid:33) c(x) = v α (x)g H1 k(cid:88)1 1k (cid:88) (cid:88)   k=1 · · · mi − mj (cid:32) (cid:32) (cid:33)(cid:33) + + v α (x)g α (x)g Hi (cid:88) ki ik (cid:88) (cid:88) kj jk ⊆ k=1 Hj Hi k=1 · · · m2k − s mj + + v α (x)g α (x)g H2k k2k 2kk kj jk k=1 j=1 k=1 as we hope. ∈ For c = (c , . . . , c − ), c = (c , . . . , c(cid:88)− ) Bn, deﬁne 1 10 1n 1 2 20 2n 1 k − (cid:104) (cid:105) n 1 c , c = c c 1 2 1i 2i i=0 ⊆ ⊥ { ∈ which we call Euclidean product. For a code C Bn, we deﬁne C = b |(cid:104) (cid:105) ∀ ∈ } ⊆ ⊥ k ⊥ Bn b, c = 0, c C . If C C , then we call C self-orthogonal, and if C = C , k then C called Euclidean self-dual. For a linear Euclidean self-dual code over B , we k have the characterization below (follows from [5, Theorem 6.4]). − 1 Proposition 21. Let C = Ψ (C , . . . , C ). C is a self-dual code over B if and k 1 2k F k only if C , . . . , C are also self-dual codes over 1 2k pr As an immediate consequence, by applying Theorem 17 and Proposition 21, we have the following result. 13 ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",25.621931678500005,608,False,False,0.38417099942229926,0.5393258426966292,0.7631578947368421,0.5213483146067416,0.6194926568758344,445,304,
+text,Black_Ink__1p0pct__10.tar_1501.05282.gz_AC_Stark_Effect_Paper_11_ori,/kaggle/working/oprb_test/text/img/Black_Ink__1p0pct__10.tar_1501.05282.gz_AC_Stark_Effect_Paper_11_ori.jpg,/kaggle/working/oprb_test/text/gt/Black_Ink__1p0pct__10.tar_1501.05282.gz_AC_Stark_Effect_Paper_11_ori.txt,112959,Black_Ink,1p0pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"Instead of three wave mixing, another potential practical difficulty with the AC Stark effect measurement method is that the three driving fields producing the AC Stark effect must be present when detecting the absorption or free induction decay of the a → d transition. This will require that the frequency of this transition to be sufficiently separated that one can use filters to selectively attenuate these driving fields. Another potential concern of the AC Stark measurement is that one will split the zero field peak into multiple M components, and this will reduce the signal to noise ratio.
+
+IV. ACKNOWLEDGMENTS
+
+The author would like to thank Brooks Pate for encouragement and helpful discussions.
+
+* Electronic address: \markcomm{black}\{lehmann@virginia.edu\}
+
+1. K. Mislo, Introduction to Stereochemistry (Dover, Mineola, New York, 2002).
+
+2. L.N. Johnson, European Review 13, 77 (2005).
+
+3. P. Kral, I. Thanopoulos, M. Shapiro, and D. Cohen, Physical Review Letters 90, 033001 (2003).
+
+4. P. Kral, I. Thanopoulos, and M. Shapiro, Physical Review A 72, 020303 (2005).
+
+5. D. Gerbasi, M. Shapiro, and P. Brumer, Journal of Chemical Physics 124, 074315 (2006).
+
+6. E. Hirota, Proceedings of the Japan Academy Series B-Physical and Biological Sciences 88, 120 (2012).
+
+7. D. Patterson, M. Schnell, and J.M. Doyle, Nature 497, 475 (2013).
+
+8. D. Patterson and J.M. Doyle, Physical Review Letters 111, 023008 (2013).
+
+9. J.H. Shirley, Phys. Rev. 138, B979 (1965).
+
+10. R.N. Zare, Angular Momentum: Understanding Spatial Aspects in Chemistry and Physics (John Wiley & Sons, Ithaca, NY, 1988).
+
+11. C.H. Townes and A.L. Schawlow, Microwave Spectroscopy (McGraw-Hill, New York, 1955).","12 instead of three wave mixing. Another potential practical diﬃculty with the AC Stark eﬀect detection method is that the three driving ﬁelds producing the AC Stark eﬀect must be present when detecting the molecular absorption or → free induction decay of the a d transition. This will require that the frequency of this transition to be suﬃciently separated that one can use ﬁlters to selectively attenuate these driving ﬁelds. Another potential concern of the AC Stark measurement is that one will split the zero ﬁeld peak into multiple M components, and this will reduce the signal to noise ratio. IV. ACKNOWLEDGMENTS The author would like to thank Brooks Pate for encouragement and helpful discussions. ∗ Electronic address: \markcomm{footercolor}{lehmann@virginia.edu} 1 K. Mislo, Introduction to Stereochemistry (Dover, Mineola, New York, 2002). 2 L. N. Johnson, European Review 13, 77 (2005). 3 P. Kral, I. Thanopulos, M. Shapiro, and D. Cohen, Physical Review Letters 90, 033001 (2003). 4 P. Kral, I. Thanopulos, and M. Shapiro, Physical Review A 72, 020303 (2005). 5 D. Gerbasi, M. Shapiro, and P. Brumer, Journal of Chemical Physics 124, 074315 (2006). 6 E. Hirota, Proceedings of the Japan Academy Series B-Physical and Biological Sciences 88, 120 (2012). 7 D. Patterson, M. Schnell, and J. M. Doyle, Nature 497, 475 (2013). 8 D. Patterson and J. M. Doyle, Physical Review Letters 111, 023008 (2013). 9 J. H. Shirley, Phys. Rev. 138, B979 (1965). 10 R. N. Zare, Angular Momentum: Understanding Spatial Aspects in Chemistry and Physics (John Wiley & Sons, Ithaca, NY, 1988). 11 C. H. Townes and A. L. Schawlow, Microwave Spectroscopy (McGraw-Hill, New York, 1955). ##LTLine## ##LTLine## ##LTLine##",25.621931678500005,512,False,False,0.05413271245634459,0.13970588235294118,0.9076923076923077,0.8676470588235294,0.887218045112782,272,260,
+nontext,White_Whitener__0p5pct__103.tar_1705.05645.gz_AnisoKepler-revision-1_6_ori,/kaggle/working/oprb_test/nontext/img/White_Whitener__0p5pct__103.tar_1705.05645.gz_AnisoKepler-revision-1_6_ori.jpg,/kaggle/working/oprb_test/nontext/gt/White_Whitener__0p5pct__103.tar_1705.05645.gz_AnisoKepler-revision-1_6_ori.txt,113244,White_Whitener,0p5pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"INDEX THEORY FOR PARABOLIC SOLUTIONS
+
+Notation 2.1. We set λ±(ψ0, θ0) as the two eigenvalues of M(ψ0, θ0), and e±(ψ0, θ0) the corresponding eigenvectors. If λ±(ψ0, θ0) are real numbers, we always assume λ−(ψ0, θ0) ≤ λ+(ψ0, θ0). When there is no confusion, we may omit (ψ0, θ0) in these notations.
+
+For Δ1(θ0) given in [36], whenever it is negative, √Δ(θ0) should be understood as the imaginary number i√|Δ(θ0)|.
+
+Lemma 2.2. Following the notations given as above, we have
+λ± = −(2 − α)/4√2Λ(θ0)sin ψ0 ± 1/2√Δ(θ0);
+e± = ((2 − α)/4 + sin ψ0/2√Δ(θ0), 1)T.
+
+Furthermore,
+(a) when Λθθ(θ0) > 0, Δ(θ0) > 0 and λ− < 0 < λ+;
+(b) when Λθθ(θ0) = 0, Δ(θ0) > 0 and
+λ− < λ+ = 0, if ψ0 = π/2; 0 = λ− < λ+, if ψ0 = −π/2;
+(c) when 0 > Λθθ(θ0) > −(2 − α)2/8Λ(θ0), Δ(θ0) > 0 and
+λ− < λ+ < 0, if ψ0 = π/2; 0 < λ− < λ+, if ψ0 = −π/2;
+(d) when Λθθ(θ0) = −(2 − α)2/8Λ(θ0), Δ(θ0) = 0 and
+λ− = λ+ < 0, if ψ0 = π/2; λ− = λ+ > 0, if ψ0 = −π/2;
+(e) when Λθθ(θ0) < −(2 − α)2/8Λ(θ0), Δ(θ0) < 0 and
+Re(λ±) < 0, if ψ0 = π/2; Re(λ±) > 0, if ψ0 = −π/2.
+
+The following result is well-known, for a proof see [36].
+
+Lemma 2.3. When θ0 is a non-degenerate critical point of Λ. Then","INDEX THEORY FOR PARABOLIC SOLUTIONS 7 2.0 1.8 1.6 1.4 1.2 -0.4 -0.2 0.0 0.2 0.4 Θ Figure 2. (ψ , θ ) = (π/2, 0) 0 0 Notation 2.1. We set λ±(ψ , θ ) as the two eigenvalues of M(ψ , θ ), and e±(ψ , θ ) 0 0 0 0 0 0 the corresponding eigenvectors. If λ±(ψ , θ ) are real numbers, we always assume ≤ 0 0 λ−(ψ , θ ) λ (ψ , θ ). When there is no confusion(cid:112), we may omit (ψ , θ ) in these 0 0 + 0 0 0 0 notations. (cid:112) For ∆(θ ) given in (9), whenever it is negative, ∆(θ ) should be understood 0 | | 0 as the imaginary number i ∆(θ ) . 0 (cid:112) (cid:112) Lemma 2.2. Following the notations given as above, we have − −((cid:32)2 α) (cid:115) ± 1 (cid:33) λ± = 2U(θ ) sin ψ ∆(θ ); 4 0 0 2 0 − T 2 α ∓ sin ψ ∆(θ ) e± = 0 0 , 1 . 4 2 2U(θ ) 0 Furthermore, (a). when U (θ ) > 0, ∆(θ ) > 0 and λ− < 0 < λ ; θθ 0 0 + (b). when U (θ ) = 0, ∆(θ ) > 0 and θθ 0 0 − λ− < λ = 0, if ψ = π/2; 0 = λ− < λ , if ψ = π/2; + 0 + 0 − − (c). when 0 > U (θ ) > (2 α)2 U(θ ), ∆(θ ) > 0 and θθ 0 8 0 0 − λ− < λ < 0, if ψ = π/2; 0 < λ− < λ , if ψ = π/2; + 0 + 0 − − (d). when U (θ ) = (2 α)2 U(θ ), ∆(θ ) = 0 and θθ 0 8 0 0 − λ− = λ < 0, if ψ = π/2; λ− = λ > 0, if ψ = π/2; + 0 + 0 − − (e). when U (θ ) < (2 α)2 U(θ ), ∆(θ ) < 0 and θ(cid:60)θ 0 8 0 (cid:60) 0 − (λ±) < 0, if ψ = π/2; (λ±) > 0, if ψ = π/2. 0 0 The following result is well-known, for a proof see [36]. Lemma 2.3. When θ is a non-degenerate critical point of U. Then 0 Ψ ##LTFigure## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",44.64994595899998,592,False,False,0.6342033502142579,0.6738703339882122,0.710204081632653,0.3418467583497053,0.46153846153846156,509,245,
+text,Sim__11.tar_1801.04273.gz_cellular_paper_8_ori,/kaggle/working/oprb_test/text/img/Sim__11.tar_1801.04273.gz_cellular_paper_8_ori.jpg,/kaggle/working/oprb_test/text/gt/Sim__11.tar_1801.04273.gz_cellular_paper_8_ori.txt,113773,Sim,N/A,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"The coefficient
+\[
+\frac{1}{p}\binom{p^i}{p^{i-1}} = \left(\frac{p^i - 1}{p^{i-1} - 1}\right)
+\]
+is an integer congruent to $1$ mod $p$ by Lucas' theorem [Fin47].
+
+By a similar, a bit tedious computation we get:
+
+Lemma 2.9. The differential $\delta$ on $A_n^\bullet$ operates as follows:
+\[
+\delta(x_1^{a_1} \cdots x_k^{a_k} y_0^{b_1} \cdots y_l^{b_l}) = \sum_i \binom{p^i}{p^{i-1}} x_1^{a_1} \cdots x_i^{a_i-1} \cdots x_k^{a_k} y_i b_0^{b_0} \cdots y_l^{b_l}
+\]
+Hence the Bocksteins are given by
+\[
+\tilde{\beta}(x_1^{a_1} \cdots x_k^{a_k} y_0^{b_1} \cdots y_l^{b_l}) = \frac{1}{p} \sum_i \binom{p^i}{p^{i-1}} x_1^{a_1} \cdots x_i^{a_i-1} \cdots x_k^{a_k} y_i b_0^{b_0} \cdots y_l^{b_l}
+\]
+and
+\[
+\boxed{\tilde{\beta}(x_1^{a_1} \cdots x_k^{a_k} y_0^{b_1} \cdots y_l^{b_l}) = \sum_i x_1^{a_1} \cdots x_i^{a_i-1} \cdots x_k^{a_k} y_i b_0^{b_0} \cdots y_l^{b_l}.}
+\]
+
+As $\beta^2 = 0$, we can define the Bockstein cohomology groups
+\[
+BH^*(A_n^\bullet, \mathbb{Z}_p) = \text{Ker } \beta / \text{Im } \beta.
+\]
+
+Lemma 2.10. [Hat02] Cor. 3E.A] The group $H^*(A_n^\bullet, \mathbb{Z})$ contains no element of order $p^2$ if and only if
+\[
+\dim_{\mathbb{Z}_p} BH^r(A_n^\bullet, \mathbb{Z}_p) = \text{rk } H^r(A_n^\bullet, \mathbb{Z}).
+\]
+In this case the map
+\[
+H^*(A_n^\bullet, \mathbb{Z}) \to H^*(A_n^\bullet, \mathbb{Z}_p)
+\]
+is injective on the $p$-torsion and its image is $\text{Im } \beta$.
+
+Vainshtein stated that $H^*(A_n^\bullet, \mathbb{Z})$ has no elements of order $p^2$:
+
+Theorem 2.11. [Vai78] The integral cohomology is given by
+\[
+H^0(C_n(\mathbb{C}), \mathbb{Z}) = \mathbb{Z} \qquad H^1(C_n(\mathbb{C}), \mathbb{Z}) = \mathbb{Z} \text{ if } n \geq 2
+\]
+and
+\[
+H^r(C_n(\mathbb{C}), \mathbb{Z}) = \bigoplus_p \tilde{\beta}_p \mathbb{Z}_p \otimes_{\mathbb{Z}_p} C_n(\mathbb{C}), \mathbb{Z}_p \text{ for } r \geq 2.
+\]
+
+Proof: Take any $x \in \text{Ker } \beta$ of the form
+\[
+x = x_j^k f + x_j^{k-1} y_j g
+\]
+for $k \geq 0$, $j > 0$ where $f, g$ do not contain $x_j$ or $y_j$. We compute
+\[
+\beta(x) = x_j^{k-1} y_j f + x_j^k \beta(f) + x_j^{k-1} y_j \tilde{\beta}(g).
+\]","INTEGRAL COHOMOLOGY OF CONFIGURATION SPACES OF THE SPHERE 9 ! ! The coeﬃcient − 1 pi = pi 1 −1 −1 − 1 p pi pi is an integer congruent to 1 mod by Lucas’ theorem [Fin47] p By a similar, a bit tedious computation we get: ! Lemma 2.9. The diﬀerential on X• operates as follows: δ A n δ(xa11 · · · xakky0b1 . . . ylbl) = ppi−i1 xa11 · · · xai i−1 · · · xakkyiy0b0 · · · ylbl i ! Hence the Bocksteins are given by X β˜(xa11 · · · xakky0b1 . . . ylbl) = p1 Xppi−i1 xa11 · · · xai i−1 · · · xakkyiy0b0 · · · ylbl i and β(xa11 · · · xakky0b1 . . . ylbl) = xa11 · · · xai i−1 · · · xakkyiy0b0 · · · ylbl. i As 2 = 0, we can look at the Bockstein cohomology groups β ∗( • Z ) = Ker Im BH A , β/ β. n p Lemma 2.10. [Hat02, Cor. 3E.4] The group ∗( • Z) contains no element of order H A , n 2 if and only if p dimZ BHr(A•, Z ) = rk Hr(A•, Z). p n p n In this case the map ∗( • Z) → ∗( • Z ) H A , H A , n n p is injective on the -torsion and its image is Im . p β Vainshtein stated that ∗( • Z) has no elements of order 2: H A , p n Theorem 2.11. [Vai78] The integral cohomology is given by 0( (C) Z) = Z 1( (C) Z) = Z if ≥ 2 H Cn , M H Cn , n and Hr(C (C), Z) = β˜ Hr−1(C (C), Z ) for r ≥ 2. n p n p p ∈ Proof. Take any Ker of the form x β x = xkf + xk−1y g j j j ≥ for 0, 0 where do not contain or . We compute k j > f, g x y j j β(x) = xk−1y f + xkβ(f) + xk−1y β(g). j j j j j ##LTLine## ##LTLine##",44.64994595899998,999,False,False,0.832735104091888,0.7162162162162162,0.4232081911262799,0.33513513513513515,0.3740573152337858,370,293,
+text,White_Whitener__1p0pct__104.tar_1804.05845.gz_dihedral_sym_arxiv_v2_35_ori,/kaggle/working/oprb_test/text/img/White_Whitener__1p0pct__104.tar_1804.05845.gz_dihedral_sym_arxiv_v2_35_ori.jpg,/kaggle/working/oprb_test/text/gt/White_Whitener__1p0pct__104.tar_1804.05845.gz_dihedral_sym_arxiv_v2_35_ori.txt,113870,White_Whitener,1p0pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"[48] Y. Kikuchi and Y. Tanizaki, Global inconsistency, 't Hooft anomaly, and level crossing in quantum mechanics, 1708.01962.
+
+[49] D. Gaiotto, Z. Komargodski and N. Seiberg, Time-Reversal Breaking in QCD4, Walls and Dualities in 2+1 Dimensions, 1708.06806.
+
+[50] A. M. Polyakov, Quark Confinement and Topology of Gauge Groups, Nucl. Phys. B120 (1977) 429.
+
+[51] E. Witten, Instantons, the Quark Model, and the 1/n Expansion, Nucl. Phys. B149 (1979) 285.
+
+[52] E. Witten, Theta dependence in the large N limit of four-dimensional gauge theories, Phys. Rev. Lett. 81 (1998) 2862 [hep-th/9807109].
+
+[53] T. Banks and N. Seiberg, Symmetries and Strings in Field Theory and Gravity, Phys. Rev. D83 (2011) 084019 [1011.5120].
+
+[54] A. Kapustin and N. Seiberg, Coupling a QFT to a TQFT and Duality, JHEP 04 (2014) 001 [1401.0740].
+
+[55] P. Ramond, Group theory: A physicist's survey, Cambridge University Press, 2010.
+
+[56] K.-M. Lee and P. Yi, Monopoles and instantons on partially compactified D-branes, Phys. Rev. D56 (1997) 3711 [hep-th/9702107].
+
+[57] T. C. Kraan and P. van Baal, Periodic instantons with nontrivial holonomy, Nucl.Phys. B533 (1998) 627 [hep-th/9805168].","[48] Y. Kikuchi and Y. Tanizaki, Global inconsistency, ’t Hooft anomaly, and level crossing in quantum mechanics, 1708.01962. [49] D. Gaiotto, Z. Komargodski and N. Seiberg, Time-Reversal Breaking in QCD , Walls, 4 and Dualities in 2+1 Dimensions, 1708.06806. [50] A. M. Polyakov, Quark Conﬁnement and Topology of Gauge Groups, Nucl. Phys. B120 (1977) 429. [51] E. Witten, Instantons, the Quark Model, and the 1/n Expansion, Nucl. Phys. B149 (1979) 285. [52] E. Witten, Theta dependence in the large N limit of four-dimensional gauge theories, Phys. Rev. Lett. 81 (1998) 2862 [hep-th/9807109]. [53] T. Banks and N. Seiberg, Symmetries and Strings in Field Theory and Gravity, Phys. Rev. D83 (2011) 084019 [1011.5120]. [54] A. Kapustin and N. Seiberg, Coupling a QFT to a TQFT and Duality, JHEP 04 (2014) 001 [1401.0740]. [55] P. Ramond, Group theory: A physicist’s survey. Cambridge University Press, 2010. [56] K.-M. Lee and P. Yi, Monopoles and instantons on partially compactiﬁed D-branes, Phys. Rev. D56 (1997) 3711 [hep-th/9702107]. [57] T. C. Kraan and P. van Baal, Periodic instantons with nontrivial holonomy, Nucl.Phys. B533 (1998) 627 [hep-th/9805168]. – 35 –",27.70537261000004,502,False,False,0.011955593509820665,0.0546448087431694,0.9719101123595506,0.9453551912568307,0.9584487534626038,183,178,
+nontext,Through_Dust__1p0pct__107.tar_1507.02905.gz_CourseSaltoV2_16_ori,/kaggle/working/oprb_test/nontext/img/Through_Dust__1p0pct__107.tar_1507.02905.gz_CourseSaltoV2_16_ori.jpg,/kaggle/working/oprb_test/nontext/gt/Through_Dust__1p0pct__107.tar_1507.02905.gz_CourseSaltoV2_16_ori.txt,114353,Through_Dust,1p0pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"Proof Let us use the notation $\dot{A}_{t}^{*}=A+t(B-A)$ and $a_{t}=a+t(b-a)$. We have:
+\begin{equation}
+S(a,A)+S(b_{2}B)-S(a,B)-S(b,A)=\left(S(b,B)-S(b,A)\right)-\left(S(a,B)-S(a,A)\right)
+\end{equation}
+\begin{equation}
+=(B-A)\int_{0}^{1}\left(\frac{\partial S}{\partial A}(k^{*}A)\right)-\left(\frac{\partial S}{\partial A}(a,A_{1})\right)dt
+\end{equation}
+\begin{equation}
+=(b-A)(B-A)\int_{0}^{1}\int_{0}^{1}\frac{\partial^{2}S}{\partial b\partial A}(a_{s},A_{t})dsdt.
+\end{equation}
+From $\frac{\partial^{2}S}{\partial b\partial A}<0$, we deduce the wanted result.
+
+Definition 3.6. If $(\theta_{k})$ is a finite or infinite sequence of real numbers, its Aubry diagram is the graph of the function obtained when interpolating linearly the sequence $(k,\theta_{k})$.
+
+Two sequences $(a_{k})_{k\in I}$ and $(b_{k})_{k\in I}$ cross if for some $k$, $j$: $(a_{k}-b_{k})(a_{j}-b_{j})<0$.
+
+Remark 3.7. They are two types of crossing: at an integer or at a non-integer:
+
+Note that if two distinct minimizers are such that for a $k$ we have $a_{k}=b_{k}$, then we have $a_{k-1}\neq b_{k-1}$ and $a_{k+1}\neq b_{k+1}$; indeed, if two successive terms coincide, then they correspond to a same orbit and then to the same minimizer.
+
+Proposition 3.8. (Aubry fundamental lemma) Two distinct minimizers $(a_{k})$ and $(b_{k})$ cross at most once.
+
+Proof Assume that the minimizers $(a_{k})$ and $(b_{k})$ cross at two different times $t_{1}$ and $t_{2}$. Let us introduce the notation $k_{i}=[t_{i}]$. We consider the following finite segments:
+\begin{itemize}
+    \item $A=(a_{k})_{k_{1}\leq k\leq k_{2}+1}$;
+    \item $B=(b_{k})_{k_{1}\leq k\leq k_{2}+1}$;
+\end{itemize}","a B A b − − Proof Let us use the notation A = A + t(B A) and a = a + t(b a). We have: t (cid:82) t (cid:0) (cid:1) − − − − − (cid:82) (cid:82) S(a, A) + S(b, B) S(a, B) S(b, A) = (S(b, B) S(b, A)) (S(a, B) S(a, A)) − − = (B A) 1 ∂S (b, A ) ∂S (a, A ) dt − 0− ∂Θ t ∂Θ t = (b a)(B A) 1 1 ∂2S (a , A )ds.dt. 0 0 ∂θ∂Θ s t From ∂2S < 0, we deduce the wanted result. ∂θ∂Θ Deﬁnition 3.6. If (θ ) is a ﬁnite or inﬁnite sequence of real numbers, its Aubry diagram is the k graph of the function obtained when interpolating linearly the sequence (k, θ ). − − k Two sequences (a ) ∈ and (b ) ∈ cross if for some k, j: (a b )(a b ) < 0. k k I k k I k k j j Remark 3.7. They are two types of crossing: at an integer or at a non-integer: a j+1 b ak-1 bk+1 j b a =b j+1 k k a j bk-1 ak+1 Note that if two distinct minimizers are such that for a k we have a = b , then we have (cid:54) (cid:54) k k a − = b − and a = b ; indeed, if two successive terms coincide, then they correspond to k 1 k 1 k+1 k+1 a same orbit and then to the same minimizer. Proposition 3.8. (Aubry fundamental lemma) Two distinct minimizers cross at most once. Proof Assume that the minimizers (a ) and (b ) cross at two diﬀerent times t and t . Let k k 1 2 us introduce the notation k = [t ]. We consider the the following ﬁnite segments: i i • A = (a ) ≤ ≤ ; • k k1 k k2+1 B = (b ) ≤ ≤ ; k k1 k k2+1 17 ##LTFigure## ##LTFigure## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",27.70537261000004,620,False,False,0.5849180327868853,0.6281690140845071,0.7180851063829787,0.38028169014084506,0.49723756906077354,355,188,
+text,Black_Ink__1p0pct__10.tar_1401.6525.gz_distri-gap-aps_4_ori,/kaggle/working/oprb_test/text/img/Black_Ink__1p0pct__10.tar_1401.6525.gz_distri-gap-aps_4_ori.jpg,/kaggle/working/oprb_test/text/gt/Black_Ink__1p0pct__10.tar_1401.6525.gz_distri-gap-aps_4_ori.txt,115020,Black_Ink,1p0pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"r(t) = ⟨ξ(t - τ))⟩ = ∫τ0+∞ ξ(t - τ)h(τ - τ0)dτ
+
+with
+
+ξ(t) = ∫−∞+∞ ∫02π g(ω)eiθdθdω
+
+The distribution density f(ω, θ, t) characterizes the state of the oscillators' system at time t in frequency ω and phase θ.
+
+Now we are about to restate some results about the Ott-Antonsen's reduction of a system with distributed delay first derived by Lee et al[28]. Rewriting system (2) as
+
+∂∂tf + ∂∂θ{[(ω + k2i(e−iθr − eiθr∗)]f} = 0
+
+and restricting this partial differential equation on the Ott-Antonsen manifold
+
+{f : f = g(ω)2π{1 + ∑∞m=1αm(ω,t)eimθ + c.c.}}
+
+with c.c. the complex conjugate of the formal terms, we substitute the Fourier series of f into (5). After comparing the coefficient of the same harmonic terms, a reduced equation is obtained
+
+̇α(ω,t) = −iωα(ω,t) + kr∗ − k2rα2(ω,t)
+
+Obviously, from (4) we have ξ(t) = ∫+∞−∞ g(ω)α∗(ω,t)dω, then Eq.(3) yields
+
+r(t) = ∫τ0+∞∫+∞−∞ g(ω)α∗(ω,t − τ)dωh(τ − τ0)dτ
+
+For the sake of theoretical analysis, the distribution density g(ω) is usually chosen as Lorentzian distribution, that is
+
+g(ω) = Δπ[(ω − ω0)2 + Δ2], −∞ < ω < +∞","(cid:90) ∞ (cid:104) − (cid:105) + − − r(t) = ξ(t τ) = ξ(t τ)h(τ τ )dτ (3) 0 τ0 with (cid:90) (cid:90) ∞ + 2π i ξ(t) = f(ω, θ, t)e θdθdω (4) −∞ 0 The distribution density f(ω, θ, t) characterizes the state of the oscillators’ system at time t in frequency ω and phase θ. Now we are about to restate some results about the Ott-Antonsen’s reduction of a system with distributed delay ﬁrst derived(cid:40)b(cid:34)y Lee et al[? ]. Rewr(cid:35)itin(cid:41)g system (??) as ∂ ∂ k −i − i ∗ f + ω + (e θr e θr ) f = 0 (5) ∂t ∂θ 2i (cid:40) (cid:40) (cid:34) (cid:35)(cid:41)(cid:41) and restricting this partial diﬀerential equa(cid:88)tion on the Ott-Antonsen manifold ∞ g(ω) i f : f = 1 + αm(ω, t)e mθ + c.c. 2π m=1 with c.c. the complex conjugate of the formal terms, we substitute the Fourier series of f into (??). After comparing the coeﬃcient of the same harmonic terms, a reduced equation is obtained − k ∗ − k α˙ (ω, t) = iωα(ω, t) + r rα2(ω, t) (6) 2 2 (cid:82) ∞ ∗ Obviously, from (??) we have ξ(t) = −+∞ g(ω)α (ω, t)dω, then Eq.(??) yields (cid:90) (cid:90) ∞ ∞ + + ∗ − − r(t) = g(ω)α (ω, t τ)dωh(τ τ )dτ (7) −∞ 0 τ0 For the sake of theoretical analysis, the distribution density g(ω) is usually chosen as Lorentzian distribution, that is ∆ − ∞ ∞ g(ω) = − , < ω < + (8) π[(ω ω )2 + ∆2] 0 5 ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",19.052543330999924,415,False,False,0.3393895348837209,0.5238095238095238,0.7783783783783784,0.5274725274725275,0.6288209606986901,273,185,
+text,Sim__110.tar_1408.7055.gz_notes_0_ori,/kaggle/working/oprb_test/text/img/Sim__110.tar_1408.7055.gz_notes_0_ori.jpg,/kaggle/working/oprb_test/text/gt/Sim__110.tar_1408.7055.gz_notes_0_ori.txt,115110,Sim,N/A,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"Introduction to Arithmetic Mirror Symmetry
+
+Andrija Peruničić
+
+Abstract: We describe how to find period integrals and Picard-Fuchs differential equations for certain one-parameter families of Calabi-Yau manifolds. These families can be seen as varieties over a finite field, in which case we show in an explicit example that the number of points of a generic element can be given in terms of p-adic period integrals. We also discuss several approaches to finding zeta functions of mirror manifolds and their factorizations. These notes are based on lectures given at the Fields Institute during the thematic program on Calabi-Yau Varieties: Arithmetic, Geometry, and Physics.
+
+1 Introduction
+
+The mirror conjecture is an important early result [21] in mirror symmetry which suggests that counting rational curves on a Calabi-Yau threefold, an enumerative problem, can be done in terms of Hodge theory and period integrals on its mirror partner. An arithmetic counterpart to these ideas was introduced by Candelas, de la Ossa, and Rodriguez-Villegas in [2]. Let M be the one-parameter family of quintic threefolds, consisting of hypersurfaces
+
+X_y: {0 = x_1^5 + x_2^5 + x_3^5 + x_4^5 - 5y(x_1x_2x_3x_4x_5) ⊂ P^4,
+
+where we exclude those y which give singular fibers. This family is typically defined over C, but if we take y to be an element of a finite field k, then we can consider X_y as a variety defined over k. It then turns out that the number of points of X_y can be given in terms of a p-adic version of certain periods on X_y. The purpose","Introduction to Arithmetic Mirror Symmetry Andrija Perunicˇic´ Abstract We describe how to ﬁnd period integrals and Picard-Fuchs differential equations for certain one-parameter families of Calabi-Yau manifolds. These fami- lies can be seen as varieties over a ﬁnite ﬁeld, in which case we show in an explicit example that the number of points of a generic element can be given in terms of p-adic period integrals. We also discuss several approaches to ﬁnding zeta func- tions of mirror manifolds and their factorizations. These notes are based on lectures given at the Fields Institute during the thematic program on Calabi-Yau Varieties: Arithmetic, Geometry, and Physics. 1 Introduction The mirror conjecture is an important early result [21] in mirror symmetry which suggests that counting rational curves on a Calabi-Yau threefold, an enumerative problem, can be done in terms of Hodge theory and period integrals on its mirror partner. An arithmetic counterpart to these ideas that was introduced by Candelas, de la Ossa, and Rodriguez-Villegas in [2] can be stated as follows. Let M denote (cid:110) (cid:111) the one-parameter family of quintic threefolds, consisting of hypersurfaces Xψ : 0 = x15 +x25 +x35 +x45 +x55 −5ψx1x2x3x4x5 ⊆ P4, (1) where we exclude those ψ which give singular ﬁbers. This family is typically deﬁned over C, but if we take ψ to be an element of a ﬁnite ﬁeld k, then we can consider X as a variety deﬁned over k. It then turns out that the number of points of ψ X can be given in terms of a p-adic version of certain periods on X . The purpose ψ ψ Andrija Perunicˇic´ Queen’s University Kingston, ON K7L 3N6, Canada e-mail: perunicic@mast.queensu.ca 1 ##LTLine##",19.052543330999924,377,False,False,0.13305978898007034,0.19148936170212766,0.9094488188976378,0.8191489361702128,0.8619402985074628,282,254,
+text,Black_Ink__1p0pct__10.tar_1601.04924.gz_fielda_19_ori,/kaggle/working/oprb_test/text/img/Black_Ink__1p0pct__10.tar_1601.04924.gz_fielda_19_ori.jpg,/kaggle/working/oprb_test/text/gt/Black_Ink__1p0pct__10.tar_1601.04924.gz_fielda_19_ori.txt,114514,Black_Ink,1p0pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"This duality implies non-degeneracy of the pairing
+
+\begin{equation}
+H^{\ast}(X;\mathrm{d}_{\alpha})\times H^{n-s}(X,\partial X;\mathrm{d}_{\alpha})\rightarrow\mathbb{R},\quad(\gamma,\beta)\mapsto\int_{X}\langle\gamma\wedge\beta\rangle.
+\end{equation}
+
+Replacing $X$ with $\partial X$ we have a non-degenerate pairing on $H(\partial X;\mathrm{d}_{\alpha|_{\partial X}})$.
+
+If $\dim(X)=2k+1$ is odd, the pairing in the last item restricts to a non-degenerate pairing on the middle dimensional homology $H^{k}(\partial X;\mathrm{d}_{\alpha|_{\partial X}})$. The pairing is skew-symmetric, hence symplectic, if $k$ is odd. In that case, the following Lemma shows that the restriction of $H(X;\mathrm{d}_{\alpha})$ to the boundary gives rise to a Lagrangian subspace.
+
+Lemma 3.2.4. (Lagrangian restriction of odd cohomology) Let $\alpha\in\mathcal{A}(P)$ be a central curvature connection. The image $\rho(H(X;\mathrm{d}_{\alpha}))$ of $H(X;\mathrm{d}_{\alpha})$ in $H(\partial X;\mathrm{d}_{\alpha|_{\partial X}})$ is maximally isotropic. In particular, if $\dim(X)=2k+1$ for some integer $k$ then $\rho(H^{k}(X;\mathrm{d}_{\alpha}))\subset H^{k}(\partial X;\mathrm{d}_{\alpha|_{\partial X}})$ is maximally isotropic, and if $k$ is odd,
+
+\begin{equation}
+\dim\bigl(\rho(H^{k}(X;\mathrm{d}_{\alpha}))\bigr)=\frac{1}{2}\dim\bigl(H^{k}(\partial X;\mathrm{d}_{\alpha|_{\partial X}})\bigr).
+\end{equation}
+
+Proof. Stokes'","20 KATRIN WEHRHEIM AND CHRIS WOODWARD This duality implies non-degeneracy of the pairing(cid:90) ∗ × −∗ → R (cid:55)→ (cid:104) ∧ (cid:105) (11) H (X; d ) Hn (X, ∂X; d ) , (γ, β) γ β . α α X Replacing X with ∂X we have a non-degenerate pairing on H(∂X; d | ). α ∂X If dim(X) = 2k+1 is odd, the pairing in the last item restricts to a non-degenerate pairing on the middle dimensional homology Hk(∂X; d | ). The pairing is skew- α ∂X symmetric, hence symplectic, if k is odd. In that case, the following Lemma shows that the restriction of H(X; d ) to the boundary gives rise to a Lagrangian subspace. α ∈ A Lemma 3.2.4. (Lagrangian restriction of odd cohomology) Let α (P ) be a central curvature connection. The image ρ(H(X; d )) of H(X; d ) in H(∂X; d | ) α α α ∂X is maximally isotropic. In particular, if dim(X) = 2k + 1 for some integer k then ⊂ ρ(Hk(X; d )) Hk(∂X; d | ) is maximally isotropic, and if k is odd, α (cid:0) α ∂X (cid:1) (cid:0) (cid:1) (12) dim ρ(Hk(X; d )) = 1 dim Hk(∂X; d | ) . α 2 α ∂X ∈ Proof. Stokes’ theorem implies that the image ρ(H(X; d )) is isotropic: For β , β α 1 2 ker(dα) (cid:90) (cid:90) (cid:90) (cid:104) ∧ (cid:105) (cid:104) ∧ (cid:105) ρ(β ) ρ(β ) = d β β 1 2 1 2 ∂X X (cid:104) ∧ (cid:105) − | |(cid:104) ∧ (cid:105) = d β β + ( 1) β1 β d β = 0. α 1 2 1 α 2 X To see that the image is maximal isotropic, ﬁrst note that restriction to the boundary induces a long exact sequence → • → • → • → (13) . . . H (X, ∂X; d ) H (X; d ) H (∂X; d | ) . . . . α α α ∂X ##LTLine##",32.075587025999994,479,False,False,0.6882859033752482,0.7189349112426036,0.7164179104477612,0.28402366863905326,0.4067796610169491,338,134,
+text,Sim__110.tar_1408.7066.gz_bp09Mar2015_archive_6_ori,/kaggle/working/oprb_test/text/img/Sim__110.tar_1408.7066.gz_bp09Mar2015_archive_6_ori.jpg,/kaggle/working/oprb_test/text/gt/Sim__110.tar_1408.7066.gz_bp09Mar2015_archive_6_ori.txt,114671,Sim,N/A,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"\begin{equation}
+U_{ret}^{(3)}=\frac{4\hbar c\rho^9}{\pi}f\left(\mathbf{a},\mathbf{b},\mathbf{c}\right)\ .
+\tag{10}
+\end{equation}
+
+where $f\left(\mathbf{a},\mathbf{b},\mathbf{c}\right)$ is a function depending only from the geometrical arrangement of the three nanoparticles
+
+\begin{equation}
+f\left(\mathbf{a},\mathbf{b},\mathbf{c}\right)=\frac{1}{\mathbf{a}^3\mathbf{b}^3\mathbf{c}^3\left(\mathbf{a}+\mathbf{b}+\mathbf{c}\right)}\Big[f_1+f_2\left(\mathbf{a},\mathbf{b},\mathbf{c}\right)\cos^2\theta_A\nonumber\\
++\quad f_2\left(\mathbf{b},\mathbf{c},\mathbf{a}\right)\cos^2\theta_B+f_2\left(\mathbf{c},\mathbf{a},\mathbf{b}\right)\cos^2\theta_C\nonumber\\
++\quad f_3\cos\theta_A\cos\theta_B\cos\theta_C\Big]\ ,
+\tag{11}
+\end{equation}
+
+with
+
+\begin{align}
+f_1&=9-39\frac{\sigma_2}{\sigma_1^2}+22\frac{\sigma_3}{\sigma_1^3}+54\frac{\sigma_2^2}{\sigma_1^4}-65\frac{\sigma_2\sigma_3}{\sigma_1^4}+20\frac{\sigma_3^2}{\sigma_1^6}\ ,\nonumber\\
+f_2\left(\mathbf{a},\mathbf{b},\mathbf{c}\right)&=3\left[\frac{\mathbf{a
+\end{align}
+
+and $\sigma_i=\mathbf{a}^i+\mathbf{b}^i+\mathbf{c}^i$.
+
+The dependence on the geometrical parameters is the same as for dielectrics, well-known in the literature [5, 8, 9]. The three-body dispersion interaction can be attractive or repulsive. For example, for an equilateral triangular or a triangle configuration, the non retarded force is repulsive while the force is attractive when the three spheres are collinear. In general, the three-body contribution can be attractive or repulsive, depending on the specific geometry [5, 9, 12].
+
+For perfect conductors ($\lambda_p\rightarrow 0$), dispersion interactions between nanoparticles are always in the retarded regime, regardless of their separation distance. This is the case we shall consider in the next Sections.","(cid:126) 4 cρ9 U(3) = f (a, b, c) , (10) ret π where f (a, b, c) is a function depending only from the geometrical ar- rangement of the three nanoparticles (cid:104) 1 f (a, b, c) = f + f (a, b, c) cos2θ a3b3c3 (a + b + c) 1(cid:105) 2 A + f (b, c, a) cos2θ + f (c, a, b) cos2θ 2 B 2 C + f cos θ cos θ cos θ , (11) 3 A B C with (cid:20)− σ σ σ2 − σ σ σ2 (cid:21) f = 9 39 2 + 22 3 + 54 2 65 2 3 + 20 3 , 1 σ2 σ3 σ4 σ5 σ6 1 1 1 −1 1 a2 3a2 (b + c) 4bc (3a2 bc) − 20ab2c2 f (a, b, c) = 3 + + , 2 σ2 σ3 σ4 σ5 1 1 1 1 σ − σ − σ2 σ σ − σ2 f = 1 + 39 2 17 3 72 2 + 75 2 3 20 3 . (12) 3 σ2 σ3 σ4 σ5 σ6 1 1 1 1 1 and σ = ai + bi + ci. i The dependence on the geometrical parameters is the same as for di- electrics, well-known in the literature [5, 8, 9]. The three-body dispersion interaction can be attractive or repulsive. For example, for an equilateral triangular or a right triangle conﬁguration, the non retarded force is repul- sive, while the force is attractive when the three spheres are collinear. In general, the three-body contribution can be attractive or repulsive, depend- ing on the speciﬁc geometry [5, 9, 12]. → For perfect conductors (λ 0), dispersion interactions between nanopar- p ticles are always in the retarded regime, regardless of their separation dis- tance. This is the case we shall consider in the next Sections. 7 ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",32.075587025999994,662,False,False,0.6978275181040158,0.6554878048780488,0.8028169014084507,0.3475609756097561,0.48510638297872344,328,142,
+text,Sim__11.tar_1801.04324.gz_paper_23_ori,/kaggle/working/oprb_test/text/img/Sim__11.tar_1801.04324.gz_paper_23_ori.jpg,/kaggle/working/oprb_test/text/gt/Sim__11.tar_1801.04324.gz_paper_23_ori.txt,115480,Sim,N/A,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"where $V_{cell}$ is the unit cell volume, $\nu=\{\mathbf{q},j\}$, $c_{\nu}$ is the group velocity, $F_{\nu}$ is the linear deviation of the out-of-equilibrium phonon distribution $n_{\nu}^{out}$ from its equilibrium value $n_{\nu}$
+
+$n_{\nu}^{out}=n_{\nu}-\mathbf{F}_{\nu}\cdot\nabla T\frac{\partial n_{\nu}}{\partial T}$
+
+It can be found from the solution of the Boltzmann Transport Equation. In the relaxation time approximation (RTA) $F_{\nu}^{RTA}=\Lambda_{\nu}^{RTA}=\tau_{\nu}c_{\nu}$. In the exact solution it plays a role of a vectorial mean free-path displacement. To find a scalar mean-free path $\Lambda_{\nu}^{exact}$, one needs to project it into velocity direction
+
+$\Lambda_{\nu}^{exact}=\frac{\mathbf{F}_{\nu}\cdot\mathbf{c}_{\nu}}{|\mathbf{c}_{\nu}|}$
+
+The thermal conductivity can be rewritten as a function of one single variable $\Lambda$ as
+
+$\kappa_{L}=\sum_{\nu}\kappa_{L}(\Lambda_{\nu})=\int d\Lambda\kappa_{L}^{acc}(\Lambda)$
+
+where the accumulated thermal conductivity is defined as
+
+$\kappa_{L}^{acc}(\Lambda)=\sum_{\nu}\kappa_{L}(\Lambda)\delta(\Lambda-\Lambda_{\nu})$
+
+In Fig. S6 we show the difference in the accumulated thermal conductivities in the two approaches discussed above. As one can see, the mean free path distribution in the exact approach is shifted toward the longer values.
+
+References
+
+[S1] V. M. Glazov and L. M. Pavlova. Rus. J. Phys. Chem., 70:441, 1996.
+
+[S2] G. Fugallo, M. Lazzeri, L. Paulatto, and F. Mauri. Ab initio variational approach for evaluating lattice thermal conductivity. Phys. Rev. B, 88:045430, 2013.
+
+[S3] M. Lundstrom. Fundamentals of carrier transport. Cambridge University Press, New York, 2000.","{ } where V is the unit cell volume, ν = q, j , c is the group velocity, cell ν F is the linear deviation of the out-of-equilibrium phonon distribution nout ν ν from its equilibrium value n ν − · ∇ ∂n nout = n F T ν (S.17) ν ν ν ∂T It can be found from the solution of the Boltzmann Trasport Equation. In the relaxation time approximation (RTA) F RTA = ΛRTA = τ c . In the exact ν ν ν ν solution it plays a role of a vectorial mean free-path dispacement. To ﬁnd a scalar mean-free path Λexact, one needs to project it onto velocity direction ν · F c Λexact = |ν | ν (S.18) ν c ν The lattice thermal conductivity can be rewritten as a function of one (cid:90) single variable Λ as (cid:88) κ = κ (Λ ) = dΛκacc(Λ) (S.19) L L ν L ν where the accumulated therma(cid:88)l conductivity is deﬁned as − κacc(Λ) = κ (Λ)δ(Λ Λ ) (S.20) L L ν ν In Fig. S6 we show the diﬀerence in the accumulated thermal conductiv- ities in the two approaches discussed above. As one can see, the mean free path distribution in the exact approach is shifted toward the longer values. References [S1] V. M. Glazov and L. M. Pavlova. Rus. J. Phys. Chem., 70:441, 1996. [S2] G. Fugallo, M. Lazzeri, L. Paulatto, and F. Mauri. Ab initio variational approach for evaluating lattice thermal conductivity. Phys. Rev. B, 88:045430, 2013. [S3] M. Lundstrom. Fundamentals of carrier transport. Cambridge Univer- sity Press, New York, 2000. 24 ##LTLine## ##LTLine##",25.770221778499945,535,False,False,0.3561931420573828,0.3602941176470588,0.883248730964467,0.6397058823529411,0.7420042643923241,272,197,
+nontext,Through_Dust__0p5pct__106.tar_1606.01775.gz_article_ehebrard_32_ori,/kaggle/working/oprb_test/nontext/img/Through_Dust__0p5pct__106.tar_1606.01775.gz_article_ehebrard_32_ori.jpg,/kaggle/working/oprb_test/nontext/gt/Through_Dust__0p5pct__106.tar_1606.01775.gz_article_ehebrard_32_ori.txt,115483,Through_Dust,0p5pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"Modeling the RV jitter using tomographic imaging 33
+Photophasic occupancy
+Radial magnetic field
+Normalized power
+Period [days]
+Figure H2. Same as Figure 10 for GJ 410, from the whole data set.
+MNRAS 000, 1-23 (2015)","Modeling the RV jitter using tomographic imaging 33 Photosphere occupancy 0.7 Prot/4 Prot/3 Prot/2 Prot 0.6 0.5 0.4 0.3 0.2 0.1 0 10 Period [days] Figure H2. Same as Figure 10 for GJ 410, from the whole data set. MNRAS 000, 1–23 (2015) rewop dezilamroN ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",25.770221778499945,74,False,False,0.9778393351800554,0.9623149394347241,0.8,0.03768506056527591,0.07197943444730077,743,35,
+text,White_Burnt__2p0pct__102.tar_1507.00601.gz_InexSchwarzschild2_46_ori,/kaggle/working/oprb_test/text/img/White_Burnt__2p0pct__102.tar_1507.00601.gz_InexSchwarzschild2_46_ori.jpg,/kaggle/working/oprb_test/text/gt/White_Burnt__2p0pct__102.tar_1507.00601.gz_InexSchwarzschild2_46_ori.txt,115644,White_Burnt,2p0pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"[8] DAVIDSON, M. The interior of charged black holes and the problem of uniqueness in general relativity. Comm. Pure Appl. Math. 58 (2005), 445-504.
+
+[9] DAFERMOS, M., AND LUK, J. Stability of the Kerr Cauchy horizon. In preparation.
+
+[10] HAWKING, S., AND ELLIS, G. The large scale structure of space-time. Cambridge University Press, 1973.
+
+[11] HIRZEL, A. Differential Topology. Springer, 2012.
+
+[12] KLAIN, D., AND RODNIANSKI, I. The Bounded L2 Curvature Conjecture. arXiv:1204.1767v2 (2012).
+
+[13] KRUSKAL, M. Maximal extension of the Schwarzschild metric. Phys. Rev. 119 (1960), 1743-1745.
+
+[14] LEE, J. Riemannian Manifolds: An Introduction to Curvature. Springer, 1997.
+
+[15] LEE, J. Introduction to Smooth Manifolds. Springer, 2002.
+
+[16] LUK, J., AND RODNIANSKI, I. Local propagation of impulsive gravitational waves. arXiv:1209.1130v1 (2012).
+
+[17] O'NEILL, B. Semi-Riemannian geometry. Academic Press Inc, 1983.
+
+[18] ORI, A. Strength of curvature singularities. Phys. Rev. D 61 (2000).
+
+[19] SCHWARZSCHILD, K. Über das Gravitationsfeld eines Massenpunktes nach der Einsteinschen Theorie. Sitzungsber. d. Preuss. Akad. d. Wissenschaften 1 (1916), 189-196.
+
+[20] SYNGE, J. The gravitational field of a particle. Proc. Roy. Irish Acad. 53 (1950), 83-114.
+
+[21] TANGHERLINI, F. Schwarzschild Field in n Dimensions and the Dimensionality of Space Problem. II Nuovo Cimento XXVII, 3 (1963), 636-651.","[8] Dafermos, M. The interior of charged black holes and the problem of uniqueness in general relativity. Comm. Pure Appl. Math. 58 (2005), 445–504. [9] Dafermos, M., and Luk, J. Stability of the Kerr Cauchy horizon. in preparation. [10] Hawking, S., and Ellis, G. The large scale structure of space-time. Cambridge University Press, 1973. [11] Hirsch, M. Diﬀerential Topology. Springer, 2012. [12] Klainerman, S., Rodnianski, I., and Szeftel, J. The Bounded L2 Curvature Conjecture. arXiv:1204.1767v2 (2012). [13] Kruskal, M. Maximal extension of the Schwarzschild metric. Phys. Rev. 119 (1960), 1743–1745. [14] Lee, J. Riemannian Manifolds: An Introduction to Curvature. Springer, 1997. [15] Lee, J. Introduction to Smooth Manifolds. Springer, 2002. [16] Luk, J., and Rodnianski, I. Local propagation of impulsive gravitational waves. arXiv:1209.1130v1 (2012). [17] O’Neill, B. Semi-Riemannian geometry. Academic Press Inc, 1983. [18] Ori, A. Strength of curvature singularities. Phys. Rev. D 61 (2000). [19] Schwarzschild, K. U¨ber das Gravitationsfeld eines Massenpunktes nach der Einsteinschen Theorie. Sitzungsber. d. Preuss. Akad. d. Wissenschaften 1 (1916), 189–196. [20] Synge, J. The gravitational ﬁeld of a particle. Proc. Roy. Irish Acad. 53 (1950), 83–114. [21] Tangherlini, F. Schwarzschild Field in n Dimensions and the Dimensionality of Space Problem. II Nuovo Cimento XXVII, 3 (1963), 636–651. 47",24.13562452899987,553,False,False,0.03248587570621469,0.08780487804878048,0.9353233830845771,0.9170731707317074,0.9261083743842363,205,201,
+nontext,Sim__110.tar_1507.04363.gz_ms_35_ori,/kaggle/working/oprb_test/nontext/img/Sim__110.tar_1507.04363.gz_ms_35_ori.jpg,/kaggle/working/oprb_test/nontext/gt/Sim__110.tar_1507.04363.gz_ms_35_ori.txt,115878,Sim,N/A,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"r_x = (13.0 - 14.8)h^-1 Mpc
+
+r_⊥ [h^-1 Mpc]
+
+r_∥ [h^-1 Mpc]
+
+r_x = (13.0 - 14.8)h^-1 Mpc
+
+r_⊥ [h^-1 Mpc]
+
+r_∥ [h^-1 Mpc]
+
+Figure 9. Covariance matrix (top) and its inverse (bottom) of a dense mock-galaxy void stack with radius range r_x = (13.0 - 14.8)h^-1 Mpc at z = 0. Each matrix is normalized by its diagonal, the lower triangular parts have been obtained using the tapering technique as described in the text.
+
+- 34 -","Figure 9. Covariance matrix (top) and its inverse (bottom) of a dense mock-galaxy void stack with − − radius range r = (13.0 14.8)h 1 Mpc at z = 0. Each matrix is normalized by its diagonal, the v lower triangular parts have been obtained using the tapering technique as described in the text. – 34 – ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure##",24.13562452899987,167,False,False,0.5170454545454546,0.5901639344262295,0.6282051282051282,0.8032786885245902,0.7050359712230215,61,78,
+nontext,White_Whitener__2p0pct__105.tar_1606.01508.gz_The_higher_order_black-body_radiation_shift_of_atomic_energy-levels_12_ori,/kaggle/working/oprb_test/nontext/img/White_Whitener__2p0pct__105.tar_1606.01508.gz_The_higher_order_black-body_radiation_shift_of_atomic_energy-levels_12_ori.jpg,/kaggle/working/oprb_test/nontext/gt/White_Whitener__2p0pct__105.tar_1606.01508.gz_The_higher_order_black-body_radiation_shift_of_atomic_energy-levels_12_ori.txt,116075,White_Whitener,2p0pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"FIG. 5. The contributions of the self-energy sub-diagram to BBR shift
+
+(a) (b)
+
+(c)
+
+FIG. 6. The self-energy sub-diagram contains infinite diagrams, which have an arbitrary number of Coulomb interactions (dashed line). The thin line in the RHS is the electron propagator in the free-field. If the extra electron is on shell, (a) is canceled with the mass counterterm. In the high-energy region, each additional Coulomb photon produces an extra factor Zα, so the ellipsis could be neglected. In the low-energy region, all the diagrams in the ellipse must be included.
+
+by using Eq.(20) and the electric-dipole approximation,
+
+ΔF5a = (2α/3π)∫nB(ω)ωdω⟨φ⟩{p^i/(mE−H−ω)(VSE + α/3πm²ln(m(Zα)²∇²eA⁰)/E−H−ω/m) + (ω→−ω)}|φ⟩.
+
+According to the approximation Eab ≫ kT, this correction is proportional to T².
+
+The contribution of Fig.5(a) in the low-energy region is","FIG. 5. The contributions of the self-energy sub-diagram to BBR shift FIG. 6. The self-energy sub-diagram contains inﬁnite diagrams, which have an arbitrary number of Coulomb interactions (dashed line). The thin line in the RHS is the electron propagator in the free-ﬁeld. If the extra electron is on shell, (a) is canceled with the mass counterterm. In the high-energy region, each additional Coulomb photon produces an extra factor Zα, so the ellipsis could be neglect. In the low-energy region, all the diagrams in the ellipsis must be included. by using Eq.(20) and the electric-dipole approximation, (cid:40) (cid:90) 2α (cid:41) (cid:104) | pi 1 α m(Zα)2 ∇ 1 pi ∆EH = n (ω)ωdω ϕ − − (V + ln 2eA0) − − 5a 3π B m E H ω SE 3πm2 2K E H ω m → − | (cid:105) + (ω ω) ϕ . (22) (cid:29) According to the approximation E kT , this correction is proportional to T 2. ab The contribution of Fig.5(a) in the low-energy region is 13 ##LTFigure## ##LTFigure## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",11.913165326499893,256,False,False,0.27016520894071916,0.38333333333333336,0.8976377952755905,0.6333333333333333,0.7426710097719869,180,127,
+nontext,White_Burnt__1p0pct__101.tar_1804.04718.gz_Curved_surf_Inv_Prob_bibl_9_ori,/kaggle/working/oprb_test/nontext/img/White_Burnt__1p0pct__101.tar_1804.04718.gz_Curved_surf_Inv_Prob_bibl_9_ori.jpg,/kaggle/working/oprb_test/nontext/gt/White_Burnt__1p0pct__101.tar_1804.04718.gz_Curved_surf_Inv_Prob_bibl_9_ori.txt,116304,White_Burnt,1p0pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"The squared module of the initial field amplitude (left panels) and its real part (right panels) for the three model fields described by equations (26) – upper panels, (27) – middle panels and (28) – lower panels. The parameters are the same as in figures 1-2. Green dash lines are the results of solution of equation (23) and blue solid lines are the instructions using equation (22).
+
+A parabolic beam and a step like initial amplitude u0(z).
+
+A Gaussian beam, which is an exact solution of the parabolic equation (1), is best suited for testing the existence and stability of inverse problem solutions without a need to numerically solve the direct problem. The","Figure 3: The squared module of the initial ﬁeld amplitude (left panels) and its real part (right panels) for the three model ﬁelds described by equations (26) – upper panels, (27) – middle panels and (28) – lower panels. The parameters are the same as in ﬁgures 1–2. Green dash lines are the results of solution of equation (23) and blue solid lines are the reconstructions using equation (22). a parabolic beam and a step like initial amplitude u (z). 0 A Gaussian beam, which is an exact solution of the parabolic equation (1), is best suited for testing the existence and stability of inverse prob- lem solutions without a need to numerically solve the direct problem. The 10 ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure##",11.913165326499893,148,False,False,0.13289473684210526,0.128,0.9646017699115044,0.872,0.9159663865546219,125,113,
+nontext,Through_Dust__2p0pct__107.tar_1705.07025.gz_main_13_ori,/kaggle/working/oprb_test/nontext/img/Through_Dust__2p0pct__107.tar_1705.07025.gz_main_13_ori.jpg,/kaggle/working/oprb_test/nontext/gt/Through_Dust__2p0pct__107.tar_1705.07025.gz_main_13_ori.txt,115959,Through_Dust,2p0pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"Cardiac dysrhythmias
+Model
+Baseline – Bag of Words (15000)
+GRU, max pool, random init (8000)
+Gluve 500 + MCEM, min, mean, max pool (2100)
+Gluve 500, min, mean, max pool (1500)
+LDA, max and mean pool (3000)
+(a)
+Mortality
+Model
+Baseline – Bag of Words (15000)
+GRU, max pool, random init (8000)
+Gluve 500 + MCEM, min, mean, max pool (2100)
+Gluve 500, min, mean, max pool (1500)
+LDA, max and mean pool (3000)
+(b)
+Figure 2: Target task performance as a function of training set size. (a) Cardiac dysrhythmia diagnosis. (b) Mortality. The dimensionality of each representation is in parentheses.
+14","Cardiac dysrhythmias 0.8 l l l l l l ll l l ll l l l l l l l 0.7 l l l l Model l ll l l Baseline − Bag of Words (15000) l GRU, max pool, random init (600) l l GloVe 500 + MCEMJ; min, mean, max pool (2100) l GloVe 500; min, mean, max pool (1500) l l LDA; max and mean pool (600) 0.6 l 0.5 125 250 500 1000 2000 4000 N (a) Mortality 1.0 ll 0.9 l ll l l l Model l l Baseline − Bag of Words (15000) l ll llll ll ll l ll GGRloUV,e m 5a0x0 p+o MolC, rEaMndJo; mm inin,i tm (6e0a0n), max pool (2100) l l l GloVe 500; min, mean, max pool (1500) l l l LDA; max and mean pool (600) l 0.8 ll l l 0.7 125 250 500 1000 2000 4000 N (b) Figure 2: Target task performance as a function of training set size. (a) Cardiac dysrhythmia diagnosis. (b) Mortality. The dimensionality of each representation is in parentheses. 14 CORUA CORUA ##LTFigure## ##LTFigure## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",30.427771421499983,228,False,False,0.849535080304311,0.8205128205128205,0.7647058823529411,0.18181818181818182,0.2937853107344633,429,102,
+text,Through_Dust__2p0pct__107.tar_1507.03193.gz_Icecube_9_ori,/kaggle/working/oprb_test/text/img/Through_Dust__2p0pct__107.tar_1507.03193.gz_Icecube_9_ori.jpg,/kaggle/working/oprb_test/text/gt/Through_Dust__2p0pct__107.tar_1507.03193.gz_Icecube_9_ori.txt,115974,Through_Dust,2p0pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"dΓ = 32 G_F^2 / (8(2π)^5 E_μ) d³k' d³p' d³k δ⁴(p - p' - k' - k)(p · k')(p' · k')
+First we write eq.(3.4) as,
+Γ = 32 G_F^2 / (8(2π)^5 E_μ) ∫ d³k'/E_x p°k³Iαβ(p - k')
+where
+Iαβ(p - k') ≡ ∫ d³k d³p' δ⁴(p - p' - k' - k)kₜpₜ'
+and then to find out Iαβ(p - k'), we use the generic phase space integral formula,
+Iαβ ≡ ∫ d³p / √(m²₂ + p·p) d³q / √(m₁² + q·q) δ⁴(k - p - q)pαqβ = I / (12k⁴(k²k² - (m₁ - m₂)²)]
+[k² - (m₁ + m₂)²]gαβ + 2[k⁴ + k²(m₁² + m₂²) - 2(m₁² - m₂²)²]kₜkₜ'
+where
+I = 2π / k² √[k² - (m₁ - m₂)²][k² - (m₁ + m₂)²]
+Applying this to our scenario by putting m₁² = m₂² = ξₜ³k³, m₂² = m₂ν = -ξₜ′p³ and taking k = p'/2 ~ p/4, we find
+Iαβ(p' - k') = π / 6 [1 + 7 / 64(p - k')²]
+× [(p - k')²²⁺¹ + 7 / 32ξₜ′p³]gαβ + 2 [1 - 7 / 64(p - k')²](p - k')α(p - k')β
+after contracting Iαβ with the expression of the rest of the equation is cut off]
+× [(× [(p - k')²² + 7 / 32ξₜ′p³²]gαβ + 2[(p - 7 / 644(p - k')²)]p · p - p'k' - k' after contracting Iαβ with the muon and electron momenta which respectively are p and k', we get
+p°k³Iαβ(p - k') = π / 6 [1 + 7 / 64(p - k')²]
+× [(p - k')²²⁺¹ + 7 / 32ξₜ′p³](p · k') + 2[p · p - p'k' - k'k']","(cid:48) (cid:48) 32 G2 d3k d3p d3k − (cid:48) − (cid:48) − · (cid:48) · (cid:48) dΓ = F δ4(p p k k)(p k)(p k ) (3.4) 8(2π)5E E E E µ e νµ ν¯e First we write eq.(3.4) as, (cid:90) (cid:48) 32 G2 d3k (cid:48) − (cid:48) Γ = F pαk βI (p k ) (3.5) 8(2π)5E E αβ µ e (cid:90) where (cid:48) − (cid:48) ≡ d3k d3p − (cid:48) − (cid:48) − (cid:48) I (p k ) δ4(p p k k)k p (3.6) αβ E E α β ν¯e νµ − (cid:48) and then to ﬁnd out I (p k ), we use the generic phase space integral formula, (cid:90) αβ (cid:112) (cid:112) ≡ d3p d3q − − I − − Iαβ m2 + p(cid:126) · p(cid:126) m2 + (cid:126)q · (cid:126)q δ4(k p q)pαqβ = 12k4 (k2[k2 (m1 m2)2] 2 1 − − − [k2 (m + m )2]g + 2[k4 + k2(m2 + m2) 2(m2 m2)2]k k ) (3.7) 1 2 αβ 1 2 1 2 α β (cid:112) where 2π − − − I = [k2 (m m )2][k2 (m + m )2]. (3.8) k2 1 2 1 2 (cid:48) − (cid:48) (cid:48) Applying this to our scenario by putting m2 = m2 = ξ k3, m2 = m2 = ξ p 3 and (cid:48) ∼ 1 ν¯e 3 2 νµ 3 taking k = p /2 p/4,(cid:20)we ﬁnd (cid:21) (cid:48) − (cid:48) (cid:18) π 7 ξ p3 (cid:20) (cid:21) (cid:19) I (p k ) = 1 + −3 (cid:48) (3.9) αβ 6 64 (p k )2 (cid:48) − (cid:48) 7 (cid:48) − 7 ξ p3 − (cid:48) − (cid:48) [(p k )2 + ξ p3]g + 2 1 −3 (cid:48) (p k ) (p k ) 32 3 αβ 64 (p k )2 α β after contracting I with the muon and electron momentums which respectively are αβ (cid:48) p and k , we get (cid:20) (cid:21) (cid:48) (cid:48) − (cid:48) (cid:18) π 7 ξ p3 (cid:20) (cid:21) (cid:19) pαk βI (p k ) = 1 + −3 (cid:48) (3.10) αβ 6 64 (p k )2 (cid:48) − (cid:48) 7 (cid:48) · (cid:48) − 7 ξ p3 · − · (cid:48) · (cid:48) − (cid:48) · (cid:48) [(p k )2 + ξ p3](p k ) + 2 1 −3 (cid:48) (p p p k )(p k k k ) 32 3 64 (p k )2 – 9 – ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",30.427771421499983,640,False,False,0.686765457332652,0.8344827586206897,0.4175824175824176,0.2620689655172414,0.3220338983050848,435,273,
+text,White_Whitener__1p0pct__104.tar_1705.05873.gz_PairEvents_AdP_12_ori,/kaggle/working/oprb_test/text/img/White_Whitener__1p0pct__104.tar_1705.05873.gz_PairEvents_AdP_12_ori.jpg,/kaggle/working/oprb_test/text/gt/White_Whitener__1p0pct__104.tar_1705.05873.gz_PairEvents_AdP_12_ori.txt,116406,White_Whitener,1p0pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"arXiv:1506.02643 [physics.pop-ph].
+
+[7] A. Cavaliere, P. Morrison, and L. Sartori, Science 173, 525 (1971).
+
+[8] S. Baune, Physics Education 44, 296 (2009).
+
+[9] N. Clerici, G. C. Spalding, R. Warburton, A. Lyons, C. Aniculaesei, J. M. Richards, J. Leach, R. Henderson, and D. Faccio, Science Advances 2, e1501691 (2016), arXiv:1512.02622 [physics.optics].
+
+[10] R. J. Nemiroff, Pub. Astron. Soc. Australia 32, e001 (2015), arXiv:1412.7581 [astro-ph.IM].
+
+[11] R. J. Nemiroff and Q. Zhong, ArXiv e-prints (2017), arXiv:1703.05811 [astro-ph.IM].
+
+[12] R. D. Blandford, C. F. McKee, and M. J. Rees, Nature (London) 267, 211 (1977).
+
+[13] E. A. Haering Jr., J. W. Smolka, J. E. Murray, K. J. Plotkin, in AIP Conference Proceedings, Vol. 838 (AIP, 2006) pp. 647–650.
+
+[14] J. Ahrens and S. Spors, in Audio Engineering Society Convention 125 (Audio Engineering Society, 2008).
+
+[15] J. W. S. Drayleigh, The theory of sound, Vol. 2 (Macmillan, 1896).
+
+[16] R. Feynman, Supersonic Stereo; https://what-if.xkcd.com/37 (xkcd, 2013).
+
+[17] W. T. Chu and R. E. Kaplan, Acoustical Society of America Journal 59, 1268 (1976).
+
+[18] J. W. Goodman, Statistical Optics by Joseph W. Goodman New York, NY: John Wiley and Sons, 1985 (1985).","arXiv:1506.02643 [physics.pop-ph]. [7] A. Cavaliere, P. Morrison, and L. Sartori, Science 173, 525 (1971). [8] S. Baune, Physics Education 44, 296 (2009). [9] M. Clerici, G. C. Spalding, R. Warburton, A. Lyons, C. Aniculaesei, J. M. Richards, J. Leach, R. Henderson, and D. Faccio, Science Advances 2, e1501691 (2016), arXiv:1512.02622 [physics.optics]. [10] R. J. Nemiroﬀ, Pub. Astron. Soc. Australia 32, e001 (2015), arXiv:1412.7581 [astro-ph.IM]. [11] R. J. Nemiroﬀ and Q. Zhong, ArXiv e-prints (2017), arXiv:1703.05811 [astro-ph.IM]. [12] R. D. Blandford, C. F. McKee, and M. J. Rees, Nature (London) 267, 211 (1977). [13] E. A. Haering Jr, J. W. Smolka, J. E. Murray, and K. J. Plotkin, in AIP Conference Pro- ceedings, Vol. 838 (AIP, 2006) pp. 647–650. [14] J. Ahrens and S. Spors, in Audio Engineering Society Convention 125 (Audio Engineering Society, 2008). [15] J. W. S. B. Rayleigh, The theory of sound, Vol. 2 (Macmillan, 1896). [16] R. Monroe, Supersonic Stereo; https://what-if.xkcd.com/37 (xkcd, 2013). [17] W. T. Chu and R. E. Kaplan, Acoustical Society of America Journal 59, 1268 (1976). [18] J. W. Goodman, Statistical Optics by Joseph W. Goddman New York, NY: John Wiley and Sons, 1985 (1985). 13",26.12284425749999,566,False,False,0.017241379310344827,0.052083333333333336,0.9680851063829787,0.9479166666666666,0.9578947368421052,192,188,
+text,Sim__11.tar_1801.04612.gz_InvPeriodMP_5_ori,/kaggle/working/oprb_test/text/img/Sim__11.tar_1801.04612.gz_InvPeriodMP_5_ori.jpg,/kaggle/working/oprb_test/text/gt/Sim__11.tar_1801.04612.gz_InvPeriodMP_5_ori.txt,116628,Sim,N/A,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"(λ - λ*) (∫a+a+ℓ|f′(s)|2ds + 1/4 ∫a+a+ℓ|f(s)|2ds + ∫a+a+ℓ|λf|2dv) = 0.
+
+Now we see that if λ was non-real, then this would yield a contradiction.
+
+In order to compute the derivative of the Floquet discriminant Δ, we first introduce the solutions cℓ(z, ·), sℓ(z, ·) of the differential equation [2.2] given by
+
+cℓ(z, x) = s′(z, a + ℓ)c(z, x) - c′(z, a + ℓ)s(z, x),
+sℓ(z, x) = s(z, a + ℓ)c(z, x) + v(z, a + ℓ)s(z, x),
+
+for every x ∈ ℝ and z ∈ ℂ, so that they satisfy the initial conditions
+
+cℓ(z, a + ℓ) = sℓ′(z, a + ℓ) = 1,
+c′ℓ(z, a + ℓ) = sℓ(z, a + ℓ) = 0,
+
+at the point a + ℓ. Upon choosing f = c(z, ·) and the function h to be constant and equal to one, we differentiate [2.5] with respect to z to obtain
+
+1/4 ∫x+y̅c(z, s)ds = c′(z, ·)|y̅ + z ∫x+y̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅�","6 J. ECKHARDT AND A. KOSTENKO (cid:32) (cid:33) (cid:90) (cid:90) (cid:90) − ∗ a+(cid:96) | (cid:48) | 1 a+(cid:96) | | a+(cid:96) | | (λ λ ) f (s) 2ds + f(s) 2ds + λf 2dυ = 0. (2.10) 4 a a a Now we see that if λ was non-real, then this would yield a contradiction. In order to compute the derivative of the Floquet discriminant ∆, we ﬁrst intro- · · duce the solutions c (z, ), s (z, ) of the diﬀerential equation (2.2) given by (cid:96) (cid:96) (cid:48) − (cid:48) c (z, x) = s (z, a + (cid:96))c(z, x) c (z, a + (cid:96))s(z, x), (cid:96) − (2.11) s (z, x) = s(z, a + (cid:96))c(z, x) + c(z, a + (cid:96))s(z, x), (cid:96) ∈ R ∈ C for every x and z , so that they satisfy the initial conditions (cid:48) (cid:48) c (z, a + (cid:96)) = s (z, a + (cid:96)) = 1, c (z, a + (cid:96)) = s (z, a + (cid:96)) = 0, (cid:96) (cid:96) (cid:96) (cid:96) · at the po(cid:90)int a + (cid:96). Upon choosing f(cid:90) = c(z, ) and the fu(cid:90)nction h to be constant and equal to one, we diﬀerentiate (2.5) with respect to z to obtain1 1 y (cid:48) · | y y(cid:90) c˙(z, s)ds = c˙ (z, ) y + z c˙(z, s)dω(s) + z2 c˙(z, s)dυ(s) 4 x x x x y + c(z, s)dρ (s) z x ∈ R for every x, y , where ρ is short for the Borel measure ω + 2zυ. By employing z the integration by parts formula (1.9), this gives the identity (cid:90) · (cid:48) · − (cid:48) · · | a+(cid:96) c˙(z, a + (cid:96)) = c˙(z, )s (z, ) c˙ (z, )s (z, ) (cid:96) (cid:96) a a+(cid:96) ∈ C = c(z, x)s (z, x)dρ (x), z . (cid:96) z (cid:90)a Furthermore, in much the same manner we also obtain − (cid:48) a+(cid:96) ∈ C s˙ (z, a + (cid:96)) = c (z, x)s(z, x)dρ (x), z . (cid:96) z a After plugging in (2.1(cid:90)1), these two equations add up to(cid:90) (cid:48) c (z, a + (cid:96)) a+(cid:96) (cid:90)− s(z, a + (cid:96)) a+(cid:96) ∆˙ (z) = s(z, x)2dρ (x) c(z, x)2dρ (x) 2 z 2 z a − (cid:48) a (2.12) c(z, a + (cid:96)) s (z, a + (cid:96)) a+(cid:96) ∈ C + c(z, x)s(z, x)dρ (x), z . 2 z a Moreover, as long as s(z, a + (cid:96)) is(cid:90)non-zero, we get −s(z, a + (cid:96)) a+(cid:96) ∆˙ (z) = ψ−(z, x)ψ (z, x)dρ (x), (2.13) 2 + z a 1The diﬀerentiation with respect to the spectral parameter is always done last. ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",26.12284425749999,392,False,True,0.7131438721136767,0.7670940170940171,0.7358490566037735,0.25,0.37320574162679426,468,159,
+text,White_Whitener__1p0pct__104.tar_1507.01400.gz_2ndArticle_9_ori,/kaggle/working/oprb_test/text/img/White_Whitener__1p0pct__104.tar_1507.01400.gz_2ndArticle_9_ori.jpg,/kaggle/working/oprb_test/text/gt/White_Whitener__1p0pct__104.tar_1507.01400.gz_2ndArticle_9_ori.txt,116792,White_Whitener,1p0pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"the end of Step 1 and in the previous calculation. For φ ∈ C(Ω+,Rd), we have
+
+∫Ω+×2d−1φ(x)⋅vmQ^dx,dv
+
+=∫01(∫Ω+∑Nk=1φ(Xi^t(x))⋅vk(Xi^t(x))P^t_k(Xi^t(x)g^t(t,Xi^t(x))f±^t(x)dx)
+
+=∫01(∫Ω+φ(Xi^t(x))⋅σ^+(Xi^t(x))g^t(t,Xi^t(x))f±^t(x)dx)dt
+
+=∫01(∫Ω+φ(x)⋅σ^+(x)dx)dt
+
+=∫Ω+φdx.
+
+Moreover, more precisely, we have mQ^δ(dx,dv)=δu1(ζ)P^t_k(x)dx. Then we conclude as in [5]. First for any Lipschitz curve φ, let us denote by ̃φ its constant speed reparameterization, that is, for t ∈ [0,1], ̃φ(t)=φ(s−1(t)), where
+
+s(t)=1l(φ)∫0l|̃φ(u)|du with l(φ)=∫01|̃φ(u)|du.
+
+For (φ,ρ) ∈ L, let ̃ρ be the reparameterization of ρ i.e.
+
+̃pk(t):=l(σ)|̃σ(s−1(t))|pk(s−1(t)), ∀t ∈ [0,1], k = 1, … , N.
+
+Let us denote by ̃Q the push forward of Q through the map (φ,ρ)→(̃φ,̃ρ). We have m̃Q^=mQ^ and d̃Q^=σQ^. Then arguing as in [5], the Lq bound on m̃Q^ yields the tightness of the family of Borel measures ̃Q^ on C([0,1],Rd)×L1((0,1)]N. So Q^∗−weakly converges to some measure Q (up to a subsequence). Let us remark that “has its total mass equal to that of f+, that is, 1+ε(Ω+)”. Thus one can show that Q(L)=1 (due to the fact that Q(L)=lim→∞+Q(L)=1). Moreover, we have Q ∈ Q(f−,f+). Recalling the fact that P^k=mQ^k(⋅,vk(⋅)) strongly converges in Lq to ̃pk(∀v ∈ P+) and due to the same semicontinuity argument as in [8],[14], we have mQ^k(⋅,vk(⋅)) ≤ ̃pk in the sense of measures. Then mQ^k(⋅,vk(⋅)) ∈ Lq so that Q ∈ Q(f−,f+).
+
+It follows from the monotonicity of G(x,v,⋅) that :
+
+∫Ω+×2d−1G(x,v,mQ^)(x,v)θ(dx,dv) ≤ ∫Ω×[0,t−]G(x,v,̃g(x,v))θ(dx,dv)
+
+≤ inf{12}+δ.
+
+Letting δ → 0+, we have the desired result.","∈ R t(cid:90)he end of Step 1 and in the previous calculation. For ϕ C(Ω , d), we ε have ϕ(x) · v(cid:90)mQ(cid:32)ε((cid:90)dx, d(cid:88)v) (cid:33) ×S − Ωε d 1 = (cid:90) 1 (cid:18)(cid:90) N ϕ(Xε(x)) · v (Xε(x)) Pkε(Xtε(cid:19)(x)) f−ε (x)dx dt t k t gε(t, Xε(x)) 0 Ωε k=1 t (cid:90) 1 (cid:18)(cid:90) · σε(cid:19)(Xε(x)) = ϕ(Xε(x)) t f−ε (x)dx dt t gε(t, Xε(x)) 0 Ωε t (cid:90) 1 · = ϕ(x) σε(x)dx dt 0 Ωε = ϕ dσε. Ωε Moreover, more precisely, we have mQε(dx, dv) = δ Pε(x)dx. Then k vk(x) k we conclude as in [6]. First for any Lipschitz curve ϕ, let us denote by ϕ˜ its (cid:90) ∈(cid:90) − constant speed reparameterization, that is, for t [0, 1], ϕ˜(t) = ϕ(s 1(t)), where 1 t | | 1 | | s(t) = ϕ˙(u) du with l(ϕ) = ϕ˙(u) du. l(ϕ) ∈ L 0 0 For (ϕ, ρ) , let ρ˜ be the reparameterization of ρ i.e. l(σ) − ∀ ∈ ρ˜k(t) := |σ˙ (s−1(t))|ρk(s 1(t)), t [0, 1], k = 1, . . . , N. (cid:55)→ Let us denote by Q˜ the push forward of Q through the map (ϕ, ρ) (ϕ˜, ρ˜). We have mQ˜ = mQ and σQ˜ = σQ. Then arguing as in [15], the Lq k k bound on mQε yields the tightness of the family of Borel measures Q˜ε on R × C([0, 1], d) L1([0, 1])N. So Qε (cid:63)-weakly converges to some measure Q (up to a subsequence). Let us remark that Q˜ε has its total mass equal to | | L that of fε , that is, 1+ε Ω . Thus one can show that Q( ) = 1) (due to the + L ε L ∈ Q fact that Q( ) = lim → Q( ) = 1). Moreover, we have Q (f−, f ) ε 0+ ε + thanks to the (cid:63)-weak convergence of Q˜ε to Q. Recalling the fact that · · ∈ P Pε = mQε( , v ( )) strongly converges in Lq to (cid:37) ((cid:37) σ) and due to k k k · · ≤ the same semicontinuity argument as in [8, 15], we have mQ( , v ( )) (cid:37) · · ∈ ∈ Qk k in(cid:90)the sense of measures. Then mQ( , vk(cid:90)( ))· Lq so that Q q(f−, f+). It follows from the monotonicity of G(x, v, ) that : ≤ G(x, v, mQ(x, v)) θ(dx, dv) G(x, v, (cid:37)(x, v)) θ(dx, dv) ×S − ×S − Ω d 1 Ω d 1 ≤ inf (12) + δ. → Letting δ 0+, we have the desired result. In fact, we showed in the previous proof a stronger result. We proved the following equivalence ⇐⇒ Q solves (10) σQ solves (11) 10 ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",30.999944374500046,742,False,False,0.43940081706763506,0.6495901639344263,0.7931034482758621,0.3770491803278688,0.5111111111111111,488,232,
+text,Through_Dust__1p0pct__106.tar_1705.06815.gz_mGr_14_ori,/kaggle/working/oprb_test/text/img/Through_Dust__1p0pct__106.tar_1705.06815.gz_mGr_14_ori.jpg,/kaggle/working/oprb_test/text/gt/Through_Dust__1p0pct__106.tar_1705.06815.gz_mGr_14_ori.txt,116840,Through_Dust,1p0pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"and
+
+$I(cx^r + e', u, v) = c(v^r - u^r)\log(e/(cr)).$
+
+First, we show that if the optimal trajectory intersects the diagonal at some $x = \delta'$ it coincides with it thereafter for all $x \in [\delta', \delta]$.
+
+Claim 3.6. For all $\delta' \in [\varepsilon_r, \delta)$ and $c_2 \geq 1/(r(\delta')^{r-1})$, we have that
+
+$I(c_2(x^r - (\delta')^r) + \delta', \delta', \delta) < I(x, \delta', \delta).$
+
+Proof. Let $g(x) = c_2(x^r - (\delta')^r) + \delta'$. By (3.14), it follows that $I(g, \delta', \delta)$ is decreasing in $c_2$ for $c_2 \geq 1/r$, and hence for all relevant $c_2$, since we have that $\delta' \leq \delta \leq 1$. Therefore it suffices to assume that $c_2$ is the minimal relevant value $c_2 = 1/(r(\delta')^{r-1})$. In this case, by (3.13) and (3.14), we have that $I(g, \delta', \delta) - I(x, \delta', \delta)$ is equal to
+
+$\frac{\delta^r - (\delta')^r}{r(\delta')^{r-1}}\log(e(\delta')^{r-1}) + (r-2)(\delta - \delta') - (r-1)\log(\delta^{\delta}/(\delta')^{\delta'}).$
+
+Differentiating this expression with respect to $\delta'$ we obtain
+
+$-1 - \frac{r-1}{r}((r-1)(\delta/\delta')^r + 1)\log(\delta') - (r-2) + (r-1)(\log(\delta') + 1),$
+
+which simplifies as
+
+$\frac{(r-1)^2}{r}\log(\delta')(1 - (\delta/\delta')^r) \geq 0$
+
+for all $\delta' \leq \delta \leq 1$. Since $I(g, \delta', \delta) - I(x, \delta', \delta) \to 0$ as $\delta' \uparrow \delta$, the claim follows.
+
+Next, we show that the optimal trajectory intersects the diagonal at some point $\varepsilon' \leq \delta \wedge \varepsilon$.
+
+Claim 3.7. Suppose that $c_1 > \min\{(\delta - \varepsilon_r)/\delta', 1/(r\varepsilon^{r-1})\}$. Then
+
+$I(c_1x^r + \varepsilon_r, 0, \delta) < I(f_s, 0, \delta).$","and 0 − I(cxr + c , u, v) = c(vr ur) log(e/(cr)). (3.14) First, we show that if the optimal trajectory intersects the diagonal at some = 0 it coincides with it thereafter for all ∈ [ 0 ]. x δ x δ , δ Claim 3.6. For all δ0 ∈ [ε , δ) and c2 ≥ 1/(r(δ0)r−1), we have that r − 0 0 0 0 I(c2(xr (δ )r) + δ , δ , δ) < I(x, δ , δ). (3.15) Proof. Let g(x) = c2(xr − (δ0)r) + δ0. By (3.14), it follows that I(g, δ0, δ) is ≥ decreasing in for 1 , and hence for all relevant , since we have that c2 c2 /r c2 0 ≤ ≤ 1. Therefore it suﬃces to assume that is the minimal relevant δ δ c2 value c2 = 1/(r(δ0)r−1). In this case, by (3.13) and (3.14), we have that ( 0 ) − ( 0 ) is equal to I g, δ , δ I x, δ , δ δr(−0)(δ−0)1r log(e(δ0)r−1) + (r − 2)(δ − δ0) − (r − 1) log(δδ/(δ0)δ0). r δ r Diﬀerentiating this expression with respect to 0 we obtain δ − 1 −1 − r ((r − 1)(δ/δ0)r + 1) log(δ0) − (r − 2) + (r − 1)(log(δ0) + 1), r which simpliﬁes as − ( 1)2 r log(δ0)(1 − (δ/δ0)r) ≥ 0 r for all 0 ≤ ≤ 1. Since ( 0 ) − ( 0 ) → 0 as 0 ↑ , the claim δ δ I g, δ , δ I x, δ , δ δ δ follows. (cid:4) Next, we show that the optimal trajectory intersects the diagonal at some point 0 ≤ ∧ . ε δ ε Claim 3.7. Suppose that c1 > min{(δ − ε )/δr, 1/(rεr−1)}. Then r I(c1xr + ε , 0, δ) < I(f∗, 0, δ). (3.16) r 15 ##LTLine## ##LTLine## ##LTLine##",30.999944374500046,661,False,False,0.5987795575896262,0.6125,0.5443037974683544,0.403125,0.4631956912028726,320,237,
+text,White_Whitener__2p0pct__105.tar_1507.01868.gz_revision1_22_ori,/kaggle/working/oprb_test/text/img/White_Whitener__2p0pct__105.tar_1507.01868.gz_revision1_22_ori.jpg,/kaggle/working/oprb_test/text/gt/White_Whitener__2p0pct__105.tar_1507.01868.gz_revision1_22_ori.txt,117016,White_Whitener,2p0pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"and γj's are positive numbers.
+
+Since we can construct a diagram from Ω to Vγ in Example 7.1, the kernel function KVγ can be obtained directly by repeatedly applying Theorem 2:
+
+Theorem 5. For (z, z′, w; ζ, ζ′, η) ∈ Vγ × Vγ,
+
+KVγ(z, z′, w; ζ̅, ζ̅′, η) = DVγKVγ(l(z, w, η), z′; ζ̅, ζ̅′)
+
+where
+
+l(z, w, η) = (z1eγ1((w, η)−∥η∥2), . . . , zn eγn((w, η)−∥w∥2))
+
+and DVγ is the k-th order differential operator defined by
+
+DVγ = e(γ−1)(∥w, η∥−∥η∥2)πk(∑nj=1γj(I + zj∂/∂zj))k.
+
+The trick used in Example 7.1 does not work for Uα. Nevertheless, we have the following result:
+
+Theorem 6. For (z, z′, w; ζ, ζ′, η) ∈ Uα × Uα,
+
+KUα(z, z′, w; ζ̅, ζ̅′, η) = DUαKVUη(h(ζ̅, ζ̅′))
+
+where
+
+h(z, w, η) = (z1(1 − ∥η∥2)α1, . . . , zn(1 − ∥η∥2)αn)
+
+and DUα is the k-th order differential operator defined by
+
+DUα = πk(1 − ∥η∥2)α−1(1 − ∥η∥2)k+1+α+1k∏j=1(jI + ∑nj=1αj(I + zj∂/∂zj)).
+
+Proof. Let K1(z, z′, w; ζ, ζ′, η) denote the right-hand side of (52). By the same argument in the proof of Theorem 1, K1(z, z′, w; ζ, ζ′, η) is defined on Uα × Uα and has the expansion:
+
+∑a,b,cca,b,c(z̅ζ̅)αφa,b(z′)¯φa,b(ζ̅′)(w¯η)c.
+
+For arbitrary zaφa,b(z′)wε ∈ A2(Uα),
+
+∫UαK1(z, z′, w; ζ̅, ζ̅′, η)ζαφa,b(ζ′)ηκdV
+
+= ∫Bkηκ∫UηDUVη(h(z, w, η), z′; ζ̅, ζ̅′)ζαφa,b(ζ′)dV(ζ, ζ′)dV(η).
+
+Using the reproducing property of KVη on Uηα we have
+
+∫UηDUVη(h(z, w, η), z′; ζ̅, ζ̅′)ζαφa,b(ζ′)dV(ζ, ζ′)
+
+= (∏k(j + α · (a + 1)))π(1 − ∥η∥2)α−1h(z, w, η)aφa,b(z′).","THE BERGMAN KERNEL ON SOME HARTOGS DOMAINS 23 and γ ’s are positive numbers. j Since we can construct a diagram from Ω to V γ in Example 7.1, the kernel function K can be obtained directly by repeatly applying Theorem 2: V γ (cid:48) (cid:48) ∈ × Theorem 5. For (z, z , w; ζ, ζ , η) V γ V γ, KV γ(z, z(cid:48), w(cid:16); ζ¯, ζ¯(cid:48), η¯) = DV γKVηγ(l(z, w, η), z(cid:48); ζ¯, ζ¯(cid:48))(cid:17) (51) where (cid:104) (cid:105)−(cid:107) (cid:107) (cid:104) (cid:105)−(cid:107) (cid:107) l(z, w, η) = z eγ1( w,η η 2), . . . , z eγn( wη η 2) 1 (cid:16) (cid:88) n (cid:17) and D is the k-th order diﬀerential operator deﬁned by V γ · (cid:104) (cid:105)−(cid:107) (cid:107) e(γ 1)( w,η η 2) n ∂ k D = γ (I + z ) . V γ πk j j ∂z j j=1 The trick used in Example 7.1 does not work for Uα. Nevertheless, we have the following result: (cid:48) (cid:48) ∈ × Theorem 6. For (z, z , w; ζ, ζ , η) Uα Uα, K (z, z(cid:48), w; ζ¯, ζ¯(cid:48), η¯) = D K (h(z, w, η), z(cid:48); ζ¯, ζ¯(cid:48)) (52) Uα Uα Uα (cid:16) η (cid:17) where − (cid:107) (cid:107) − (cid:107) (cid:107) 1 η 2 1 η 2 h(z, w, η) = z ( − (cid:104) (cid:105))α1, . . . , z ( − (cid:104) (cid:105))αn 1 1 w, η n 1 w, η (cid:89) (cid:16) (cid:88) (cid:17) and D is the k-th order diﬀerential operator deﬁned by Uα − (cid:107) (cid:107) · (1 η 2)α 1 k n ∂ DUα = πk(1 − (cid:104)w, η(cid:105))k+1+α·1 jI + αl(I + zl ∂z ) . l j=1 l=1 (cid:48) (cid:48) Proof. Let K (z, z , w; ζ¯, ζ¯ , η¯) denote the right-hand side of (52). By the same 1 (cid:48) (cid:48) × argument in the proof o(cid:88)f Theorem 1, K (z, z , w; ζ¯, ζ¯ , η¯) is deﬁned on Uα Uα and 1 has the expansion: c (zζ¯)aφ (z(cid:48))φ (ζ(cid:48))(wη¯)c. a,b,c a,b a,b a,b,c (cid:90) (cid:48) ∈ For arbitrary zaφ (z )wc A2(Uα), a,b (cid:90) (cid:90) K (z, z(cid:48), w; ζ¯, ζ¯(cid:48),(cid:0)η¯)ζaφ (ζ(cid:48))ηcdV(cid:1) 1 a,b Uα = ηc D K h(z, w, η), z(cid:48); ζ¯; ζ¯(cid:48) ζaφ (ζ(cid:48))dV (ζ, ζ(cid:48))dV (η). (53) B Uα Uηα a,b k Uα η (cid:90) Using the reproducing property of K on Uα, we have Uηα η (cid:16) (cid:89)D(cid:0)UαKUα(h(z, w(cid:1),(cid:17)η), z(cid:48); ζ¯; ζ¯(cid:48))ζaφa,b(ζ(cid:48))dV (ζ, ζ(cid:48)) η Uα η − (cid:107) (cid:107) · k · (1 η 2)α 1 (cid:48) = j + α (a + 1) π(1 − (cid:104)w, η(cid:105))2+α·1 h(z, w, η)aφa,b(z ). (54) j=1 ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",33.28037234649992,773,False,False,0.5401002506265664,0.6715481171548117,0.6798418972332015,0.3598326359832636,0.47058823529411764,478,253,
+text,Through_Stamp__111.tar_1409.0573.gz_NFL_0901_maintext_arxiv_2_12_ori,/kaggle/working/oprb_test/text/img/Through_Stamp__111.tar_1409.0573.gz_NFL_0901_maintext_arxiv_2_12_ori.jpg,/kaggle/working/oprb_test/text/gt/Through_Stamp__111.tar_1409.0573.gz_NFL_0901_maintext_arxiv_2_12_ori.txt,117030,Through_Stamp,N/A,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"Supplementary Note 1
+
+Feynman Diagrams and RG. In this section, we provide more information on the evaluations of the Feynman diagrams in Fig. 2 of the main text. The notation for the integrals used in the main text and below is
+
+\[
+\int_{x,\tau} = \int d^3 x \int d\tau \quad , \quad \int_{k,\omega} = \int \frac{d^3 k}{(2\pi)^3} \int \frac{d\omega}{2\pi}.
+\]
+
+The disorder Hamiltonian is written as
+
+\[
+H_{imp} = \int_x r_\kappa \eta(x) \Psi^\dagger M^\kappa \Psi(x).
+\]
+
+The matrices \(M^\kappa\) correspond to different disorder types: \(M^{0} = I\) for chemical potential disorder and \(M^{1}\) with \(\{\mathcal{H}_0, M^1\} = 0\) for mass gap disorder. Vector potential disorder is considered in the next section. We do not consider electrically charged disorders, so their coupling to the electric field is absent in the Hamiltonian. Higher-order contributions are suppressed by the density fluctuation due to the charge conservation, so it does not contribute to beta functions.
+
+As usual, the non-interacting Green's function is defined as
+
+\[
+G_f(k,ik_n) = \frac{1}{-ik_n + \mathcal{H}_0(k)} \equiv \sum_{\alpha=\pm} \frac{\mathrm{P}_{\alpha}(k)}{-ik_n + \alpha v_F |k|}
+\]
+\[
+\mathrm{P}_{\alpha}(k) = |k, \alpha> < k, \alpha|, \quad \mathcal{H}_0(k)|k, \alpha>= \alpha v_F |k||k, \alpha>.
+\]
+
+Note that \(\mathrm{P}_{\alpha}(k)\) is a projection operator. This operator is not normalized, so the normalized Green's function has the form,
+
+\[
+G_f^R(k, ik_n) = \sum_{\alpha=\pm} \frac{\mathcal{A} \mathrm{P}_{\alpha}(k)}{(-ik_n + \alpha v_F |k|^z)^{1-\eta_f}} \mathcal{G}(\frac{ik_n}{k^z}).
+\]
+
+A dimensionless scaling function \(\mathcal{G}(x)\) and non-universal constant \(\mathcal{A}\) are introduced, and the anomalous dimensions (\(z\) and \(\eta_f\)) are obtained below.","Supplementary Note 1 Feynman Diagrams and RG. In this section, we provide more information on the evaluations of the Feynman diagrams in Fig. 2 of the main-text. The notation for the integrals used in the main text and below is (cid:90) (cid:90) (cid:90) (cid:90) (cid:90) (cid:90) d3k dω = d3x dτ , = . (2π)3 2π x,τ k,ω The disorder Hamiltonian is written as (cid:90) † H = r η(x)Ψ MκΨ(x). (7) imp κ x The matrices Mκ correspond to diﬀerent disorder types: M0 = I for chemical potential disorder {H } and M1 with , M1 = 0 for mass gap disorder. Vector potential disorder is considered in the 0 next section. We do not consider electrically charged disorders, so their coupling to the electric ﬁeld is absent in the Hamiltonian. Higher order contribution is suppressed by the density ﬂuctuation due to the charge conservation, so it does not contribute to beta functions. As usual, the non-interacting Green’s function is deﬁned as (cid:88) 1 ≡ P (k) G (k, ik ) = − H − α | | f n ikn + 0(k) ± ikn + αvF k α= | | H | | || P (k) = k, α >< k, α , (k) k, α >= αv k k, α. > α 0 F Note that P (k) is a projection operator. This operator is not normalized, so the normalized α Green’s function has the form, (cid:88) A P (k) G ik GR(k, ik ) = − α | | − ( n ). (8) f n ± ( ikn + αvF k z)1 ηf kz α= G A A dimensionless scaling function (x) and non-universal constant are introduced, and the anomalous dimensions (z and η ) are obtained below. f 13 ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",33.28037234649992,576,False,False,0.45291777188328913,0.4750830564784053,0.6762295081967213,0.5481727574750831,0.6055045871559632,301,244,
