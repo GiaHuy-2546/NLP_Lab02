@@ -14608,3 +14608,695 @@ limsupn→∞ supt∈[0,1] |ζn(1n,t) − ζ(t)| = 0
 for almost every x in the sense of Lebesgue. In particular, (μ̂t)t∈[0,1] is the unique physical family of measures for the quasistatic dynamical system in question.
 
 Proof. Let f be Lipschitz continuous and μ = m. Lemma 3.1 shows that the conditions of Theorem 2.2 are satisfied. Hence, (11) holds true for Lipschitz continuous functions. We extend it to all continuous functions. To that end, we argue by approximation. We write ζn(f; x, t) for ζn(x, t) when it is necessary to emphasize which function f is used in","10 MIKKO STENLUND → M ∈ Next, let be a piecewise Hölder continuous curve with exponent γ : [0, 1] η (0, 1) and a triangular array T { ∈ M ≤ ≤ ≥ } T = T : 0 k n, n 1 n,k such that, for some , C > 0 ≤ − sup d (T (cid:98) (cid:99), γ ) Cn η. ≤ ≤ C1 n, nt t 0 t 1 S − Then (T, γ) is a QDS with state space X = . The rate n η is related to the regularity of the curve in a natural way: it is the optimal rate in the canonical case . γ T = γ − n,k kn 1 ∈ M We remind the reader that, for every , there exists a unique invariant probability T measure which is equivalent to . Below, we will denote µˆ m T µˆ = µˆ . t γt The proof of the following lemma can be found in [3]: (cid:55)→ Lemma 3.1. Let f be Lipschitz continuous and µ = m. The map t µˆ (f) is piecewise (cid:48) ∈ t continuous. For any there exists such that η (0, η) C > 0 | − | ≤ − (cid:48) sup µ(f (cid:98) (cid:99)) µˆ (f) Cn η . ∈ n, nt t t [0,1] ∈ There exist and such that the correlation functions deﬁned in (9) satisfy D > 0 ϑ (0, 1) | | ≤ − c(cid:96),j(k , . . . , k ) Dϑkj+1 kj n 1 (cid:96) ≤ ≤ ≤ ≤ ≤ · · · ≤ for all integers , and . 2 (cid:96) 4 1 j < (cid:96) 0 k k 1 (cid:96) Remark 3.2. The Lipschitz continuity assumption in the lemma can be relaxed, but this is of little interest for our present purposes; see the result below. We are now in position to prove the following ergodic theorem for the quasistatic expanding system: Theorem 3.3. Let f be continuous. Then | − | (11) lim sup ζ (x, t) ζ(t) = 0 n→∞ ∈ n t [0,1] for almost every x in the sense of Lebesgue. In particular, (µˆ ) ∈ is the unique physical t t [0,1] family of measures for the quasistatic dynamical system in question. Proof. Let be Lipschitz continuous and . Lemma 3.1 shows that the conditions f µ = m of Theorem 2.2 are satisﬁed. Hence, (11) holds true for Lipschitz continuous functions. We extend it to all continuous functions. To that end, we argue by approximation. We write for when it is necessary to emphasize which function is used in ζ (f; x, t) ζ (x, t) f n n",60.01641683700018,614,False,False,0.25643564356435644,0.4469026548672566,0.8928571428571429,0.7190265486725663,0.7965686274509803,452,364,
+text,White_Whitener__2p0pct__105.tar_1507.02114.gz_cosmology_dcc_10_ori,/kaggle/working/oprb_test/text/img/White_Whitener__2p0pct__105.tar_1507.02114.gz_cosmology_dcc_10_ori.jpg,/kaggle/working/oprb_test/text/gt/White_Whitener__2p0pct__105.tar_1507.02114.gz_cosmology_dcc_10_ori.txt,155475,White_Whitener,2p0pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"and
+
+1 - 3Ωα,0 ≤ j0 ≤ 1, for α² > 0
+
+and
+
+1 ≤ j̅ ≤ 1 - 3Ωα,0, for α² < 0.
+
+Sahni et al. [19-21] proposed in the context of testing and comparison of alternatives for the ΛCDM model Om(z) diagnostic test
+
+Om(z) = (h²(x) - 1) / (x³ - 1),
+
+for any deviation from zero would discard the ΛCDM model for the description of the cosmic evolution of the current Universe for low z. But Om(z) diagnostic test is not constant for high z because ΛCDM model should respect radiation for high z. Note that if the radiation density is included then the behavior of Om(z) will be different for the case of matter and cosmological constant. For high redshift the contribution from radiation density will dominate. In our paper matter and energy density is present at very beginning and effect of radiation density is not included because of complexity of analytical calculations. Therefore our comparison of a jerk and Om(z) is not valid for high redshift. Let us note that in our case Om(x) is not constant and evolves with the cosmological time as
+
+Om(t) = ((1 - 2n) / (3T₀t) + √(ΩΛ₀) * (Iₙ⁻¹ * (3√(ΩΛ₀) / 2) * T₀))² / 2 * (√(T₀ * (Iₙ * (3√(ΩΛ₀) / 2) * T₀)))² / 2 * (√((3√(ΩΛ₀) / 2) * T₀))² / 2 - 1.
+
+The diagram of Om(z) is presented from comparison of figures 5 and 6 one can observe two alternative ways of the detection of the variability of dark energy with respect to time.
+
+3 Dynamics of the generalized ΛCDM model
+
+For a deeper analysis of dynamics it is useful to investigate how exact solutions (trajectories) depend on initial conditions. The natural language for such a discussion is the phase space which a space of all solutions for all admissible initial conditions.
+
+Let us consider now the dynamics of the model under consideration as a dynamical system. In this paper we consider the case of a positive cosmological constant Λbare > 0 and strictly positive energy density of matter ρm > 0. The first step in a formulation of the dynamics in terms of a dynamical system is a choice of the state variables. Assume state variables are as follows","− ≤ ≤ 1 3Ω j 1, for α2 > 0 (2.30) α,0 0 and ≤ ≤ − 1 j 1 3Ω , for α2 < 0. (2.31) 0 α,0 Sahni et al. [19–21] proposed in the context of testing and comparison of alternatives for the ΛCDM model Om(z) diagnostic test − h2(x) 1 Om(z) = − , (2.32) x3 1 where x = 1+z. While this parameter is constant for the ΛCDM model, Om(x) = Ω m,0 for any deviation from zero would discard the ΛCDM model for the description of the cosmic evolution of the current Universe for low z. But Om(z) diagnostic test is not constant for high z because ΛCDM model should respect radiation for high z. Note that if the radiation density is included then the behavior of Om(z) will be diﬀerent for the case of matter and cosmological constant. For high redshift the contribution from radiation density will dominate. In our paper matter and energy density is present at very beginning and eﬀect of radiation density is not included because of complexity of analytical calculations. Therefore our comparison of a jerk and Om(z) is not valid for high redshift. Let us note that in our case Om(x) is not constant and evolves with the cosmological time as   (cid:18) (cid:19) (cid:112)   √ (cid:18) (cid:19) 2 (cid:32)(cid:20) (cid:18) (cid:18) 1−2n + Ω(cid:19)(cid:19)(cid:21)In−(cid:20)1 √3 (cid:18)ΩΛ2,0(cid:18)H0 t − 1(cid:19)(cid:19)(cid:21) (cid:33) √3H0t Λ,0 In 3 ΩΛ2,0H0 t √ Om(t) = √ √ − . (2.33) 2 2 − T I 3 ΩΛ,0H0 T t I 3 ΩΛ,0H0 t 1 0 n 2 0 n 2 The diagram of Om(z) is presented in ﬁgure 6. From comparison of ﬁgures 5 and 6 one can observe two alternative ways of the detection of the variability of dark energy with respect to time. 3 Dynamics of the generalized ΛCDM model For a deeper analysis of dynamics it is useful to investigate how exact solutions (trajec- tories) depend on initial conditions. The natural language for such a discussion is the phase space which a space of all solutions for all admissible initial conditions. Let us consider now the dynamics of the model under consideration as a dynamical system. In this paper we consider the case of a positive cosmological constant Λ > 0 bare and strictly positive energy density of matter ρ > 0. The ﬁrst step in a formulation of the m dynamics in terms of a dynamical system is a choice of the state variables. Assume state variables are as follows – 10 – ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",25.186943498500113,554,False,False,0.2315151515151515,0.2850678733031674,0.8597883597883598,0.7352941176470589,0.7926829268292683,442,378,
+text,Sim__110.tar_1507.04320.gz_qgflows_closing_150713_25_ori,/kaggle/working/oprb_test/text/img/Sim__110.tar_1507.04320.gz_qgflows_closing_150713_25_ori.jpg,/kaggle/working/oprb_test/text/gt/Sim__110.tar_1507.04320.gz_qgflows_closing_150713_25_ori.txt,155483,Sim,N/A,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"Proof of Recurrent Links Lemma. Let p ∈ P be a point whose leaves are linked, and let x ∈ M be a point in the corresponding orbit. The ω-limit set ω(x) is invariant under Φ, so it contains some minimal set. Each minimal set is the closure of an almost-periodic orbit ( [1], Theorem 1.7), which is a fortiori recurrent. Therefore, we have some q ∈ ω(p) that is ω-recurrent.
+
+An ω-sequence for q ∈ ω(p) takes the leaves through q to the extended leaves through q, which are therefore linked.
+□
+
+6. QUESTIONS
+
+Our proof of the Homotopy Closing Lemma holds just as well for pseudo-Anosov flows, even ones that are not quasigeodesic. In fact, it should hold for a larger class of coarsely hyperbolic flows, defined by the existence of a pair of decompositions that are coarsely contracted/expanded.
+
+It's tricky to construct coarsely hyperbolic flows that are neither quasigeodesic nor pseudo-Anosov. For example, start with a pseudo-Anosov flow that is not quasigeodesic and blow up a closed orbit. These examples are quite trivial since the Homotopy Closing Lemma follows easily from the Anosov Lemma for the original flow. It would be interesting to construct a less trivial class of examples.
+
+A flow on a closed 3-manifold M is called product covered if the lifted flow on the universal cover M̅ is conjugate to the vertical flow on R³.
+
+Question. Let Φ be a product-covered flow on a closed hyperbolic 3-manifold M. Is Φ coarsely hyperbolic?
+
+More generally:
+
+Question. Let Φ be a product-covered flow on a closed hyperbolic 3-manifold M. Does Φ have a closed orbit?
+
+This leads us to the following question.
+
+Question. Can the fundamental group of a closed hyperbolic 3-manifold act freely on the plane?
+
+If the answer is no, then each product-covered flow on a closed hyperbolic 3-manifold must have closed orbits.
+
+In [8] we proposed a very different method for proving the Closed Orbits Theorem.
+
+Let Γ be a group. An action of Γ on a circle S¹ is called Möbius-like if each g ∈ Γ is conjugate to a Möbius transformation. It is called hyperbolic Möbius-like if each g ∈ Γ is conjugate to a hyperbolic Möbius transformation. A Möbius-like or hyperbolic Möbius-like action is called Möbius or hyperbolic Möbius, respectively, if it is conjugate to an action by Möbius transformations.","26 STEVEN FRANKEL ∈ Proof of Recurrent Links Lemma. Let p P be a point whose leaves are linked, and ∈ let x M be a point in the corresponding orbit. The ω-limit set ω(x) is invariant under Φ, so it contains some minimal set. Each minimal set is the closure of an almost-periodic orbit ( [1], Theorem 1.7), which is a fortiori recurrent. Therefore, ∈ we have some q ω(p) that is ω-recurrent. ∈ An ω-sequence for q ω(p) takes the leaves through p to the extended leaves (cid:3) through q, which are therefore linked. 6. Questions Our proof of the Homotopy Closing Lemma holds just as well for pseudo-Anosov ﬂows, even ones that are not quasigeodesic. In fact, it should hold for a larger class of coarsely hyperbolic ﬂows, deﬁned by the existence of a pair of decompositions that are coarsely contracted/expanded. It’s easy to construct coarsely hyperbolic ﬂows that are neither quasigeodesic nor pseudo-Anosov. For example, start with a pseudo-Anosov ﬂow that is not quasigeodesic and blow up a closed orbit. These examples are quite trivial since the Homotopy Closing Lemma follows easily from the Anosov Closing Lemma for the original ﬂow. It w(cid:102)ould be interesting to construct a less trivial class of examples. A ﬂow on a closed 3-manifold M is called product covered if the lifted ﬂow on R the universal cover M is conjugate to the vertical ﬂow on 3. Question. Let Φ be a product-covered ﬂow on a closed hyperbolic 3-manifold M. Is Φ coarsely hyperbolic? More generally: Question. Let Φ be a product-covered ﬂow on a closed hyperbolic 3-manifold M. Does Φ have a closed orbit? This leads us to the following question. Question. Can the fundamental group of a closed hyperbolic 3-manifold act freely on the plane? If the answer is no, then each product-covered ﬂow on a closed hyperbolic 3- manifold must have closed orbits. In [8] we proposed a very diﬀerent method for proving the Closed Orbits Theo- rem. Let Γ be a group. An action of Γ on a circle S1 is called M¨obius-like if each ∈ g Γ is conjugate to a M¨obius transformation. It is called hyperbolic M¨obius-like ∈ if each g Γ is conjugate to a hyperbolic M¨obius transformation. A M¨obius-like or hyperbolic M¨obius-like action is called M¨obius or hyperbolic M¨obius, respectively, if it is conjugate to an action by M¨obius transformations.",25.186943498500113,581,False,False,0.04627249357326478,0.11576354679802955,0.9538461538461539,0.916256157635468,0.9346733668341708,406,390,
+text,Through_Dust__1p0pct__107.tar_1408.5484.gz_quadrup_kerr_num_grqc_8_ori,/kaggle/working/oprb_test/text/img/Through_Dust__1p0pct__107.tar_1408.5484.gz_quadrup_kerr_num_grqc_8_ori.jpg,/kaggle/working/oprb_test/text/gt/Through_Dust__1p0pct__107.tar_1408.5484.gz_quadrup_kerr_num_grqc_8_ori.txt,155333,Through_Dust,1p0pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"As a consistency check, the total energy E and angular momentum J given by Eq. (2.10), i.e.,
+
+\begin{equation}
+E = N \gamma_u \left[ m + s (\nu_u \sin \alpha_u a(n)^r + \theta_\phi^\prime(n)^r) \right] - N^\phi J,
+\end{equation}
+
+\begin{equation}
+J = \gamma_u \sqrt{g_{\phi\phi}} \left[ m \nu_u \sin \alpha_u - s (k_{(lu)} + \nu_u \sin \alpha_u \theta_\phi^\prime(n)^r) \right],
+\tag{4.10}
+\end{equation}
+
+remain constant and equal to their initial values. Solving the above relations for $\gamma_u$ and $\nu_u \sin \alpha_u$ leads to
+
+\begin{equation}
+\gamma_u = \frac{(m - s \theta_\phi^\prime(n)^r)(E + N^\phi J) \sqrt{g_{\phi\phi}} - s N u(n)^r J}{\sqrt{g_{\phi\phi}} N \{ m^2 + s^2 [a(n)^r k_{(lu)} - (\theta_\phi^\prime(n)^r)^2] \}},
+\end{equation}
+
+\begin{equation}
+\nu_u \sin \alpha_u = \frac{s k_{(lu)} \sqrt{g_{\phi\phi}} (E + N^\phi J) + N J (m + s \theta_\phi^\prime(n)^r)}{(m - s \theta_\phi^\prime(n)^r)(E + N^\phi J) \sqrt{g_{\phi\phi}} - s N u(n)^r J}.
+\tag{4.11}
+\end{equation}
+
+which allow to express in terms of $E$ and $J$ the frame components with respect to ZAMOs of the generalized 4-momentum $P = mu$ of the particle, as form Eqs. (3.13) and (3.14). In absence of quadrupole (implying constant mass and spin magnitude) this is enough to obtain from the radial component an effective potential associated with radial motion [38, 39, 40] (even if, to be really useful, the latter should refer to U and not to P). In the presence of the quadrupole, instead, both $m$ and $s$ in general vary with $r$, so that a similar study cannot be performed. Nevertheless, a simple inspection of the above energy and angular momentum conservation laws allows one to get some general features of particle's motion. For simplicity, in the Schwarzschild case Eqs. (4.10) reduce to
+
+\begin{equation}
+E = m \gamma_u \left[ N + \frac{s}{m} (r \nu_u \sin \alpha_u) \frac{M}{r^3} \right], \qquad J = m \gamma_u \left[ r \nu_u \sin \alpha_u + N \frac{s}{m} \right],
+\tag{4.12}
+\end{equation}
+
+so that their (constant) ratio turns out to depend on the signed spin length $s/m$ instead of $m$ and $s$ separately
+
+\begin{equation}
+\frac{J}{E} = \frac{r \nu_u \sin \alpha_u + N \frac{s}{m}}{N + \frac{s}{m} (r \nu_u \sin \alpha_u) \frac{M}{r^3}}.
+\tag{4.13}
+\end{equation}
+
+For large value of $r$ we have $N \to 1$ and $r \nu_u \sin \alpha_u \sim r$, whence
+
+\begin{equation}
+\frac{J}{E} \sim r + \frac{s}{m},
+\tag{4.14}
+\end{equation}
+
+implying that $s/m$ has to become increasingly negative in this limit. For $r$ approaching the horizon, instead, $N \to 0$ and
+
+\begin{equation}
+\frac{J}{E} \sim \left[ 1 + \frac{s}{m} \frac{M}{r^3} \right]^{-1},
+\tag{4.15}
+\end{equation}
+
+implying that $s/m$ has to be positive, attaining a constant limiting value.","Quadrupolar bodies in a Kerr spacetime 9 As a consistency check, the total energy E and angular momentum J given by (cid:104) (cid:105) Eq. (2.10), i.e., (cid:104) (cid:105) − E = Nγ m + s(ν sin α a(n)rˆ + θ (n)rˆ) NφJ , √u u u φˆ − J = γ g mν sin α s(k + ν sin α θ (n)rˆ) , (4.10) u φφ u u (lie) u u φˆ remain constant and equal to their initial values. Solving the above relations for γ and ν sin α leads to u u u √ − − γ = (m√ sθφˆ{(n)rˆ)(E + NφJ) gφ−φ sNa(n)rˆ}J , u g N m2 + s2[a(n)rˆk (θ (n)rˆ)2] φφ√ (lie) φˆ ν sin α = sk(l−ie) gφφ(E + NφJ) + √NJ(m−+ sθφˆ(n)rˆ) , (4.11) u u (m sθ (n)rˆ)(E + NφJ) g sNa(n)rˆJ φˆ φφ which allow to express in terms of E and J the frame components with respect to ZAMOs of the generalized 4-momentum P = mu of the particle, as form Eqs. (3.13) and (3.14). In absence of quadrupole (implying constant mass and spin magnitude) this is enough to obtain from the radial component an eﬀective potential associated with radial motion [38, 39, 40] (even if, to be really useful, the latter should refer to U and not to P). In the presence of the quadrupole, instead, both m and s in general vary with r, so that a similar study cannot be performed. Nevertheless, a simple inspection of the above energy and angular momentum conservation laws allows one to get some gen(cid:20)eral features of particle(cid:21)’s motion. For sim(cid:104)plicity, in the Sch(cid:105)warzschild case Eqs. (4.10) reduce to s M s E = mγ N + (rν sin α ) , J = mγ rν sin α + N , (4.12) u m u u r3 u u u m so that their (constant) ratio turns out to depend on the signed spin length s/m instead of m and s separately J rν sin α + N s = u u m . (4.13) E N + s (rν sin α )M m u u r3 → ∼ For large value of r we have N 1 and rν sin α r, whence u u J ∼ s r + , (4.14) E m implying that s/m has(cid:20)to become(cid:21)increasingly negative in this limit. For r approaching → the horizon, instead, N 0 and − J ∼ s M 1 1 + , (4.15) E m r3 implying that s/m has to be positive, attaining a constant limiting value. ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",46.6945058729998,993,False,False,0.6181736794986571,0.5346756152125279,0.6135265700483091,0.5682326621923938,0.5900116144018583,447,414,
+text,White_Whitener__1p0pct__105.tar_1408.3998.gz_imaging_paper_7_ori,/kaggle/working/oprb_test/text/img/White_Whitener__1p0pct__105.tar_1408.3998.gz_imaging_paper_7_ori.jpg,/kaggle/working/oprb_test/text/gt/White_Whitener__1p0pct__105.tar_1408.3998.gz_imaging_paper_7_ori.txt,155434,White_Whitener,1p0pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"where ηs is the system efficiency factor, Δν is the bandwidth and t is the integration time. SEFD is the system equivalent flux density and is calculated by
+
+SEFD = Tsys * 2kB / (ηA Ae),
+
+where kB is the Boltzmann constant, ηA is the antenna efficiency (assumed to be 0.9) Ae is the effective area of the antenna and Tsys is the system temperature [14].
+
+The SKA1 baseline design [15] gives a model for Ae per antenna of 3.2 m² below 110 MHz and proportional to λ² above. This model has been followed in this paper.
+
+The baseline design also gives a model for Tsys:
+
+Tsys = Tsky + Trcvr,
+
+where Tsky is the sky temperature and Trcvr is the receiver temperature and is modelled as 0.1Tsky + 40K in the baseline design.
+
+The Milky Way is the brightest radio background at these frequencies and thus its temperature considered as a good approximation for Tsky. The Haslam 408MHz all sky map [16, 17] provides temperatures for the galactic foreground at this frequency. By measuring the average value of pixels within a station beam-sized area, Tsky can be determined for any telescope pointing direction in the sky.
+
+The average temperature within a station beam-sized area that was colder than average, along with the temperature in an average temperature area of sky were determined
+
+Temperatures at other frequencies were calculated by T(ν2) = T(ν1) × (ν2/ν1)α for α = -2.4, -2.55 and -2.7, giving a range of temperature values.
+
+By combining the range of temperatures given by the average and cold patches of sky, along with the different values of α, upper and lower bounds on Tsky were determined.
+
+The Ae/Tsys found above are consistent with the range of values given in E. de Lera Acedo et al. [18], which discusses improvements to the models for Ae/Tsys.","8 1 √SEF D S = , (1) min η 2 ∆ν t s where η is the system eﬃciency factor, ∆ν is the bandwidth and t is the integration s time. SEF D is the system equivalent ﬂux density and is calculated by 2k B SEF D = T , (2) sys η A A e where k is the Boltzmann constant, η is the antenna eﬃciency (assumed to be 0.9) A B A e is the eﬀective area of the antenna and T is the system temperature [14]. sys The SKA1 baseline design [15] gives a model for A per antenna of 3.2 m2 below 110 MHz e and proportional to λ2 above. This model has been followed in this paper. The baseline design also gives a model for T : sys T = T + T , (3) sys sky rcvr where T is the sky temperature and T is the receiver temperature and is modelled sky rcvr as 0.1T + 40 K in the baseline design. sky The Milky Way is the brightest radio background at these frequencies and thus its tem- perature can be considered as a good approximation for T . The Haslam 408 MHz all sky sky map [16, 17] provides temperatures for the galactic foreground at this frequency. By mea- suring the average value of pixels within a station beam-sized area, T can be determined sky for any telescope pointing direction in the sky. The average temperature within a station beam-sized area that was colder than average, along with the temperature in an average temperature area of sky were determined × Temperatures at other frequencies were calculated by T (ν ) = T (ν ) (ν /ν )α for α = 2 1 2 1 -2.4, -2.55 and -2.7, giving a range of temperature values. By combining the range of temperatures given by the average and cold patches of sky, along with the diﬀerent values of α, upper and lower bounds on T were determined. sky The A /T found above are consistent with the range of values given in E. de Lera e sys Acedo et al. [18], which discusses improvements to the models for A /T . e sys ##LTLine## ##LTLine## ##LTLine## ##LTLine##",46.6945058729998,440,False,False,0.12559618441971382,0.2734584450402145,0.8888888888888888,0.7292225201072386,0.801178203240059,373,306,
+nontext,Through_Stamp__110.tar_1705.08535.gz_final_16_ori,/kaggle/working/oprb_test/nontext/img/Through_Stamp__110.tar_1705.08535.gz_final_16_ori.jpg,/kaggle/working/oprb_test/nontext/gt/Through_Stamp__110.tar_1705.08535.gz_final_16_ori.txt,155726,Through_Stamp,N/A,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"a) initial state |0,1,A''_2>
+b) initial state |1,0,A'_2>
+c) initial state |2,1,A''_2>
+Delay time τ / ps
+Figure 5. Rovibrational wave packet populations of NH3 after excitation using a pair of THz pulses with E0 = 500 kV/cm, τ = 4 ps, (a) V = 0.4 ps−1, (b) V = 1.1 ps−1, (c) V = 1.6 ps−1, as a function of delay time τ between the pulses. The different panels, (a)-(c), correspond to an initial wave packet in the ground or excited rovibrational states of NH3 (A''_2 and A'_2 denote state symmetry in D3h(M)). Population of the initial state is plotted with a dashed line.","Figure 5. Ro-vibrational wave packet populations of NH after excitation using a pair of THz pulses with 3 − − − E0 = 500 kV/cm, τ¯ = 4 ps, (a) ν¯ = 0.4 ps 1, (b) ν¯ = 1.1 ps 1, (c) ν¯ = 1.6 ps 1, as a function of delay time τ between the pulses. The different panels, (a)–(c), correspond to an initial wave packet in the ground or excited (cid:48)(cid:48) (cid:48) ro-vibrational states of NH (A and A denote state symmetry in D (M)). Population of the initial state is plotted 3 2 2 3h with a dashed line. 17/19 ##LTFigure##",34.29878453400033,194,False,False,0.3667296786389414,0.4722222222222222,0.7142857142857143,0.6944444444444444,0.7042253521126761,108,105,
+text,Through_Stamp__111.tar_1507.05270.gz_monotonicity_v18b_37_ori,/kaggle/working/oprb_test/text/img/Through_Stamp__111.tar_1507.05270.gz_monotonicity_v18b_37_ori.jpg,/kaggle/working/oprb_test/text/gt/Through_Stamp__111.tar_1507.05270.gz_monotonicity_v18b_37_ori.txt,155764,Through_Stamp,N/A,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"Lemma 2. Let Assumptions 1 and 2 hold. Then for any increasing continuously differentiable h ∈ L^1[0,1],
+
+||h||_1,t ≤ C_2||Th||_1
+
+where C_2 := 1/c_p and c_p := c_wc_f/2 min{1-w_2,w_1} min{(C_F-1)/2,1}.
+
+Proof. Take any increasing continuously differentiable function h ∈ L^1[0,1] such that ||h||_1,t = 1. Define M(w) := E[h(X)|W=w] for all w ∈ [0,1] and note that
+
+||Th||_1 = ∫_0^1 |M(w)f_W(w)|dw ≥ c_W∫_0^1 |M(w)|dw
+
+where the inequality follows from Assumption 2(iii). Therefore, the asserted claim follows if we can show that ∫_0^1 |M(w)|dw is bounded away from zero by a constant that depends only on ζ.
+
+First, note that M(w) is increasing. This is because, by integration by parts,
+
+M(w) = ∫_0^1 h(x)f_{X|W}(x|w)dx = h(1) - ∫_0^1 Dh(x)F_{X|W}(x|w)dx,
+
+so that condition (4) of Assumption 1 and Dh(x) ≥ 0 for all x imply that the function M(w) is increasing.
+
+Consider the case in which h(x) ≥ 0 for all x ∈ [0,1]. Then M(w) ≥ 0 for all w ∈ [0,1]. Therefore,
+
+∫_0^1 |M(w)|dw ≥ ∫_0^1 |M(w)|dw ≥ (1-w_2)M(w_2) = (1-w_2)∫_0^1 h(x)f_{X|W}(x|w_2)dx
+
+≥ (1-w_2)∫_x^1 h(x)f_{X|W}(x|w_2)dx ≥ (1-w_2)c_f∫_x^1 h(x)dx
+
+= (1-w_2)c_f||h||_1,t = (1-w_2)c_f > 0
+
+by Assumption 2(ii). Similarly,
+
+∫_0^1 |M(w)|dw ≥ w_1c_f > 0
+
+when h(x) ≤ 0 for all x ∈ [0,1]. Therefore, it remains to consider the case in which there exists x* ∈ (0,1) such that h(x) ≤ 0 for x ≤ x* and h(x) ≥ 0 for x > x*. Since h(x) is continuous, h(x*) = 0, and so integration by parts yields
+
+M(w) = ∫_0^{x*} h(x)f_{X|W}(x|w)dx + ∫_{x*}^1 h(x)f_{X|W}(x|w)dx
+
+= -∫_0^{x*} Dh(x)F_{X|W}(x|w)dx + ∫_{x*}^1 Dh(x)(1-F_{X|W}(x|w))dx.","Lemma 2. Let Assumptions 1 and 2 hold. Then for any increasing continuously diﬀer- ∈ entiable h L1[0, 1], (cid:107) (cid:107) ≤ (cid:107) (cid:107) h C T h 1,t 2 1 { − } { − } where C := 1/c and c := c c /2 min 1 w , w min (C 1)/2, 1 . 2 p p w f 2 1 F ∈ Proof. Take any increasing continuously diﬀerentiable function h L1[0, 1] such that (cid:90) (cid:90) (cid:107) (cid:107) | ∈ h = 1. Deﬁne M(w) := E[h(X) W = w] for all w [0, 1] and note that 1,t (cid:107) (cid:107) 1 | | ≥ 1 | | T h = M(w)f (w) dw c M(w) dw 1 W W (cid:82) 0 0 where the inequality follows from Assumption 2(iii). Therefore, the asserted claim follows | | 1 if we can show that M(w) dw is bounded away from zero by a constant that depends 0 only on ζ. (cid:90) (cid:90) First, note that M(w) is increasing. This is because, by integration by parts, 1 | − 1 | M(w) = h(x)f | (x w)dx = h(1) Dh(x)F | (x w)dx, X W X W 0 0 ≥ so that condition (4) of Assumption 1 and Dh(x) 0 for all x imply that the function M(w) is increasing. ≥ ∈ ≥ ∈ Consider the case in which h(x) 0 for all x [0, 1]. Then M(w) 0 for all w [0, 1]. (cid:90) (cid:90) (cid:90) Therefore, 1 | | ≥ 1 | (cid:90) | ≥ − − (cid:90)1 | M(w) dw M(w) dw (1 w )M(w ) = (1 w ) h(x)f | (x w )dx 2 2 2 X W 2 0 w2 0 ≥ − x2 | ≥ − x2 (1 w ) h(x)f | (x w )dx (1 w )c h(x)dx 2 X W 2 2 f − x(cid:107)1 (cid:107) − x1 = (1 w )c h = (1 w )c > 0 2 f 1,t 2 f (cid:90) by Assumption 2(ii). Similarly, 1 | | ≥ M(w) dw w c > 0 1 f 0 ≤ ∈ when h(x) 0 for all x [0, 1]. Therefore, it remains to consider the case in which there ∗ ∈ ≤ ≤ ∗ ≥ ∗ exists x (0, 1) such that h(x) 0 for x x and h(x) 0 for x > x . Since h(x) is ∗ continuous, h(x ) =(cid:90)0, and so integration by(cid:90)parts yields ∗ (cid:90)x | 1 (cid:90) | M(w) = h(x)f | (x w)dx + h(x)f | (x w)dx X W X W ∗ 0 x ∗ − x | 1 − | = Dh(x)F | (x w)dx + Dh(x)(1 F | (x w))dx. (29) X W X W ∗ 0 x 38",34.29878453400033,706,False,False,0.38090128755364805,0.6198704103671706,0.7692307692307693,0.4319654427645788,0.5532503457814661,463,260,
+text,Sim__110.tar_1507.04420.gz_arxivVersion_21_ori,/kaggle/working/oprb_test/text/img/Sim__110.tar_1507.04420.gz_arxivVersion_21_ori.jpg,/kaggle/working/oprb_test/text/gt/Sim__110.tar_1507.04420.gz_arxivVersion_21_ori.txt,155847,Sim,N/A,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"We note that although results from Boyd and Richerson (1985) were used to derive these evolution equations, the result that the variance of c increases over time (Eq. 21, illustrated in Fig. 3, panel 1) contrasts with their well-known finding that blending inheritance in general reduces variance of a quantitative trait over time, as emphasized in their discussion (p. 75). However, stable or increasing variance are possible for particular cases of Boyd and Richerson's model, such as the considered here where each learner has a single cultural parent and there is noise in estimating the parent's cultural model.
+
+B.2 Naive learning models: multiple teachers
+
+We now consider the case where each learner in generation t+1 receives n examples from m > 1 teachers in generation t. That is, values c1, ..., cm, corresponding to the m teachers, are drawn i.i.d. from Ct, and the teacher who generates each example is chosen randomly (with replacement). We assume that n > 1. Let k denote the number of examples drawn from the jth teacher (k1 + ... + km = n), and let k̅ = (k1, ..., km). Thus, k̅ follows a multinomial distribution with n trials and event probabilities p1, p2, ..., pm = 1/m. Without loss of generality, we assume that examples 1, ..., k1 come from teacher 1, examples k1 + 1, ..., k1 + k2 come from teacher 2, and so on. Let y̅j denote the mean of the examples from the jth teacher. The learner's ML estimate, ̂c = ̅y, can then be rewritten as:
+
+̂c = ̅y = 1/n(y1 + ... + yn)
+= 1/n ∑mj=1kj̅yj
+
+Note that conditional on kj, each y̅j can be thought of as the learner's ML estimate of cj using kj examples from a single teacher. Thus, by the same logic used to derive Eqs. 17, 19, we have
+
+E[y̅j] = E[Ct] - λ
+Var[y̅j] = Var[Ct] + σa2 + ω2 / n
+
+Because ̂c is drawn from Ct+1, taking the expectation of Eq. 22 and substituting in Eq. 23 gives:","We note that although results from Boyd and Richerson (1985) were used to derive these evolution equations, the result that the variance of c increases without bound over time (Eq. 21, illustrated in Fig. 3, panel 1) contrasts with their well-known ﬁnding that blending inheritance in general reduces variance of a quantitative trait over time, as emphasized in their discussion (p. 75). However, stable or increasing variance are possible for particular cases of Boyd and Richerson’s model, such as the case considered here where each learner has a single cultural parent and there is noise in estimating the parent’s cultural model. B.2 Naive learning models: multiple teachers We now consider the case where each learner in generation t + 1 receives n examples from m > 1 teachers in generation t. That is, values c , . . . , c , corresponding to the m 1 m teachers, are drawn i.i.d. from Ct, and the teacher who generates each example is chosen randomly (with replacement). We assume that n > 1.9 Let k denote the number of · · · j examples drawn from the jth teacher (k + +k = n) , and let (cid:126)k = (k , . . . , k ). Thus, 1 m 1 m (cid:126)k follows a multinomial distribution with n trials and event probabilities p , p , . . . , p = 1 2 m 1/m. Without loss of generality, we can assume that examples 1, . . . , k come from teacher 1 1, examples k + 1, . . . , k + k come from teacher 2, and so on. Let y¯ denote the mean 1 1 2 j of the examples from the jth teacher. The learner’s ML estimate, cˆ = y¯, can then be rewritten as: 1 (cid:88) · · · cˆ = y¯ = (y + + y ) 1 n n m 1 = k y¯ (22) j j n j=1 Note that conditional on k , each y¯ can be thought of as the learner’s ML estimate of j j c using k examples from a single teacher. Thus, by the same logic used to derive Eqs. j j 17, 19, we have − E[y¯ ] = E[Ct] λ (23) j σ2 + ω2 Var[y¯ ] = Var[Ct] + a (24) j n Because cˆ is drawn from Ct+1, taking the expectation of Eq. 22 and substituting in Eq. 23 gives: 9If n = 1, the multiple-teacher case is the same as the single-teacher case already considered. 22 ##LTLine## ##LTLine## ##LTLine## ##LTLine##",31.543060859500656,519,False,False,0.17208863743517208,0.3515981735159817,0.8588235294117647,0.6666666666666666,0.7506426735218509,438,340,
+text,White_Burnt__2p0pct__102.tar_1804.05150.gz_seriesparallel_plusabstracts_28_ori,/kaggle/working/oprb_test/text/img/White_Burnt__2p0pct__102.tar_1804.05150.gz_seriesparallel_plusabstracts_28_ori.jpg,/kaggle/working/oprb_test/text/gt/White_Burnt__2p0pct__102.tar_1804.05150.gz_seriesparallel_plusabstracts_28_ori.txt,155851,White_Burnt,2p0pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"COMBINATORIAL ANALYSIS OF GROWTH MODELS FOR SERIES-PARALLEL NETWORKS
+
+APPENDIX B. PROOF OF THEOREM 5.2 CONCERNING THE SATURATION MODEL
+
+We partition the proof into smaller parts, from which the main theorem can be deduced easily.
+
+Proposition B.1. Let
+\[ F(z,v):=\sum_{n\geq 1}\sum_{m\geq 1}T_n\mathbb{P}\{D_n=m\}\frac{z^n}{n!}v^m,\quad \text{with}\quad T_n=n!\]
+be the bivariate generating function of the probabilities $\mathbb{P}\{D_n=m\}$ and
+\[ \tilde{Q}(z,v):=\text{pv}\left(\frac{pF(z,v)+1-pz}{1-z}\right)\]
+a linear variant. Then $\tilde{Q}(z,v)$ satisfies the following first order Riccati differential equation:
+\[ \tilde{Q}'(z,v)=\tilde{Q}(z,v)^2+\frac{p(1-p)v}{(1-z)^2}v=\text{pv}. \]
+
+Proof. This result follows completely analogous to Proposition A.1. $D_n$ measures in the tree model the order of the blue subtree in a random edge-coloured binary increasing tree of order $n$. Furthermore we introduce the r.v. $D_{n,k}$, whose distribution is given as the conditional distribution $D_n|\{\text{the tree has exactly }k\text{ blue edges}\}$ as well as the trivariate generating function
+\[ F(z,u,v):=\sum_{n\geq 1}\sum_{0\leq k\leq n-1}\sum_{m\geq 1}T_n\binom{n-1}{k}\mathbb{P}\{D_{n,k}=m\}\frac{z^n}{n!}u^kv^m,\]
+with $T_n=n!$ the number of binary increasing trees of order $n$.
+Let $N(z,u):=\sum_{n\geq 1}\sum_{0\leq k\leq n-1}T_n\binom{n-1}{k}\frac{1}{n!}u^kv^m$ be the exponential generating function of the number of edge-coloured binary increasing trees of order $n$ with exactly $k$ blue edges. The decomposition of a tree into the root node and its branches according to (30) yields the following first order non-linear differential equation for $F:=F(z,u,v)$:
+\[ F'=v(1+N+uF)^2=v\left(1+\frac{z}{1-(1+u)z}+uF\right)^2,\]
+with initial condition $F(0,u,v)=0$. The bivariate generating function $F(z,v)$ can be deduced from $F(z,u,v)$ via the relation $F(z,v)=\frac{1}{q}F(qz,\frac{p}{q},v)$, which satisfies the first order non-linear differential equation
+\[ F'(z,v)=v\left(1+\frac{(1-p)z}{1-z}+pF(z,v)\right)^2,\quad F(0,v)=0.\]
+The stated Riccati differential equation (41) for $\tilde{Q}(z,v)$ follows from (42) after simple computations.
+
+First, we will deduce from Proposition B.1 the asymptotic behaviour of the probabilities $\{m\}$, for fixed and $n\to\infty$.","COMBINATORIAL ANALYSIS OF GROWTH MODELS FOR SERIES-PARALLEL NETWORKS 29 Appendix B. Proof of Theorem 5.2 concerning the saturation model We partition the proof into smaller parts, from which the main theorem can be deduced easily. (cid:88) (cid:88) Proposition B.1. Let P{ }zn F (z, v) := T D = m vm, with T = n!, n n n ≥ ≥ n! n 1 m 1 (cid:18) (cid:19) P{ } be the bivariate generating function of the probabilities D = m and n − 1 pz Q˜(z, v) := pv pF (z, v) + − 1 z a linear variant. Then Q˜(z, v) satisﬁes the following ﬁrst order Riccati diﬀerential equation: − (cid:48) p(1 p)v Q˜ (z, v) = Q˜(z, v)2 + − , Q˜(0, v) = pv. (41) (1 z)2 Proof. This result follows completely analogous to Proposition A.1. D measures in the tree n model the order of the blue subtree in a random edge-coloured binary increasing tree of order n. Furthermore we introduce the r.v. D , whose dis(cid:18)tributio(cid:19)n is given as the conditional distribution |{ (cid:88) n(cid:88),k} (cid:88) D the tree has exactly k blue edges as well as the trivariate generating function n − n 1 P{ }zn F (z, u, v) := T D = m ukvm, n n,k (cid:80) (cid:80) ≥ ≤(cid:0) ≤ −(cid:1) ≥ k n! n 1 0 k n 1 m 1 with T = n! the number of binary increasing trees of order n. n − Let N(z, u) := ≥ ≤ ≤ − T n 1 zn uk = − z be the exponential generating function n 1 0 k n 1 n k n! 1 (1+u)z of the number of edge-coloured binary increasing trees of order n with exactly k blue edges. The decomposition of a tree into the root node and i(cid:18)ts branches according to(cid:19)(30) yields the following ﬁrst order non-linear diﬀerential equation for F := F (z, u, v): (cid:48) z 2 F = v(1 + N + uF )2 = v 1 + − + uF , 1 (1 + u)z with initial condition F (0, u, v) = 0. The bivariate generating function F (z, v) can be deduced from F (z, u, v) via the relation F (z, v) = 1F (qz, p, v), which satisﬁes the ﬁrst order non-linear (cid:18) q q (cid:19) diﬀerential equation − (cid:48) (1 p)z 2 F (z, v) = v 1 + − + pF (z, v) , F (0, v) = 0. (42) 1 z The stated Riccati diﬀerential equation (41) for Q˜(z, v) follows from (42) after simple computa- (cid:3) tions. P{ First, we will deduce from Proposition B.1 the asymptotic behaviour of the probabilities D = } → ∞ n m , for m ﬁxed and n . ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",31.543060859500656,786,False,False,0.39281183932346725,0.5645833333333333,0.8045977011494253,0.4375,0.5668016194331984,480,261,
+nontext,Sim__110.tar_1507.04538.gz_AB2p_5_ori,/kaggle/working/oprb_test/nontext/img/Sim__110.tar_1507.04538.gz_AB2p_5_ori.jpg,/kaggle/working/oprb_test/nontext/gt/Sim__110.tar_1507.04538.gz_AB2p_5_ori.txt,156134,Sim,N/A,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"A schematic picture of an i-slice contributing to B_i (left) and to W_i (right).
+
+Figure 4.
+
+into a decomposition of the map into pieces, called slices. More precisely, to each descending step i → i - 1 of the path corresponds an i-slice, defined as follows (see [10] for details): it is a rooted map whose boundary is made of three parts: (i) a root-edge, (ii) a left boundary of length ℓ with 1 ≤ ℓ ≤ i connecting the origin of the root-edge to another vertex, the apex and which is a geodesic path within the slice, and (iii) a right boundary of length ℓ - 1 connecting the endpoint of the root-edge to the apex, and which is the unique geodesic path within the slice between these vertices. The left and right boundaries do not meet before reaching the apex (which by convention is considered as part of the right boundary only). As a degenerate case when ℓ = 1, the left boundary may stick to the base, in which case the slice is reduced to a single root-edge.
+
+At this level, it is interesting to note that the distance d(v) from the root-vertex to any vertex v in the quadrangulation is directly related to its distance d_ℓ(v), within the i-slice it lies in, from the apex of this slice via
+
+(2) d(v) = d_ℓ(v) + i - ℓ
+
+If ℓ is the length of the left boundary of the slice. Indeed, it is clear by construction of the slices that either the root-vertex is the apex of the i-slice at hand or it does not belong to the slice at all and any path from v to this root-vertex must first reach one of the boundaries of the slice (possibly at the apex). In the first case, we have d(v) = d_ℓ(v) and i ≥ ℓ so that (2) holds. In the second case, since the slice boundaries are part of geodesic paths to the root-vertex, d(v) is equal to d_ℓ(v) plus the distance from the apex of the slice to the root-vertex. In other words, d(v) - d_ℓ(v) has a constant value within the i-slice, which is obtained by taking for v the origin of the root-edge of the slice, namely d(v) - d_ℓ(v) = i - ℓ, and (2) follows. Note that, in an i-slice, i only acts as a upper bound on the length ℓ of the left boundary. The vertices v of an i-slice may then be labelled by non-negative integers in two natural ways: either by their distance d_ℓ(v) to the apex or by this distance plus i - ℓ.
+
+Let us call B_i ≡ B_i(t_*, t_+) (resp. W_i ≡ W_i(t_*, t_+)) the generating function for i-slices whose root-vertex is black (black, white), with a weight t_+ per black vertex and t_+ per white","6 E´RIC FUSY AND EMMANUEL GUITTER apex apex unique geodesic 1 ≤ ‘ ≤ i t t • • ‘ − 1 geodesic t◦ t◦ i i−1 i i−1 B W i i Figure 4. A schematic picture of an i-slice contributing to B (left) and i to W (right). i into a decomposition of the map into pieces, called slices. More precisely, to each descending step i → i − 1 of the path corresponds an i-slice, deﬁned as follows (see [10] for details): it is a rooted map whose boundary is made of three parts (see Fig. 4): (i) its base consisting of a single root-edge, (ii) a left boundary of length (cid:96) with 1 ≤ (cid:96) ≤ i connecting the origin of the root-edge to another vertex, the apex and which is a geodesic path within the slice, and (iii) a right boundary of length (cid:96) − 1 connecting the endpoint of the root-edge to the apex, and which is the unique geodesic path within the slice between these vertices. The left and right boundaries do not meet before reaching the apex (which by convention is considered as part of of the right boundary only). As a degenerate case when (cid:96) = 1, the left boundary may stick to the base, in which case the slice is reduced to a single root-edge. At this level, it is interesting to note that the distance d(v) from the root-vertex to any vertex v in the quadrangulation is directly related to its distance d (v), within the i-slice it s lies in, from the apex of this slice via (2) d(v) = d (v) + i − (cid:96) s if (cid:96) is the length of the left boundary of the slice. Indeed, it is clear by construction of the slices that either the root-vertex is the apex of the i−slice at hand or it does not belong to the slice at all and any path from v to this root-vertex must ﬁrst reach one of the boundaries of the slice (possibly at the apex). In the ﬁrst case, we have d(v) = d (v) and i = (cid:96) so s that (2) holds. In the second case, since the slice boundaries are part of geodesic paths to the root-vertex, d(v) is equal to d (v) plus the distance from the apex of the slice to the s root-vertex. In other words, d(v) − d (v) has a constant value within the i-slice, which is s obtained by taking for v the origin of the root-edge of the slice, namely d(v) − d (v) = i − (cid:96), s and (2) follows. Note that, in an i-slice, i only acts as an upper bound on the length (cid:96) of the left boundary. The vertices v of an i-slice may then be labelled by non-negative integers in two natural ways: either by their distance d (v) to the apex or by this distance plus i − (cid:96). s Let us call B ≡ B (t•, t◦) (resp. W ≡ W (t•, t◦)) the generating function for i-slices i i i i whose root-vertex is black (resp. white), with a weight t• per black vertex and t◦ per white ##LTFigure## ##LTLine## ##LTLine##",26.361069240999313,658,False,False,0.1383994126284875,0.2037037037037037,0.9173728813559322,0.8018518518518518,0.8557312252964427,540,472,
+text,Sim__110.tar_1408.7075.gz_technote304v7_0_ori,/kaggle/working/oprb_test/text/img/Sim__110.tar_1408.7075.gz_technote304v7_0_ori.jpg,/kaggle/working/oprb_test/text/gt/Sim__110.tar_1408.7075.gz_technote304v7_0_ori.txt,156666,Sim,N/A,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"BooNE Technical Note 304
+
+May 26, 2020
+
+FITTING THEORY TO DATA IN THE PRESENCE OF BACKGROUND UNCERTAINTIES
+
+BYRON ROE
+
+ABSTRACT. When fitting theory to data in the presence of background uncertainties, the question of whether the spectral shape of the background happens to be similar to that of the theoretical model of physical interest has not generally been considered previously. These correlations in shape are considered in the present note and found to make important corrections to the calculations. The discussion is phrased in terms of chi^2 fits, but the general considerations apply to any fits. Including these new correlations provides a more powerful test for confidence regions. Fake data studies, as used at present, may not be optimum. Neutrino oscillations are used as examples, but the problems discussed here are general ones.
+
+1. INTRODUCTION
+
+When fitting theory to data in the presence of background uncertainties, the question of whether the spectral shape of the background is similar to that of the theoretical model of physical interest has generally been considered previously. These correlations in shape are considered in the present note and found to make important corrections to the calculations.
+
+Causal correlations between background and the theoretical model are usually included at present. For example, beam normalization uncertainties affect both the theoretical model and the background. There are also some correlations when the size of the theoretical model affects the size of the background.
+
+However, when the theoretical model parameters are allowed to vary in a fit, there is a new, qualitatively different, correlation that should be considered if the error matrix includes the effects of uncertainties in the backgrounds.
+
+This correlation is not a causal correlation, but occurs simply due to a similarity between the spectrum of the theoretical model and the bins and the shapes of the backgrounds. This similarity can be quantified using a regression analysis. These correlations should, perhaps, be distinguished by being called ""regression correlations"".","BooNE Technical Note 304 May 26, 2020 FITTING THEORY TO DATA IN THE PRESENCE OF BACKGROUND UNCERTAINTIES BYRON ROE Abstract. When ﬁtting theory to data in the presence of background uncertainties, the question of whether the spectral shape of the background happens to be similar to that of the theoretical model of physical interest has not generally been considered previously. These correlations in shape are considered in the present note and found to make important corrections to the calculations. The discussion is phrased in terms of χ2 ﬁts, but the general considerations apply to any ﬁts. Including these new correlations provides a more powerful test for conﬁdence regions. Fake data studies, as used at present, may not be optimum. Neutrino oscillations are used as examples, but the problems discussed here are general ones. 1. Introduction When ﬁtting theory to data in the presence of background uncertainties, the question of whether the spectral shape of the background is similar to that of the theoretical model of physical interest has not generally been considered previously. These correlations in shape are considered in the present note and found to make important corrections to the calculations. Some causal correlations between background and the theoretical model are usually included at present. For example, beam normalization uncertainties aﬀect both the theo- retical model and the background. There are also some correlations when the size of the theoretical model aﬀects the size of the background. However, when the theoretical model parameters are allowed to vary in a ﬁt, there is a new, qualitatively diﬀerent, correlation that should be considered if the error matrix includes the eﬀects of uncertainties in the backgrounds. This correlation is not a causal correlation, but occurs simply due to a similarity between the spectrum of the theoretical model over the bins and the spectrum of the backgrounds. This similarity can be quantiﬁed using a regression analysis. These correlations should, perhaps, be distinguished by being called “regression correlations”. 1",26.361069240999313,393,False,False,0.014184397163120567,0.03076923076923077,0.9813084112149533,0.9692307692307692,0.9752321981424149,325,321,
+text,Through_Stamp__111.tar_1507.04991.gz_TwoParticleWF-final_10_ori,/kaggle/working/oprb_test/text/img/Through_Stamp__111.tar_1507.04991.gz_TwoParticleWF-final_10_ori.jpg,/kaggle/working/oprb_test/text/gt/Through_Stamp__111.tar_1507.04991.gz_TwoParticleWF-final_10_ori.txt,156066,Through_Stamp,N/A,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"with relative velocity $\|\hat{b}_0\|_\infty$:
+
+\[
+\frac{\mathrm{d}}{\mathrm{d}t}\left(\frac{1-\|\hat{b}_0\|_\infty\hat{X}(t)}{\sqrt{1-\hat{X}(t)^2}}\right)=\frac{(\hat{X}(t)-\|\hat{b}_0\|_\infty)\hat{X}(t)}{(1-\hat{X}(t)^2)^\frac{3}{2}}
+\]
+
+\[
+=(1-\lambda)\frac{(\hat{X}(t)-\|\hat{b}_0\|_\infty)\hat{x}_0(t)}{(1-\hat{x}_0(t)^2)^\frac{3}{2}}+\frac{\lambda\kappa_a}{2}\left[\frac{(\hat{X}(t)-\|\hat{b}_0\|_\infty)(1+\hat{Y}(t_2^-))}{1-\hat{Y}(t_2^-)}\frac{1}{(\hat{X}(t)-Y(t_2^-))^2}\right.
+\]
+
+\[
+\left.+\frac{(\hat{X}(t)-\|\hat{b}_0\|_\infty)(1-\hat{Y}(t_2^+))}{1+\hat{Y}(t_2^+)}\frac{1}{(\hat{X}(t)-Y(t_2^+))^2}\right].
+\]
+
+We observe the inequality
+
+\[
+(\hat{X}(t)-\|\hat{b}_0\|_\infty)(1\mp\hat{Y}(t_2^\pm))=(1\mp\|\hat{b}_0\|_\infty)(\hat{X}(t)-\hat{Y}(t_2^\pm))+(\hat{Y}(t_2^\pm)-\|\hat{b}_0\|_\infty)(1\mp\hat{X}(t))
+\]
+
+\[
+\leq(1\mp\|\hat{b}_0\|_\infty)(\hat{X}(t)-\hat{Y}(t_2^\pm)),
+\]
+
+where $\hat{Y}(t_2^\pm)\leq\|\hat{b}_0\|_\infty$ holds true. The latter can be seen from the fact that it is satisfied for $t=0$ and that $\hat{Y}<0$ implies this also for all later times. Using equations (26) and (27) again and upon integration from 0 to t, we now arrive at
+
+\[
+\frac{1-\|\hat{b}_0\|_\infty\hat{X}(t)}{\sqrt{1-\hat{X}(t)^2}}-\frac{1-\|\hat{b}_0\|_\infty a_0}{\sqrt{1-a_0^2}}\left[\frac{2a_0(t)}{\sqrt{1-\hat{x}_0(t)}}-\frac{\hat{a}_0}{\sqrt{1-\hat{a}_0^2}}\right]
+\]
+
+\[
++\frac{\lambda\kappa_a}{2}\left[\frac{1+\|\hat{b}_0\|_\infty}{a_0-b_0(T^-)}\frac{1-\|\hat{b}_0\|_\infty}{\hat{X}(t)-Y(t_2^-)}+\frac{1-\|\hat{b}_0\|_\infty}{a_0-b_0(T^+)}\frac{1-\|\hat{b}_0\|_\infty}{\hat{X}(t)-Y(t_2^+)}\right].
+\]
+
+In consequence, we get
+
+\begin{equation}
+\frac{1-\|\hat{b}_0\|_\infty}{\sqrt{1-\hat{X}(t)^2}}\leq\frac{4}{\sqrt{1-(\hat{a}_0\vee\|\hat{x}_0\|_\infty)^2}}+\frac{\kappa_a}{2}\left[\frac{2}{a_0-b_0(T^-)}+\frac{1}{a_0-b_0(T^+)}\right]
+\end{equation}
+
+\[
+-\frac{\lambda\kappa_a}{2}\left[\frac{1-\|\hat{b}_0\|_\infty}{\hat{X}(t)-Y(t_2^-)}+\frac{1-\|\hat{b}_0\|l}
+\frac{1-\hat{b}_0\|_\infty}{\sqrt{1-\hat{X}(t)^2}}\leq\frac{4}{\sqrt{1-(\hat{a}_0\vee\|\hat{x}_0\|_\infty)^2}}+\frac{\kappa_a}{2}\left[\frac{2}{a_0-b_0(T^-)}+\frac{1}{a_0-b_0(T^+)}\right]-\]
+
+\[
+-\frac{\frac{\lambda\lambda\kappa_a}{2}\left[\frac{1-\|\hat{b}_0\|_\infty}{\hat{X}(t)-Y(t_2^-)}+\frac{1-\|\hat{b}_0\|_\infty}{\hat{X}(t)-Y(t_2^+)}\right].
+\]
+
+Using Lemma 2.1, we estimate $a_0-b_0(T^-)\geq\frac{a_0-b_0}{2}$ to find
+
+\[
+\sup_{t\geq0}|\hat{X}(t)|\leq\sqrt{1-\frac{(1-\|\hat{b}_0\|_\infty)^2}{\left(\frac{4}{\sqrt{1-(\hat{a}_0\vee\hat{x}_0\|_\infty)^2}}+\frac{3\kappa_a}{a_0-b_0(0)}\right)^2}}=\tilde{V}_X.
+\]
+
+The estimate $\sup_{t\geq T^+}|\hat{Y}(t)|\leq\tilde{V}_Y$ is obtained in an analogous way. This concludes the proof of (24a) for $\tilde{V}:=\tilde{V}_X\vee\tilde{V}_Y\vee\|\hat{b}_0\|_\infty$.
+
+In order to prove (24b) we go back to inequality (29). First, we note that $X(t)-Y(t_2^\pm)\leq\frac{X(t)-Y(t)}{1-Y}$ according to Lemma 2.1. The resulting inequality ensures
+
+\begin{equation}
+\inf_{t\geq0}(X(t)-Y(t))\geq\frac{\lambda\kappa_a(1-\tilde{V})^2}{\sqrt{1-\tilde{a}_0^2}}+\frac{3\kappa_a}{a_0-b_0(0)}.
+\end{equation}","ELECTRODYNAMIC TWO-BODY PROBLEM ON THE STRAIGHT LINE 11   (cid:107) (cid:107) with relative velocity b˙ ∞:  (cid:113) 0 − (cid:107) (cid:107) − (cid:107) (cid:107) d 1 b˙ ∞X˙ (t) (X˙ (t) b˙ ∞)X¨(t) 0 = − (cid:34)0 dt 1 − X˙ (t)2 (1 X˙ (t)2)32 − (cid:107) (cid:107) − (cid:107) (cid:107) − − (X˙ (t) b˙ ∞)x¨ (t) λκ (X˙ (t) b˙(cid:35) ∞)(1 + Y˙ (t )) 1 =(1 λ) − 0 0 + a −0 − 2 − − (1 x˙ (t)2)3 2 1 Y˙ (t ) (X(t) Y (t ))2 0 2 2 2 − (cid:107) (cid:107) − (X˙ (t) b˙ ∞)(1 Y˙ (t+)) 1 + 0 2 − . 1 + Y˙ (t+) (X(t) Y (t+))2 2 2 We observe the inequality − (cid:107) (cid:107) ∓ ± ∓ (cid:107) (cid:107) − ± ± − (cid:107) (cid:107) ∓ (X˙ (t) b˙ ∞)(1 Y˙ (t )) =(1 b˙ ∞)(X˙ (t) Y˙ (t )) + (Y˙ (t ) b˙ ∞)(1 X˙ (t)) 0 2 0 2 2 0 ≤ ∓ (cid:107) (cid:107) − ± (1 b˙ ∞)(X˙ (t) Y˙ (t )), 0 2 (28) ± ≤ (cid:107) (cid:107) where Y˙ (t ) b˙ ∞ holds true. The latter can be seen from the fact that it is satisﬁed 2 0 ¨ (cid:34) (cid:35) for t = 0 and that Y < 0 implies this also for all later times. Using equations (26) and (27) again(cid:113)and upon integrat(cid:112)ion from 0 to t, we now(cid:112)arrive at (cid:112) − (cid:107) (cid:107) − (cid:107) (cid:107) 1 b˙ ∞X˙ (t) − 1 b˙ ∞a˙ ≤ − x˙ (t) − a˙ 0(cid:34) −0 0 (1 λ) −0 −0 (cid:35) − 1 X˙ (t)2 1 a˙20 1 x˙0(t)2 1 a˙20 (cid:107) (cid:107) (cid:107) (cid:107) − (cid:107) (cid:107) − (cid:107) (cid:107) λκ 1 + b˙ ∞ − 1 + b˙ ∞ 1 b˙ ∞ − 1 b˙ ∞ + a − 0 − − 0 − + − 0 − 0 . 2 a b (T ) X(t) Y (t ) a b (T +) X(t) Y (t+) 0 0 2 0 0 2 (cid:20) (cid:21) In consequence, we get (cid:113) (cid:112) − (cid:107) (cid:107) 1 b˙ ∞ ≤ 4 κ 2 1 0 − (cid:34) ∨ (cid:107) (cid:107) + a − −(cid:35) + − 1 − X˙ (t)2 1 (a˙0) x˙0 ∞)2 2 a0 b0(T ) a0 b(T +) (29) − (cid:107) (cid:107) − (cid:107) (cid:107) − λκ 1 b˙ ∞ 1 b˙ ∞ a − 0 − + − 0 . 2 X(t) Y (t ) X(t) Y (t+) 2 2 (cid:118) (cid:117) − − ≥ − Using Lemma 2.1, we estim(cid:117)ate a b (T ) a0 b0 to ﬁnd (cid:117)(cid:117) 0(cid:18) 0 2 (cid:19) (cid:116) − (cid:107) (cid:107) | | ≤ − (1 b˙ ∞)2 ˙ 0 ˜ sup X(t) 1 =: V . ≥ √ 2 X t 0 − ∨4(cid:107) (cid:107) + −3κa 1 (a˙0 x˙0 ∞)2 a0 b0(0) | | ≤ ˙ ˜ The estimate sup ≥ Y (t) V is obtained in an analogous way. This concludes the t T+ ∨ ∨Y (cid:107) (cid:107) proof of (24a) for V˜ := V˜ V˜ b˙ ∞. X Y 0 − ± ≤ In order to prove (24b) we go back to inequality (29). First, we note that X(t) Y (t ) − 2 X(t)− Y (t) according to Lemma 2.1. The resulting inequality ensures 1 V˜ − − ≥ λκ (1 V˜ )2 inf (X(t) Y (t)) √ a . (30) t≥0 4− + −3κa 1 a˙2 a0 b0(0) 0 ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",81.73434354399978,1589,False,False,0.87059598287784,0.871244635193133,0.6388888888888888,0.13161659513590845,0.21826809015421114,699,144,
+text,White_Burnt__1p0pct__102.tar_1507.00062.gz_LSPtypes_0_ori,/kaggle/working/oprb_test/text/img/White_Burnt__1p0pct__102.tar_1507.00062.gz_LSPtypes_0_ori.jpg,/kaggle/working/oprb_test/text/gt/White_Burnt__1p0pct__102.tar_1507.00062.gz_LSPtypes_0_ori.txt,156121,White_Burnt,1p0pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"Distinguishing LSP archetypes via gluino pair production at LHC13
+
+Baris Altunkaynak**, Howard Baer†, Vernon Barger‡†, Peisi Huang§
+
+aHomer L. Dodge Department of Physics and Astronomy,
+University of Oklahoma, Norman, OK 73019, USA
+bDept. of Physics, University of Wisconsin, Madison, WI 53706, USA
+cThe Enrico Fermi Institute, University of Chicago, Chicago, IL 60637, USA
+dHEP Division, Argonne National Laboratory, Argonne, IL 60439, USA
+
+(Dated: May 27, 2020)
+
+Abstract
+
+The search for supersymmetry at Run 1 of LHC has resulted in gluino mass limits \(m_{\tilde{g}} \gtrsim 1.3\) TeV for the case where \(m_{\tilde{g}} \gg m_{\tilde{\chi}}\) and in models with gaugino mass unification. The increased energy and ultimately luminosity of LHC13 will explore the range \(m_{\tilde{g}} \sim 1.3 - 2\) TeV. We examine how the discovery of SUSY via gluino pair production would unfold via a comparative analysis of three LSP archetype scenarios: 1. SUGRA/CMSSM model with a bino-like LSP, 2. charged SUSY breaking (CSB) with a wino-like LSP and 3. SUSY with radiatively-driven naturalness (RNS) and a higgsino-like LSP. In all three cases we expect heavy-to-very-heavy squarks as suggested by a decoupling solution to the SUSY flavor and CP problems and by the gravitino problem. For all cases, initial SUSY discovery would likely occur in the multi-b-jet + \(\bar{E}_{T}\) channel. The CSB scenario would be revealed by the presence of highly-ionizing, terminating tracks from quasi-stable charginos. As further data accrue, the RNS scenario with 100-200 GeV higgsino-like LSPs would be revealed by the build-up of a mass edge/bump in the OS/SF dilepton invariant mass which is bounded by the neutralino mass difference. The mSUGRA/CMSSM archetype would contain neither of these features but would be revealed by a buildup of the usual multi-lepton cascade decay signatures.
+
+PACS numbers: 11.30.Pb, 12.60.Jv, 14.80.Ly, 14.80.Va
+
+* Email: baris@nlnh.ou.edu
+† Email: baer@nlnh.ou.edu
+‡ Email: barger@pheno.wisc.edu
+§ Email: peisi@uchicago.edu","CETUP2015-005 Distinguishing LSP archetypes via gluino pair production at LHC13 ∗ † ‡ § Baris Altunkaynaka , Howard Baera , Vernon Bargerb , Peisi Huangc,d aHomer L. Dodge Department of Physics and Astronomy, University of Oklahoma, Norman, OK 73019, USA bDept. of Physics, University of Wisconsin, Madison, WI 53706, USA cThe Enrico Fermi Institute, University of Chicago, Chicago, IL 60637, USA dHEP Division, Argonne National Laboratory, Argonne, IL 60439, USA (Dated: May 27, 2020) Abstract (cid:38) The search for supersymmetry at Run 1 of LHC has resulted in gluino mass limits m 1.3 TeV (cid:29) g˜ for the case where m m and in models with gaugino mass uniﬁcation. The increased energy q˜ g˜ ∼ − and ultimately luminosity of LHC13 will explore the range m 1.3 2 TeV. We examine how g˜ the discovery of SUSY via gluino pair production would unfold via a comparative analysis of three LSP archetype scenarios: 1. mSUGRA/CMSSM model with a bino-like LSP, 2. charged SUSY breaking (CSB) with a wino-like LSP and 3. SUSY with radiatively-driven naturalness (RNS) and a higgsino-like LSP. In all three cases we expect heavy-to-very-heavy squarks as suggested by a decoupling solution to the SUSY ﬂavor and CP problems and by the gravitino problem. For all cases, initial SUSY discovery would likely occur in the multi-b-jet + E/ channel. The CSB T scenario would be revealed by the presence of highly-ionizing, terminating tracks from quasi-stable charginos. As further data accrue, the RNS scenario with 100-200 GeV higgsino-like LSPs would be revealed by the build-up of a mass edge/bump in the OS/SF dilepton invariant mass which is bounded by the neutralino mass diﬀerence. The mSUGRA/CMSSM archetype would contain neither of these features but would be revealed by a buildup of the usual multi-lepton cascade decay signatures. PACS numbers: 11.30.Pb, 12.60.Jv, 14.80.Ly, 14.80.Va ∗ Email: baris@nhn.ou.edu † Email: baer@nhn.ou.edu ‡ Email: barger@pheno.wisc.edu § Email: peisi@uchicago.edu 1 ##LTLine##",81.73434354399978,626,False,False,0.0873015873015873,0.13125,0.9368770764119602,0.88125,0.9082125603864735,320,301,
+text,Sim__110.tar_1606.03643.gz_dgpprt_17_ori,/kaggle/working/oprb_test/text/img/Sim__110.tar_1606.03643.gz_dgpprt_17_ori.jpg,/kaggle/working/oprb_test/text/gt/Sim__110.tar_1606.03643.gz_dgpprt_17_ori.txt,156681,Sim,N/A,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"\begin{equation}
+x_{sc}(t)=\frac{p_2p_3}{p_1^2}\cos(\sqrt{\varepsilon p_1}t)-\sqrt{\varepsilon p_1}\frac{p_2p_3}{p_1^2}\left(\sqrt{\varepsilon p_1}t-\left(k+\frac{1}{2}\right)\pi\right),
+\tag{4.17}
+\end{equation}
+
+\begin{equation}
+y_{sc}(t)=-\sqrt{\varepsilon p_1}\frac{p_2p_3}{p_1^2}\left(\sin(\sqrt{\varepsilon p_1}t)-\sqrt{\varepsilon p_1}\right),
+\tag{4.18}
+\end{equation}
+
+\begin{equation}
+z_{sc}(t)=\sqrt{\varepsilon}p_3\left(\sqrt{\varepsilon}t-\left(k+\frac{1}{2}\sqrt{\varepsilon p_1}\right)\pi\right),
+\tag{4.19}
+\end{equation}
+
+for $0\leq t\leq(2k+1)\pi\frac{1}{\sqrt{\varepsilon p_1}}$.
+
+Proof: The proof of the proposition is given in Appendix B $\square$
+
+Remark: The quantity $-\frac{p_2p_3}{p_1^2}$ plays the role of the parameter $\nu$ used to measure the speed of the slow drift in minimal models for folded singularities; see [9].
+
+Figure 4.2 proposes an illustration of Proposition 4.2 for $k=0$ to 3 in panels (a), (b), (c) and (d), respectively.
+
+We continue this section by a remark pushing further the comparison between the smooth version and the PWL version of the minimal system (1.2), in the singular limit. The singular flow on the attracting part and on the repelling part of the critical manifold, away from a vicinity of the origin, are topologically equivalent in the smooth case and in the PWL case. Indeed, the slow flow of system (1.2) with $f(x)=x^2$ can be understood from the reduced equation
+
+\begin{equation}
+-2x\dot{x}=-(p_1x+p_2z),\\
+\dot{z}=p_3,
+\tag{4.20}
+\end{equation}
+
+after performing the desingularisation, which amounts to a time rescaling by a factor $-2x$ in (4.20). One then studies the (regular) DRS and maps its dynamics back to the original reduced system with a necessary reversal of time orientation along trajectories on the repelling part of the critical manifold, that is, in the $\{x>0\}$ half-space. However, one can consider two systems defined separately on the two half-spaces $\{x<0\}$ and $\{x>0\}$. In this way, the following reduced equation
+
+\begin{equation}
+\dot{x}=\text{sgn}(x)(p_1x+p_2z),\\
+\dot{z}=2p_3|x|,
+\tag{4.21}
+\end{equation}
+
+is obtained. Therefore, one can expect that, outside a neighbourhood of the origin, the phase portraits of systems (4.14) and (4.21) are topologically equivalent. Simple computations will illustrate this point in the next sections with Figures 4.4 to 4.8.
+
+The singular canards that we have defined as special directions in the limit $\varepsilon=0$ naturally cross at the origin. We then define this point as the \textit{folded singularity} for the PWL framework. In order to classify PWL folded singularities and compare with the smooth cases (folded saddle, folded node, etc.), we first recall the conditions on parameters $p_i$, $i=1,...,3$ [45] which characterize the different folded singularities in smooth slow-fast systems written in the minimal form (1.2):","(cid:18) (cid:18) (cid:19) (cid:19) p p √ (cid:0) √ p p √(cid:1) 1 x (t) = 2 3 cos( εp t) − εp 2 3 εp t − k + π , (4.17) sc p2 1 1 p2 1 2 √1 (cid:18)p p (cid:18)√ 1√(cid:19) (cid:19) y (t) = − εp 2 3 sin( εp t) − εp , (4.18) sc 1 p2 1 1 1 √ √ 1 z (t) = εp εt − k + √ π , (4.19) sc 3 2 p 1 for 0 ≤ t ≤ (2k + 1)π √1 . εp1 Proof. The proof of the proposition is given in Appendix B Remark. The quantity −p2p3 plays the role of the parameter ν used to measure the p2 1 speed of the slow drift in minimal models for folded singularities; see [9]. Figure 4.2 proposes an illustration of Proposition 4.2 for k = 0 to 3 in panels (a), (b), (c) and (d), respectively. We continue this section by a remark pushing further the comparison between the smooth version and the PWL version of the minimal system (1.2), in the singular limit. The singular ﬂow on the attracting part and on the repelling part of the critical manifold, away from a vicinity of the origin, are topologically equivalent in the smooth case and in the PWL case. Indeed, the slow ﬂow of system (1.2) with f(x) = x2 can be understood from the reduced equation −2xx˙ = −(p x + p z), 1 2 (4.20) z˙ = p , 3 after performing the usual desingularisation, which amounts to a time rescaling by a factor −2x in (4.20). One then studies the (regular) DRS and maps its dynamics back to the original reduced system with a necessary reversal of time orientation along trajectories on the repelling part of the critical manifold, that is, in the {x > 0} half-space. However, one can also consider two systems deﬁned separately on the two half-spaces {x < 0} and {x > 0}. In this way, the following reduced equation x˙ = sgn(x)(p x + p z), 1 2 (4.21) z˙ = 2p |x|, 3 is obtained. Therefore, one can expects that, outside a neighbourhood of the origin, the phase portraits of systems (4.14) and (4.21) are topologically equivalent. Simple computations will illustrate this point in the next sections with Figures 4.4 to 4.8. The singular canards that we have deﬁned as special directions in the limit ε = 0 naturally cross at the origin. We then deﬁne this point as the folded singularity for the PWL framework. In order to classify PWL folded singularities and compare with the smooth cases (folded saddle, folded node, etc..), we ﬁrst recall the conditions on parameters p , i = 1, .., 3 [45] which characterize the diﬀerent folded singularities in i smooth slow-fast systems written in the minimal form (1.2): 18 ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",52.35083044899966,907,False,False,0.3711111111111111,0.3801980198019802,0.8626373626373627,0.6217821782178218,0.7226697353279631,505,364,
+text,Sim__11.tar_1701.04903.gz_NLS_v.2_4_ori,/kaggle/working/oprb_test/text/img/Sim__11.tar_1701.04903.gz_NLS_v.2_4_ori.jpg,/kaggle/working/oprb_test/text/gt/Sim__11.tar_1701.04903.gz_NLS_v.2_4_ori.txt,156777,Sim,N/A,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"where + indicates the conjugate transpose. (15) implies that for known Ψ and Λ the choice
+Φ = Ψ+, M = −Λ+,
+will automatically satisfy the conjugate system (14).
+
+Next, we will need an additional tool, designed with the Darboux transformation in mind: a closed 1-form Ω = Ω(Φ, Ψ), that satisfies both the condition
+ΦΨ = (Ψσ3Ψ + Ψ̅σ3Ψ),
+and the differential equation
+Ωx = Φσ3Ψ.
+In order to close the 1-form, that is for it to satisfy the compatibility condition
+Ωt = Ωxt,
+the function Ω should satisfy the following easily verifiable condition:
+Ωt = 2i(ΦxΨ − ΦΨx) − 2ΦUΨ = 2i(Φσ3ΨΛ − MΦσ3Ψ) + 2ΦUΨ.
+
+Moving ever closer to the task of equipping the Darboux transformation, let us assume that in addition to Ψ and Φ, we also have two other functions Ψ1 and Φ1, that are also solutions to (11), (14) albeit for the different spectral matrices Λ1 and M1 correspondingly. These functions produce two supplementary matrices τ and σ:
+τ = Ψ1Λ1Ψ1−1, σ = Φ1−1M1Φ1,
+
+that are notable for satisfying the following conditions (with brackets denoting the commutator):
+τx = i[σ3, τ]τ + i[U, τ],
+τt = 2i[σ3, τ]τ2 + 2i[U, τ]τ + [W, τ],
+
+and
+σx = iσ[σ, σ3] + i[U, σ],
+σt = 2iσ2[σ3, σ] − 2iσ[U, σ] + [W, σ].
+
+With all these pieces now in place we are finally able to define a new Darboux transformation, that would utilize both the supplementary one-form Ω and the support function Ψ1:
+Φ → Φ+(1) = Ω(Φ, Ψ1)Ψ1−1
+Φ1 → Φ+(1) = Ω(Φ1, Ψ1)Ψ1−1.
+
+Such transformation will naturally affect all the remaining ingredients of (11) and (14), transforming them via the following easily verifiable formulas:
+Ψ → Ψ+(1) = ΨΛ − τΨ
+U → U+(1) = U + [σ3, τ] = U + 2σ3τ
+W → W+(1) = W + 2i(U+(1)τ − τU) = σ3(Ux+(1) − i(U+(1))2).","where + indicates the conjugate transpose. (15) implies that for known Ψ and Λ the choice − Φ = Ψ+, M = Λ+, (16) will automatically satisfy the conjugate system (14). Next, we will need an additional tool, designed with the Darboux transformation in mind: a closed 1-form Ω = Ω(Φ, Ψ), that satisﬁes both the condition ΦΨ = i(MΩ + ΩΛ), (17) and the diﬀerential equation Ω = Φσ Ψ. (18) x 3 In order to close the 1-form, that is for it to satisfy the compatibility condition Ω = Ω , (19) tx xt the function Ω should satisfy the following easily veriﬁable condition: − − − Ω = 2i(Φ Ψ ΦΨ ) 2ΦUΨ = 2(Φσ ΨΛ MΦσ Ψ) + 2ΦUΨ. (20) t x x 3 3 Moving ever closer to the task of construction of the Darboux transformation, let us assume that in addition to Ψ and Φ, we also have two other functions Ψ and Φ , 1 1 that are also solutions to (11), (14) albeit for the diﬀerent spectral matrices Λ and M 1 1 correspondingly. These functions produce two supplementary matrices τ and σ: − − τ = Ψ Λ Ψ 1, σ = Φ 1M Φ , (21) 1 1 1 1 1 1 that are notable for satisfying the following conditions (with brackets denoting the com- mutator): τ = i[σ , τ]τ + i[U, τ], x 3 (22) τ = 2i[σ , τ]τ2 + 2i[U, τ]τ + [W, τ], t 3 and σ = iσ[σ, σ ] + i[U, σ], x 3 − (23) σ = 2iσ2[σ , σ] 2iσ[U, σ] + [W, σ]. t 3 With all these pieces now in place we are ﬁnally free to deﬁne a new Darboux transfor- mation, that would utilize both the supplementary one-form Ω and the support function Ψ : 1 → − Φ Φ(+1) = Ω(Φ, Ψ )Ψ 1 1 1 → − (24) Φ Φ(+1) = Ω(Φ , Ψ )Ψ 1. 1 1 1 1 Such transformation will naturally aﬀect all the remaining ingredients of (11) and (14), transforming them via the following easily veriﬁable formulas: → − Ψ Ψ(+1) = ΨΛ τΨ(cid:0) (cid:1) (cid:0) (cid:1) → U U(+1) = U + [σ , τ] = U + 2σ τ (25) 3 3 → − − W W (+1) = W + 2i U(+1)τ τU = σ U(+1) i(U(+1))2 . 3 x 5",52.35083044899966,608,False,False,0.15522875816993464,0.3706467661691542,0.8498402555910544,0.6616915422885572,0.7440559440559441,402,313,
+text,White_Whitener__2p0pct__105.tar_1408.4242.gz_universal_6_ori,/kaggle/working/oprb_test/text/img/White_Whitener__2p0pct__105.tar_1408.4242.gz_universal_6_ori.jpg,/kaggle/working/oprb_test/text/gt/White_Whitener__2p0pct__105.tar_1408.4242.gz_universal_6_ori.txt,156842,White_Whitener,2p0pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"unit ball of B(H), it follows that the map Int(P) x Int(P) ≧ (a, b) → Vb*Vb ∈ B(H) is strongly continuous. As a consequence, it follows that the map G ≧ g → Wg ∈ B(H) is strongly continuous. This proves (4).
+
+Let g, h ∈ G be given. Write g = ab−1 and h = cd−1 with a, b ∈ P. Choose α, β ∈ P such that dβ = αα. Now note that g = (αα)(βα)−1 and h = (cβ)(dβ)−1. Thus we can write g and h as g = a1b1−1 and h = c1a1−1. Now calculate as follows
+
+WgWh = VbiViVi∗Vi1
+= VbiEa1Vi1Vi∗Vi1( Since Ea1 and Eb1 commute)
+= ...
+
+This completes the proof.
+
+For f ∈ L1(G), the “Wiener-Hopf” operator with symbol f is defined as
+
+Wf := ∫ f(g)Wgdg.
+
+We want to describe the C*-algebra, denoted Wv(P, G), generated by {Wf : f ∈ L1(G)}. We suppress the subscript V and simply denote W(P, G) by W(P, G) (at least till the end of Section 7.)
+
+Remark 3.4 One can show that W(P, G) is generated by {∫ f(a)Vad : f ∈ L1(P)}. The proof is similar to that of Proposition 2.2 of [RS15]. Hence we omit the proof.
+
+First we consider a related commutative C*-algebra. Note that by definition, for g ∈ G, Wg−1 = Wg*. Moreover the map G ≧ g → Eg = WgWg* is strongly continuous. For f ∈ L1(G), let
+
+Ef := ∫ f(g)Egdg.
+
+Let
+
+A := C*{Ef : f ∈ L1(G)}.
+
+Since {Eg : g ∈ G} forms a commuting family of projections, it follows that A is a commutative C*-subalgebra of B(H). Note that Eg = 1 if g ∈ P−1. If f ∈ L1(P−1), then Ef = ∫ f(g)dg. Thus, it follows that A is a commutative unital C*-subalgebra of B(H). Denote the spectrum of A by Ω.
+
+Let Gn := G × G × ... × G. For n times
+
+Eg := ∫ f(g1, g2, ..., gn)Eg1Eg2...Egndg1dg2...dgn.","H × (cid:51) → ∗ ∈ H unit ball of B( ), it follows that the map Int(P ) Int(P ) (a, b) V V B( ) is (cid:51) →b a ∈ H strongly continuous. As a consequence, it follows that the map G g W B( ) is g strongly continuous. This proves (4). ∈ − − ∈ ∈ Let g, h G be given. Write g = ab 1 and h = cd 1 with a, b P . Choose α, β P − − such that dβ = aα. Now note that g = (aα)(bα) 1 and h = (cβ)(dβ) 1. Thus we can − − write g and h as g = a b 1 and h = c a 1. Now calculate as follows 1 1 1 1 ∗ ∗ W W = V V V V g h b1 a1 a1 c1 ∗ ∗ = V E V V V ( Since E and E commute) b1 a1 b1 b1 c1 a1 b1 = E W g hg This completes the proof. (cid:50) (cid:90) ∈ For f L1(G), the “Wiener-Hopf” operator with symbol f is deﬁned as W := f(g)W dg. f g ∗ W { ∈ } We want to describe the C -algebra, denoted (P, G), generated by W : f L1(G) . V f W W We suppress the subscript V and simply denote (P, G) by (P, G) ( atleast till the V (cid:82) end of Section 7.) W { ∈ } Remark 3.4 One can show that (P, G) is generated by f(a)V da : f L1(P ) . a The proof is similar to that of Proposition 2.2 of [RS15]. Hence we omit the proof. ∗ First we consider a related commutative C -algebra. Note that by deﬁnition, for ∈ ∗ (cid:90) (cid:51) → ∗ g G, W − = W . Moreover the map G g E = W W is strongly continuous. ∈ g 1 g g g g For f L1(G), let E := f(g)E dg. f g Let A ∗{ ∈ } := C E : f L1(G) . f { ∈ } A Since E :(cid:82) g G forms a commuting family of projections, it follows that is a g ∗ H ∈ − ∈ − commutative C -subalgebra of B( ). Note that E = 1 if g P 1. If f L1(P 1), g A ∗ then E = f(g)dg. Thus, it follows that is a commutative unital C subalgebra of f H A (cid:124) (cid:123)(cid:122) (cid:125) B( ). Denote the spectrum of by Ω. × × · · · × ∈ Let G := G G (cid:90) G. For f C (G ), let n c n n times · · · · · · · · · E := f(g , g , , g )E E E dg dg dg . f 1 2 n g1 g2 gn 1 2 n 7",32.4829518230008,589,False,False,0.29547900968783636,0.5465587044534413,0.7891566265060241,0.5303643724696356,0.6343825665859564,494,332,
+text,White_Burnt__0p5pct__101.tar_1408.2043.gz_paper2_7_ori,/kaggle/working/oprb_test/text/img/White_Burnt__0p5pct__101.tar_1408.2043.gz_paper2_7_ori.jpg,/kaggle/working/oprb_test/text/gt/White_Burnt__0p5pct__101.tar_1408.2043.gz_paper2_7_ori.txt,157014,White_Burnt,0p5pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"It remains to consider the points at the boundary of the Maxwell strata like the points in N1 with p=p1(k)·cnn=0. Since the action of reflections in the preimage of exponential map is same for SH(2) and SE(2), it can be readily seen using Proposition 5.8 [13] that when ν∈N1, p=p1(k), cντ=0 and when ν∈N2, p=p2(k), cντ=0 then qν=Exp(ν) is a conjugate point. The same reasoning applies to the case when ν∈N1, sντ=0 and ν∈N2, sντ=0. Thus we get the following statement.
+
+Proposition 3.6 A point qν=Exp(ν) is conjugate to the initial point q0 if the following conditions hold:
+(1) ν∈N1, p=p1n(k), n∈N, cντ=0.
+(2) ν∈N1∪N2, p=2nK(k), n∈N, sντ=0.
+ν∈N2, p=p2n(k), n∈N, cντ=0.
+
+3.3 Upper Bound on Cut Time
+
+It is well known that a normal extremal trajectory cannot be optimal after the first Maxwell time. We now calculate the first Maxwell time t1MAX:C→[0,+∞].
+
+Proposition 3.7 The first Maxwell time t1MAX corresponding to the reflections ε1,ε2,ε3 is given as:
+
+λ∈C1⇒t1MAX(λ)=4K(k),
+λ∈C2⇒t1MAX(λ)=4K(k),
+λ∈C3∪C4∪C5⇒t1MAX(λ)=+∞.
+
+Proof For λ∈C1, C2, C3 apply Theorem 3.1 and Proposition 3.6. For λ∈C4 and λ∈C5, apply Theorems 5.4, 5.5 and Proposition 6.3 from [6].
+
+Using Proposition 3.7 we get the following global upper bound on the cut time tcut(λ) for extremal trajectories.
+
+Corollary 1 For any λ∈C,
+
+tcut(λ)≤t1MAX(λ).
+
+4 Conjugate Points
+
+In this section we study local optimality of sub-Riemannian geodesics and compute the first conjugate time (i.e., the time of loss of local optimality) along extremal trajectories. Let us recall certain important facts related to conjugate points which will also outline the scheme of further analysis. A point qν=Exp(λ,t) is called a conjugate point for q0 if ν=(λ,c,t) is a critical point of the exponential mapping, qν being its critical value. In other words, this definition is given as:
+
+dνExp:TνN→TqνM is degenerate,
+where dνExp amounts to JνJacobian J of the exponential mapping i.e.,
+J=∂(x1,y1,z1)∂(γ,c,t)∂x1∂y1∂z1∂x1∂y1∂z1∂x1∂y1∂z1∂x1∂y1∂z1∂x1∂y1∂z1∂x1∂y1∂z1∂x1∂y1∂z1∂x1∂y1∂z1∂x1∂y1∂z1∂x1∂y1∂z1∂x1∂y1∂z1∂x1∂y1∂z1∂x1∂","8 3.2 Limit Points of the Maxwell Set It remains to consider the points at the boundary of the Maxwell strata like the points in N with p = 1 pn(k), cnτ = 0. Since the action of reﬂections in the preimage of exponential map is same for SH(2) and SE(2), 1 ∈ ∈ it can be readily seen using Proposition 5.8 [15] that when ν N , p = p1(k), cnτ = 0 and when ν N , 1 1 2 p ∈= p12(k), cnτ = 0 th∈en qt = Exp(ν) is a conjugate point. The same reasoning applies to the case when ν N , snτ = 0 and ν N , snτ = 0. Thus we get the following statement. 1 2 Proposition∈3.6 A point qt = Exp(∈ν)Nis conjugate to the initial point q0 if the following conditions hold: (1) ν N , p = pn(k), n , cnτ = 0. ∈ 1 ∪ 1 ∈ N (2) ν N N , p = 2nK(k), n , snτ = 0. ∈ 1 2 ∈ N (3) ν N , p = pn(k), n , cnτ = 0. 2 2 3.3 Upper Bound on Cut Time It is well known that a normal extremal trajectory cannot be optimal after the ﬁrst Maxwell time. We now → ∞ calculate the ﬁrst Maxwell time tMAX : C (0, + ]. 1 Proposition 3.7 The ﬁrst Maxwell time tMAX corresponding to the reﬂections ε1, ε2, ε6 is given as: 1 ∈ ⇒ λ C = tMAX(λ) = 4K(k), 1 1 ∈ ⇒ λ C = tMAX(λ) = 4kK(k), 2 1 ∈ ∪ ∪ ⇒ ∞ λ C C C = tMAX(λ) = + . 3 4 5 1 ∈ ∈ ∈ Proof For λ C , C , C apply Theorem 3.1 and Proposition 3.6. For λ C and λ C , apply Theorems 5.4, 1 2 3 4 5 (cid:3) 5.5 and Proposition 6.3 from [6]. Using Proposition 3.7 we get the following global upper bound on the cut time tcut(λ) for extremal trajectories. ∈ Corollary 1 For any λ C, ≤ tcut(λ) tM1 AX(λ). (3.33) 4 Conjugate Points In this section we study local optimality of sub-Riemannian geodesics and compute the ﬁrst conjugate time (i.e., the time of loss of local optimality) along extremal trajectories. Let us recall certain important facts related to conjugate points which will also outline the scheme of further analysis. A point qt = Exp(λ, t) is called a conjugate point for q0 if ν = (λ, t) = (γ, c, t) is a critical point of the exponential mapping, qt being its critical value. In other words, this deﬁnition is given as: → dνExp : TνN TqtM(cid:12) is degenerat(cid:12)e, (cid:12) (cid:12) where dνExp amounts to the Jacobian J of the exponenti(cid:12)(cid:12)al mapping i.e(cid:12)(cid:12)., (cid:12) (cid:12) J = ∂(xt, yt, zt) = (cid:12)(cid:12) ∂∂∂xyγtt ∂∂∂xyctt ∂∂∂xyttt (cid:12)(cid:12) . ∂(γ, c, t) ∂γ ∂c ∂t ∂zt ∂zt ∂zt ∂γ ∂c ∂t According to the deﬁnition, roots of the equation J = 0 give the conjugate points and the time corresponding to these roots is called the conjugate time. Carl Gustav Jacob Jacobi gave a geometric interpretation of conjugate points according to which a conjugate point qt of a point q0 is the point where an extremal trajectory meets the envelope of the set of extremal trajectories through q [16]. This is depicted in Figure 4. In the local optimality 0 analysis the ﬁrst conjugate time is an important notion as this is the time at which an extremal trajectory loses local optimality. The ﬁrst conjugate time is deﬁned as: { | ≥ } tconj(λ) = inf t > 0 t is a conjugate time along Exp(λ, s), s 0 . 1 ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",32.4829518230008,776,False,True,0.4115978569177435,0.6022012578616353,0.8300653594771242,0.39937106918238996,0.5392781316348195,636,306,
+nontext,Sim__110.tar_1408.6714.gz_skw_full_plane_v3_1_ori,/kaggle/working/oprb_test/nontext/img/Sim__110.tar_1408.6714.gz_skw_full_plane_v3_1_ori.jpg,/kaggle/working/oprb_test/nontext/gt/Sim__110.tar_1408.6714.gz_skw_full_plane_v3_1_ori.txt,157054,Sim,N/A,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"1 Introduction
+
+There are a variety of models that produce random walks that are simple, i.e., walks that do not have any self-intersections. In the self-avoiding walk (SAW) model, all simple walks with the same number of steps are given the same probability [16]. The scaling limit of this model is conjectured to be SLE₈/₃ (Schramm-Loewner evolution with κ = 8/3) [13], and there is numerical evidence to support this conjecture [8, 9]. Loop-erased random walks (LERW) are generated by erasing the loops in an ordinary random walk in chronological order. The scaling limit of this model has been proved to be SLE₂ [14].
+
+In this paper we study another model of simple random walks in the plane that was introduced in the physics literature in the mid 1980's. We will refer to it as the smart kinetic self-avoiding walk (SKSAW) for reasons we will explain later. The model can be defined on any lattice in any number of dimensions, but our study will only be concerned with two dimensions. We are particularly interested in the relationship of the scaling limit of this model with SLE₆.
+
+Figure 1: The walk starts at the origin 0 and has been defined up to P. The nearest neighbors C and D are occupied. The nearest neighbor B is a trapping site. Only the nearest neighbor A is allowed for the next step of the walk.","1 Introduction There are a variety of models that produce random walks that are simple, i.e., walks that do not have any self-intersections. In the self-avoiding walk (SAW) model, all simple walks with the same number of steps are given the same probability [16]. The scaling limit of this model is conjectured to be SLE (Schramm-Loewner evolution with κ = 8/3) [13], and there 8/3 is numerical evidence to support this conjecture [8, 9]. Loop-erased random walks (LERW) are generated by erasing the loops in an ordinary random walk in chronological order. The scaling limit of this model has been proved to be SLE [14]. 2 In this paper we study another model of simple random walks in the plane that was intro- duced in the physics literature in the mid 1980’s under a couple of names. We will refer to it as the smart kinetic self-avoiding walk (SKSAW) for reasons we will explain later. The model can be deﬁned on any lattice in any number of dimensions, but our study will only be concerned with two dimensions. We are particularly interested in the relationship of the scaling limit of this model with SLE . 6 0 B P A C D Figure 1: The walk starts at the origin 0 and has been deﬁned up to P . The nearest neighbors C and D are occupied. The nearest neighbor B is a trapping site. Only the nearest neighbor A is allowed for the next step of the walk. 2 ##LTFigure## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",27.936724200499157,315,False,False,0.2531500572737686,0.20701754385964913,0.9741379310344828,0.7929824561403509,0.874274661508704,285,232,
+text,White_Whitener__2p0pct__105.tar_1606.01505.gz_Basis_entropy_conference_6_ori,/kaggle/working/oprb_test/text/img/White_Whitener__2p0pct__105.tar_1606.01505.gz_Basis_entropy_conference_6_ori.jpg,/kaggle/working/oprb_test/text/gt/White_Whitener__2p0pct__105.tar_1606.01505.gz_Basis_entropy_conference_6_ori.txt,157141,White_Whitener,2p0pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"According to corollary 1, this state has basis entropy, so it can be further decohered. The corresponding projectors are:
+\[ P_1 = \left( \frac{3}{4} \begin{array}{cc} i & -i \\ -i & i \end{array} \right), P_2 = \frac{1}{2} \left( \begin{array}{cc} 1 & i \\ -i & 1 \end{array} \right) \]
+
+After this, the state becomes:
+\[ \rho''_{0} = \left( \begin{array}{cc} \frac{1}{2} & 0 \\ 0 & \frac{1}{2} \end{array} \right) \]
+
+According to corollary 1, this state has no basis entropy, so it can't be further decohered.
+
+Therefore, the maximum basis entropy can be used as a criterion to measure how much the environment can maximum decohere a quantum system. For pure states, they are highly isolated states and have the maximum basis entropy, so they are easy to be decohered. And for state like \( \rho = \sum_i^l |i\rangle\langle i|/D \), it is actually a classical state, its maximum basis entropy is zero, so it has been fully decohered, the environment can't further decohere it.
+
+5. Conclusions
+
+In this paper we have shown that, the increased entropy of a state after a projective measurement is a useful physical quantity, we named this increased entropy as basis entropy and then we showed some usefulness of this new concept. The maximum basis entropy can be used to decide whether a state is pure or not, and the minimum basis entropy can be used to detect the existence of quantum discord. At the end of this paper, we also discussed the difference between basis entropy and coherence, and showed that basis entropy can be used to describe decoherence.
+
+Acknowledgments
+
+This research was supported by NSF at No.11475254. And the help from Qikai He was gratefully acknowledged.
+
+Appendix A
+
+The success probability of Grover's algorithm: The initial search state is \( \frac{1}{\sqrt{2^n}} \sum_{x=0}^{2^n-1} |x\rangle \), the target state is \( |x_0\rangle \), we can rewrite the initial state as the combination of target state and un-k states. First of all let's define two normalized states:
+
+\[ |a\rangle \equiv \frac{1}{\sqrt{2^n-1}} \sum_{x=0}^{2^n-1} |x\rangle \]
+\[ |\beta\rangle \equiv |x_0\rangle \]
+
+where \( |a\rangle \) represents a sum over all \( x \) which are not the state we're searching for, \( |\beta\rangle \) represents the target state \( |x_0\rangle \). Then the initial search state can be written","(cid:18) (cid:19) (cid:48) 3/4 0 ρ = (11) 0 0 1/4 According to corollary 1, this state has basis entropy, so it can be further decohered. The (cid:18) (cid:19) (cid:18) (cid:19) corresponding projectors are − 1 1 i 1 1 i P = , P = − (12) 1 2 i 1 2 2 i 1 (cid:18) (cid:19) After this , the state becomes (cid:48)(cid:48) 1/2 0 ρ = (13) 0 0 1/2 According to corollary 1, this state has no basis entropy, so it can’t be further decohered. Therefore the maximum basis entropy can be used as a criterion to measure how much the environment can maximum decohere a quantum system, for pure states, they are highly isolated states and they have the maximum basis entropy, so they are easy to be decohered. | (cid:105)(cid:104) | And for state like ρ = ∑D i i /D, is actually a classical state, its maximum basis entropy is i zero, so it has been fully decohered, the environment can’t further decohere it. 5. Conclusions In this paper we have shown that, the increased entropy of a state after a projective measure- ment is a useful physical quantity, we named this increased entropy as basis entropy and then we showed some usefulness of this new concept. The maximum basis entropy can be used to decide whether a state is pure or not, and the minimum basis entropy can be used to detect the existence of quantum discord. At the end of this paper, we also discussed the difference between basis entropy and coherence, and showed that basis entropy can be used to describe decoherence. Acknowledgments This research was supported by NSF of China, Grant No.11475254. And the help from Qikai He was gratefully acknowledged. Appendix A − | (cid:105) The success probability of Grover’s algorithm: The initial search state is √1 ∑2n 1 x , the target | (cid:105) 2n x=0 state is x , we can rewrite the initial state as the combination of target state and un-target 0 states. First of all let’s deﬁne two normalized states − | (cid:105) ≡√ 1 2∑n 1 | (cid:105) α − x 2n 1 x(cid:54) =0 (A.1) | (cid:105) ≡| (cid:105) x=x0 β x0 | (cid:105) | (cid:105) where α represents a sum over all x which are not the state we’re searching for, β | (cid:105) represents the target state x . Then the initial search state can be write 0 ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",27.936724200499157,644,False,False,0.30576330840299165,0.3493975903614458,0.7684210526315789,0.7036144578313253,0.7345911949685534,415,380,
+text,Sim__110.tar_1606.03642.gz_main_18_ori,/kaggle/working/oprb_test/text/img/Sim__110.tar_1606.03642.gz_main_18_ori.jpg,/kaggle/working/oprb_test/text/gt/Sim__110.tar_1606.03642.gz_main_18_ori.txt,157252,Sim,N/A,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"Lemma 5. Following the spanning forest primitive, the particles form a spanning forest within O(n) rounds.
+
+Proof. Initially all particles are idle. In each round any idle particle adjacent to the object, an active (follower or root) particle, or a retired particle becomes active. It then sets its parent if it is a follower, or becomes the root of a tree if it is adjacent to the object or a retired particle. In each round at least one particle becomes active, so given n particles in the system it will take O(n) rounds in the worst case until all particles join the spanning forest. $\square$
+
+For ease of presentation, we assume that the particle system is of sufficient size to fill the first layer (i.e., B1 ≤ n); the proofs can easily be extended to handle the case when B1 > n; we also assume that the root of a tree also generates a complaint flag upon its activation (this assumption does not hurt our argument since it only increases the number of the flags generated in the system). Let S1 = (A, (C0, …, C1), L1) be the greedy forest-path schedule where (A, (C0, …, C1)) is a truncated version of S*, Cfi — for t1 ≤ f — is the configuration in S* in which layer 1 becomes complete, and L1 is the path of nodes in layer 1. The following lemma shows that the algorithm makes steady progress towards completing layer 1.
+
+Lemma 6. Consider a round i of the greedy forest-path schedule S1, where 0 ≤ i ≤ t1 – 2. Then within the next two parallel rounds of S1, (i) at least one complaint flag is consumed, (ii) at least one more complaint flag reaches a particle in layer 1, (iii) all remaining complaint flags move one position closer to a super-root along L1, or (iv) layer 1 is completely filled (possibly with some expanded particles).
+
+Proof. If layer 1 is filled, (iv) is satisfied; otherwise, there exists at least one super-root in A(Ci). We consider several cases:
+
+Case 1. There exists a super-root s in A(Ci) which holds a complaint flag. If s is contracted, then it can expand and consume its flag by the next round. Otherwise, consider the case when s is expanded. If it has no children, then within the next two rounds it can contract and expand again, consuming its complaint flag; otherwise, by Lemma 2, s must have a contracted child with which it can perform a handover to become contracted in C1+1 and then expand and consume its complaint flag by C1+2. In any case, (i) is satisfied.
+
+Case 2. No super-root in A(Ci) holds a complaint flag and not all complaint flags have been moved from follower particles to particles in layer 1. Let p1, p2, …, pz be a sequence of particles in layer 1 such that each particle holds a complaint flag, no follower child of any particle except p1 holds a complaint flag, and no","Runtime of Universal Coating 19 Lemma 5. Following the spanning forest primitive, the particles form a span- O ning forest within (n) rounds. Proof. Initially all particles are idle. In each round any idle particle adjacent to the object, an active (follower or root) particle, or a retired particle becomes active. It then sets its parent ﬂag if it is a follower, or becomes the root of a tree if it is adjacent to the object or a retired particle. In each round at least one particle becomes active, so — given n particles in the system — it will take O (cid:116)(cid:117) (n) rounds in the worst case until all particles join the spanning forest. For ease of presentation, we assume that the particle system is of suﬃcient ≤ size to ﬁll the ﬁrst layer (i.e., B n; the proofs can easily be extended to 1 handle the case when B > n); we also assume that the root of a tree also gen- 1 erates a complaint ﬂag upon its activation (this assumption does not hurt our argument since it only increases the number of the ﬂags generated in the sys- S tem). Let = (A, (C , . . . , C ), L ) be the greedy forest–path schedule where 1 0 t1 1 S∗ ≤ (A, (C , . . . , C )) is a truncated version of , C — for t f — is the con- 0 St∗1 t1 1 ﬁguration in in which layer 1 becomes complete, and L is the path of nodes 1 in layer 1. The following lemma shows that the algorithm makes steady progress towards completing layer 1. S Lemma 6. Consider a round i of the greedy forest–path schedule , where ≤ ≤ − S 1 0 i t 2. Then within the next two parallel rounds of , (i) at least 1 1 one complaint ﬂag is consumed, (ii) at least one more complaint ﬂag reaches a particle in layer 1, (iii) all remaining complaint ﬂags move one position closer to a super-root along L , or (iv) layer 1 is completely ﬁlled (possibly with some 1 expanded particles). Proof. If layer 1 is ﬁlled, (iv) is satisﬁed; otherwise, there exists at least one super-root in A(C ). We consider several cases: i Case 1. There exists a super-root s in A(C ) which holds a complaint ﬂag. If i s is contracted, then it can expand and consume its ﬂag by the next round. Otherwise, consider the case when s is expanded. If it has no children, then within the next two rounds it can contract and expand again, consuming its complaint ﬂag; otherwise, by Lemma 2, s must have a contracted child with which it can perform a handover to become contracted in C and then expand i+1 and consume its complaint ﬂag by C . In any case, (i) is satisﬁed. i+2 Case 2. No super-root in A(C ) holds a complaint ﬂag and not all complaint ﬂags i have been moved from follower particles to particles in layer 1. Let p , p , . . . , p 1 2 z be a sequence of particles in layer 1 such that each particle holds a complaint ﬂag, no follower child of any particle except p holds a complaint ﬂag, and no z",31.152890326000488,650,False,False,0.073410607657183,0.199288256227758,0.9261477045908184,0.8256227758007118,0.8730009407337723,562,501,
+text,Black_Ink__1p0pct__10.tar_1501.05176.gz_Article_17_ori,/kaggle/working/oprb_test/text/img/Black_Ink__1p0pct__10.tar_1501.05176.gz_Article_17_ori.jpg,/kaggle/working/oprb_test/text/gt/Black_Ink__1p0pct__10.tar_1501.05176.gz_Article_17_ori.txt,157387,Black_Ink,1p0pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"[4] A. Chakraborti et al. Econophysics review: I. Empirical facts, Quantitative Finance, 11:7, 991-1012, 2011.
+
+[5] L. Borland, Statistical Signatures in Times of Panic: Markets as a Self-Organizing System, Quantitative Finance, 12:9, 2012.
+
+[6] L. Borland and Y. Hassid, Market panic on different time-scales, arXiv:1010.4917, 2010.
+
+[7] R. Allez and J.-P. Bouchaud, Individual and collective stock dynamics: intra-day seasonalties, New J. Phys., 13 02501, 2011.
+
+[8] P. Gopikrishnan, M. Meyer, L.A. Amaral and H.E. Stanley, Inverse cubic law for the probability distribution of stock price variations. Eur. Phys. J. B, 3, 139-140, 1998.
+
+[9] Gopikrishnan, P., Plerou, V., Amaral, L.A., Meyer, M. and Stanley, H.E., Scaling of the distribution of fluctuations of financial market indices. Phys. Rev. E, 60, 5305-5316, 1999.
+
+[10] L. Kullmann, J. Toyli, J. Kertesz, A. Kanto and K. Kaski, Characteristic times in stock market indices. Physica A, 269, 98-110, 1999.
+
+[11] T. Kaizoji, A precursor of market crashes: Empirical laws of Japan's internet bubble. Eur. Phys. J. B 50, 123-127, 2006.
+
+[12] F. Abergel et al. Financial bubbles analysis with a cross-sectional estimator, http://ssrn.com/abstract=1474612, 2009.
+
+[13] J.-P. Bouchaud and M. Potters, Theory of financial risk and derivative pricing: from statistical physics to risk management. Cambridge University Press, 2003.
+
+[14] J.-P. Bouchaud and M. Potters, Financial Applications of Random Matrix Theory: a short review. arXiv:0910.1205, 2009.
+
+[15] V. Plerou, P. Gopikrishnan, B. Rosenow, L. A. Amaral, T. Guhr, and H. E. Stanley, Random matrix approach to cross correlations in financial data. Physical Review E, 65(6), 066126, 2002.
+
+[16] A. Utsugi, K. Ino, and M. Oshikawa, Random matrix theory analysis of cross correlations in financial markets. Physical Review E, 70(2), 026110, 2004.","[4] A. Chakraborti et al. Econophysics review: I. Empirical facts, Quanti- tative Finance, 11:7, 991-1012, 2011. [5] L. Borland, Statistical Signatures in Times of Panic: Markets as a Self- Organizing System, Quantitative Finance, 12:9, 2012. [6] L. Borland and Y. Hassid, Market panic on diﬀerent time-scales. arXiv:1010.4917, 2010. [7] R. Allez and J.-P. Bouchaud. Individual and collective stock dynamics: intra-day seasonalities, New J. Phys., 13 025010, 2011. [8] P. Gopikrishnan, M. Meyer, L.A. Amaral and H.E. Stanley, Inverse cubic law for the probability distribution of stock price variations. Eur. Phys. J. B, 3, 139-140, 1998. [9] Gopikrishnan, P., Plerou, V., Amaral, L.A., Meyer, M. and Stanley, H.E., Scaling of the distribution of ﬂuctuations of ﬁnancial market in- dices. Phys. Rev. E, 60, 5305-5316, 1999. [10] L. Kullmann, J. Toyli, J. Kertesz, A. Kanto and K. Kaski, Characteristic times in stock market indices. Physica A, 269, 98-110, 1999. [11] T. Kaizoji. A precursor of market crashes: Empirical laws of Japan’s internet bubble. Eur. Phys. J. B 50, 123-127, 2006. [12] F. Abergel et al. Financial bubbles analysis with a cross-sectional esti- mator, http://ssrn.com/abstract=1474612, 2009. [13] J.-P. Bouchaud and M. Potters. Theory of ﬁnancial risk and derivative pricing: from statistical physics to risk management. Cambridge Uni- versity Press, 2003. [14] J.-P. Bouchaud and M. Potters. Financial Applications of Random Ma- trix Theory: a short review. arXiv:0910.1205, 2009. [15] V. Plerou, P. Gopikrishnan, B. Rosenow, L. A. Amaral, T. Guhr, and H. E. Stanley. Random matrix approach to cross correlations in ﬁnancial data. Physical Review E, 65(6), 066126, 2002. [16] A. Utsugi, K. Ino, and M. Oshikawa. Random matrix theory analysis of cross correlations in ﬁnancial markets. Physical Review E, 70(2), 026110, 2004. 18",31.152890326000488,698,False,False,0.012924071082390954,0.08185053380782918,0.9416058394160584,0.9181494661921709,0.9297297297297298,281,274,
+text,White_Whitener__2p0pct__105.tar_1507.02096.gz_hg-draft-v2_8_ori,/kaggle/working/oprb_test/text/img/White_Whitener__2p0pct__105.tar_1507.02096.gz_hg-draft-v2_8_ori.jpg,/kaggle/working/oprb_test/text/gt/White_Whitener__2p0pct__105.tar_1507.02096.gz_hg-draft-v2_8_ori.txt,157199,White_Whitener,2p0pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"Example 2.2. The resolved $\mathbb{C}^3/\mathbb{Z}_6$ orbifold, or $A_2$ geometry. Let us now consider the total resolution of the orbifold $\mathbb{C}^3/\mathbb{Z}_{6}$, where the action has weights $(4,1,1)$. This is precisely the $A_2$ geometry studied in the first papers on local mirror symmetry [17, 18], which engineers geometrically $SU(3)$ Seiberg-Witten theory. It has also been studied in some detail in [27]. In this case, the charge vectors are
+
+\begin{equation}
+Q^{1}=(-2,1,0,0,1,0), \qquad Q^{2}=(1,-2,1,0,0,0), \qquad Q^{3}=(0,0,0,1,-2,1),
+\tag{2.38}
+\end{equation}
+
+Like before, we can parametrize the moduli space with six coordinates $x_{i}$, $i=0,\cdots,5$, or in terms of
+
+\begin{equation}
+z_{1}=\frac{x_{1}x_{4}}{x_{0}^{2}}, \qquad z_{2}=\frac{x_{0}x_{2}}{x_{1}^{2}}, \qquad z_{3}=\frac{x_{3}x_{5}}{x_{4}^{2}},
+\tag{2.39}
+\end{equation}
+
+The coordinate $z_{1}, z_{2}, z_{3}$ are true moduli of the curve, while $z_{3}$ is rather a mass parameter [27]. A useful choice is,
+
+\begin{equation}
+p^{(0)}=(1,-1,0), \qquad p^{(1)}=(1,0,0), \qquad p^{(2)}=(1,1,0), \qquad p^{(3)}=(1,0,1), \qquad p^{(4)}=(1,-2,0), \qquad p^{(5)}=(1,-4,-1),
+\tag{2.40}
+\end{equation}
+
+and after setting $x_{2}=x_{3}=x_{5}=1$, we find the curve
+
+\begin{equation}
+\mathrm{e}^{\tau}+\mathrm{e}^{y}+\mathrm{e}^{-4x-y}+x_{4}\mathrm{e}^{-2x}+x_{0}\mathrm{e}^{-x}+x_{1}=0.
+\tag{2.41}
+\end{equation}
+
+It is easy to see that there is another realization of this curve as
+
+\begin{equation}
+\mathrm{e}^{2x}+\mathrm{e}^{y}+\mathrm{e}^{-4x-y}+x_{4}\mathrm{e}^{-x}+x_{0}\mathrm{e}^{-x}=0.
+\tag{2.42}
+\end{equation}
+
+Here, we can regard $x_{4}$ as a parameter, and $x_{0}$, $x_{1}$ as the moduli. The canonical operators derived from this geometry are then given by
+
+\begin{equation}
+\mathcal{O}_{1}(x,y)=\mathrm{e}^{\tau}+\mathrm{e}^{y}+\mathrm{e}^{-4x-y}+x_{4}\mathrm{e}^{-2x}+x_{0}\mathrm{e}^{-x},
+\tag{2.43}
+\end{equation}
+
+\begin{equation}
+\mathcal{O}_{2}(x,y)=\mathrm{e}^{2x}+\mathrm{e}^{y}+\mathrm{e}^{-y-2x}+x_{4}\mathrm{e}^{-x}+x_{1}\mathrm{e}^{\tau}.
+\tag{2.44}
+\end{equation}
+
+They can be regarded as perturbations of $\mathcal{O}_{1,1}$, and of $\mathcal{O}_{1,1}$, respectively.
+
+It was noted in [1], in the genus one case, that the most interesting operator was not really $\rho_{S}$, but rather its inverse $\rho_{S}$. The reason is that $\rho_{S}$ is expected to be of trace class and positive-definite, therefore it has a discrete, positive spectrum, and its Fredholm (or spectral) determinant is well-defined. It was rigorously proved in [11] that, in many cases, this is the case, provided the parameters appearing in the operators satisfy certain positivity conditions. In analogy with the genus one case, we expect the operators
+
+\begin{equation}
+\rho_{i}=\mathcal{O}_{i}^{-1}, \qquad i=1,\cdots,g_{\Sigma};
+\tag{2.45}
+\end{equation}
+
+to exist, be of trace class and positive-definite. In the concrete examples that we have considered, this actually follows from the results in [11]. In that paper, it was shown that
+
+\begin{equation}
+\rho_{m,n}=\mathcal{O}_{m,n}^{-1}
+\tag{2.46}
+\end{equation}","C Z Example 2.2. The resolved 3/ orbifold, or A geometry. Let us now consider the total 6 2 C Z resolution of the orbifold 3/ , where the action has weights (4, 1, 1). This is precisely the 6 A geometry studied in the ﬁrst papers on local mirror symmetry [17, 18], which engineers 2 geometrically SU(3) Seiberg–Witten theory. It has also been studied in some detail in [27]. In this case, the charge vectors are − − − Q1 = ( 2, 1, 0, 0, 1, 0), Q2 = (1, 2, 1, 0, 0, 0), Q3 = (0, 0, 0, 1, 2, 1). (2.38) · · · Like before, we can parametrize the moduli space with six coordinates x , i = 0, , 5, or in i terms of x x x x x x 1 4 0 2 3 5 z = , z = , z = . (2.39) 1 x2 2 x2 3 x2 0 1 4 The coordinates z , z are true moduli of the curve, while z is rather a mass parameter [27]. A 1 2 3 useful choice of vectors is, − ν(0) = (1, 1, 0), ν(1) = (1, 0, 0), ν(2) = (1, 1, 0), (2.40) ν(3) = (1, 0, 1), − ν(4) = (1, 2, 0), − − ν(5) = (1, 4, 1), and after setting x = x = x = 1, we ﬁnd the curve 2 3 5 − − − − ex + ey + e 4x y + x e 2x + x e x + x = 0. (2.41) 4 0 1 It is easy to see that there is another realization of this curve as − − − e2x + ey + e y 2x + x e x + x ex + x = 0. (2.42) 4 1 0 Here, we can regard x as a parameter, and x , x as the moduli. The canonical operators 4 0 1 derived from this geometry are then given by O − − − − (x, y) = ex + ey + e 4x y + x e 2x + x e x, 1 4 0 O − − − (2.43) (x, y) = e2x + ey + e y 2x + x e x + x ex. 2 4 1 They can be regarded as perturbations of O , and of O , respectively. 4,1 1,1 It was noted in [1], in the genus one case, that the most interesting operator was not really O , but rather its inverse ρ . The reason is that ρ is expected to be of trace class and positive- S S S deﬁnite, therefore it has a discrete, positive spectrum, and its Fredholm (or spectral) determinant is well-deﬁned. It was rigorously proved in [11] that, in many cases, this is the case, provided the parameters appearing in the operators satisfy certain positivity conditions. In analogy with the genus one case, we expect the operators − · · · ρ = O 1, i = 1, , g (2.44) i i Σ to exist, be of trace class and positive-deﬁnite. In the concrete examples that we have considered, this actually follows from the results in [11]. In that paper, it was shown that − ρ = O 1 (2.45) m,n m,n – 8 – ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",53.54945219349975,1185,False,False,0.5402439024390244,0.5437062937062938,0.7653958944281525,0.4562937062937063,0.5717415115005476,572,341,
+text,White_Burnt__1p0pct__101.tar_1705.04644.gz_paper_7_ori,/kaggle/working/oprb_test/text/img/White_Burnt__1p0pct__101.tar_1705.04644.gz_paper_7_ori.jpg,/kaggle/working/oprb_test/text/gt/White_Burnt__1p0pct__101.tar_1705.04644.gz_paper_7_ori.txt,157200,White_Burnt,1p0pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"M_i - m_i = i 8 G_S N_c \int_{\Lambda} \frac{d^4 k}{(2 \pi)^4} \frac{M_i}{k^2 - M_i^2} = \frac{N_c G_S \Lambda^2}{2 \pi^2} \left[ \gamma^2 - M_i^2 \ln \left( 1 + \frac{\Lambda^2}{M_i^2} \right) \right],
+
+where \( i = u, d, s \) and \( \Lambda \) is an intrinsic cutoff of the NJL model. The current quark masses \( m_i \) affect (through the gap equation) the constituent quark masses \( M_i \) which accumulate the explicit and flavor symmetry breaking effects enhancing them. In particular, in the chiral limit \( m_i = 0 \), it follows that either \( M_i \rightarrow M_0 = 0 \) (if \( G_S N_c \Lambda^2 / (2 \pi^2) < 1 \), Wigner-Weyl phase) or \( M_i \rightarrow M_0 > 0 \) (if \( G_S N_c \Lambda^2 / (2 \pi^2) > 1 \), Nambu-Goldstone phase).
+
+Since a dynamically broken symmetry is not spoiled in the Lagrangian, we can expand around a non-zero vacuum expectation value of \( \sigma \) without breaking the symmetry. For that we perform the shift \( \sigma \rightarrow \sigma + M \), leading to
+
+\[ D \rightarrow D_M = i \gamma^\mu \partial_\mu - (\sigma + M) - i \gamma_5 \phi - \gamma^\mu V_\mu - \gamma^\mu \gamma_5 A_\mu. \]
+
+The equation (8) must still hold, now in the form
+
+\[ \delta (\bar{q} D_M q) = 0, \]
+
+because otherwise the symmetry breaking pattern will be not preserved. This gives us the modified transformation laws of spin-0 fields in the non-symmetric phase
+
+\[ \delta \sigma = i \left[ \alpha, \sigma + M \right] + \left\{ \beta, \phi \right\}, \]
+\[ \delta \phi = i \left[ \alpha, \phi \right] - \left\{ \beta, \sigma + M \right\}. \]
+
+We can still associate the infinitesimal transformations (19, 20) with the chiral group \( G \), because \( M \) does not ruin the symmetry algebra of \( G \) given by (14, 15). This can be easily checked. On the other hand, the existence of such a symmetry shows that the part of the effective meson Lagrangian following from \( \bar{q} D_M q \) (after integrating over the quark degrees of freedom in the generating functional of the theory) includes vertices with explicit and flavor symmetry breaking effects which are still altogether \( G \)-invariant as expressed in (18).","(cid:90) (cid:20) (cid:18) (cid:19)(cid:21) − d4k M N G − Λ2 M m = i8G N − i = c S M Λ2 M2 ln 1 + , (16) i i S c (2π)4 k2 M2 2π2 i i M2 Λ i i where i = u, d, s and Λ is an intrinsic cutoﬀ of the NJL model. The current quark masses m aﬀect (through the gap equation) the constituent quark masses M which accumulate the i i explicit and ﬂavor symmetry breaking eﬀects enhancing them. In particular, in the chiral → limit m = 0, it follows that either M M = 0 (if G N Λ2/(2π2) < 1, Wigner-Weyl i i 0 S c → phase) or M M > 0 (if G N Λ2/(2π2) > 1, Nambu-Goldstone phase). i 0 S c Since a dynamically broken symmetry is not spoiled in the Lagrangian, we can expand around a non-zero vacuum expectation value of σ without breaking the symmetry. For that → we perform the shift σ σ + M, leading to → − − − − D D = iγµ∂ (σ + M) iγ φ γµV γµγ A . (17) M µ 5 µ 5 µ The equation (8) must still hold, now in the form δ(q¯D q) = 0, (18) M because otherwise the symmetry breaking pattern (7) will be not preserved. This gives us the modiﬁed transformation laws of spin-0 ﬁelds in the non-symmetric phase { } δσ = i [α, σ + M] + β, φ , (19) − { } δφ = i [α, φ] β, σ + M . (20) We can still associate the inﬁnitesimal transformations (19,20) with the chiral group G, because M does not ruin the symmetry algebra of G given by (14,15). This can be easily checked. On the other hand, the existence of such a symmetry shows that the part of the eﬀective meson Lagrangian following from q¯D q (after integrating over the quark degrees of M freedom in the generating functional of the theory) includes vertices with explicit and ﬂavor symmetry breaking eﬀects which are still altogether G-invariant as expressed in (18). 8 ##LTLine## ##LTLine## ##LTLine## ##LTLine##",53.54945219349975,661,False,False,0.4096866096866097,0.5054945054945055,0.6342105263157894,0.6620879120879121,0.6478494623655914,364,380,
+nontext,Black_Ink__1p0pct__1.tar_1801.00360.gz_abcd_part_3_rev6_48_ori,/kaggle/working/oprb_test/nontext/img/Black_Ink__1p0pct__1.tar_1801.00360.gz_abcd_part_3_rev6_48_ori.jpg,/kaggle/working/oprb_test/nontext/gt/Black_Ink__1p0pct__1.tar_1801.00360.gz_abcd_part_3_rev6_48_ori.txt,157437,Black_Ink,1p0pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"Figure 9: Diffeomorphy of Ω₁, Ω₀ and Ω′ induces an isomorphism between the de Rham cohomology complex of Ω₁, Ω₀ and Ω′.
+
+Figure 10: Diffeomorphy of M, M₀ and M_ref induces an isomorphism between the de Rham cohomology complex of M, M₀ and M_ref
+
+a global bundle diffeomorphism between M₀ and M, Φ⁻¹ ∘ Φ₀ : M₀ → M. This can be used to obtain the correspondences depicted in Fig. 10 following the previous logic. The only thing left is to relate the deRham cohomology complex of M to the cohomology complex of the base space R⁺ and Ω₁. By triviality of the bundles M, M_ref, M, the Serre spectral sequence reduces to the Künneth formula for the cohomology of product manifolds. Since the deRham cohomology is a cohomology sequence over the group R, the torsion groups in the general Künneth formula become trivial and can thus be ignored up to isomorphy / diffeomorphy. Since the cohomology complexes of the (Ωₖ)ₖ>₀ are isomorphic, we have
+
+H⁰(M) ≃ H¹(Ω₁) ⊗ H¹(R⁺)
+
+H¹(M) ≃ H²(Ω₀) ⊗ H¹(R⁺)
+
+H²(M) ≃ (H¹(Ω₀) ⊗ H¹(R⁺)) ⊕ (H¹(Ω₀) ⊗ H⁰(R⁺))
+
+The group H⁰(R⁺) can be thought of as the space of functions f : R⁺ → R and H¹(R⁺) is just the space of forms ωₜdt where ωₜ is again a function ωₜ : R⁺ → R. Since we are only interested in Ωₖ^(M), the first contribution in the above decomposition is the relevant one, i.e., Hₖ^(M) ≃ H²(Ω₀) ⊗ H⁰(R⁺). By the Hodge decomposition theorem, we can obtain from Hₖ^(M) the decomposition of a k-form ω ∈ Ωₖ^(M) where we have to ignore any contributions including a 1-form basis vector dt. But this reduces by the","Figure 9: Diﬀeomorphy of Ω , Ω and Ω (cid:48) induces an isomorphism between the de Rham cohomology t 0 t complex of Ω , Ω and Ω (cid:48) t 0 t M M M Figure 10: Diﬀeomorphy of , and induces an isomorphism between the de Rham cohomology M M M 0 ref complex of , and 0 ref M M − ◦ M → M a global bundle diﬀeomorphism between and , Φ 1 Φ : . This can be used to obtain 0 0 0 the correspondences depicted in Fig. 10 following the previous logic. The only thing left is to relate M R the deRham cohomology complex of to the cohomology complex of the base space + and Ω . By M M M t triviality of the bundles , , , the Serre spectral sequence reduces to the Ku¨nneth formula for ref the cohomology of product manifolds. Since the deRham cohomology is a cohomology sequence over the R group , the torsion groups in the general Ku¨nneth formula become trivial and can thus be ignored up to isomorphy / diﬀeomorphy. Since the cohomology complexes of the (Ω ) are isomorphic, we have t t>0 (cid:77) M (cid:39) k ⊗ − R Hk( ) (cid:77) Hl(Ω ) Hk 1( +) (143) t l=0 (cid:39) k ⊗ − R Hl(Ω ) Hk 1( +) (144) 0 l=0 (cid:39) − ⊗ R ⊕ ⊗ R (Hk 1(Ω ) H1( +)) (Hk(Ω ) H0( +)) (145) 0 0 R R → R R The group H0( +) can be thought of as the space of functions f : + and H1( +) is just the R → R M space of forms ω dt where ω is again a function ω : + . Since we are only interested in Ωk ( ), the t t t M (cid:39) ⊗ Rsp ﬁrst contribution in the above decomposition is the relevant one, i.e., Hk ( ) Hk(Ω ) H0( +). By the M sp 0 ∈ M Hodge decomposition theorem, we can obtain from Hk ( ) the decomposition of a k-form ω Ωk ( ) sp sp where we have to ignore any contributions including a 1-form basis vector dt. But this reduces by the 49 ##LTFigure## ##LTFigure##",25.06080351050059,521,False,False,0.22400919012062034,0.45931758530183725,0.797153024911032,0.5879265091863517,0.676737160120846,381,281,
+nontext,Through_Dust__1p0pct__107.tar_1507.02999.gz_single-revised-arxiv_version_11_ori,/kaggle/working/oprb_test/nontext/img/Through_Dust__1p0pct__107.tar_1507.02999.gz_single-revised-arxiv_version_11_ori.jpg,/kaggle/working/oprb_test/nontext/gt/Through_Dust__1p0pct__107.tar_1507.02999.gz_single-revised-arxiv_version_11_ori.txt,157449,Through_Dust,1p0pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"Fig. 1. Probability of Detection as a function of M and Nb. Here we have M1 = M2 = M/2.
+
+and
+
+\[
+\tilde{\sigma}_{*} \approx \sqrt{\frac{2}{\alpha(1-\alpha)N_{b}M}}
+\]
+
+Equation (39) then shows that the performance is optimized for α = 0.5, or in other words when we choose M1 = M2. This means that when designing a Maximally-Uncorrelated Compressive Detector, the optimum choice is to divide the hardware budget equally between max-energy samplers Φs and min-energy samplers Φo. This can be seen also from Figure 2 which shows that for a fixed number of measurement devices M = 16, the maximum indeed occurs practically in the middle, which means that the optimum choice is to allocate half of the measurement devices to Φs and the other half to Φo.
+
+B. Fully-Correlated Compressive Detector
+
+In this part, we study the effect of increasing the Signal-to-Noise Ratio (SNR) at the expense of uncorrelatedness of measurement devices. For a certain measurement device, the effective noise energy can be decreased (and therefore the SNR can be increased) by repeating the measurements and averaging over all of them. Collecting the multiple measurements one after the other over time for enhancing the effective SNR is not however a suitable solution here, firstly because the signal itself is random too, and","P D 12 1 0.9 0.8 N =10 b 0.7 N =20 b N =100 0.6 b N =1000 b 0.5 0.4 0.3 0.2 0.1 0 0 10 20 30 40 50 60 70 80 90 100 M Fig. 1. Probability of Detection as a function of M and N . Here we have M = M = M/2. b 1 2 (cid:115) and ≈ 2 σ˜ − . (39) α(1 α)N M b Equation (39) then shows that the performance is optimized for α = 0.5, or in other words when we choose M = M . This means that when designing a Maximally-Uncorrelated Compressive Detector, 1 2 the optimum choice is to divide the hardware budget equally between max-energy samplers Φ and s min-energy samplers Φ . This can be seen also from Figure 2 which shows that for a ﬁxed number of o measurement devices M = 16, the maximum indeed occurs practically in the middle, which means that the optimum choice is to allocate half of the measurement devices to Φ and the other half to Φ . s o B. Fully-Correlated Compressive Detector In this part, we study the effect of increasing the Signal-to-Noise Ratio (SNR) at the expense of uncorrelatedness of measurement devices. For a certain measurement device, the effective noise energy can be decreased (and therefore the SNR can be increased) by repeating the measurements and averaging over all of them. Collecting the multiple measurements one after the other over time for enhancing the effective SNR is not however a suitable solution here, ﬁrstly because the signal itself is random too, and May 27, 2020 DRAFT ##LTFigure## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",25.06080351050059,314,False,False,0.45632393084622386,0.4260869565217391,0.9339622641509434,0.5739130434782609,0.7109515260323162,345,212,
+text,Through_Stamp__111.tar_1507.05315.gz_LassoConfs_10_ori,/kaggle/working/oprb_test/text/img/Through_Stamp__111.tar_1507.05315.gz_LassoConfs_10_ori.jpg,/kaggle/working/oprb_test/text/gt/Through_Stamp__111.tar_1507.05315.gz_LassoConfs_10_ori.txt,157581,Through_Stamp,N/A,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"$n^{1/2}(\hat{\beta}_{i,\varepsilon}-\beta)$. The minimizer of $Q_{n}^{d}$ was labeled $\tilde{u}_{n}^{d}$. The asymptotic versions in the conservatively tuned case were labeled $\tilde{u}$ and $Q$, as well as $\tilde{u}^{d}$ and $Q^{d}$, respectively.
+
+The directional derivative of a function $g: \mathbb{R}^{p} \rightarrow \mathbb{R}$ at $u$ in the direction of $r \in \mathbb{R}^{p} \setminus \{0\}$ is defined as
+
+$\frac{\partial g(u)}{\partial r} = \lim_{h \searrow 0} \frac{g(u+hr)-g(u)}{h}.$
+
+7.1 Proofs for Section
+
+In order to prove the main theorem, we start by rewriting Condition A. For $m \in \mathbb{R}^{p}$ and a $p \times p$ matrix $\hat{C}$, we define
+
+$A_{\hat{C},j}^{d_{j}}(m) = \left\{z \in \mathbb{R}^{p}: d_{j}(\hat{C}m)_{j} \leq d_{j}(\hat{C}z)_{j}, d_{j}z_{j} \leq 0\right\}$ and
+
+$B_{\hat{C},j}^{d_{j}}(m) = \left\{z \in \mathbb{R}^{p}: (\hat{C}z)_{j} = (\hat{C}m)_{j}, d_{j}z_{j} > 0\right\}$
+
+for $j=1,\ldots,p$. Note that clearly we have
+
+$A_{\hat{C}}^{d}(m) = \bigcap_{j=1}^{p} A_{\hat{C},j}^{d_{j}}(m),$
+
+and that, in fact, also the following lemma holds:
+
+Lemma 12.
+
+$\bigcup_{d \in \{-1,1\}^{p}} \bigcap_{j=1}^{p} B_{\hat{C},j}^{d}(m) = \bigcup_{d \in (-1,1)^{p}} \bigcap_{j=1}^{p} A_{\hat{C},j}^{d_{j}}(m) \cap B_{\hat{C},j}^{d_{j}}(m)$
+
+Proof. We fix $m$ and $\hat{C}$, drop the corresponding subscript, and show that the set on the left-hand side of the equation contains the set on the right-hand side of the equation. To this end, take any $z$ from the set on the right-hand side. Then there exists $d \in \{-1,1\}^{p}$ such that for each $j=1,\ldots,p$, $z$ is either contained in $A_{j}^{d_{j}}$ or in $B_{j}^{d_{j}}$. We pick $d \in \{-1,1\}^{p}$ in the following way: if $z \in A_{j}^{d_{j}}$, set $f_{j}=d_{j}$ and if $z \in B_{j}^{d_{j}}$, set $f_{j}=-d_{j}$. Then, by construction, $z \in V_{j}$ for all $j=1,\ldots,p$, and therefore $z \in \bigcap_{j} A_{j}^{f_{j}}$ so that $z$ is contained in the set on the left-hand side of the equation.
+
+Since needed later on, we also prove the following proposition which quantifies the maximal distance between the Lasso and the LS estimator in finite samples.
+
+Proposition 13. For each $j=1,\ldots,p$, we have
+
+$\left|\left(X'X(\hat{\beta}_{i,j}-\hat{\beta}_{i,j})\right)_{i}\right| \leq n^{-1/2}\lambda_{n,j},$
+
+or, equivalently,
+
+$\left|C_{n}(\hat{u}_{i,j}-\hat{u}_{i,j})\right| \leq n^{-1/2}\lambda_{n,j},$
+
+where $\hat{u}_{i,\varepsilon}=n^{1/2}(\hat{\beta}_{i,\varepsilon}-\beta)$.
+
+Proof. The two inequalities above just differ by a scaling factor. We show the latter one. We have $W_{n}=n^{-1/2}X'\varepsilon=C_{n}\hat{u}_{i,5}$. Consider the directional derivative of $Q_{n}$ at its minimizer $\tilde{u}_{n}$ in the direction of $e_{j}$ and $-\epsilon_{j}$. We have
+
+$0 \leq \frac{\partial}{\partial e_{j}}Q_{n}(\tilde{u}_{n}) = 2(C_{n}\tilde{u}_{n})_{j} - 2W_{n,j} + 2n^{-1/2}\lambda_{n,j}\left[\mathds{1}_{\{\tilde{u}_{j}\geq-n^{1/2}\beta_{j}\}} - \mathds{1}_{\{\tilde{u}_{j}<n^{-1/2}\beta_{j}\}}\right]$
+
+$ \leq 2(C_{n}\tilde{u}_{n})_{j} - 2(C_{n}\hat{u}_{i,5})_{j} + 2n^{-1/2}\lambda_{n,j},$
+
+as well as
+
+$0 \leq \frac{\partial}{\partial(-e_{j}}Q_{n}(\tilde{u}_{n}) = -2(C_{n}\tilde{u}_{n})_{j} + 2W_{n,j} + 2n^{-1/2}\lambda_{n,j}\left[\mathds{1}_{\{\tilde{u}_{j}\leq-n^{1/2}\beta_{j}\}} - \mathds{1}_{\{\tilde{u}_{j}>-n^{1/2}\beta_{j}\}}\right]$
+
+$ \leq -2(C_{n}\tilde{u}_{n})_{j} + 2(C_{n}\hat{u}_{i,5})_{j} + 2n^{-1/2}\lambda_{n,j}.$
+
+Pricing the two displays above together yields the second inequality in the proposition.","− n1/2(βˆ β). The minimizer of Qd was labeled uˆd. The asymptotic versions in the conservatively tuned LS n n case were labeled uˆ and Q, as well as uˆd and Qd, respectively. The directional derivative of a function g : Rp → R at u in the direction of r ∈ Rp \ {0} is deﬁned as − ∂g(u) g(u + hr) g(u) = lim . (cid:38) ∂r h 0 h 7.1 Proofs for Section In order to prove the main theorem, we start by re-writing Condition A. For m ∈ Rp and a p × p matrix C¯, we deﬁne Adj (m) = {z ∈ Rp : d (C¯m) ≤ d (C¯z) , d z ≤ 0} and C¯,j j j j j j j Bdj (m) = {z ∈ Rp : (C¯z) = (C¯m) , d z > 0} C¯,j j j j j (cid:92) for j = 1, . . . , p. Note that clearly we have p Ad (m) = Adj (m), C¯ C¯,j j=1 and that, in fact, also the (cid:91)followin(cid:92)g lemma holds. (cid:91) (cid:92) Lemma 12. p p ∪ Adj (m) = Adj (m) Bdj (m) C¯,j C¯,j C¯,j ∈{− } ∈{− } d 1,1 p j=1 d 1,1 p j=1 Proof. We ﬁx m and C¯, drop the corresponding subscripts and show that the set on the left-hand side of the equation contains the set on the right-hand side of the equation. To this end, take any z from ∈ {− } the set on right-hand side. Then there exists a d 1, 1 d such that for each j = 1, . . . , p, z(cid:84)is either ∈ {− } ∈ contained in Adj or in Bdj. We pick f 1, 1 p in the following way: if z Adj, set f = d and if ∈ j − j ∈ j j ∈ j z Bdj, set f = d . Then, by construction, z Af for all j = 1, . . . , p and therefore z Af so j j j j j j that z is contained in the set on the left-hand side of the equation. Since needed later on, we also prove the following proposition which quantiﬁes the maximal distance between the Lasso and the LS estimator in ﬁnite samples. (cid:12) (cid:12) (cid:12) (cid:12) Proposition 13. For each j = 1, . . . ,(cid:12)p, we have (cid:12) (cid:48) − ≤ (cid:12) (X X(βˆL βˆLS(cid:12)))j λn,j, (cid:12) (cid:12) (cid:12) (cid:12) or, equivalently, − ≤ − (C (uˆ uˆ )) n 1/2λ , n n LS j n,j − where uˆ = n1/2(βˆ β). LS LS Proof. The two inequalities above just diﬀer by a scaling factor. We show the latter one. We have − (cid:48) Wn = n 1−/2X ε = CnuˆLS. Consider the directional derivative o(cid:104)f Qn at its minimizer uˆn in the(cid:105)direction of e and e . We have j j ≤ ∂ − − − 0 Q (uˆ ) = 2(C uˆ ) 2W + 2n 1/2λ 1{ ≥− } 1{ − } ∂e n n n n j n,j n,j uˆj n1/2βj uˆj< n1/2βj j ≤ − − 2(C uˆ ) 2(C uˆ ) + 2n 1/2λ , n n j n LS j n,(cid:104)j (cid:105) as well as ≤ ∂ − − − 0 − Q (uˆ ) = 2(C uˆ ) + 2W + 2n 1/2λ 1{ ≤− } 1{ − } ∂( e ) n n n n j n,j n,j uˆj n1/2βj uˆj> n1/2βj j ≤ − − 2(C uˆ ) + 2(C uˆ ) + 2n 1/2λ . n n j n LS j n,j Piecing the two displays above together yields the second inequality in the proposition. 11 ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",59.66350045350009,1491,False,False,0.6895059502344032,0.6221198156682027,0.6331658291457286,0.3870967741935484,0.4804575786463298,651,398,
+nontext,Through_Dust__0p5pct__106.tar_1507.02328.gz_ReviewPaper_May2015_9_ori,/kaggle/working/oprb_test/nontext/img/Through_Dust__0p5pct__106.tar_1507.02328.gz_ReviewPaper_May2015_9_ori.jpg,/kaggle/working/oprb_test/nontext/gt/Through_Dust__0p5pct__106.tar_1507.02328.gz_ReviewPaper_May2015_9_ori.txt,157870,Through_Dust,0p5pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"The models of Walsh et al. suggest that chemistry in disks will greatly increase the abundance of these large molecules relative to what can be created in the parent cloud. The predicted abundances relative to H2O are consistent in many cases with observations of comets [Bockelee-Morvan et al. 2004] [Crovisier 2006] [Crovisier et al. 2004]. If these molecules can be desorbed they will also be present in the disk gas, and should be detectable by ALMA providing a test of the model.
+
+Fig. 3 Complex organics can be formed by chemistry in the ice mantles of dust grains in a protostellar disk. This figure shows the predicted range of abundances of some of these molecules relative to water ice (red lines) compared to those derived from cometary comae (blue lines) [Bockelee-Morvan et al. 2004] [Crovisier 2006] [Crovisier et al. 2004]. The green asterisks are the results from the initial molecular cloud model used as the input for the disk model. From Walsh et al. 2014.
+
+2.3.2 The effects of dynamics on the chemistry
+
+There are strong links between the disk chemistry and its dynamics. The temperature, density and radiation field in a disk control the chemistry, but the chemistry (and grain evolution) in turn controls the dynamics of the disk through the ionization structure. Models have found that better agreement with observations of the molecular layer in the outer disk can be obtained if vertical mixing is included, e.g. [Willacy et al. 2006] [Semenov et al. 2006], and more sophisticated models have now considered 2-D mixing (e.g. [Heinzeller et al. 2011] [Semenov and Wiebe 2011] [Albertsson et al. 2013]). Mixing smooths out chemical abundance gradients but also brings together species that might not otherwise exist in the same location, e.g., in the inner disk, vertical mixing combines OH and H2 in a region where the temperature is high enough for the neutral-neutral reaction, OH + H2 = H2O + H to occur [Heinzeller et al. 2011]. As a result the abundance of H2O increases.
+
+In addition to affecting molecular abundances, mixing also changes isotopic ratios. One problem with the non-mixing models is the high deuterium levels predicted in the comet formation process, e.g., [Willacy and Woods 2009]. These reflect the high",")O H-s(n/)X-s(n 2 10 (Charnley and Rodgers 2008, see Figure 6). The models of Walsh et al. suggest that chemistry in disks will greatly increase the abundance of these large molecules relative to what can be created in the parent cloud. The predicted abundances relative to H O 2 are consistent in many cases with observations of comets (Bockel´ee-Morvan et al. 2004; Crovisier 2006; Crovisier et al. 2004). If these molecules can be desorbed they will also be present in the disk gas, and should be detectable by ALMA providing a test of the model. 10-1 Disk Model Cloud Model 10-2 Comet Obs 10-3 10-4 10-5 10-6 10-7 H2CO CH3OHHCOOHHC3N CH3CNCH3CHONH2CHOHCOOCH3CH3CCHC2H5OHCH3OCH3CH3COOHHOCH2CHO Fig. 3 Complex organics can be formed by chemistry in the ice mantles of dust grains in a protostellar disk. This ﬁgure shows the predicted range of abundances of some of these molecules relative to water ice (red lines) compared to those derived from cometary comae (blue lines; Bockel´ee-Morvan et al. 2004; Crovisier 2006; Crovisier et al. 2004). The green asterisks are the results from the initial molecular cloud model used as the input for the disk model. From Walsh et al. (2014). 2.3.2 The eﬀects of dynamics on the chemistry There are strong links between the disk chemistry and its dynamics. The temper- ature, density and radiation ﬁeld in a disk control the chemistry, but the chemistry (and grain evolution) in turn controls the dynamics of the disk through the ionization structure. Models have found that better agreement with observations of the molecular layer in the outer disk can be obtained if vertical mixing is included, e.g., Willacy et al. (2006); Semenov et al. (2006), and more sophisticated models have now considered 2-D mixing (e.g., Heinzeller et al. 2011; Semenov and Wiebe 2011; Albertsson et al. 2014). Mixing smooths out chemical abundance gradients but also brings together species that might not otherwise exist in the same location, e.g., in the inner disk, vertical mixing combines OH and H in a region where the temperature is high enough for the 2 neutral-neutral reaction, OH + H = H O + H to occur (Heinzeller et al. 2011). As a 2 2 result the abundance of H O increases. 2 In addition to aﬀecting molecular abundances, mixing also changes isotopic ratios. One problem with the non-mixing models is the high deuteration levels predicted in the comet formation zone, e.g., Willacy and Woods (2009). These reﬂect the high ##LTFigure## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",59.66350045350009,570,False,False,0.17885264341957255,0.22014051522248243,0.8975741239892183,0.7798594847775175,0.8345864661654135,427,371,
