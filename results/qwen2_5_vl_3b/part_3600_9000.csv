@@ -8820,3 +8820,809 @@ maxP∈Γ(ˆP) E[L(Y, ˆψn(X))] = minA E ˆPn [ supX∈PY E[L(Y, ˆψn(X)|X=x] 
 − E ˆP [θ(Y)⊤AX] + ∑t i=1 εi ∥Ãi∥∗
 
 = E ˆP [ Fθ(AX) − θ(Y)⊤AX ] + ∑t i=1 εi ∥Ãi∥∗.","(cid:34) (cid:35) (cid:88) (cid:88) mAin EQX(cid:2) Fθ(AX) − t AiE˜i(cid:3) +(cid:88)t (cid:15)i(cid:107)Ai(cid:107)∗ i=1 i=1 E − t (cid:107) (cid:107) = min F (AX) θ(Y )T AX + (cid:15) A ∗, (55) Q θ i i A i=1 which is equal to the primal problem (49) since the strong duality holds. Furthermore, note that we can rewrite the deﬁnition given for F as θ F (z) = max G(E) + ET z, (56) θ ∈R E t where we deﬁne (cid:40) { ∈ P E } (cid:54) ∅ max H(Y ) if P Y : [θ(Y )] = E = ∈P E G(E) = P Y: [θ(Y−)]∞=E (57) Otherwise. − Observe that F is the convex conjugate of the convex G. Therefore, applying the derivative θ property of convex conjugates [31] to (53), E | ∈ ∗ ∗[ θ(Y ) X = x ] ∂F (A x). (58) P θ ∗ Here, ∂F denotes the subgradient of F . Assuming F is differentiable at A x, (58) implies that θ θ θ E | ∇ ∗ ∗[ θ(Y ) X = x ] = F (A x). (59) P θ 7.3 Proof of Theorem 3 First, we aim to show that (cid:104) (cid:105) (cid:88) max E[L(Y, ψˆ (X))] ≤ E F (Aˆ X) − θ(Y )T Aˆ X + t (cid:15) (cid:107)Aˆ (cid:107)∗ (60) P∈Γ(P˜) n P˜ θ i ni i=1 where Aˆ denotes the solution to the(cid:20)RHS of the duality equation in Theorem 2 for the empirica(cid:21)l (cid:2) (cid:3) distribution Pˆ . Similar to the duality proven in Theorem 2, we can show that n Pm∈Γa(xP˜) E[L(Y, ψˆn(X))] = mAin EP˜X PYs|Xu∈pPY E(cid:88)L(Y, ψˆn(X))|X = x + E[θ(Y )|X = x]T AX − E (cid:20) t (cid:107) (cid:107) (cid:21) [θ(Y )T AX] +(cid:2) (cid:15) A ∗ (cid:3) P˜ i i i=1 ≤ EP˜X PY|Xs=uxp∈PY E L((cid:88)Y, ψˆn(X))|X = x + E[θ(Y )|X]T Aˆ X − EP(cid:104)˜[θ(Y )T Aˆ X] + + t (cid:15)i(cid:107)(cid:105)Aˆ i(cid:107)(cid:88)∗ i=1 = E F (Aˆ X) − θ(Y )T Aˆ X + t (cid:15) (cid:107)Aˆ (cid:107)∗. P˜ θ i i i=1 17",72.25950865749974,511,False,False,0.4638196915776987,0.6647887323943662,0.6555023923444976,0.38591549295774646,0.48581560283687947,355,209,
+text,Through_Dust__1p0pct__106.tar_1705.06642.gz_Coarse_Ricci_Curvature_2018_02_25_ori,/kaggle/working/oprb_test/text/img/Through_Dust__1p0pct__106.tar_1705.06642.gz_Coarse_Ricci_Curvature_2018_02_25_ori.jpg,/kaggle/working/oprb_test/text/gt/Through_Dust__1p0pct__106.tar_1705.06642.gz_Coarse_Ricci_Curvature_2018_02_25_ori.txt,133520,Through_Dust,1p0pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"As a consequence, for all $\tilde{x}, \tilde{y} \in E^{N}$,
+
+\begin{align*}
+\sum_{i=1}^{N} J_{d}^{\xi_{i}, \bar{Y}_{i}}(F(x_{i}, \tilde{x}, \cdot), F(y_{i}, \tilde{y}, \cdot)) & \leq -\sum_{i=1}^{N} \mathbb{I}_{x_{i} \neq y_{i}} \theta_{P}(x_{i}, y_{i}) c_{x_{i}}(\tilde{x}) \wedge c_{y_{i}}(\tilde{y}) \\
+& + \sum_{i=1}^{N} \mathbb{I}_{x_{i}=y_{i}} (1-P_{x_{i} x_{i}}) \left|c_{x_{i}}(\tilde{x})-c_{y_{i}}(\tilde{y})\right| \\
+& \leq -N d(\tilde{x}, \tilde{y}) \inf _{\substack{u, v \in \Xi, \tilde{u} \neq \tilde{v} \in E^{N}}} \theta_{P}(u, v) c_{u}(\tilde{u}) \wedge c_{v}(\tilde{v}) \\
+& + N d(\tilde{x}, \tilde{y}) \sup _{\substack{u \in E, \tilde{u} \neq u \in E^{N}}} \frac{|c_{u}(\tilde{u})-c_{u}(\tilde{v})|}{d(\tilde{u}, \tilde{v})}.
+\end{align*}
+
+This and Theorem 2.1 allow us to conclude the proof.
+
+\subsection{Some simple variants of Fleming-Viot type systems}
+
+Assume that the distance $d$ is bounded by $d_{\infty}$ over $E \times E$. We consider the situation where there exist a measurable function $\beta: E \rightarrow \mathbb{R}_{+}$ and a Markovian kernel $(P_{x})_{x \in E}$ such that
+
+\begin{equation}
+F(x, \tilde{x}, dz) = q(x, dz) + \frac{\beta(x)}{N} \sum_{i=1}^{N} P_{x_{i}}(dz) = q(x, dz) + \beta(x) \mu_{\tilde{x}} P
+\tag{4.3}
+\end{equation}
+
+where $\mu_{\tilde{x}} = \frac{1}{N} \sum_{i=1}^{N} \delta_{x_{i}}$ is the empirical distribution of $\tilde{x}$. In opposition to the zero range dynamics of the previous subsection, the jump rate of a particle only depends on its position and its jump measure depend on the whole position of the system.
+
+Note that, in the case where $P_{x} = \delta_{x}$ for all $x \in E$, we recover the Fleming-Viot type system introduced in [4, 20] and whose coarse Ricci curvature with respect to the discrete distance $d(x, y) = \overline{T}_{x}^{-1} y$ has been studied in [18] (see also [2, 20, 28, 25, 50] for general properties).
+
+Setting $\theta_{*} = \inf_{x \neq y \in E} \theta_{P}(x, y) \in [0, 1]$, where $\theta_{P}(x, y)$ is the discrete time coarse Ricci curvature of $P$ (see Subsection 2), we have, for all $x, y \in E$ such that $\beta(x) \geq \beta(y)$,
+
+\begin{align*}
+J_{d}^{x, \bar{y}}(F(x, \tilde{x}, \cdot), F(y, \tilde{y}, \cdot)) & \leq J_{d}^{x, \bar{Y}}(q(x, \cdot), q(y, \cdot)) + \beta(y) \mathbb{W}_{d}(\mu_{\tilde{x}} P, \mu_{\tilde{y}} P) \\
+& + (\beta(x) - \beta(y)) \int_{E} d(z, y) \mu_{\tilde{z}} P(dz) - \beta(x) d(x, y) \\
+& \leq J_{d}^{x, \bar{Y}}(q(x, \cdot), q(y, \cdot)) + \|\beta\|_{\infty} (1-\theta_{P}) d(\tilde{x}, \tilde{y}) \\
+& + (\beta(x) - \beta(y)) d_{\infty} - \beta(x) d(x, y)
+\end{align*}","∈ A(cid:88)s a consequence, for all x¯, y¯ EN(cid:88), N · · ≤ − N ∧ = Jdxi,yi (F(xi,x¯, ),F(yi, y¯, )) = 1xi(cid:54)=yi θP(cid:88)(xi, yi)cxi (x¯) cyi (y(cid:175)(cid:175)¯) (cid:175)(cid:175) i 1 i 1 + N − − = 1xi=yi (1 Pxixi ) cxi (x¯) cyi (y¯) i 1 ≤ − ∧ N d(x¯, y¯) inf θ (u,v)c (u¯) c (v¯) ∈ (cid:54)= ∈ P u v u,v (cid:69),u¯ v¯ EN | − | + − c (u¯) c (v¯) u u N d(x¯, y¯) sup (1 P ) . ∈ (cid:54)= ∈ uu d(u¯,v¯) u E,u¯ v¯ EN This and Theorem 2.1 allow us to conclude the proof. 4.2 Some simple variants of Fleming-Viot type systems × ∞ Assume that the distance d is bounded by d over E E. We consider the → situation where there exist a measurable function β : E (cid:82)+ and a Markovian ∈ kernel (P ) such that x x E (cid:88) = + β(x) N = + F(x,x¯,dz) q(x,dz) P (dz) q(x,dz) β(x)µ P, (4.3) (cid:80) N = xi x¯ i 1 = where µ 1 N= δ is the empirical distribution of x¯. In opposition to the x¯ N i 1 xi zero range dynamics of the previous subsection, the jump rate of a particle only depends on its position and its jump measure depend on the whole position of the system. = ∈ Note that, in the case where P δ for all x E, we recover the Fleming- x x Viot type system introduced in [4, 20] and whose coarse Ricci curvature with = (cid:54)= respect to the discrete distance d(x, y) 1x y has been studied in [18] (see also [2, 20, 28, 5, 50] for general properties). = ∈ Setting θ∗ inf (cid:54)= ∈ θ (x, y) [0,1], where θ (x, y) is the discrete time coarse x y E P P ∈ ≥ Ricci curvature of P (see Subsection ), we have, for all x, y E such that β(x) β(y), (cid:90) · · ≤ · · + Jx,y(F(x,x¯, ),F(y, y¯, )) Jx,y(q(x, ),q(y, )) β(y)W (µ P,µ P) d d d x¯ y¯ + − − (β(x) β(y)) d(z, y)µ P(dz) β(x)d(x, y) x¯ ≤ · · +(cid:107)E (cid:107) − Jx,y(q(x, ),q(y, )) β ∞(1 θ )d(x¯, y¯) d + − − P (β(x) β(y))d∞ β(x)d(x, y) 26 ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",48.530452897500254,1112,False,False,0.7226277372262774,0.6628175519630485,0.4943181818181818,0.4018475750577367,0.4433121019108281,433,352,
+nontext,White_Whitener__2p0pct__105.tar_1705.06324.gz_Breaking_mu-tau_symmetrySV_12_ori,/kaggle/working/oprb_test/nontext/img/White_Whitener__2p0pct__105.tar_1705.06324.gz_Breaking_mu-tau_symmetrySV_12_ori.jpg,/kaggle/working/oprb_test/nontext/gt/White_Whitener__2p0pct__105.tar_1705.06324.gz_Breaking_mu-tau_symmetrySV_12_ori.txt,133542,White_Whitener,2p0pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"(b) If $m_{0}=0.25\ eV$
+
+$\sin ^{2} \theta _{13}=0.0229,\quad \sin ^{2} \theta _{23} \approx \left\{\begin{array}{ll} 0.40, & \text { with } \quad \alpha _{e}=0, \quad \text { and } \quad |\epsilon| \approx 0.009 \\ 0.61, & \text { with } \quad \alpha _{e}=\pi, \quad \text { and } \quad |\epsilon| \approx 0.009 \end{array}\right.$
+
+From the above results, we point out the importance of the $\alpha_{e}$ phase of the parameter $\epsilon$; this has to be $\pi$ in order to reach the allowed region for the atmospheric angle. Analogously to the inverted ordering, on the other hand, these results show the dependence between $m_{0}$ and $|\epsilon|$, the full allowed region is shown in the second plot of figure [4].
+
+To get a panoramic view of the parameter space, the exact formulas for the reactor and atmospheric angles were taken for the Case D and the observables as $\Delta m^{2}_{21}$. $\theta_{12}$ were considered up to $3\sigma$. For the free parameters $\epsilon$ and $m_{0}$, the set of values is shown in the following plots. As we can see, the reactor and atmospheric angles are accommodated in good agreement with their experimental values.
+
+[Figure 3: Case D: Allowed region for $\sin ^{2} \theta _{13}$ and $\sin ^{2} \theta _{23}$, respectively. The dotdashed, dashed and thick lines stand for $1\sigma$, $2\sigma$ and $3\sigma$, respectively for each.]
+
+[Figure 4: Case D: Allowed region for $\sin ^{2} \theta _{23}$ versus $|\epsilon|$ and $|\epsilon|$ versus $m_{0}$. The dotdashed, dashed and thick lines stand for $1\sigma$, $2\sigma$ and $3\sigma$, respectively]
+
+IV. PREDICTION ON THE ABSOLUTE NEUTRINO MASS","13 (b) If m0 = 0.25 eV    | | ≈ ≈ 0.40, with α(cid:15) = 0, and (cid:15) 0.009 sin2 θ = 0.0229, sin2 θ (46) 13 23 | | ≈ 0.61, with α = π, and (cid:15) 0.009 (cid:15) From the above results, we point out the importance of the α phase of the parameter (cid:15); this has to be π in order (cid:15) to reach the allowed region for the atmospheric angle. Analogously to the inverted ordering, on the other hand, those | | results show the dependence between m and (cid:15) , the full allowed region is shown in the second plot of ﬁgure 4. 0 To get a panoramic view of the parameter space, the exact formulas for the reactor and atmospheric angles were taken for the Case D and the observables as ∆m2 , ∆m2 and θ = θ were considered up to 3 σ. For the free 21 13 ν 12 | | parameters (cid:15) and m , the set of values is shown in the following plots. As we can see, the reactor and atmospheric 0 angles are accommodated in good agreement with their experimental values. FIG. 3: Case D: Allowed region for sin2 θ and sin2 θ , respectively. The dotdashed, dashed and thick lines stand for 1 σ, 13 23 2 σ and 3 σ, respectively for each case. | | | | FIG. 4: Case D: Allowed region for sin2 θ versus (cid:15) and (cid:15) versus m . The dotdashed, dashed and thick lines stand for 23 0 1 σ, 2 σ and 3 σ, respectively IV. PREDICTION ON THE ABSOLUTE NEUTRINO MASS SCALE ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure##",48.530452897500254,502,False,False,0.4281670205237084,0.4412811387900356,0.6875,0.6263345195729537,0.6554934823091247,281,256,
+text,Through_Dust__1p0pct__107.tar_1408.5061.gz_pairsWithConditions_9_ori,/kaggle/working/oprb_test/text/img/Through_Dust__1p0pct__107.tar_1408.5061.gz_pairsWithConditions_9_ori.jpg,/kaggle/working/oprb_test/text/gt/Through_Dust__1p0pct__107.tar_1408.5061.gz_pairsWithConditions_9_ori.txt,133672,Through_Dust,1p0pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"which follows from Euler's pentagonal number theorem and the Jacobi triple product identity.
+
+Proposition 3.5.
+\[
+\frac{\left(q^{27} ; q^{27}\right)_{\infty}^{2}}{\left[q^{3} ; q^{27}\right]_{\infty}\left[q^{6} ; q^{27}\right]_{\infty}} \frac{\left[q^{12} ; q^{27}\right]_{\infty}^{2}}{\left[q^{3} ; q^{27}\right]_{\infty}^{2}} - 2 q^{3} \frac{\left(q^{27} ; q^{27}\right)_{\infty}^{2}}{\left[q^{3} ; q^{27}\right]_{\infty}\left[q^{12} ; q^{27}\right]_{\infty}} - q^{4} \frac{\left(q^{27} ; q^{27}\right)_{\infty}^{2}}{\left[q^{12} ; q^{27}\right]_{\infty}^{2}} = \frac{(q ; q)_{\infty}\left(q^{27} ; q^{27}\right)_{\infty}\left(q^{9} ; q^{27}\right)_{\infty}}{\left[q^{3} ; q^{27}\right]_{\infty}^{2}\left[q^{12} ; q^{27}\right]_{\infty}} + q \frac{(q ; q)_{\infty}\left(q^{9} ; q^{9}\right)_{\infty}}{\left[q^{3} ; q^{27}\right]_{\infty}\left[q^{12} ; q^{27}\right]_{\infty}}
+\]
+
+Proof: Multiplying both sides by \(\frac{\left[q^{12} ; q^{27}\right]_{\infty}^{2}}{\left[q^{27} ; q^{27}\right]_{\infty}\left[q^{9} ; q^{27}\right]_{\infty}}\), we find this proposition is equivalent to
+
+\[
+\left(q^{27} ; q^{27}\right)_{\infty} \left(\frac{\left[q^{12} ; q^{27}\right]_{\infty}^{2}}{\left[q^{6} ; q^{27}\right]_{\infty}^{2}} - 2 q^{2} - q^{4} \frac{\left[q^{12} ; q^{27}\right]_{\infty}}{\left[q^{12} ; q^{27}\right]_{\infty}}\right) = (q ; q)_{\infty} \left(\frac{1}{\left[q^{3} ; q^{27}\right]_{\infty}} + \frac{q}{\left[q^{3} ; q^{27}\right]_{\infty}} \frac{q}{\left[q^{6} ; q^{27}\right]_{\infty}}\right)
+\]
+
+By (3.11) we see (3.12) reduces to proving
+
+\[
+\begin{aligned}
+& \frac{\left[q^{12} ; q^{27}\right]_{\infty}^{2}}{\left[q^{6} ; q^{27}\right]_{\infty}^{2}} = \frac{\left[q^{12} ; q^{27}\right]_{\infty}}{\left[q^{3} ; q^{27}\right]_{\infty}} - q^{3} \frac{\left[q^{9} ; q^{27}\right]_{\infty}}{\left[q^{6} ; q^{27}\right]_{\infty}}, \\
+& - q^{4} \frac{\left[q^{27} ; q^{27}\right]_{\infty}}{\left[q^{12} ; q^{27}\right]_{\infty}} = - q \frac{\left[q^{9} ; q^{9}\right]_{\infty}}{\left[q^{3} ; q^{27}\right]_{\infty}} + q \frac{\left[q^{12} ; q^{27}\right]_{\infty}}{\left[q^{6} ; q^{27}\right]_{\infty}}.
+\end{aligned}
+\]
+
+However (3.13) follows from multiplying (3.14) by \(q^{4} \frac{\left[q^{27} ; q^{27}\right]_{\infty}}{\left[q^{12} ; q^{27}\right]_{\infty}}\) and elementary rearrangements. In (3.14) we replace \(q\) by \(q^{1/3}\) and clear denominators to see we need only prove that
+
+\[
+q \left[q, q, q^{2}, q^{9}\right]_{\infty} = \left[q^{2}, q^{2}, q^{4}, q^{9}\right]_{\infty} - \left[q, q^{4}, q^{4}, q^{9}\right]_{\infty}.
+\]
+
+However, this follows from the \(q \mapsto q^{9}\), \(x \mapsto q, t \mapsto y = z = q^{2}\) case of equation (2.1) from [9], which is an identity of Jacobi:
+
+\[
+\frac{z}{x} \left[y, x, xt/z, zt/y; q\right]_{\infty} = \left[z, t, xy, zy/x; q\right]_{\infty} - \left[xt, zy, ty, z/x; q\right]_{\infty}.
+\]
+
+Letting \(\zeta_{3}\) be a primitive third root of unity, we find that
+
+\[
+\mathrm{PP}(\zeta_{3}, q) = \frac{1}{(q ; q)_{\infty}} \sum_{n=-\infty}^{\infty} \frac{q^{6n^{2}+4n+1}(1-q^{6n+2})(1-q^{3n+1})}{1-q^{6n+3}} = \frac{1}{(q ; q)_{\infty}} \left(q U_{2}(4) - q^{2} U_{3}(7) - q^{3} U_{3}(10) + q^{4} U(13)\right).
+\]
+
+Using this form of \(\widetilde{\mathrm{PP}}(\zeta_{3}, q)\) in terms of the \(U_{3}(b)\), we proceed in a manner similar to how Atkin and Swinnerton-Dyer in [4] determined rank difference formulas for Dyson's rank of a partition. This was also used to determine crank difference formulas by Ekin in [7] and various rank difference formulas related to overpartitions by Lovejoy and Osburn in [10, 11, 12]. Here the major difference","which follows from Euler’s pentagonal number theorem and the Jacobi triple product identity. (cid:0) (cid:1) (cid:2) (cid:3) (cid:2) (cid:3) (cid:0) (cid:1) (cid:2) (cid:3) (cid:0) (cid:1) (cid:2) (cid:3) Proposition 3.5. q27; q27 2∞(cid:0) q9; q27(cid:1)∞ (cid:2)q12; q27(cid:3) ∞ − q27;(cid:0)q27 2∞(cid:1) q9; q27 ∞ − q27; q27 2∞ q9; q27 ∞ 2q2 q4 [q3; q27]∞ [q6; q27]2∞ [q3; q27]∞ [q12; q27]∞ [q12; q27]2∞ (q; q)∞ q27; q27 ∞ q9; q27 ∞ (q; q)∞ q9; q9 ∞ = + q . [q3; q27]2∞ [q12; q27]∞ [q3; q9]∞ Proof. Multip(cid:32)ly(cid:2)ing both(cid:3) sides by [q(cid:2)3,q12;q27(cid:3)]∞ (cid:33) , we ﬁnd t(cid:18)his proposition is equivalent to (cid:19) (cid:0) (cid:1) (q27;q27)∞[q9;q27]∞ q12; q27 2∞ − − q3; q27 ∞ 1 q q27; q27 ∞ 2q2 q4 = (q; q)∞ + . [q6; q27]2∞ [q12; q27]∞ [q3; q27]∞ [q3; q27]∞ [q6; q27]∞ (3.12) (cid:2) (cid:3) (cid:2) (cid:3) (cid:2) (cid:3) By (3.11) we see (3.12) reduces to proving (cid:2)q12; q27(cid:3)2∞ q1(cid:2)2; q27 ∞(cid:3) − (cid:2)q3; q27 ∞(cid:3) = q3 , (3.13) [q6; q27]2∞ [q3; q27]∞ [q6; q27]∞ − q3; q27 ∞ − q6; q27 ∞ q12; q27 ∞ q4 = q + q . (3.14) [q12; q27]∞ [q3; q27]∞ [q6; q27]∞ However (3.13) follows from multiplying (3.14) by q [q6;q27]∞ and elementary rearrangements. In [q12;q27]∞ (3.14) we replace q by q1/(cid:2)3 and clear(cid:3) deno(cid:2)minators to (cid:3)see we(cid:2) need only(cid:3)prove that − q q, q, q2; q9 ∞ = q2, q2, q4; q9 ∞ q, q4, q4; q9 ∞ . (3.15) (cid:55)→ However, this follows from the q q9, x = q, t = y = z = q2 case of equation (2.1) from [9], which is an identity of Jacobi: z − [y, x, xt/z, zty; q]∞ = [z, t, xty, zy/x; q]∞ [xt, zy, ty, z/x; q]∞ . x (cid:3) Letting ζ3 be a primitive third root o(cid:88)f unity, we ﬁnd that (cid:102) ∞ − − 1 q6n2+4n+1(1 q6n+2)(1 q3n+1) PP(ζ , q) = (cid:0) − (cid:1) 3 (q; q)∞ −∞ 1 q9n+3 n= 1 − − (cid:102) = (q; q)∞ qU3(4) q2U3(7) q3U3(10) + q4U(13) . (3.16) Using this form of PP(ζ , q) in terms of the U (b), we proceed in a manner similar to how Atkin 3 3 and Swinnerton-Dyer in [4] determined rank diﬀerence formulas for Dyson’s rank of a partition. This was also used to determine crank diﬀerence formulas by Ekin in [7] and various rank diﬀerence formulas related to overpartitions by Lovejoy and Osburn in [10, 11, 12]. Here the major diﬀerence 10 ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",68.81807360799985,1624,False,False,0.9835605453087409,0.6581986143187067,0.4461942257217848,0.39260969976905313,0.41769041769041776,433,381,
+text,Through_Dust__0p5pct__106.tar_1507.02601.gz_Muskat_07.07.15_34_ori,/kaggle/working/oprb_test/text/img/Through_Dust__0p5pct__106.tar_1507.02601.gz_Muskat_07.07.15_34_ori.jpg,/kaggle/working/oprb_test/text/gt/Through_Dust__0p5pct__106.tar_1507.02601.gz_Muskat_07.07.15_34_ori.txt,133752,Through_Dust,0p5pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"On the other hand, $u_{+}:=\chi_{j}^{p}\big[W_{+\tau}^{\pi,j}[\Pi_{j}^{p}h]-\Pi_{j}^{p}W_{+\tau}^{\pi}[h]\big]$ solves the Dirichlet problem
+
+$\left\{\begin{array}{lll}\mathcal{A}_{1,-}^{\overline{\tau}}(f_{*},h_{*})u_{+}&=&\big(\mathcal{A}_{1,-}^{\overline{\tau}}(f_{*},h_{*})-\mathcal{A}_{1,-}^{\overline{\tau}}(f_{*},h_{*})\big)[\chi_{j}^{p}W_{+\tau}^{\pi,j}[\Pi_{j}^{p}h]]\\& &+\frac{\tau\operatorname{tr}_{1}\partial_{y}v_{+}^{*}}{h_{*}-f_{*}}\chi_{j}^{p}[\Pi_{j}^{p}h]^{\prime\prime}-\frac{\tau\operatorname{tr}_{1}\partial_{y}v_{+}^{*}}{h_{*}-f_{*}}\Pi_{j}^{p}h^{\prime\prime}\\& &+(\chi_{j}^{p})^{\prime\prime}W_{+\tau}^{\pi}[{\Pi_{j}^{p}h}]-({\Pi_{j}^{p}})^{\prime\prime}W_{+\tau}^{\pi}[h]\\& &+2(\chi_{j}^{p})^{\prime}\partial_{x}W_{+\tau}^{\pi,j}[\Pi_{j}^{p}h]-2({\Pi_{j}^{p}})^{\prime}\partial_{x}W_{+\tau}^{\pi}[h]\\& &-\frac{2h_{*}^{\prime}}{h_{*}-f_{*}}\Big|_{x_{j}^{\ast}}(\chi_{j}^{p})^{\prime}\partial_{y}W_{+\tau}^{\pi,j}[\Pi_{j}^{p}h]+\frac{-2h_{*}^{\prime}}{h_{*}-f_{*}}({\Pi_{j}^{p}})^{\prime}\partial_{y}W_{+\tau}^{\pi}[h]\quad\text{in }\Omega_{+},\\u_{+}&=&(1-\tau)\chi_{j}^{j}\Big(\frac{\operatorname{tr}_{1}\partial_{y}h^{+}}{h_{*}-f_{*}}-\frac{\operatorname{tr}_{1}\partial_{y}v_{+}^{*}}{h_{*}-f_{*}}\Big)_{x_{j}^{\ast}}\Pi_{j}^{p}h\quad\text{on }\Gamma_{0},\\u_{+}&=&0\quad,\quad\quad\quad\quad\quad\quad\quad\quad\quad\quad\quad\quad\quad\quad\quad\quad\quad\quad\quad\quad\quad\quad\quad\quad\quad\quad\quad\quad\quad\quad\quad\","(cid:0) (cid:1) THE DOMAIN OF PARABOLICITY FOR THE MUSKAT PROBLEM 35  (cid:0) (cid:1)(cid:2) (cid:3) − On the other hand, u := χp W π,j[Πph] ΠpW π [h] solves the Dirichlet problem  + j +τ (cid:12)j j +τ   A A −(cid:12) A  π(f∗, h∗)u = π(f∗, h∗) (cid:12) π (f∗, h∗) χpW π,j[Πph]  1 + 1 ∗ 1,j j +τ ∗ j   +τ tr1−∂yv+ χp(Πph)(cid:48)(cid:48) − τ tr1−∂yv+Πph(cid:48)(cid:48)  h∗ f∗ xp j j h∗ f∗ j (cid:48)(cid:48) j − (cid:48)(cid:48)  +(χpj) W(cid:48) +(cid:12)(cid:12)πτ,j[Πpjh] (−Πpj) W+π(cid:48)τ[h]  +2(χp) ∂ (cid:12)W π,j[Πph] 2(Πp) ∂ W π [h]  j (cid:48) x +τ j j x +τ (cid:48)  −h∗2−h∗f∗(cid:16)xpj (χpj)(cid:48)∂∗yW+πτ,j[Πpjh∗] +(cid:12)(cid:12)(cid:12) h(cid:17)∗2−h∗f∗(Πpj)(cid:48)∂yW+πτ[h] in Ω+,  − tr ∂ v − tr ∂ v u = (1 τ)χp 1 −y + 1 −y + Πph on Γ , + j h∗ f∗ h∗ f∗ xp j 0 j u+ = 0 (cid:16) (cid:0) (cid:1)(cid:2) (cid:3) on Γ1, and therefore (cid:107) (cid:107) ≤ (cid:107) (cid:13)A (cid:16) − A (cid:12) (cid:17)(cid:13) (cid:107) u Ω+ C (cid:13) π(f∗, h∗) π (f∗, h∗) (cid:12) χpW(cid:13) π,j[Πph] + 2+α (cid:13) 1 1,j (cid:12) j (cid:13) +τ j α ∗ ∗ + (cid:13)(cid:13)(cid:13)χpj(cid:16) thr∗1 −∂yfv∗+ − thr∗1 −∂yfv∗+(cid:12)(cid:12)(cid:12)xp(cid:17)(cid:13)(cid:13)(cid:13)0(cid:107)Πpjh(cid:48)(cid:48)(cid:107)α (cid:17) j ∗ ∗ tr ∂ v − tr ∂ v (cid:107) (cid:107) + χp 1 −y + 1 −y + Πph j h∗ f∗ h∗ f∗ xp 0 j 2+α (cid:107) (cid:107) j + K h (cid:48). 2+α For p suﬃciently large, we obtain together with (6.12) that (cid:107) (cid:107) ≤µ(cid:107) (cid:107) (cid:107) (cid:107) ≤ µ(cid:107) (cid:107) (cid:107) (cid:107) S Πph + C u Ω+ Πph + K h (cid:48). (6.13) 32 1+α 4 j 2+α + 2+α 2 j 2+α 2+α (cid:3) Gathering (6.10), (6.11), and (6.13), the desired estimate (6.7) follows. Fourier analysis: The symbol of B . Let(cid:88)τ ∈ [0, 1], p, j ∈ N with p ≥ 3 and 1 ≤ j ≤ 2p+1 be arbitrary. Given h ∈ h2+α(S), we considτ,ejr its Fourier expansion h = h eimx m ∈Z m and look for the corresponding expansion of B [h]. Recalling the deﬁnition of B from (6.8), we ∇ τ,j τ,j ﬁrst determine the expansions for tr W π,j[h].(cid:88)Let 1 +τ W π,j[h] = B h eimx (6.14) +τ m m ∈Z m with functions B = B (y) to be determined. Recalling (6.3), we let (using the summation m m convention) A π (f∗, h∗) = c ∂ 1,j pl pl ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",68.81807360799985,736,False,True,0.89979035639413,0.9836448598130841,0.5,0.018691588785046728,0.036036036036036036,428,16,
+text,White_Whitener__2p0pct__105.tar_1705.06357.gz_On_representation_dimension_of__tame_cluster_tilted_algebras_14_ori,/kaggle/working/oprb_test/text/img/White_Whitener__2p0pct__105.tar_1705.06357.gz_On_representation_dimension_of__tame_cluster_tilted_algebras_14_ori.jpg,/kaggle/working/oprb_test/text/gt/White_Whitener__2p0pct__105.tar_1705.06357.gz_On_representation_dimension_of__tame_cluster_tilted_algebras_14_ori.txt,134157,White_Whitener,2p0pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"ON REPRESENTATION DIMENSION OF TAME CLUSTER TILTED ALGEBRAS 15
+
+if X ∉ T (T) then the sequence
+
+0 → K′ → (tX)′ ⊕ P′_X/tX → X′ → 0
+
+is exact in mod B.
+
+Before we proceed with the proof of proposition 3.3, we will discuss some details that show up in the proof.
+
+First, we need to assure when a morphism in C induces a non zero morphism in mod B. Recall that
+
+Remark 3.4. If X′ = HomC(̃T, ̃X) and Y′ = HomC(̃T, ̃Y) are indecomposable in mod B, then a morphism f′ is non zero if the morphism f : X → Y does not factorizes through add(τ̃T) in C.
+
+The next theorem gives us necessary and sufficient condition to determine when the morphism h : ̃X → E[1] factors through add(τ̃T) in C.
+
+Theorem 3.5. Let Σ be a preprojective complete slice in mod H such that τT ∈ T(τ−1Σ). Let X ∈ T(τ−1Σ) and let E be a H-module in add(Σ).
+
+Let
+
+E → M
+
+be a triangle in Db(H).
+
+Therefore the morphism h : ̃X → E[1] factors through add(τ̃T) in C if and only if exists a morphism k : X → T′ with T′ ∈ add(τ̃T) such that hi = 0 where i is the canonical inclusion of Ker k in X.
+
+Proof:
+
+Let X be an H-module that does not belong to add(Σ) and assume that we have a triangle
+
+E → M → X ≅ E[1].
+
+Proceeding as in [GT, proposition 3.2], let H1 = τD−1Σ, is easy to see that X, τT, T can be identified with H1-modules and that the slice Σ[1] can be identified with the complete slice formed by the indecomposable injective H1-modules.
+
+Suppose that we have a non zero morphism k : X → T′ con T′ ∈ add(τT). Let K be the kernel of k, Ker k and let i be the inclusion of kernel of k in X, then we have that","ON REPRESENTATION DIMENSION OF TAME CLUSTER TILTED ALGEBRAS 15 ∈ T if X / (T ) then the sequence → (cid:48) → (cid:48) ⊕ (cid:48) → (cid:48) → 0 K (tX) P X 0 X/tX is exact in modB. Before we proceed with the proof of proposition 3.3, we will discuss some details that show up in the proof. C First, we need to assure when a morphism in induces a non zero morphism in mod B. Recall that (cid:48) (cid:48) Remark 3.4. If X = HomC(T˜, X˜) and Y = HomC(T˜, Y˜ ) are indecomposable (cid:48) → in mod B, then a morphism f is non zero if the morphism f˜ : X˜ Y˜ does C not factorizes through add(τT˜) in . The next theorem gives us necessary and suﬃcient condition to determine → C when the morphism h : X˜ E˜[1] factors through add(τT˜) in . Theorem 3.5. Let Σ be a preprojective complete slice in mod H such that ∈ T − ∈ T − τT (τ 1Σ). Let X (τ 1Σ) and let E be a H-module in add (Σ). Let → → → h E M X E[1] be a triangle in Db(H). → C Therefore the morphism h : X˜ E˜[1] factors through add(τT˜) in if and → (cid:48) (cid:48) ∈ only if exists a morphism k : X T with T add(τT˜) such that hi = 0 where i is the canonic inclusion of Ker k in X. proof: Let X be an H-module that does not belong to add(Σ) and assume that we have a triangle → → → h E M X E[1]. − Proceeding as in [GT, proposition 3.2], let H = τD1Σ, is easy to see that 1 X, τT, T can be identiﬁed with H -modules and that the slice Σ[1] can be 1 identiﬁed with the complete slice formed by the indecomposable injective H - 1 modules. → (cid:48) (cid:48) ∈ Suppose that we have a non zero morphism k : X T con T add(τT ). Let K be the kernel of k, Ker k and let i be the inclusion of kernel of k in X, then we have that",22.946857933499814,526,False,False,0.1502651738361815,0.3026315789473684,0.8841463414634146,0.7631578947368421,0.8192090395480227,380,328,
+nontext,White_Burnt__2p0pct__102.tar_1705.05136.gz_vac3_5_ori,/kaggle/working/oprb_test/nontext/img/White_Burnt__2p0pct__102.tar_1705.05136.gz_vac3_5_ori.jpg,/kaggle/working/oprb_test/nontext/gt/White_Burnt__2p0pct__102.tar_1705.05136.gz_vac3_5_ori.txt,134375,White_Burnt,2p0pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"Using integration-by-parts relations, it is possible to reduce any three-loop bubble integral with a single scale to a set of twelve three-loop master integrals, two two-loop integrals, and one one-loop bubble. These diagrams are shown in figures 1 and 2.
+
+Figure 1. Full set of non-factorizing master integrals. Solid and dashed lines correspond to massive and massless scalar propagators, respectively.
+
+Figure 2. Two-loop and one-loop master integrals. The line coding is the same as in figure 1.
+
+It is the goal of this paper to evaluate these master integrals analytically in terms of polylogarithms through weight six.
+
+In the previous section, we discussed the construction of the bases of Re{A}H(ω) and Im{A}H(ω). We now use these bases to reconstruct the analytic expressions for the ε","{A} {A} {A} {A} w Re Im Re Im ω ω H(ω) H(ω) 1 2 1 1 1 2 5 3 3 3 3 12 9 8 8 4 30 25 21 21 5 76 68 55 55 6 195 182 144 144 {A} {A} {A} {A} Table 1. Values of Re , Im , Re , and Im for w = 1, . . . , 6. ω ω H(ω) H(ω) Using integration-by-parts relations, it is possible to reduce any three-loop bubble integral with a single scale to a set of twelve three-loop master integrals, two two-loop integrals, and one one-loop bubble. These diagrams are shown in ﬁgures 1 and 2. D D D D D D 6 5 4 3 M N E3 E1 BN BN1 BN2 BN3 Figure 1. Full set of non-factorizing master integrals. Solid and dashed lines correspond to massive and massless scalar propagators, respectively. T T V 111 100 1 Figure 2. Two-loop and one-loop master integrals. The line coding is the same as in ﬁgure 1. It is the goal of this paper to evaluate these master integrals analytically in terms of polylogarithms through weight six. {A} In the previous section, we discussed the construction of the bases of Re and {A} H(ω) Im . We now use these bases to reconstruct the analytic expressions for the ε H(ω) – 5 – ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTFigure## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",22.946857933499814,180,False,False,0.6002071465561885,0.5953947368421053,0.984,0.40460526315789475,0.5734265734265734,304,125,
+text,White_Whitener__1p0pct__105.tar_1408.4004.gz_IBP_4_ori,/kaggle/working/oprb_test/text/img/White_Whitener__1p0pct__105.tar_1408.4004.gz_IBP_4_ori.jpg,/kaggle/working/oprb_test/text/gt/White_Whitener__1p0pct__105.tar_1408.4004.gz_IBP_4_ori.txt,133836,White_Whitener,1p0pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"derivative and wedge products. We call a differential form polynomial-valued, if all the components are polynomials in loop momenta, in the momentum-coordinate basis. Note that this definition is consistent with linear transformation of loop momenta.
+
+The total derivative in (1.1) can be dually written as,
+
+\[
+\frac{\partial}{\partial l^{i}}\left(\frac{v_{l}^{\mu}}{D_{1}^{a_{1}}\ldots D_{k}^{a_{k}}}\right)\Leftrightarrow d\left(\frac{\omega}{D_{1}^{a_{1}}\ldots D_{k}^{a_{k}}}\right).
+\]
+
+So the IBP relation is
+
+\[
+\int\frac{d\omega}{D_{1}^{a_{1}}\ldots D_{k}^{a_{k}}}\sum_{i=1}^{k}a_{i}\int\frac{dD_{i}\wedge\omega}{D_{1}^{a_{1}}\ldots D_{i+1}^{a_{i+1}}\ldots D_{k}^{a_{k}}}=0.
+\]
+
+Different choices of \( v_{l}^{\mu} \) or \( \omega \) lead to different IBPs. One particularly interesting class of IBPs is IBPs without doubled propagator, which is described in the next subsection.
+
+2.1 IBPs without doubled propagator
+
+For a Feynman integral from Feynman rules, the powers of the denominators \( D_{1},\ldots,D_{k} \) in (2.1) are usually one or zero, i.e., \( a_{i}=0,1,i=1,\ldots,k \). We call such an integral, integral without doubled propagator. We are interested in IBPs without doubled propagators, which is an IBP whose terms are integrals without doubled propagator.
+
+We make an ansatz for an IBP without doubled propagator,
+
+\[
+\int d\left(\frac{\omega}{D_{1}\ldots D_{k}}\right)=0,
+\]
+
+where \( \omega \) is a polynomial-valued \( (DL-1) \)-form. Usually, the expansion of (1.1) contains integrals with double propagators, because,
+
+\[
+d\left(\frac{1}{D_{i}}\right)=-\frac{dD_{i}}{D_{i}^{2}}.
+\]
+
+However, a particular choice of \( \omega \) can remove the double power if,
+
+\[
+dD_{i}\wedge\omega=f_{i}D_{i}d_{1}^{0}\wedge\ldots\wedge d_{L}^{D-1},\quad i=1,\ldots j
+\]
+
+where \( f_{i} \) is a polynomial.
+
+2.2 On-shell relations of IBPs
+
+Sometimes we focus on Feynman diagrams without pinched legs, i.e., \( a_{i}\geq 1,i=1,\ldots k \). We call corresponding integrals leading integrals. On the other hand, we call integrals with at least one \( a_{i}<1 \) simpler integrals. If we only keep the leading integrals in an IBP relation, then the resulting formula
+
+\[
+\sum_{i}c_{i}I_{a_{i,1},\ldots,a_{i,k}}[N_{i}]+\ldots=0,
+\]","derivative and wedge products. We call a diﬀerential form polynomial-valued, if all the components are polynomials in loop momenta, in the momentum-coordinate basis. Note that this deﬁnition is consistent with linear transformation of loop momenta. (cid:18) (cid:19) (cid:18) (cid:19) The total derivative in (1.1) can be dually written as, ∂ vµ ⇔ ω i d . (2.3) ∂lµ Da1 . . . Dak Da1 . . . Dak i 1 k 1 k (cid:90) (cid:90) So the IBP relation is (cid:88) ∧ k dω − dD ω i a = 0. (2.4) Da1 . . . Dak i Da1 . . . Dai+1 . . . Dak 1 k i=1 1 i k Diﬀerent choices of vµ, or ω lead to diﬀerent IBPs. One particularly interesting class i of IBPs is IBPs without doubled propagator, which is described in the next subsection. 2.1 IBPs without doubled propagator For a Feynman integral from Feynman rules, the powers of the denominators D , . . . D 1 k in (2.1) are usually one or zero, i.e., a = 0, 1, i = 1, . . . k. We call such an integral, integral i without doubled propagator. We are interested in IBPs without doubled propagators, which is an IBP whose teams are integrals without doubled propagator. (cid:90) (cid:18) (cid:19) We make an ansatz for an IBP without doubled propagator, ω d = 0, (2.5) D . . . D 1 k − where ω is a polynomial-valued (DL 1)-form. Usually, the expansion of (1.1) contains (cid:18) (cid:19) integrals with double propagators, because, 1 −dD i d = . (2.6) D D2 i i However, a particular choice of ω can remove the double power if, ∧ ∧ ∧ − dD ω = f D dl0 . . . dlD 1, i = 1, . . . j (2.7) i i i 1 L where f is a polynomial. i 2.2 On-shell part of IBPs ≥ Sometimes we only focus on Feynman diagrams without pinched legs, i.e., a 1, i = i 1, . . . k. We call the corresponding integrals leading integrals. On the other hand, we call integrals with at least one a < 1 simpler integrals. If we only keep the leading integrals in i (cid:88) an IBP relation, then the resulting formula c I [N ] + . . . = 0, (2.8) i ai,1,...ai,k i i – 4 – ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",48.73910535699997,765,False,False,0.4315738025415445,0.49391727493917276,0.7785714285714286,0.5304136253041363,0.6309696092619392,411,280,
+text,Through_Stamp__111.tar_1409.0226.gz_s_36_ori,/kaggle/working/oprb_test/text/img/Through_Stamp__111.tar_1409.0226.gz_s_36_ori.jpg,/kaggle/working/oprb_test/text/gt/Through_Stamp__111.tar_1409.0226.gz_s_36_ori.txt,133844,Through_Stamp,N/A,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"$m\partial_{\overline{x}}|\mathbf{x}|-{\mathbf{x}}_{1}= \pm 1)$. (iii) follows then from (i) and (iv) from (ii). (v) is equivalent to (ii).
+Lemma 5.8 provides explicit information on $\Phi_{avg}$. We need to estimate $\Phi_{osc}$ also. To this end we introduce a new decomposition $\Phi=\widehat{G}+\Phi^{\theta}$ as follows.
+
+Definition 5.15. We define $\widehat{G}\in C_{sym}^{\infty}(\mathbb{S}_{eq}^{2}\setminus L)$ by requesting that
+
+$\widehat{G}:=\{\Psi|2\delta_{1},3\delta_{1};I_{\mathbb{R}^{+}}[(G,A_{1})]\}\circ\mathbf{d}_{L},\quad\text{where}\quad A_{1}:=\log\delta_{1}$.
+
+Observe that by 2.20 for each $p\in L$ we have on $D_{p}(2\delta_{1})$ that $\widehat{G}=G_{p}$. This, 3.10, 3.1.ii, and the definition of $\Phi$ in 5.6, imply that $\Phi-\widehat{G}$ can be extended smoothly across $L$. This allows us to have the following.
+
+Definition 5.16. We define $\Phi^{\prime\prime},E^{\prime\prime}\in C_{sym}^{\infty}(\mathbb{S}_{eq}^{2})$ by requesting that on $\mathbb{S}_{eq}^{2}\setminus L$
+
+$\Phi=\widehat{G}+\Phi^{\prime\prime},\qquad E^{\prime\prime}:=-\mathcal{L}^{\prime}\widehat{G}$.
+
+Note that by 5.15 and 2.20 $E^{\prime\prime}$ vanishes on $D_{L}(2\delta_{1})$. By 2.21 we have
+
+(5.17)
+
+$\Phi_{avg}^{\prime\prime},\Phi_{osc}^{\prime\prime},E_{avg}^{\prime\prime},E_{osc}^{\prime\prime}\in C_{sym}^{\infty}(\mathbb{S}_{eq}^{2}),$
+
+and on $\mathbb{S}_{eq}^{2}$ $\Phi^{\prime\prime}=\Phi_{avg}^{\prime\prime}+\Phi_{osc}^{\prime\prime};\quad E^{\prime\prime}=E_{avg}^{\prime\prime}+E_{osc}^{\prime\prime}$.
+
+Since $\mathcal{L}^{\prime}\Phi$ vanishes by 3.10 and 5.6, and $\mathcal{L}^{\prime}$ is rotationally covariant, we conclude from 5.16 and 5.17 that
+
+(5.18)
+
+$\mathcal{L}^{\prime}\Phi^{\prime\prime}=E^{\prime\prime},\qquad\mathcal{L}^{\prime}\Phi_{avg}^{\prime\prime}=E_{avg}^{\prime\prime},\qquad\mathcal{L}^{\prime}\Phi_{osc}^{\prime\prime}=E_{osc}^{\prime\prime}\quad\text{on}\quad\mathbb{S}_{eq}^{2}$.
+
+Moreover since $\Phi_{avg}\in C^{0}(\mathbb{S}_{eq}^{2})$ by 3.10 and 5.6, and $\Phi_{avg}^{\prime\prime}\in C_{sym}^{\infty}(\mathbb{S}_{eq}^{2})$ by 5.17, we conclude by 5.16 that
+
+(5.19)
+
+$\widehat{G}_{avg}\in C^{0}(\mathbb{S}_{eq}^{2}),\qquad\Phi_{avg}^{\prime\prime}-\widehat{G}_{avg}=\phi-\widehat{G}_{avg}\quad\text{on}\quad\mathbb{S}_{eq}^{2},$
+
+$\Phi=\phi+\widehat{G}_{osc}+\Phi_{osc}^{\prime\prime}\quad\text{on}\quad\mathbb{S}_{eq}^{2}\setminus L$.
+
+Using 5.17 we conclude that
+
+(5.20)
+
+$\Phi^{\prime\prime}=\phi-\widehat{G}_{avg}+\Phi_{osc}^{\prime\prime}\quad\text{on}\quad\mathbb{S}_{eq}^{2}$.
+
+Note that in this expression although $\phi$ and $\widehat{G}_{avg}$ are not smooth because of a derivative jump at x=x1, we do have $\phi-\widehat{G}_{avg}=\Phi_{avg}","(cid:98) | | | − | ± m ∂ x x = 1 ). (iii) follows then from (i) and (iv) from (ii). (v) is equivalent to x 1 (cid:3) (ii). (cid:98) Lemma 5.8 provides explicit information on Φ . We need to estimate Φ also. To this avg osc (cid:48)(cid:48) end we introduce a new decomposition Φ = G + Φ as follows. (cid:98) (cid:98) ∈ ∞ S \ Deﬁnition 5.15. We deﬁne G C ( 2 L) by requesting that sym eq { } ◦ (cid:98) G := Ψ[2δ , 3δ ; IR ](G, A ) d , where A := log δ . 1 1 + 1 (cid:98) L 1 1 ∈ Observe that by 2.20 for each p L we have on D (2δ ) that G = G . This, 3.10, 3.1.ii, − p 1 p and the deﬁnition of Φ in 5.6, imply that Φ G can be extended smoothly across L. This allows us to have the following. (cid:48)(cid:48) (cid:48)(cid:48)(cid:98)∈ ∞ S (cid:98) S \ Deﬁnition 5.16. We deﬁne Φ , E C ( 2 ) by requesting that on 2 L sym eq eq (cid:48)(cid:48) (cid:48)(cid:48) −L(cid:48) Φ = G + Φ , E := G. (cid:48)(cid:48) Note that by 5.15 and 2.20 E vanishes on D (2δ ). By 2.21 we have L 1 (cid:48)(cid:48) (cid:48)(cid:48) (cid:48)(cid:48) (cid:48)(cid:48) ∈ ∞ S Φ , Φ , E , E C ( 2 ), avg osc avg osc sym eq (5.17) S (cid:48)(cid:48) (cid:48)(cid:48) (cid:48)(cid:48) (cid:48)(cid:48) (cid:48)(cid:48) (cid:48)(cid:48) and on 2 Φ = Φ + Φ , E = E + E . eq avg osc avg osc L(cid:48) L(cid:48) Since Φ vanishes by 3.10 and 5.6, and is rotationally covariant, we conclude from 5.16 and 5.17 that L(cid:48) (cid:48)(cid:48) (cid:48)(cid:48) L(cid:48) (cid:48)(cid:48) (cid:48)(cid:48) L(cid:48) (cid:48)(cid:48) (cid:48)(cid:48) S (5.18) Φ = E , Φ = E , Φ = E on 2 . avg avg osc osc eq ∈ S (cid:48)(cid:48) ∈ ∞ S Moreover since Φ C0( 2 ) by 3.10 and 5.6, and Φ C ( 2 ) by 5.17, we conclude avg eq avg sym eq by 5.16 that (cid:98) (cid:98) (cid:98) ∈ S (cid:48)(cid:48) (cid:98) − − S G C0( 2 ), Φ = Φ G = φ G on 2 , avg eq avg avg avg avg eq (5.19) (cid:48)(cid:48) S \ Φ = φ + G + Φ on 2 L. osc osc eq Using 5.17 we conclude that (cid:98) (cid:48)(cid:48) − (cid:48)(cid:48) S (5.20) Φ = φ G + Φ on 2 . avg (cid:98)osc eq (cid:98) Note that in this expression although φ and G are not smooth because of a derivative − (cid:48)(cid:48) ∈ ∞avgS jump at x = x , we do have φ G = Φ C ( 2 ) because the derivative jumps cancel 1 L(cid:48) (cid:48)(cid:48) avg L(cid:48)avg(cid:48)(cid:48) sym eq out. Note also that neither Φ nor Φ have to vanish on D (2δ ) but their sum does. avg osc L 1 37",48.73910535699997,1120,False,False,0.8112652374947457,0.6924603174603174,0.7684729064039408,0.30952380952380953,0.44130127298444133,504,203,
+text,Black_Ink__2p0pct__100.tar_1506.08793.gz_main_10_ori,/kaggle/working/oprb_test/text/img/Black_Ink__2p0pct__100.tar_1506.08793.gz_main_10_ori.jpg,/kaggle/working/oprb_test/text/gt/Black_Ink__2p0pct__100.tar_1506.08793.gz_main_10_ori.txt,134575,Black_Ink,2p0pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"condition σ = σD,θH where D1 = xD1 + yD2 with the coordinates (x, y, t). Often we need only consider x and y coordinates, and we project to the xy-plane.
+
+4.1 A suitable exceptional collection
+
+In the following, we rely on the definitions given in Section and the specifics of the ""left tilt"" operation given in Appendix.
+
+The natural exceptional collection
+
+E = (OS, OS(1, 0), OS(0, 1), OS(1, 1))
+
+on P3 × P1 is full and strong (and in fact generates a geometric helix), but does not have a large enough quiver region for our purposes, so we find another exceptional collection. The quiver associated to E is
+
+and we use this information to left tilt E at OS(1, 1) and obtain the exceptional collection
+
+E' = (OS, LOS(1, 0)LOS(0, 1)(OS(1, 1))[-1], OS(1, 0), OS(0, 1)).
+
+Straightforward calculations yield
+
+E' = (E1, E2, E3, E4) = (OS, G, OS(1, 0), OS(0, 1)),
+
+where G is a sheaf of rank 3, c1(G) = c1(OS(1, 1)), and ch2(G) = -1. The dual collection to E' is
+
+F' = (F4, F3, F2, F1) = (OS(-1, -2)[2], OS(-1, -1)[1], OS).
+
+Note that F' is indeed an ""Ext"" exceptional collection in the sense of Definition 3.10. The heart AF' is naturally equivalent to finite-dimensional (contravariant) representations of the quiver.
+
+For details on performing the left tilt operation, see Proposition A.1.
+
+See Appendix for the calculations.","condition σ = σ where D = xD + yD with the coordinates (x, y, t). D,tH 1 2 Often we need only consider the x and y coordinates, and we project to the the xy-plane. 4.1 A suitable exceptional collection In the following, we rely on the deﬁnitions given in Section and the speciﬁcs of the “left tilt” operation given in Appendix . The natural exceptional collection E O O O O = ( , (1, 0), (0, 1), (1, 1)) S S S S P ×P on 1 1 is full and strong (and in fact generates a geometric helix), but does not have a large enough quiver region for our purposes, so we ﬁnd another E exceptional collection. The quiver associated to is O• O • S S(1,0) O • O • S(0,1) S(1,1) E O and we use this information to left tilt3 at (1, 1) and obtain the excep- S tional collection E(cid:48) O O − O O = ( , LO LO ( (1, 1))[ 1], (1, 0), (0, 1)). S S(1,0) S(0,1) S S S Straightforward calculations yield4 E(cid:48) O O O = (E , E , E , E ) = ( , G, (1, 0), (0, 1)), 1 2 3 4 S S S O − where G is a sheaf of rank 3, c (G) = c ( (1, 1)), and ch (G) = 1. The E(cid:48) 1 1 S 2 dual collection to is is5 F(cid:48) O − − O − − O − − O = (F , F , F , F ) = ( ( 2, 1)[2], ( 1, 2)[2], ( 1, 1)[1], ). 4 3 2 1 S S S S F(cid:48) Note that is indeed an “Ext” exceptional collection in the sense of A [Mac07, Deﬁnition 3.10]. The heart F(cid:48) is naturally equivalent to ﬁnite- dimensional (contravariant) representations of the quiver 3For details on performing the left tilt operation, see Proposition A.1. 4See Appendix for the calculations. 5See Appendix for the calculations. 11 ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",19.27652022450002,417,False,False,0.288915808600848,0.514367816091954,0.7586206896551724,0.5057471264367817,0.6068965517241379,348,232,
+nontext,Through_Stamp__111.tar_1409.0594.gz_jl-trp-conj_11_ori,/kaggle/working/oprb_test/nontext/img/Through_Stamp__111.tar_1409.0594.gz_jl-trp-conj_11_ori.jpg,/kaggle/working/oprb_test/nontext/gt/Through_Stamp__111.tar_1409.0594.gz_jl-trp-conj_11_ori.txt,134624,Through_Stamp,N/A,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"Using this equation, we are going to calculate the maximum degree in z of PDi,j(v,z) (= PDi,j(v,z)). We first observe that D1,i and D8,i are isotopic to Di−1,j and Di−2,j, respectively. Hence it follows from induction hypothesis that
+
+M(Di−1,j) = Ni−1,j (i ≥ 2),
+
+M(Di−2,j) = Ni−2,j (i ≥ 3).
+
+For i = 2 in (3.7), it is easily seen that
+
+M(D0,j) = M(D0,j ∩ O2) = M(W2(Lj) ∩ O2)
+
+= M(W2(Lj)) − 2 = 2j − 3 = N0,j.
+
+Hence we have
+
+max degz PDi,j(v,z) = M(Di−1,j) − Ni−1,j − Ni−1,j (i ≥ 2),
+
+max degz PDi,j(v,z) = M(Di−2,j) − Ni−2,j − Ni−2,j (i ≥ 2).
+
+It is evident that the link D2,i and D3,j do not contribute anything to M(Di,j) = max degz PDi,j(v,z).
+
+Figure 13: Two diagrams of Di,j
+
+To estimate M(D4,j), we consider a link diagram Di,j obtained from Di,j by isotopy deformations as illustrated in Fig. 13. Then it follows that
+
+max degz PDi,j(v,z) = max degz PDi,j(v,z) ≤ c(Di,j) − s(Di,j) + 1
+
+= (c(Di,j) − 5) − (s(Di,j) − 2) + 1 = Ni,j − 3.","12 H. J. Jang and S. Y. Lee Using this equation, we are going to calculate the maximum degree in z of P (v, z) (= P (v, z)). We ﬁrst observe that D1 and D8 are isotopic to D˜ − Di,j D˜i,j i,j i,j i 1,j and D˜ − , respectively. Hence it follows from induction hypothesis that i 2,j ≥ M(D˜ − ) = N − (i 2), i 1,j i 1,j ≥ M(D˜ − ) = N − (i 3). (3.7) i 2,j i 2,j For i = 2 in (3.7), it is easily seen that (cid:113) (cid:113) M(D˜ ) = M(D O2) = M(W (L ) O2) 0,j 0,j 2 j − − = M(W (L )) 2 = 2j 3 = N . (3.8) 2 j 0,j Hence we have − ≥ max deg P (v, z) = M(D˜ − ) = N − = N 2 (i 2), (3.9) z D1 i 1,j i 1,j i,j i,j − ≥ max deg P (v, z) = M(D˜ − ) = N − = N 4 (i 2). (3.10) z D8 i 2,j i 2,j i,j i,j It is evident that the link D2 and D3 do not contribute anything to M(D ) = i,j i,j i,j max deg P (v, z). z Di,j ... ... ... ... DD44ii,, jj D~ 4i, j ... ... D4 1, j D~ 42, j Figure 13: Two diagrams of D4 i,j To estimate M(D4 ), we consider a link diagram D˜4 obtained from D4 by i,j i,j i,j isotopy deformations as illustrated in Fig. 13. Then it follows that ≤ − max deg P (v, z) = max deg P (v, z) c(D˜4 ) s(D˜4 ) + 1 z D4 z D˜4 i,j i,j i,j i,j − − − − = (c(D˜ ) 5) (s(D˜ ) 2) + 1 = N 3. (3.11) i,j i,j i,j ##LTFigure## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",19.27652022450002,384,False,False,0.4494720965309201,0.6480938416422287,0.7650273224043715,0.41055718475073316,0.5343511450381679,341,183,
+text,Through_Dust__0p5pct__106.tar_1507.02360.gz_background_new_8_ori,/kaggle/working/oprb_test/text/img/Through_Dust__0p5pct__106.tar_1507.02360.gz_background_new_8_ori.jpg,/kaggle/working/oprb_test/text/gt/Through_Dust__0p5pct__106.tar_1507.02360.gz_background_new_8_ori.txt,134629,Through_Dust,0p5pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"D_{\mu} = \partial_{\mu} + B_{\mu}, \qquad \overset{\leftarrow}{D}_{\mu} \equiv \overset{\leftarrow}{\partial}_{\mu} - B_{\mu},
+
+and
+
+\hat{D}_{\mu} = \partial_{\mu} + \hat{B}_{\mu}, \qquad \overset{\leftarrow}{\hat{D}}_{\mu} = \overset{\leftarrow}{\partial}_{\mu} - \hat{B}_{\mu}.
+
+On the other hand, in these expressions and in what follows, $[\hat{D}_{\mu}b_{\mu}(t,x)]$ stands for the background covariant derivative on the quantum gauge field, defined in Eq. (2.6).
+
+One can again see that the gauge parameter $\alpha_{0}$ is irrelevant for gauge-invariant quantities with our gauge-fixing terms in Eqs. (2.40) and (2.41). To see this, we again consider the infinitesimal transformation, Eq. (2.12), and
+
+\chi(t,x) \rightarrow [1-\omega(t,x)]\chi(t,x), \qquad \bar{\chi}(t,x) \rightarrow \bar{\chi}(t,x)\left[1+\omega(t,x)\right].
+
+Then using Eq. (2.15), after some calculation, we see that the flow equations are changed as
+
+\begin{equation}
+\partial_{t}\chi(t,x) = \left\{ D^{2}-\alpha_{0}[\hat{D}_{\mu}b_{\mu}(t,x)]\right\}\chi(t,x) + (\partial_{t}-\alpha_{0}D_{\mu}\hat{D}_{\mu})\omega(t,x)\chi(t,x),
+\end{equation}
+
+\begin{equation}
+\partial_{t}\bar{\chi}(t,x) = \bar{\chi}(t,x)\left\{ \overset{\leftarrow}{D}^{2}+\alpha_{0}[\hat{D}_{\mu}b_{\mu}(t,x)]\right\} - \bar{\chi}(t,x)(\partial_{t}-\alpha_{0}D_{\mu}\hat{D}_{\mu})\omega(t,x).
+\end{equation}
+
+These show that again by choosing $\omega(t,x)$ as the solution to Eq. (2.19), we can shift $\alpha_{0}$ to $\alpha_{0}+\delta\alpha_{0}$. Gauge-invariant quantities (that do not contain the flow time derivative) are hence not affected by the gauge-fixing terms in Eqs. (2.40) and (2.41).
+
+We also decompose the fermion fields into the background part and the quantum part as
+
+\begin{equation}
+\chi(t,x) = \tilde{\chi}(t,x) + k(t,x), \qquad \bar{\chi}(t,x) = \tilde{\bar{\chi}}(t,x) + \tilde{k}(t,x),
+\end{equation}
+
+\begin{equation}
+\psi(x) = \tilde{\psi}(x) + p(x), \qquad \bar{\psi}(x) = \tilde{\bar{\psi}}(x) + \tilde{p}(x),
+\end{equation}
+
+and assume that the background fields themselves are evolved according to
+
+\begin{equation}
+\partial_{t}\tilde{\chi}(t,x) = \hat{D}^{2}\tilde{\chi}(t,x), \qquad \tilde{\chi}(t=0,x) = \hat{\psi}(x),
+\end{equation}
+
+\begin{equation}
+\partial_{t}\tilde{\bar{\chi}}(t,x) = \tilde{\bar{\chi}}(t,x)\overset{\leftarrow}{D}^{2}, \qquad \tilde{\bar{\chi}}(t=0,x) = \tilde{\bar{\psi}}(x).
+\end{equation}
+
+Then, from Eqs. (2.40) and (2.41), the quantum fields obey the flow equations","←− ←− ≡ − D = ∂ + B , D ∂ B , (2.42) µ µ µ µ µ µ and ←− ←− ˆ ≡ − Dˆ = ∂ + Bˆ , D ∂ Bˆ . (2.43) µ µ µ µ µ µ On the other hand, in these expressions and in what follows, [Dˆ b (t, x)] stands for the µ µ background covariant derivative on the quantum gauge ﬁeld, deﬁned in Eq. (2.6). One can again see that the gauge parameter α is irrelevant for gauge-invariant quantities 0 with our gauge-ﬁxing terms in Eqs. (2.40) and (2.41). To see this, we again consider the inﬁnitesimal transformation, Eq. (2.12), and → − → χ(t, x) [1 ω(t, x)] χ(t, x), χ¯(t, x) χ¯(t, x) [1 + ω(t, x)] . (2.44) Then using Eq. (2.15), after some calculation, we see that the ﬂow equations are changed as (cid:110) (cid:111) (cid:110) (cid:111) − − ∂ χ(t, x) = D2 α [Dˆ b (t, x)] χ(t, x) + (∂ α D Dˆ )ω(t, x)χ(t, x), (2.45) t 0 µ µ t 0 µ µ ←− − − ∂ χ¯(t, x) = χ¯(t, x) D2 + α [Dˆ b (t, x)] χ¯(t, x)(∂ α D Dˆ )ω(t, x). (2.46) t 0 µ µ t 0 µ µ These show that again by choosing ω(t, x) as the solution to Eq. (2.19), we can shift α 0 to α + δα . Gauge-invariant quantities (that do not contain the ﬂow time derivative) are 0 0 hence not aﬀected by the gauge-ﬁxing terms in Eqs. (2.40) and (2.41). We also decompose the fermion ﬁelds into the background part and the quantum part as χ(t, x) = χˆ(t, x) + k(t, x), χ¯(t, x) = χˆ¯(t, x) + k¯(t, x). (2.47) ψ(x) = ψˆ(x) + p(x), ψ¯(x) = ψˆ¯(x) + p¯(x), (2.48) and assume that the background ﬁelds themselves are evolved according to ∂ χˆ(t, x) = Dˆ2χˆ(t, x), χˆ(t = 0, x) = ψˆ(x), (2.49) t ←− ∂ χˆ¯(t, x) = χˆ¯(t, x)Dˆ 2, χˆ¯(t = 0, x) = ψˆ¯(x). (2.50) t Then, from Eqs. (2.40) and (2.41), the quantum ﬁelds obey the ﬂow equations 9",39.428689012499945,927,False,False,0.7365269461077845,0.5358090185676393,0.7068273092369478,0.46684350132625996,0.562300319488818,377,249,
+nontext,White_Whitener__0p5pct__103.tar_1804.05260.gz_TKDD_30_ori,/kaggle/working/oprb_test/nontext/img/White_Whitener__0p5pct__103.tar_1804.05260.gz_TKDD_30_ori.jpg,/kaggle/working/oprb_test/nontext/gt/White_Whitener__0p5pct__103.tar_1804.05260.gz_TKDD_30_ori.txt,134772,White_Whitener,0p5pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"Figure 3: The effect of the damping factor on the classification accuracy out.
+
+Recall that none of the feature expansion methods we proposed has any predefined number of expansion features. In contrast, the number of expansion features depends on several factors: (a) the number of features in the original (prior to expansion) feature vector, (b) the size and the connectivity of the ClassiNet and (c) the feature expansion method. For example, if a particular feature vector has n features, which are all present in the ClassiNet, then on average under the All Neighbour Expansion method, we will append dn number of features to this instance where d is the out degree of the ClassiNet. More precisely, the actual number of expansion features will be different from dn due to several reasons. First, some vertices in ClassiNet might have different numbers of neighbours, not necessarily equal to the out degree. Second, the out degree considers the weight of the edges and not simply the different number of vertices connected via outbound edges. Third, some of the expansion features might already be in the original feature vector, thereby not increasing the number of features. Finally, the same expansion feature might be signed by different vertices, therefore doubly counting the number of expansion features.
+
+To empirically analyse the number of expansion features, we build a ClassiNet containing 700 vertices and count the number of features expanded on the SUBJ train dataset. The out degree d is given by (26).
+
+d = 1/N ∑ i ∑ j ∈ N(vi) wij
+
+Here, N is the total number of vertices in the ClassiNet, N(vi) is the set of neighbours connected to vi by an out bound link, and wij is the weight of the edge connecting vertex vi to vj.
+
+Figure 4 shows the degree distribution for the ClassiNet with degree d =","78.4 78.2 78.0 77.8 77.6 77.4 77.2 77.0 76.8 0.0 0.2 0.4 0.6 0.8 1.0 Damping factor γ Figure 3: The eﬀect of the damping factor on the classiﬁcation accuracy out. Recall that none of the feature expansion methods we proposed has any pre- deﬁned number of expansion features. In contrast, the number of expansion features depends on several factors: (a) the number of features in the original (prior to expansion) feature vector, (b) the size and the connectivity of the ClassiNet and (c) the feature expansion method. For example, if a particular feature vector has n features, which are all present in the ClassiNet, then on average under the All Neighbour Expansion method, we will append dn number of features to this instance where d is the out degree of the ClassiNet. More precisely, the actual number of expansion features will be diﬀerent from dn due to several reasons. First, some vertices in ClassiNet might have diﬀerent num- bers of neighbours, not necessarily equal to the out degree. Second, the out degree considers the weight of the edges and not simply the diﬀerent number of vertices connected via outbound edges. Third, some of the expansion fea- tures might already be in the original feature vector, thereby not increasing the number of features. Finally, the same expansion feature might be suggested by diﬀerent vertices, therefore doubly counting the number of expansion features. To empirically analyse the number of expansion features, we build a ClassiNet containing 700 vertices and count the number of features expanded on the SUBJ (cid:88) (cid:88) train dataset. The out degree d is given by (26). 1 d = w (26) N ∈N ij i j (vi) N Here, N is the total number of vertices in the ClassiNet, (v ) is the set of i neighbours connected to v by an out bound link, and w is the weight of the i ij edge connecting vertex v to v . i j Figure 4 shows the degree distribution for the ClassiNet with degree d = 31 ycaruccA noitacifissalC ##LTFigure## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",39.428689012499945,384,False,False,0.23685335613510047,0.22872340425531915,0.9511400651465798,0.776595744680851,0.8550512445095168,376,307,
+nontext,Through_Dust__0p5pct__106.tar_1606.01630.gz_splitting_20_ori,/kaggle/working/oprb_test/nontext/img/Through_Dust__0p5pct__106.tar_1606.01630.gz_splitting_20_ori.jpg,/kaggle/working/oprb_test/nontext/gt/Through_Dust__0p5pct__106.tar_1606.01630.gz_splitting_20_ori.txt,134781,Through_Dust,0p5pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"A SPLITTING METHOD FOR DEEP WATER WITH BATHYMETRY
+
+21
+
+Figure 5. Evolution of the soliton at different times t = 0,3,6,9 (ε = 0.01).
+
+Figure 6. Difference after a time T = 10 between a real soliton and a soliton generated by our scheme with the same initial data and for different values of ε = μ. Abscissa: value of ε; Ordinate: quotient of the difference after a final time T = 10 by the maximum of the soliton.
+
+In the following we check that the solution to (1.1) is indeed close to the KdV solution when μ is small. We simulate one soliton. We took v0(x) = c0(x) = sech²(√3/2x), ε = μ = 0.01, α = 1 and the final time is T = 10. We decided to take N = 2^8, Δx = 2L/N where N is the mesh modes number, L = 30 the length of the domain. The time step Δt is chosen iteratively in a way that the CFL condition (5.3) is satisfied. Figure 5 represents the evolution of this soliton at different times. Hence, our scheme is still valid when μ is small.
+
+In deep water (μ not small), the KdV approximation ceases to be a good approximation. In order to get some insight on the range of validity of the KdV approximation, we compare in Figure 6 the solution of (1.1) to the exact soliton after a time T = 10 for various values of μ. We took the same numerical parameters that before. We notice that even for ε = μ = 0.1 and a final time T = 1/μ, the KdV approximation remains a good approximation of the Saut-Xu system.","A SPLITTING METHOD FOR DEEP WATER WITH BATHYMETRY 21 FIGURE 5. Evolution of the soliton at different times t = 0, 3, 6, 9 (ε = 0.01). FIGURE 6. Difference after a time T = 10 between a real soliton and a soliton generated by our scheme with the same initial data and for different values of ε = µ. Abscissa : value of ε; Ordinate : quotient of the difference after a ﬁnal time T = 10 by the maximum of the soliton. (cid:16) (cid:17) In the following we check that the solution to (1.1) is indeed close t√o the KdV solution when µ is small. We simulate one soliton. We took v (x) = ζ (x) = sech2 3x , ε = µ = 0.01, α = 1 0 0 2 and the ﬁnal time is T = 10. We decided to take N = 29, ∆x = 2L/N where N is the mesh modes number, L = 30 the length of the domain. The time step ∆t is chosen iteratively in a way that the CFL condition (5.3) is satisﬁed. Figure 5 represents the evolution of this soliton at different times. Hence, our sheme is still valid when µ is small. In deep water (µ not small), the KdV approximation ceases to be a good approximation. In order to get some insight on the range of validity of the KdV approximation, we compare in Figure 6 the solution of (1.1) to the exact soliton after a time T = 10 for various values of µ. We took the same numerical parameters that before. We notice that even for ε = µ = 0.1 and a ﬁnal time T = 1 , the µ KdV approximation remains a good approximation of the Saut-Xu system. ##LTFigure## ##LTFigure## ##LTLine## ##LTLine## ##LTLine##",39.267121373499776,412,False,False,0.07095046854082998,0.10963455149501661,0.9571428571428572,0.8903654485049833,0.9225473321858864,301,280,
+text,Sim__110.tar_1408.6726.gz_modificat2_3_ori,/kaggle/working/oprb_test/text/img/Sim__110.tar_1408.6726.gz_modificat2_3_ori.jpg,/kaggle/working/oprb_test/text/gt/Sim__110.tar_1408.6726.gz_modificat2_3_ori.txt,134831,Sim,N/A,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"we use here the order $v_{1}, v_{2}, \ldots, v_{d-l}$ to fix ideas. Moreover, we denote the sequence of independent variables by $t_{1}, t_{2}, \ldots, t_{d-l}$ and we stress that each equation is an ordinary differential system with parameters, although partial differential notations appear:
+
+\begin{equation}
+\frac{\partial y_{1}(t_{1})}{\partial t_{1}} = v_{1}(y_{1}(t_{1})), \quad t_{1} \in I_{1} \subset R,
+\end{equation}
+
+\begin{equation}
+y_{1}(0) = x^{0};
+\end{equation}
+
+\begin{equation}
+\frac{\partial y_{2}(t_{1}, t_{2})}{\partial t_{2}} = v_{2}(y_{2}(t_{1}, t_{2})), \quad t_{2} \in I_{2}(t_{1}) \subset R,
+\end{equation}
+
+\begin{equation}
+y_{2}(t_{1}, 0) = y_{1}(t_{1});
+\end{equation}
+
+\begin{equation}
+\cdots \quad \cdots \quad \cdots \quad \cdots \quad \cdots \quad \cdots \quad \cdots \quad \cdots
+\end{equation}
+
+\begin{equation}
+\frac{\partial y_{d-l}(t_{1}, t_{2}, \ldots, t_{d-l})}{\partial t_{d-l}} = v_{d-l}(y_{d-l}(t_{1}, t_{2}, \ldots, t_{d-l})),
+\end{equation}
+
+\begin{equation}
+t_{d-l} \in I_{d-l}(t_{1}, \ldots, t_{d-l-1}),
+\end{equation}
+
+\begin{equation}
+y_{d-l}(t_{1}, \ldots, t_{d-l-1}, 0) = y_{d-l-1}(t_{1}, t_{2}, \ldots, t_{d-l-1}).
+\end{equation}
+
+Here, the notations $I_{1}, I_{2}(t_{1}), \ldots, I_{d-l}(t_{1}, \ldots, t_{d-l-1})$ are $d-l$ real intervals, containing 0 in interior and depending, in principle, on the ""previous"" parameters. The existence of the solutions $y_{1}, y_{2}, \ldots, y_{d-l}$ follows by the Peano theorem due to continuity of the vector fields $(v_{j})_{j=1}^{d-l}$ on $V$.
+
+Remark 2.1 In [11], for $d=3$, two iterated Hamiltonian systems are indicated, and examples together with numerical examples are indicated in Section 4 as well.
+
+While the present approach is different, we underline that, as in [11], one can approximate easily the solution of (2.3) - (2.5), for instance with Matlab. The system (2.3) is an usual one and we get its approximate solution in the discretization points of $I_{1}$; then the system (2.4) is solved for each value of the parameter $t_{1}$ given by these discretization points in $I_{1}$. And we get the values of $y_{2}(t_{1}, t_{2})$ in the discretization points of $I_{1}$, respectively $I_{2}(t_{1})$. That is, for each step of the iterated ordinary differential systems (2.3) - (2.5), one has to consider more and more initial conditions. This can be very simply achieved by standard numerical routines and the total number of systems to be solved is easy to evaluate. Finally, one obtains the approximate values of $y_{d-l}(t_{1}, t_{2}, \ldots, t_{d-l})$ on a discretization grid of $I_{1} \times I_{2}(t_{1}) \times \ldots \times I_{d-l}(t_{1}, t_{2}, \ldots, t_{d-l-1})$.","4 Dan Tiba we use here the order v , v , . . . , v − to ﬁx ideas. Moreover, we denote 1 2 d l the sequence of independent variables by t , t , . . . , t − and we stress 1 2 d l that each equation is an ordinary diﬀerential system with parameters, although partial diﬀerential notations appear: ∂y (t ) ∈ ⊂ 1 1 (2.3) = v (y (t )), t I R, 1 1 1 1 1 ∂t 1 y (0) = x0; 1 ∂y (t , t ) ∈ ⊂ 2 1 2 (2.4) = v (y (t , t )), t I (t ) R, 2 2 1 2 2 2 1 ∂t 2 y (t , 0) = y (t ); 2 1 1 1 . . . . . . . . . . . . . . . . . . . . . . . . . . . ∂y − (t , t , . . . , t − ) (2.5) d l 1 2 d l = v − (y − (t , t , . . . , t − )), ∂t − d l d l 1 2 d l d l ∈ t − I − (t , . . . , t − − ), d l d l 1 d l 1 y − (t , . . . , t − − , 0) = y − − (t , t , . . . , t − − ). d l 1 d l 1 d l 1 1 2 d l 1 − Here, the notations I , I (t ), . . . . , I − (t , . . . , t − − ) are d l real 1 2 1 d l 1 d l 1 intervals, containing 0 in interior and depending, in principle, on the ”previous” parameters. The existence of the solutions y , y , . . . , y − 1 2 d l follows by the Peano theorem due to the continuity of the vector ﬁelds (v ) − on V . j j=1,d l Remark 2.1 In [11], for d = 3, two iterated Hamiltonian systems are used and examples together with numerical examples are indicated. See Section 4 as well. While the present approach is diﬀerent, we underline that, as in [11], one can approximate easily the solution of (2.3) - (2.5), for instance with Matlab. The system (2.3) is an usual one and we get its approximate solution in the discretization points of I ; then the system (2.4) is solved 1 for each value of the parameter t given by these discretization points 1 in I . And we get the values of y (t , t ) in the discretization points of 1 2 1 2 I , respectively I (t ). That is, for each step of the iterated ordinary 1 2 1 diﬀerential systems (2.3) - (2.5), one has to consider more and more ini- tial conditions. This can be very simply achieved by standard numerical routines and the total number of systems to be solved is easy to evalu- ate. Finally, one obtains the approximate values of y − (t , t , . . . , t − ) × × × d l 1 2 d l on a discretization grid of I I (t ) . . . I − (t , t , . . . , t − − ). 1 2 1 d l 1 2 d l 1 ##LTLine## ##LTLine## ##LTLine## ##LTLine##",39.267121373499776,946,False,False,0.482316534040672,0.6237785016286646,0.6470588235294118,0.3762214983713355,0.47579814624098865,614,357,
+nontext,White_Whitener__2p0pct__105.tar_1507.01929.gz_PRA2015_LHPS_arXiv_5_ori,/kaggle/working/oprb_test/nontext/img/White_Whitener__2p0pct__105.tar_1507.01929.gz_PRA2015_LHPS_arXiv_5_ori.jpg,/kaggle/working/oprb_test/nontext/gt/White_Whitener__2p0pct__105.tar_1507.01929.gz_PRA2015_LHPS_arXiv_5_ori.txt,134908,White_Whitener,2p0pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"TABLE I. Normalized Probabilities (μ << 1ηC = 1)
+| Pulse | Linear-Optic HPS Faint laser source Ratio |
+|-------|------------------------------------------|
+| Vacuum | 1 - 3/2μ + 15/8μ² | 1 - μ + 1/2μ² | 1 - 1/2μ |
+| Multi-Photon | 3/8μ² | 1/2μ² | 3/8 - 3/4μ |
+| Single-Photon | 3/2μ - 2μ² | μ - μ² | 3/2 - 1/2μ |
+
+FIG. 5. Experimental setup for the HBT Analyzer.
+
+The g²(0) is experimentally defined as [16]
+
+g²(0) = QFG / (QFQG)
+
+where, QF, QG, and QFG are, respectively, the probabilities of an event being registered at SPD F, SPD G, and in coincidence between them. These values can be computed from the probability of an i-photon state being heralded (the source statistics) and detected in the desired detector (the single-photon detection probability given by ηF and ηG). For negligible detection probability, a detection event can be triggered by a single- or multi-photon pulse, so we can write
+
+QFG = (PδηFG / 2) + ((ηF - ηFG² / 4)Pm
+
+Given our suppositions, coincident detections are triggered by half the multi-photon probability events, resulting in
+
+QFG = ηFηG / Pm / 2
+
+The g²(0) parameter is then re-written as a function of the photon statistics of the Linear-Optic HPS and the detection efficiency values as
+
+g²(0) = Pm / (P²s / 2 + (2 - ηF / 4 - ηG / 4 + ηFηG / 8)Pm² + (2 - ηF / 4 - ηG / 4)Pm)
+
+From the modeled single and multi-photon probabilities, we find that g²(0) is 0.56 for the anti-bunching","6 (CS) (Fig. 5). TABLE I. Normalized Probabilities (µ << 1,η = 1) C Pulse Linear-Optic HPS Faint laser source Ratio − − − Vacuum 1 3µ + 15µ2 1 µ + 1µ2 1 1µ 2 8 2 − 2 Multi-Photon 5µ2 1µ2 5 4µ 8− 2− 4 − 3 Single-Photon 3µ 2µ2 µ µ2 3 1µ 2 2 2 FIG. 5. Experimental setup for the HBT Analyzer. The parameter g2(0) is experimentally deﬁned as [16] g2(0) = Q / (Q Q ) (22) FG F G where, Q , Q , and Q are, respectively, the prob- F G FG abilities of an event being registered at SPD F, SPD G, and in coincidence between them. These values can be computed from the probability of an i-photon state be- ing heralded (the source statistics) and detected in the desired detector (the single-photon detection probability given by η and η ). For negligible dark count proba- F G bility, a detection event can be triggered by a single- or multi-photon pulse, so we ca(cid:32)n write (cid:33) P η − η2 Q = s F,G + η F,G P (23) F,G 2 F,G 4 m Given our suppositions, coincident detections are trig- gered by half the multi-photon probability events, result- ing in (= 1) statistics [16, 18]. The experimental values are ob- η η Q = F G (24) tained with a Hanbury-Brown and Twiss (HBT) Ana- FG P /2 m lyzer set at the output of the source. The HBT setup consists of a symmetrical BS connected to the heralded The g2 (0) parameter is then re-written as a function mode, an SPD connected to each of its output ports trig- of the photon statistics of the Linear-Optic HPS and the gered by the heralding signal, and a coincidence station detection eﬃciency values as P g2 (0) = − − m − − (25) P2/2 + (2 η /4 η /4 + η η /8) P2 + (2 η /4 η /4) P P s F G F G m F G s m From the modeled single and multi-photon probabil- ities, we ﬁnd that g2(0) is 0.56 for the anti-bunching ##LTFigure## ##LTFigure## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",34.651590562000365,486,False,False,0.46701974000962926,0.6,0.6590909090909091,0.4461538461538462,0.5321100917431192,390,264,
+text,Sim__11.tar_1801.04408.gz_ms_13_ori,/kaggle/working/oprb_test/text/img/Sim__11.tar_1801.04408.gz_ms_13_ori.jpg,/kaggle/working/oprb_test/text/gt/Sim__11.tar_1801.04408.gz_ms_13_ori.txt,134941,Sim,N/A,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"Hao, Q., Yang, K., Cheng, X., et al. 2017, NATURE COMMUNICATIONS, 8, 2002
+
+Hénon, J. C., & Nakagawa, Y. 1977, SoPh, 53, 219
+
+Heinzel, P., & Kleint, L. 2014, ApJL, 794, L23
+
+Hiei, E. 1982, SoPh, 80, 113
+
+Hodgson, R. 1859, MNRAS, 20, 15
+
+Högbom, J. A., 1974, A&AS, 15, 417
+
+Huang, N. Y., Xu, Y., & Wang, H. 2016, RAA, 16, 177
+
+Hudson, H. S., Ohki, K., 1972, SoPh, 23, 155.
+
+Hudson, H. S., Acton, L. W., Hirayama, T., et al. 1992, PASJ, 44, L77
+
+Hudson, H. S., Wolfson, C.J., Metcalf, T.R. 2006, SoPh, 234, 79
+
+Hurford, G. J., et al. 2002, Sol. Phys., 210, 61
+
+Janvier, M., Aulanier, G., Pariat, E., et al. 2013, A&A, 555, A77
+
+Jess, D. B., Mathioudakis, M., Crockett, P. J., et al. 2008, ApJL, 688, L119
+
+Kleint, L., Heinzel, P., Judge, P., & Krucker, S. 2016, ApJ, 816, 88
+
+Kowalski, A. F., Hawley, S. L., Carlsson, M., et al. 2015, SoPh, 290, 3487
+
+Kowalski, A. F., Allred, J. C., Daw, A., Cauzzi, G., & Carlsson, M. 2017, ApJ, 836, 12
+
+Krucker, S., Hudson, H. S., Jeffrey, N. L. S., et al. 2011, ApJ, 739, 96
+
+Krucker, S., Saint-Hilaire, P., Hudson, H.S., et al. 2015, ApJ 802, 19.
+
+Kuhar, M., Krucker, S., Martínez Oliveros, J.C. et al. 2016, ApJ, 816, 6
+
+Lee, K. -S., Imada, S., Watanabe, K. et al. 2017, ApJ, 836, 150
+
+Lemen, J. R., Title, A. M., Akin, D. J. et al. 2012, SoPh, 275, 17
+
+Lin, R. P., Dennis, B. R., Hurford, G. J., et al. 2002, SoPh, 210, 3
+
+Liu, R., & Alexander, D. 2009, ApJ, 697, 999","– 14 – Hao, Q., Yang, K., Cheng, X., et al. 2017,NATURE COMMUNICATIONS, 8, 2002 H´enoux, J. C., & Nakagawa, Y. 1977, SoPh, 53, 219 Heinzel, P., & Kleint, L. 2014, ApJL, 794, L23 Hiei, E. 1982, SoPh, 80, 113 Hodgson, R. 1859, MNRAS, 20, 15 Ho¨gbom, J. A., 1974, A&AS, 15, 417 Huang, N. Y., Xu, Y., & Wang, H. 2016, RAA, 16, 177 Hudson, H. S., Ohki, K., 1972, SoPh, 23, 155. Hudson, H. S., Acton, L. W., Hirayama, T., et al. 1992, PASJ, 44, L77 Hudson, H. S., Wolfson, C.J., Metcalf, T.R. 2006, SoPh, 234, 79 Hurford, G. J., et al. 2002, Sol. Phys., 210, 61 Janvier, M., Aulanier, G., Pariat, E., et al. 2013, A&A, 555, A77 Jess, D. B., Mathioudakis, M., Crockett, P. J., et al., 2008, ApJL, 688, L119 Kleint, L., Heinzel, P., Judge, P., & Krucker, S. 2016, ApJ, 816, 88 Kowalski, A. F., Hawley, S. L., Carlsson, M., et al. 2015, SoPh, 290, 3487 Kowalski, A. F., Allred, J. C., Daw, A., Cauzzi, G., & Carlsson, M. 2017, ApJ, 836, 12 Krucker, S., Hudson, H. S., Jeﬀrey, N. L. S., et al. 2011, ApJ, 739, 96 Krucker, S., Saint-Hilaire, P., Hudson, H.S., et al. 2015, ApJ 802, 19. Kuhar, M., Krucker, S., Mart´ınez Oliveros, J.C. et al. 2016, ApJ, 816, 6 Lee, K. -S., Imada, S., Watanabe, K. et al. 2017, ApJ, 836, 150 Lemen, J. R., Title, A. M., Akin, D. J. et al. 2012, SoPh, 275, 17 Lin, R. P., Dennis, B. R., Hurford, G. J., et al. 2002, SoPh, 210, 3 Liu, R., & Alexander, D. 2009, ApJ, 697, 999",34.651590562000365,827,False,False,0.014316392269148175,0.043795620437956206,0.9776951672862454,0.9598540145985401,0.9686924493554327,274,269,
+nontext,Sim__110.tar_1606.03671.gz_siqueiraaf-segstarlet_jan2014_10_ori,/kaggle/working/oprb_test/nontext/img/Sim__110.tar_1606.03671.gz_siqueiraaf-segstarlet_jan2014_10_ori.jpg,/kaggle/working/oprb_test/nontext/gt/Sim__110.tar_1606.03671.gz_siqueiraaf-segstarlet_jan2014_10_ori.txt,135247,Sim,N/A,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"Figure 5: Results of Algorithm 1 applied in Fig. 2 Nanoparticles recognized by the proposed algorithm appear highlighted.
+
+results of Algorithm 1 applied in Fig. 2 (b) to (e) are shown in Fig. 5(b) to (e).
+
+ground truth (GT) images obtained from Fig. 2 are used to evaluate the performance of the proposed algorithm. GT images were acquired manually by a specialist, using an open source graphics software.
+
+Results of Algorithm 1 applied in Fig. 2 are represented by binary images, where nanoparticles (the region of interest) are white regions and background by black regions. For comparison effects, green is assigned to true positive (TP) pixels, blue to false negative (FN) pixels and red to false positive (FP) pixels (Fig. 6).
+
+Most gold nanoparticles shown in GT images were located by the proposed method. In some cases, nanoparticles were not completely encountered; this phenomenon is represented by green spots surrounded by blue pixels. False positive results (red pixels) appear mostly in background. This is given by high roughness in the surface of natural rubber samples.","Figure 5: Results of Algorithm 1 applied in Fig. 2. Nanoparticles recognized by the proposed algorithm appear highlighted. results of Algorithm 1 applied in Fig. 2 (b) to (e) are shown in Fig. 5 (b) to (e). Ground truth (GT) images obtained from Fig. 2 are used to evaluate the performance of the proposed algorithm. These images were acquired manually by a specialist, using GIMP1, an open source graphics software. Results of Algorithm 1 applied in Fig. 2 are represented by binary images, where nanoparticles (the region of interest) are white regions and background by black regions. For comparison eﬀects, green is assigned to true positive (TP) pixels, blue to false negative (FN) pixels and red to false positive (FP) pixels (Fig. 6). Most gold nanoparticles shown in GT images were located by the pro- posed method. In some cases, nanoparticles were not completely encoun- tered; this phenomenon is represented by green spots surrounded by blue pixels. False positive results (red pixels) appear mostly in background. This is given by high roughness in the surface of natural rubber samples. 1Available freely at www.gimp.org. 11 ##LTFigure## ##LTFigure## ##LTFigure## ##LTLine##",21.383298835500227,231,False,False,0.08922558922558922,0.09574468085106383,0.9714285714285714,0.9042553191489362,0.9366391184573002,188,175,
+nontext,Black_Ink__0p5pct__1.tar_1501.00434.gz_abm_policy_rev_SG-JP_19_ori,/kaggle/working/oprb_test/nontext/img/Black_Ink__0p5pct__1.tar_1501.00434.gz_abm_policy_rev_SG-JP_19_ori.jpg,/kaggle/working/oprb_test/nontext/gt/Black_Ink__0p5pct__1.tar_1501.00434.gz_abm_policy_rev_SG-JP_19_ori.txt,135406,Black_Ink,0p5pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"20
+
+FIG. 9: Inverse of the average employment rate Γ₀/Γ as a function of the ratio R = η+̅/η−̅ with η+̅ = 0.1 and γ = 0.01 when Γ₀ > 0. When the employment rate is rescaled with the parameter Γ₀ (here Γ₀ = 10⁻³, 10⁻⁴) the different lines collapse and Eq. (B2) agrees with numerical simulations. In the inset we also plot the rescaled variance, still as a function of η+̅. Approaching the critical point the variance of the unemployment fluctuations diverges, together with their relaxation time going to infinity. The other parameters are: δ = 0.02, Θ = 5, γw = 0, c = 0.5, β = 0 and φ = 0.1
+
+FIG. 10: Logarithm of the normalized power spectrum for Mark 0 with adaptive firms (Γ₀ = 10⁻³), γp = 0.05 and Nf = 1 (left) and Nf = 10 (right). The other parameters are set as in Fig. 9. The main plot shows two examples of the spectrum for η+̅ = 0.1 and η+̅ = 0.05 (black line) and η+̅ = 0.08 (red line) in the right panel. The time series is made of 2^64 points after Teq = 500,000 and the logarithm of the spectrum is averaged over a moving window of 100 points for a better visualization. With both system sizes the fit with Eq. (B3) (blue dashed lines) is good with the only difference that when Nf > 1 a clear oscillatory pattern appears at high frequencies, that becomes sharper and shallower as Nf increases. In the inset of each figure we plot the value of ω₀ in Eq. (B3) obtained from the fit as a function of the ratio R = η+̅/η−̅. In both cases ω₀ goes linearly to 0 as the critical value is approached.","))ω(I( goL 01 501 ∗ 0ω 2Γ / )ε(raV ))ω(I( goL 01 501 ∗ 0ω 20 1 2 10 0 10 0.8 -2 10 -4 10 -6 0.6 10 -8 10 Γ/ε 0 0.2 0.4 0.6 0.8 1 0.4 R N = 100, Γ = 10−3 F 0.2 N = 100, Γ = 10−4 F N = 104, Γ = 10−3 F N = 104, Γ = 10−4 F 0 0 0.2 0.4 0.6 0.8 1 R FIG. 9: Inverse of the average employment rate Γ /ε as a function of the ratio R = η0 /η−0 with η−0 = 0.1 and γ = 0.01 0 −+ − when Γ > 0. When the employment rate is rescaled with the parameter Γ (here Γ = 10 3, 10 4) the diﬀerent lines collapse 0 0 0 and Eq. (B2) agrees with numerical simulations. In the inset we also plot the rescaled variance, still as a function of η0 . + Approaching the critical point the variance of the unemployment ﬂuctuations diverges, together with their relaxation time going to inﬁnity. The other parameters are: δ = 0.02, Θ = 5, γ = 0, c = 0.5, β = 0 and ϕ = 0.1 w 4 0 10,0 7,5 2 7,5 -2 5,0 5,0 0 2,5 -4 2,5 -2 00 0.5 1 -6 00 0.5 1 R R -4 -8 -6 -10 -8 -12 -10 -14 -12 -16 -7 -6 -5 -4 -3 -2 -1 0 -7 -6 -5 -4 -3 -2 -1 0 Log (ω) Log (ω) 10 10 − FIG. 10: Logarithm of the normalized power spectrum for Mark 0 with adaptive ﬁrms (Γ = 10 3), γ = 0.05 and N = 1 0 p F (left) and N = 1000 (right). The other parameters are set as in Fig. 9. The main plot shows two examples of the spectrum for F η−0 = 0.1 and η0 = 0.05 (black line) and η0 = 0.09 (red line) in the left plot, η0 = 0.05 (black line) and η0 = 0.08 (red line) in + + + + the right plot. The time series is made of 228 time steps after T = 500 000 and the logarithm of the spectrum is averaged over eq a moving window of 100 points for a better visualization. With both system sizes the ﬁt with Eq. (B3) (blue dashed lines) is good with the only diﬀerence that when N > 1 a clear oscillatory pattern appears at high frequencies, that becomes sharper F and sharper as N increases. In the inset of each ﬁgure we plot the value of ω in Eq. (B3) obtained from the ﬁt as a function F 0 of the ratio R = η0 /η−0 . In both cases ω goes linearly to 0 as the critical value is approached. + 0 ##LTFigure## ##LTFigure## ##LTFigure## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",21.383298835500227,488,False,False,0.7719186785260482,0.6933797909407665,0.9013605442176871,0.3077816492450639,0.4588744588744588,861,294,
+text,Through_Stamp__111.tar_1409.0417.gz_Quasi_satellite_2014_34_ori,/kaggle/working/oprb_test/text/img/Through_Stamp__111.tar_1409.0417.gz_Quasi_satellite_2014_34_ori.jpg,/kaggle/working/oprb_test/text/gt/Through_Stamp__111.tar_1409.0417.gz_Quasi_satellite_2014_34_ori.txt,135125,Through_Stamp,N/A,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"Quasi-satellite orbits. Perturbative treatment 35
+
+X2 = -a1^2 X0 + 2a1 X1 + (2 / (d4κ0)^3/2) [cos^2 σ* · I0 - cos 2σ* · I2],
+
+X3 = a1^3 X0 - 3a1^2 X1 + 3a1 X2
+
++ (2b1 / (d4κ0)^3/2) [-1/2 sin 2σ* · I0 + sin σ* · I1 + sin 2σ* · I2],
+
+X4 = -a1^4 X0 + 4a1^3 X1 - 6a1^2 X2 + 4a1 X3 +
+
+(2 / b1^2 (d4κ0)^3/2) [(1 + sin^2 σ*) I0 + 2 cos σ* · I1 + cos 2σ* · I2]
+
+B3. Computation of the second derivative with respect to ϕ̃. To make a conclusion regarding the possibility of a QS-regime at given values of x̃, ỹ, we need to know the sign of ∂^2 W / ∂ϕ̃^2 at ϕ̃ = 0 (Christou, 2000). The answer can be obtained through the use of the formula
+
+∂^2 W / ∂ϕ̃^2 |x̃=0 = -1/π I0 + 6/π (x̃^2 + ỹ^2) J0
+
++ 6/π [ (ỹ^2 - x̃^2)(1 + 2x̃^2 - 4ỹ^2) - 12x̃^2 ỹ^2 ] J1
+
+where
+
+J0 = ∫₀^π (α - β cos ξ)^5/2 / [3(α^2 + αβ + β^2)^(3/2)] dξ
+
+J1 = ∫₀^π (α cos ξ - β sin ξ) / [3(α^2 + αβ + β^2)^(3/2)] dξ
+
+α = 1/2 + 2(x̃^2 + ỹ^2),
+
+β = 1/2 / (2(x̃^2 + ỹ^2) + (1 + 2x̃^2)^(3/2) + (1 - ỹ^2)^(3/2) - 1).
+
+We can add also that the value of W̅ at ϕ̃ = 0 is provided by the formula
+
+W̅ = π / (α + β) K²√(1 + β)
+
+Up to notations the formula (B.5) coincides with the formula (46) for the secular potential in Nannouhi (1999) which was used there to study the limiting case of QS-orbits with non-oscillating resonant phase ϕ̃.
+
+References
+
+Arnold, V.I., Kozlov, V.V., Neishtadt, A.I.: Mathematical Aspects of Classical and Celestial Mechanics, 3rd Edition, Springer New York (2006)
+
+Batygin, R., Morbidelli, A.: Analytical treatment of planetary resonances. Astron. Astrophysics. 556, A2 (2013)
+
+Benet, D.: Libration effects for retrograde satellites in the restricted three-body problem. I - Circular plane Hill's case. Celest. Mechanics 13 (1976), 203-215
+
+Benet, D.: The mass ratio on the existence of retrograde satellites in the circular restricted problem. IV: Three-dimensional stability of plane periodic orbits. Astron. Astrophysics. 54, 563-568 (1977)
+
+Brasser, R., Immanen, K.A., Connors, M.,Benet, D.: The mass ratio ratio on the existence of retrograde satellites in the circular restricted problem. IV. Three-dimensional stability of plane periodic orbits. Astron. Astrophysics. 55, 553-588 (1977)
+
+Brasser, R., Immanen, K.A., Connors, M., Veille, C., Wiegert, P., Mikkola, S., Chodas, P.W.: Transient coorbital asteroids. Icarus 171, 102-109 (2004)","(cid:2) (cid:3) Quasi-satellite orbits. Perturbative treatment 35 − 2 · − · X = a2X + 2a X + cos2 σ∗ I cos 2σ∗ I , 2 1 0 1 1 (d κ )3/2 0 2 (cid:104) 4 0 (cid:105) − X = a3X 3a2X + 3a X 3 1 0 1 1 1 2 2b −1 · · · + 1 sin 2σ∗ I + sin σ∗ I + sin 2σ∗ I , (d κ )3/2 2 0 1 2 4 0 (cid:2) (cid:3) − − X = a4X + 4a3X 6a2X + 4a X + 4 1 0 1 1 1 2 1 3 2 · · (1 + sin2 σ∗)I + 2 cos σ∗ I + cos 2σ∗ I b2(d κ )3/2 0 1 2 1 4 0 B3. Computation of the second derivative with respect to ϕ . To make a conclusion regarding the possibility of a QS-regime at given values of x, y , we need to know the sign of ∂2W/∂ϕ2 at ϕ (cid:12)= 0 (Christou, 2000). The answer can be obtained (cid:12) through the use of the formu(cid:12)la (cid:12) ∂2W − 1 6 (cid:2) = I + (x2 + y2)J (cid:3) 2 π 0 π 0 ∂ϕ (cid:112) ϕ=0 − − − 6 (y2 x2)(1 + 2x2 4y2) 12x2y2 J1 + − − π 20x2y2 + (1 + 2x2)2 + (1 4y2)2 1 (cid:90) (cid:20) (cid:18)(cid:114) (cid:19) (cid:18)(cid:114) (cid:19)(cid:21) where √ π dξ (cid:90) 2 α + β 2β − − 2β J0 = (α − β cos ξ)5/2 = 3(α2 − β2)2 4αE α + β (α β)K α + β , 0 π co(cid:112)sξdξ α − 1 J1 = (α − β cos ξ)5/2 = β J0 β I0, 0 1 2 2 1 − − α = + 2(x + y ), β = 20x2y2 + (1 + 2x2)2 + (1 4y2)2 1. 2 2 (cid:18)(cid:114) (cid:19) We can add also that the value of W at ϕ = 0 is provided by the formula 1 √ 2 2β W = K . (B.5) π α + β α + β Up to notations the formula (B.5) coincides with the formula (46) for the secular potential in Namouni (1999) which was used there to study the limiting case of QS-orbits with non-oscillating resonant phase ϕ . References Arnold, V.I., Kozlov, V.V., Neishtadt, A.I.: Mathematical Aspects of Classical and Celestial Mechanics, 3rd Edition, Springer New York (2006) Batygin, R., Morbidelli, A.: Analytical treatment of planetary resonances. Astron. Astro- physics. 556, A28 (2013) Benest, D.: Libration eﬀects for retrograde satellites in the restricted three-body problem. I - Circular plane Hill’s case. Celest. Mechanics 13 (1976), 203-215 Benest, D.: Eﬀects of the mass ratio on the existence of retrograde satellites in the circu- lar restricted problem. IV. Three-dimensional stability of plane periodic orbits. Astron. Astrophysics. 54, 563-568 (1977) Brasser, R., Innanen, K.A., Connors, M., Veillet, C., Wiegert, P., Mikkola, S., Chodas, P.W.: Transient coorbital asteroids. Icarus 171, 102-109 (2004) ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",61.67472384099983,1013,False,False,0.4122273864855202,0.601113172541744,0.6232558139534884,0.4972170686456401,0.5531475748194015,539,430,
+text,Through_Stamp__111.tar_1409.0072.gz_minrealqp_long_9_ori,/kaggle/working/oprb_test/text/img/Through_Stamp__111.tar_1409.0072.gz_minrealqp_long_9_ori.jpg,/kaggle/working/oprb_test/text/gt/Through_Stamp__111.tar_1409.0072.gz_minrealqp_long_9_ori.txt,135241,Through_Stamp,N/A,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"Example 2 Consider Q, P with the following form
+
+\[
+Q = \begin{pmatrix}
+0 & 0 & -1 \\
+\frac{s+1}{(s+1)^2+1} & 0 & 0 \\
+0 & \frac{1}{(s+4)(s+2)} & 0
+\end{pmatrix},
+\]
+
+\[
+P = \begin{pmatrix}
+\frac{1}{s+3} & 0 \\
+0 & \frac{(s+1)^2}{(s+1)^3+1} \\
+0 & 0
+\end{pmatrix}.
+\]
+
+Here is an illustration of Algorithm 1.
+
+Step 1 Compute the zeros and corresponding zero directions of [I-Q,P]. In this case, it only has one zero at -1 with a corresponding zero direction of [0, 1, 0]. From eq. (26) and definition of ψ we can see that ψ = [1, 2, 1].
+
+Step 2 Obtain a Gilbert realisation of [I-Q, P]
+
+A1 = diag{-4, -2, -2, -5 + 866i, -5 - 866i, -3}
+
+B1 = \begin{bmatrix}
+0 & 1.41 & 0 & 0 \\
+0 & 2.24 & 0 & 0 \\
+0.408 & 0 & 0 & 0.408 \\
+0.488 - 0.423i & 0 & 0 & -0.61 - 0.211i \\
+0.488 + 0.423i & 0 & 0 & -0.61 + 0.211i \\
+0 & 0 & 0 & 0 \\
+0 & 0 & 0.816 & -0.488 + 0.169i \\
+-0.707 & 0.447 & 0 & 0
+\end{bmatrix},
+
+C1 = \begin{bmatrix}
+0 & 0 & 0 & 0 \\
+0 & 0 & 0 & 0 \\
+0 & 0 & 0 & 0 \\
+0 & 0 & 0 & 0
+\end{bmatrix},
+
+D1 = \begin{bmatrix}
+1 & 0 & 0 & 0 \\
+0 & 1 & 0 & 0 \\
+0 & 0 & 1 & 0
+\end{bmatrix}.
+
+Based on the above analysis, we can draw Table 2. There, we see that to cancel pole p1, we need have a zero on the first diagonal element of N(s), similarly for other poles.
+
+Table 2 Table for computing maximum cancelled poles.
+
+| Poles | Place 1 | Place 2 | Place 3 |
+|-------|---------|---------|---------|
+| p1^0 = -3 | 1 | 0 | 0 |
+| p2^0 = -2 | 0 | 1 | 0 |
+| p3^0 = -5 + 0.866i | 0 | 1 | 0 |
+| p4^0 = -5 - 0.866i | 0 | 1 | 0 |
+| p5^0 = -4 | 0 | 0 | 1 |
+| p6^0 = -2 | 0 | 0 | 1 |
+
+Step 3 Solve the following optimisation problem
+
+max k
+
+s.t., ∑h=1kTih,j ≤ 1, ∀j = 1, 3,
+
+∑h=1kTih,j ≤ 2, ∀j = 2,
+
+{i1, … , ik} ⊆ {1, … , l}.
+
+where Tij ∈ {0, 1} is the binary element in the ith row and jth column of Table 2. By solving the above optimisation, the optimal solution is k = 4. Hence, the dimension of A, ∀j = 2,
+
+where i1, … , il} = {1, 3, 4, Hence, Tij is the 1}. is the binary element in the ith row and jth column of Table 2. By solving the above optimisation, the optimal solution is k = 4. Hence, the dimension of A is p + l - k = 3 + 6 - 4 = 5.
+
+Step 4 There are several optimal solutions. Choose, for example, the solution {i1, … , ik} = {1, 3, 4, 5}. Then
+
+N*(s) = diag[k1 s + 3 s, k2 s2 + s + 1 s2 + s, k3 s + 4 s],
+
+where ki are nonzero parameters.
+
+Step 5 If ki = 1, then
+
+[I - W/s, V/s] = N*[I - Q, P]
+
+= \begin{bmatrix}
+\frac{s + 3}{s} & 0 & \frac{1}{s} & 0 \\
+\frac{1}{s + 2} & \frac{(s + 1)^2}{s(s + 2)} & 0 & \frac{s + 1}{s^2 + 2s} \\
+0 & \frac{1}{s^2 + 2s} & \frac{s + 1}{s} & 0
+\end{bmatrix},
+
+which gives
+
+[W, V] = \begin{bmatrix}
+-3 & 0 & 0 & 1 \\
+\frac{1}{s + 2} & \frac{-1}{s + 2} & 0 & \frac{s + 1}{s + 2} \\
+0 & \frac{1}{s + 2} & -4 & 0
+\end{bmatrix},
+
+with
+
+R* = sI - sN* = diag[-3, \frac{1}{s + 1}, -4].","Example 2 Consider Q, P with the following form Poles Place 1 Place 2 Place 3 − p0 = 3 1 0 0 1 − p0 = 2 0 1 0 2   − p0 = .5 + 0.866i 0 1 0 3   − −  −  p04 = .5 0.866i 0 1 0  0 0 s+13 p05 = −4 0 0 1 Q = (s+s1+)13+1 0 0 , (35) p06 = −2 0 0 1 0 1 0 Table 2  (s+4)(s+2) Table for computing maximum cancelled poles.    1 0  s+3 Step 3 Solve the following optimisation problem P = 0 (s+1)2 . (36) (s+1)3+1 (cid:88) 0 0 max k k ≤ ∀ s.t. , (cid:88) Tih,j 1, j = 1, 3. h=1 k ≤ ∀ T 2, j = 2. Here is an illustration of Algorithm 1. ih,j {h=1 } ⊆ { } i , . . . , i 1, . . . , l . 1 k Step 1 Co−mpute the zeros and corresponding zero direc- where , T ∈ {0, 1} is the binary element in the ith row tions of . In this case, it only has one zero at i,j − [I Q, P] and jth column of Table 2. By solving the above optimisa- with a corresponding zero direction of . From 1 [0, 1, 0] tion, the optimal solution is . Hence, the dimension k = 4 eq. (26) and deﬁnition of we can see that . − − ψ ψ = [1, 2, 1] of is . A p + l k = 3 + 6 4 = 5 Step 4 There are several optimal solutions. Choose, for Step 2 Obtain a Gilbert realisation of [I − Q, P] example, the solut(cid:20)ion {i , . . . , i } = {1, 3, 4, 5}. The(cid:21)n 1 k   {− − − − − − − } ∗ diag s + 3 s2 + s + 1 s + 4 diag N (s) = k , k , k A1 =  4, 2, 2, .5 + .866i, .5 .866i, 3 1 s 2 s2 + s 3 s      0 1.41 0 0 0    where k are nonzero parameters.  0 2.24 0 0 0  i     Step 5 If , then B1 = 0.4880.−4008.423i 00 00 00 −0.610.−4008.211i , − ki = 1  ∗ −  − [I W/s, V/s] = N [I Q, P]    0.488 + 0.423i 0 0 0 0.61 + 0.211i   s+3 0 0 1 0  s s  0 0 0 1 0  = −1 (s+1)2 0 0 s+1 ,  0 0 0 0 0 1 s(s0+2) s(−s+12) s+4 0 s2+02s − − − s2+2s s C1 =  0 0 0.816 0.488 + 0.169i 0.488 0.169i 0 , − which gives    0.707 0.447 0 0 0 0        −  1 0 0 0 0   3 0 0 1 0 D1 = 0 1 0 0 0 . [W, V ] = 1 −1 0 0 s+1 . s+2 s−+2 − s+2 0 0 1 0 0 0 1 4 0 0 s+2 (cid:20) (cid:21) with Based on the above analysis, we can draw Table 2. There, we see that to cancel pole p0, we need have a zero on the ∗ − ∗ − 1 − ﬁrst diagonal element of N1(s), similarly for other poles. R = sI sN = diag 3, , 4 . s + 1 10 ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",61.67472384099983,1319,False,False,0.8056328233657858,0.9676945668135095,0.5259259259259259,0.5212922173274597,0.523598820058997,681,675,
+text,White_Whitener__1p0pct__104.tar_1606.00926.gz_Paper_Heat_Waves_LG_PoP_revised_submit_03292016_6_ori,/kaggle/working/oprb_test/text/img/White_Whitener__1p0pct__104.tar_1606.00926.gz_Paper_Heat_Waves_LG_PoP_revised_submit_03292016_6_ori.jpg,/kaggle/working/oprb_test/text/gt/White_Whitener__1p0pct__104.tar_1606.00926.gz_Paper_Heat_Waves_LG_PoP_revised_submit_03292016_6_ori.txt,135435,White_Whitener,1p0pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"When the time dependence is periodic with fundamental frequency ω0,
+Λ(t) = ∑∞n=−∞Λmεimω0nt,
+with Λ∗m = Λ−m and Λ0 = 0, substituting ˜Λ(ω) = 2π∑m˜Λmδ(mω0 − ω) into Eq. (10) leads to the Lagrangian-Green's function solution at r0 of the anisotropic heat transport equation driven by a periodic time dependent source,
+T(r0,t) = Re∑∞m=1ΛmImlimχ∥(1+i)γeimω0tγ, Imlim∫−∞ds′Q[⃗r(s′)]e−γ√mlim(1+i)|s′|,
+where Re denotes the real part and γ = √ω0/2χ∥.
+Note that the evaluation of Eq. (12) requires only one integral along the field line for each spatial evaluation point r0, a significant simplification compared to the solution in Eq. (2) requiring a double integral in space and time.
+
+Like in the standard LG method, the numerical computation requires the truncation of the integral along the field line in Eq. (12). Introducing a cut-off sf, we get the following expressions for the numerical computation of the real and imaginary parts of Imlim
+ImlimR = ∫sf−sfds′⃗r(s′)[e−γ√mlim|s′|cos(γ√mlim|s′|)]
+ImlimI = −∫sf−sfds′⃗r(s′)[e−γ√mlim|s′|sin(γ√mlim|s′|)] .
+To compute these integrals, we formulate them as two ordinary differential equations and solve them simultaneously with the forward and backward magnetic field line orbits. That is, we write
+ImlimR = A(sf), ImlimI = B(sf)
+where A(sf) and B(sf) are the solutions of the ordinary differential equations
+dA ds = [Q(⃗r−(s)) + Q(⃗r+(s))]e−γ√mlimcos(γ√mlim),
+dB ds = [Q(⃗r−(s)) + Q(⃗r+(s))]e−γ√mlimsin(γ√mlim),
+at s = sf with initial conditions
+A(s = 0) = 0, B(s = 0) = 0,","(cid:88) When the time dependence is periodic with fundamental frequency ω , 0 ∞ Λ(t) = Λ eim(cid:80)ω0t , (11) m −∞ m= ∗ − with Λ = Λ− and Λ = 0, substituting Λ˜(ω) = 2π Λ δ(mω ω) into Eq. (10) leads m m 0 m m 0 to the Lagrangian-Green’s function solution at r of the anisotropic heat transport equation 0 (cid:90) (cid:88) driven by a periodic time dependent source, ∞ I ∞ √ √ Λ I (cid:48) (cid:48) − | (cid:48)| T (r , t) = Re m m eimω0t , = ds Q [r(s )] e γ m(1+i) s , (12) 0 mχ(cid:107) (1 + i) γ m −∞ m=1 (cid:114) where Re denotes the real part and ω 0 γ = . (13) 2χ(cid:107) Note that the evaluation of Eq. (12) requires only one integral along the ﬁeld line for each spatial evaluation point r , a signiﬁcant simpliﬁcation compared to the solution in Eq. (2) 0 requiring a double integral in space and time. Like in the standard LG method, the numerical computation requires the truncation of the integral along the ﬁeld line in Eq. (12). Introducing a cut-oﬀ s , we get the following (cid:90) f (cid:0) (cid:1) I expressions for the numerical computation of the real and imaginary parts of of m √ √ I sf (cid:48) (cid:48) − | (cid:48)| | (cid:48)| mR = (cid:90)− ds Q [r(s )] e γ m s cos (cid:0)γ m s (cid:1) (14) s f √ √ I − sf (cid:48) (cid:48) − | (cid:48)| | (cid:48)| = ds Q [r(s )] e γ m s sin γ m s . (15) mI − s f To compute these integrals, we formulate them as two ordinary diﬀerential equations and solve them simultaneously with the forward and backward magnetic ﬁeld line orbits. That is, we write I I = A(s ) , = B(s ) (16) mR f mI f (cid:0) (cid:1) where A(s )and B(s ) are the solutions of the ordinary diﬀerential equations f f √ √ dA − = [Q (r−(s)) + Q (r (s))] e γ ms cos (cid:0)γ ms(cid:1) , (17) + ds √ √ dB − = [Q (r−(s)) + Q (r (s))] e γ ms sin γ ms , (18) + ds at s = s with initial conditions f A(s = 0) = 0 , B(s = 0) = 0 , (19) 7 ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",35.21914592899975,547,False,False,0.367156862745098,0.542654028436019,0.8528138528138528,0.466824644549763,0.6033690658499234,422,231,
+text,Black_Ink__1p0pct__10.tar_1501.05342.gz_volumes_V11_28_ori,/kaggle/working/oprb_test/text/img/Black_Ink__1p0pct__10.tar_1501.05342.gz_volumes_V11_28_ori.jpg,/kaggle/working/oprb_test/text/gt/Black_Ink__1p0pct__10.tar_1501.05342.gz_volumes_V11_28_ori.txt,135576,Black_Ink,1p0pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"and one easily gets ρmin(p,S) = 1, ρmax(p,S) = 4. Thus ρmin(p,S) < Q(p)−Q5 = 3 < ρmax(p,S) and neither the condition of Proposition [4.4] nor the one of Proposition [1.9] is satisfied. However, taking a sufficiently small neighborhood U of p we have
+S7 ⊂ R(U) ≫ ∫U 1ν(x)dx × ∫[−1,1]2 1√ω1(x)2 + ω2(x)2dx ≫ ∫[−1,1]2 1√x2 + x3 dx ≪ ∞.
+Thus S7 = S7,R is a Radon measure.
+
+A Appendix
+
+We show here a technical result which is needed in Section to provide the local equivalent of dSNK
+
+Proposition A.1. Let M be oriented, ω be a volume form on M, K be a compact subset of M, and X1,...,Xm be a generating family for (D,g). There exist a constant C > 0 and a function η : K → (0,∞) such that the following holds for every p ∈ K.
+
+Let X = (X1,...,Xn) be an n-tuple in arg max{ωp(XI1(p),...,XI′(p)) | XI1,...,XI′ s.t. ∑i|Ii| = Q(p)}. Consider another n-tuple of vector fields Y = (Y1,...,Yn) such that, for i = 1,...,n,
+
+Yi ∈ span{XIj | |Ij| ≤ ℓ(Yi)}, i.e. Yi = ∑|Ij|≤ℓ(Yi)YjXi,j
+
+where all components Yi are smooth functions satisfying, for s ∈ N,
+
+∥Y(s)(p)∥ and ∥(Y(s))−1(p)∥ ≤ 2,
+
+Y(s)(p) being the matrix
+
+Y(s)(p) = { Yi(p) | {i,j | ℓ(Yi) = |Ij| = s} ≠ ∅ if {i,j | ℓ(Yi) = |Ij| = s} ≠ ∅ otherwise.
+
+Then, for any ε ≤ η(p) there holds:
+
+BoxY(p,ε/C) ⊂ B(p,ε) ⊂ BoxY(p,Cε),
+
+where
+
+BoxY(p,ε) = {exp(∑iyiYi)(p) | |yi| ≤ εℓ(Yi), i = 1,...,n},
+
+BoxY(p,ε) = {exp(z1Y1)⋯ exp(znYn)(p) | |zi| ≤ εℓ(Yi), i = 1,...,n}.
+
+Remark A.2. Notice that any n-tuples X and Y satisfying the hypothesis of the proposition at a point p form a basis adapted to the flag of the distribution at p. Also, Y = X satisfies the hypothesis and in this case the inclusions [34] for i = 2 result from the uniform Ball-Box Theorem, [18] and [20] Theorem 4.7.","− and one easily gets (cid:37) (p, S) = 1, (cid:37) (p, S) = 4. Thus (cid:37) (p, S) < Q(p) Q = 3 < (cid:37) (p, S) and neither min max min S max the condition of Proposition 4.4 nor the one of Proposition 4.9 is satisﬁed. However, taking a suﬃciently small neighborhood Uˆof p we haveˆ (cid:112) ˆ (cid:112) S (cid:120) (cid:16) 1 (cid:16) 1 (cid:16) 1 ∞ 7 (U) dx dx dx˜ dx < . R U ν(x) [−1,1]4 ω1(x)2 + ω2(x)2 [−1,1]2 x˜22 + x43 2 3 S S (cid:120) Thus 7 = 7 is a Radon measure. R A Appendix dSQN We show here a technical result which is needed in Section to provide the local equivalent of N . dµ Proposition A.1. Let M be oriented, ω be a volume form on M, K be a compact subset of M, and D →(cid:80) ∞ X , . . . , X be a generating family for ( , g). There exist a constant C > 0 and a function η : K (0, + ) 1 m ∈ such that the following holds for every p K. X { | | (cid:48)| Let = (X , . . . , X ) be a n-tuple in arg max ω (X (cid:48) (p), . . . , X (cid:48) (p)) X (cid:48) , . . . , X (cid:48) s.t. I = } I1 In Y p I1 (cid:88)In I1 In i i Q(p) . Consider another n-tuple of vector ﬁelds = (Y , . . . , Y ) such that, for i = 1, . . . , n, 1 n ∈ { | | ≤ } Y span X : I (cid:96)(Y ) , i.e. Y = Y jX , i Ij j i i i Ij | |≤ Ij (cid:96)(Yi) where all components Y j are smooth functions satisfying, for s ∈ N, i (cid:107) (cid:107) (cid:107) − (cid:107) ≤ Y (s)(p) and (Y (s)) 1(p) 2, (33) (cid:40) (cid:16) (cid:17) Y (s)(p) being the matrix { | | | } (cid:54) ∅ Y j(p) if i, j (cid:96)(Y ) = I = s = Y (s)(p) = i {i,j | (cid:96)(Yi)=|Ij|=s} i j 1 otherwise. ≤ Then, for any (cid:15) η(p) there holds: ⊂ ⊂ BoxiY(p, (cid:15)/C) B(p, (cid:15)) BoxiY(p, C(cid:15)), i = 1, 2, (34) where (cid:40) (cid:32) (cid:33) (cid:41) (cid:88) | | | ≤ Box1Y(p, (cid:15)) = exp y Y (p) y (cid:15)(cid:96)(Yi), i = 1, . . . , n , i i i i { ◦ · · · ◦ | | | ≤ } Box2Y(p, (cid:15)) = exp(z Y ) exp(z Y )(p) z (cid:15)(cid:96)(Yi), i = 1, . . . , n . 1 1 n n i X Y Remark A.2. Notice that any n-tuples and satisfying the hypothesis of the proposition at a point p Y X form a basis adapted to the ﬂag (8) of the distribution at p. Also, = satisﬁes the hypothesis and in this case the inclusions (34) for i = 2 result from the uniform Ball-Box Theorem, [18] and [20, Theorem 4.7]. 29 ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",35.21914592899975,692,False,False,0.3837606837606838,0.601123595505618,0.7553516819571865,0.46254681647940077,0.5737514518002323,534,327,
+text,White_Whitener__2p0pct__105.tar_1606.01332.gz_mild_is_weak_revised_AMSA_template_14_ori,/kaggle/working/oprb_test/text/img/White_Whitener__2p0pct__105.tar_1606.01332.gz_mild_is_weak_revised_AMSA_template_14_ori.jpg,/kaggle/working/oprb_test/text/gt/White_Whitener__2p0pct__105.tar_1606.01332.gz_mild_is_weak_revised_AMSA_template_14_ori.txt,136340,White_Whitener,2p0pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"(b) $\left\langle\nu^{k}, \phi\right\rangle \rightarrow\left\langle\nu_{i} \phi\right.$ as $k \rightarrow \infty$ for all $\phi \in C_{b}\left([0,1]\right)$.
+
+Proof: Apply [23, Theorem 13.16] to the sequence $(\nu^{k} / R)_{k \in \mathbb{N}} \subset \mathcal{M}_{\leq 1}\left([0,1]\right)$, and use the equivalence "" ""(ii) $\Leftrightarrow$ ""(i)"" therein, which implies the equivalence with (b) above.
+
+The main result of this paper is the following theorem.
+
+Theorem 4.8 (Weak solutions to (1.3) are weak solutions). Let $\mu:[0, T] \rightarrow \mathcal{M}^{+}\left([0,1]\right)$ be the mild solution provided by Theorem 4.5, corresponding to initial value $\nu_{0} \in \mathcal{M}^{+}\left([0,1]\right)$. Then, $\mu$ is a weak solution of (1.3).
+
+The proof of Theorem 4.8 uses ideas from the proof of [22, Proposition 4.9].
+
+Proof: Let $(\alpha_{k})_{k \in \mathbb{N}}$ be a sequence of partitions satisfying Assumption 4.3, and for each $k \in \mathbb{N}$, let $\mu^{k} \in C([0, T]; \mathcal{M}([0,1]))$ be the corresponding sequence of Euler approximations defined by (4.2). Since $\mu$ is the unique mild solution, $\mu=\lim _{k \rightarrow \infty} \mu^{k}$ holds with convergence in the metric given by (4.5).
+
+Fix a $\psi \in \Lambda^{T}$. For each $j \in\{0, \ldots, N_{k}-1\}$ we apply Theorem 3.5 to subinterval $[t_{j}^{k}, t_{j+1}^{k}]$ in the Euler approximation. Note that the restriction $\psi|_{[t_{j}^{k}, t_{j+1}^{k}]}$ is an appropriate test function on the corresponding domain $[0,1] \times\left[t_{j}^{k}, t_{j+1}^{k}\right]$. The individual test functions on these subdomains are therefore derived from the same $\psi$ on $[0,1] \times[0,T]$. Moreover, the required regularity per subdomain and the spatial boundary conditions are simply inherited from $\psi$.
+
+For each $j \in\{0, \ldots, N_{k}-1\}$ we thus have
+
+$\begin{aligned} \left\langle\mu_{t_{j+1}^{k}}^{k}, \psi(\cdot, t_{j+1}^{k})\right\rangle-\left\langle\mu_{t_{j}^{k}}^{k}, \psi(\cdot, t_{j}^{k})\right\rangle= & \int_{t_{j}^{k}}^{t_{j+1}^{k}}\left\langle\mu_{t}^{k}, \partial_{t} \psi(\cdot, t)+\partial_{x} \psi(\cdot, t) \cdot v\right\rangle d t \\ & +\int_{t_{j}^{k}}^{t_{j+1}^{k}}\left\langle F_{f}\left(\mu_{t}^{k}\right), \psi(\cdot, t)\right\rangle d t, \end{aligned}$
+
+while $\mu_{t_{0}^{k}}^{k}=\mu_{0}^{k}=\nu_{0}$. Note that within the integrals we do not need to write $\psi|_{[t_{j}^{k}, t_{j+1}^{k}]}$, but we can simply use $\psi$. Summation over $j \in\{0, \ldots, N_{k}-1\}$ yields","(cid:10) (cid:11) → (cid:104) (cid:105) → ∞ ∈ (b) νk, φ ν, φ as k for all φ C ([0, 1]). b ⊂ M Proof. Apply [23, Theorem 13.16] to the sequence (νk/R) ∈N (cid:54) ([0, 1]), and use the ⇔ k 1 equivalence “(ii) (iii)” therein, which implies the equivalence with (b) above. The main result of this paper is the following theorem. → M Theorem 4.8 (Mild solutions to (1.3) are weak solutions). Let µ : [0, T ] +([0, 1]) be ∈ M the mild solution provided by Theorem 4.5, corresponding to initial value ν +([0, 1]). 0 Then, µ is a weak solution of (1.3). The proof of Theorem 4.8 uses ideas from the proof of [22, Proposition 4.9]. Proof. Let (α ) ∈N be a sequence of partitions satisfying Assumption 4.3, and for each ∈ N k∈k M k , let µk C([0, T ]; ([0, 1])) be the corresponding sequence of Euler approxima- tions deﬁned by (4.2). Since µ is the unique mild solution, µ = lim →∞ µk holds with k convergence in the metric given by (4.5). ∈ ∈ { − } Fix a ψ ΛT . For each j 0, . . . , N 1 we apply Theorem 3.5 to subinterval k | [tk, tk ] in the Euler approximation. Note that the restriction ψ is an appropriate j j+1 × [tkj ,tkj+1] test function on the corresponding domain [0, 1] [tk, tk ]. The individual test functions j j+1 × on these subdomains are therefore all derived from the same ψ on [0, 1] [0, T ]. Moreover, the required regularity per subdomain and the spatial boundary conditions are simply inherited from ψ. ∈ { − } For each j 0, . . . , N 1 we thus have k (cid:90) (cid:68) (cid:69) (cid:68) (cid:69) (cid:68) (cid:69) tk j+1 · − · · · · µk , ψ( , tk ) µk , ψ( , tk) = µk, ∂ ψ( , t) + ∂ ψ( , t) v[µk ] dt tk j+1 tk j t t x tk j+1 j (cid:90) j tk (cid:10) (cid:11) j tk j+1 · + F (µk), ψ( , t) dt, (4.7) f t tk j | while µk = µk = ν . Note that within the integrals we do not need to write ψ , tk0 0 0 ∈ { − } [tkj ,tkj+1] but we can simply use ψ. Summation over j 0, . . . , N 1 yields k 15 ##LTLine## ##LTLine## ##LTLine## ##LTLine##",36.69759253150005,928,False,False,0.5837615621788284,0.5586854460093896,0.6533333333333333,0.460093896713615,0.5399449035812672,426,300,
+text,Through_Dust__2p0pct__107.tar_1804.07018.gz_variance-paper_10_ori,/kaggle/working/oprb_test/text/img/Through_Dust__2p0pct__107.tar_1804.07018.gz_variance-paper_10_ori.jpg,/kaggle/working/oprb_test/text/gt/Through_Dust__2p0pct__107.tar_1804.07018.gz_variance-paper_10_ori.txt,136357,Through_Dust,2p0pct,Qwen/Qwen2.5-VL-3B-Instruct,0,ok,"calculations, that () holds. Indeed, the basic observation is that the chain of equalities in () continues as follows, for small h > 0,
+
+≈ 1/2 ∫x+h∫y−h2/σ2(z)dzdy − ∫x−h∫y−h2/σ2(z)dzdy
+
+= 1/2 ∫x+h∫y−h2/σ2(z)dzdy − 1/2 ∫x−h∫y−h2/σ2(z)dzdy
+
+= ∫x+h∫y−h1/σ2(z)dzdy − ∫x−h∫y−h1/σ2(z)dzdy
+
+= ∫x+h∫y−h1/σ2(z)dzdy − ∫x−h∫y−h1/σ2(z)dzdy
+
+= ∫x+h∫y−h1/σ2(z)dzdy,
+
+which, when divided by h2, clearly approaches 1/σ2(x), as h → 0.
+
+Remark 3.4. The last part of the proof of Proposition 3.3 consists of showing that () holds. This was also recently shown in [15].
+
+Theorem 3.5 below presents a smooth fit condition that an equilibrium value function must satisfy at any x ∈ ∂C, under additional assumptions. We use this result when making an ansatz to finding an equilibrium stopping time in Section .
+
+Theorem 3.5. Suppose that τλ,C is an equilibrium stopping time. For a fixed x ∈ ∂C, if the functions φλ,C and ψλ,C are C2 on [x − h, x] and [x, x + h] for some constant h > 0, then the equilibrium value function Jλ,C satisfies smooth fit in the sense that
+
+J′λ,C(x) = f′(x) + g′(h(x))h′(x).
+
+Proof: Consider a fixed x ∈ ∂C. For any ε satisfying x + ε ∈ E (both negative and positive such ε exist since E is open and ∂C is the boundary of C in E), it holds that
+
+Jλ,C(x + ε) ≥ f(x + ε) + g(h(x + ε)).
+
+To see this use that this inequality is an equality when x + ε ∉ C, and condition (i) for the case x + ε ∈ C. Moreover, since x ∈ ∂C it follows that Jλ,C(x) = f(x) + g(h(x)). Hence,","culations, that () holds. Indeed, the basic observation is that the chain of equalities in () continues as follows, for small , h > 0 (cid:90) (cid:90) (cid:90) (cid:90) ≈ 1 (cid:90) x+h (cid:90) y 2 − (cid:90)x (cid:90)y 2 dzdy dzdy 2 − − σ2(z) − − σ2(z) x h x h x h x h (cid:90)1 x+(cid:90)h y 2 −(cid:90) 1 (cid:90)x y 2 = dzdy dzdy 2 − σ2(z) 2 − − σ2(z) x x h x h x h (cid:90) x+h (cid:90) y 1 − (cid:90) x (cid:90)y 1 = dzdy dzdy − σ2(z) − − σ2(z) x x h x h x h − (cid:90) x+h (cid:90) y 1 − x+h y h 1 = dzdy dzdy − σ2(z) − σ2(z) x x h x x h x+h y 1 = dzdy, − σ2(z) x y h which, when divided by , clearly approaches , as → . h2 1/σ2(x) h 0 Remark 3.4. The last part of the proof of Proposition 3.3 consists of showing that () holds. This was also recently shown in [15]. Theorem 3.5 below presents a smooth fit condition that an equilibrium value function must satisfy at any ∈ , under additional assumptions. We use this result when x ∂C making an ansatz to finding an equilibrium stopping time in Section . ∈ Theorem 3.5. Suppose that τλ,C is an equilibrium stopping time. For a fixed x ∂C, if C − the functions φ and ψ are 2 on [x h¯, x] and [x, x + h¯] for some constant h¯ > 0, λ,C λ,C then the equilibrium value function satisfies smooth fit in the sense that J λ,C (cid:48) (cid:48) (cid:48) (cid:48) J (x) = f (x) + g (h(x))h (x). λ,C Proof. Consider a fixed ∈ . For any , satisfying ∈ (both negative and x ∂C (cid:15) x + (cid:15) E positive such exist since is open and is the boundary of in ), it holds that (cid:15) E ∂C C E ≥ J (x + (cid:15)) f(x + (cid:15)) + g(h(x + (cid:15))). λ,C To see this use that this inequality is an equality when ∈ , and condition (I) for x + (cid:15) / C the case ∈ . Moreover, since ∈ it follows that . x + (cid:15) C x ∂C J (x) = f(x) + g(h(x)) λ,C Hence, 11 ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",36.69759253150005,546,False,False,0.4016104680422748,0.5469879518072289,0.837037037037037,0.5445783132530121,0.6598540145985403,415,270,
+text,Black_Ink__2p0pct__10.tar_1801.04115.gz_ColomboGaravello_5_ori,/kaggle/working/oprb_test/text/img/Black_Ink__2p0pct__10.tar_1801.04115.gz_ColomboGaravello_5_ori.jpg,/kaggle/working/oprb_test/text/gt/Black_Ink__2p0pct__10.tar_1801.04115.gz_ColomboGaravello_5_ori.txt,136389,Black_Ink,2p0pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"Theorem 2.5. Fix positive T, U, and Δt ∈ [0, T]. Let v ∈ L∞(RN; R) and ψ ∈ L∞(RN; R) and a boundedly supported ρ̃ ∈ C1(RN; R). Define J as the solution to (2.6), for w ∈ RN. The map
+
+J: RN → R
+
+w → ∫RN ρw(t + Δt, x)ψ(x) dx
+
+admits the expansion
+
+Jt,Δt(w + δw) = Jt,Δt(w) + gradw Jt,Δt(w) · δw + o(δw)
+
+as w → 0
+
+where, as Δt → 0,
+
+gradw Jt,Δt(w) = (Δt)2∫RN [gradx ρ(t, x)DPv(t, x, P(t)) − ρ(t, x)gradP divx v(t, x, P(t))]ψ(x) dx
+
++ o(Δt)2.
+
+The proof is deferred to Section . On the basis of Theorem 2.5, the definition of an effective nonanticipative strategy for P can be easily achieved as follows. Split the interval [0, T] in smaller portions [tl, tl+1], where tl = tΔt. On each subinterval, define ui(t) = wt, where wt minimizes on B(0, U) the cost Jt,Δt defined in (2.12). The leading term in the right hand side of (2.14) is independent of wt so that for Δt small it is reasonable to choose
+
+wl = −U∫RN [gradx ρ(tl, x)DPv(tl, x, Pl(tl)) − ρ(tl, x)gradP divx v(tl, x, Pl(tl))]ψ(x) dx
+
+|gradx ρ(tl, x)DPv(tl, x, Pl(tl)) − ρ(tl, x)gradP divx v(tl, x, Pl(tl))|
+
+as long as the denominator above does not vanish, in which case we set wl = 0. Remark that, through the term ρtl, the right hand side above depends on all the past values w0, …, wl−1 attained by ui. Formally, in the limit Δt → 0, the above relations thus leads to a delayed integrodifferential equation.
+
+3 Examples
+
+This section presents a few numerical integrations of the game (1.3)–(1.2) in which a strategy is chosen as described in Section .
+
+As the function v in (1.3), we choose
+
+v(t, x, P) = ∑k=1kak(|x − Pk|)(Pk − x),","∈ ∈ × R × R R ∈ Theorem 2.5. Fix positive T , U, and ∆t ]0, T [. Let v C2([0, T ] N N; N), ψ ∞ R R ∈ R R L ( N; ) and a boundedly supported ρ¯ C1( N; ). Deﬁne ρ as the solution to (2.1) and ∈ R ρw as the solution to (2.6), for a w N. T(cid:90)he map J R → R : N t,∆t → (2.12) w ρ (t + ∆t, x) ψ(x) dx w R N admits the expansion J J J · → (w + δ ) = (w) + grad (w) δ + o(δ ) as w 0 (2.13) t,∆t w t,∆t w t,∆t w w → where, as ∆t 0, (cid:90) (cid:20) (cid:21) (cid:0) (cid:1) (cid:0) (cid:1) J (∆t)2 − grad (w)= grad ρ(t, x)D v t, x, P (t) ρ(t, x) grad div v t, x, P (t) ψ(x) dx w t,∆t 2 R x P P x N (2.14) +o(∆t)2. The proof is deferred to Section . On the basis of Theorem 2.5, the deﬁnition of an eﬀective non anticipative strategy for P can be easily achieved as follows. Split the interval [0, T ] in smaller i portions [t , t [, where t = (cid:96) ∆t. On each of them, deﬁne u (t) = w , where w minimizes on (cid:96) (cid:96)+1 J (cid:96) i (cid:96) (cid:96) B(0, U) the(cid:90)cos(cid:20)t t ,∆t deﬁned in (2.12). The leading term in the right hand side o(cid:21)f (2.14) is (cid:96) (cid:0) (cid:1) (cid:0) (cid:1) independent of w, so that for ∆t small it is reasonable to choose (cid:13) (cid:13) (cid:13)(cid:90) (cid:20) − (cid:21) (cid:13) −(cid:13)(cid:13)U R gradx ρ(t(cid:96), x) DP v(cid:0) t(cid:96), x, Pi(t(cid:96)(cid:1)) ρ(t(cid:96), x) gradP divxv(cid:0) t(cid:96), x, Pi(t(cid:96)(cid:1)) ψ(x) dx(cid:13)(cid:13) w = (cid:13) N (cid:13) (cid:96) − grad ρ(t , x) D v t , x, P (t ) ρ(t , x) grad div v t , x, P (t ) ψ(x) dx x (cid:96) P (cid:96) i (cid:96) (cid:96) P x (cid:96) i (cid:96) R N as long as the denominator above does not vanish, in which case we set w = 0. Remark that, (cid:96) through the term ρ , the right hand side above depends on all the past values w , . . . , w − (cid:96) → 0 (cid:96) 1 attained by u . Formally, in the limit ∆t 0, the above relations thus leads to a delayed i integrodiﬀerential equation. 3 Examples This section presents a few numerical integrations of the game (1.3)–(1.2) in which a strategy is chosen as described in Section . As the function v in (1.3), we choose(cid:88) (cid:0) (cid:1) k (cid:107) − (cid:107) − v(t, x, P ) = a x P (P x) , (3.1) i i i i=1 6 ##LTLine## ##LTLine## ##LTLine##",64.99503375099994,611,False,False,0.4032685512367491,0.5870020964360587,0.724025974025974,0.46750524109014674,0.5681528662420382,477,308,
+text,White_Whitener__1p0pct__104.tar_1705.05744.gz_Energy_Conditions-JCAP_6_ori,/kaggle/working/oprb_test/text/img/White_Whitener__1p0pct__104.tar_1705.05744.gz_Energy_Conditions-JCAP_6_ori.jpg,/kaggle/working/oprb_test/text/gt/White_Whitener__1p0pct__104.tar_1705.05744.gz_Energy_Conditions-JCAP_6_ori.txt,136463,White_Whitener,1p0pct,Qwen/Qwen2.5-VL-3B-Instruct,1,ok,"a constant for $c_4 \leq c_7$. So let's do $c_7 = c_4 + k$, with $k \geq 0$, this ensures that the solution is regular at $x \rightarrow +\infty$.
+
+Let's now check the energy conditions for $c_4 \geq c_6$ and $c_7 = c_4 + k$, with $k \geq 0$
+
+\begin{equation}
+WEC_2(x) = -c_1 c_2^{-d_2} x^{-c_4-k} \left(1 + \frac{x^\alpha}{c_2}\right)^{-d_2} (1 + c_3 x^{e_4} + c_5 x^{e_6}),
+\tag{3.16}
+\end{equation}
+
+\begin{equation}
+WEC_3(x) = -\frac{c_1 c_2^{d_2}}{(1 + c_2 x^\alpha)} x^{-c_4-k} \left(1 + \frac{x^\alpha}{c_2}\right)^{-d_2} [4 - c_2(c_4+k)x^\alpha + c_3 x^{e_4}(4 + c_4 - c_2 k x^\alpha) +
++c_5 x^{e_6}(4 + c_6 + c_2(c_6 - (c_4 + k))x^\alpha)]
+\tag{3.17}
+\end{equation}
+
+\begin{equation}
+DEC_3(x) = \frac{c_1 c_2^{d_2}}{(1 + c_2 x^\alpha)} x^{-c_4-k} \left(1 + \frac{x^\alpha}{c_2}\right)^{-d_2} [c_2(4 + c_4 + k)x^\alpha - c_3 x^{e_4}(c_4 - c_2(4 + k)x^\alpha) -
+-c_5 x^{e_6}(c_6 + c_2(c_6 - (4 + c_4 + k))x^\alpha)].
+\tag{3.18}
+\end{equation}
+
+We can see that the $WEC_2(x)$ is always satisfied. However, in the $WEC_3(x)$, the term $[-c_2 c_4 k x^{\alpha + e_4}]$ can never be compensated, when $k > 0$, for it to be satisfied. Then we take $k = 0$, which implies $c_7 = c_4$. Now is the term $[-c_2 c_4 x^{\alpha}]$ which must be compensated, which is solved for the choice $c_7 = c_4 = \alpha$. So the WEC and DEC can be fulfilled till $(4 + \alpha)c_3 \geq \alpha c_2$ and $c_6 \geq \alpha$, but previously we imposed $c_4 = \alpha \geq c_6$, which implies $c_6 = c_4 = c_7 = \alpha$, what is not interesting. Then we have the only possibility more appreciable in that $c_5 = 0$ the WEC and DEC are satisfied for $\lbrack \alpha/(4+\alpha)\rbrack c_3 \leq c_2 \leq \lbrack (4+\alpha)/\alpha\rbrack c_3$. Then we take $c_2 = \lbrack (4+\alpha)/\alpha\rbrack c_3$ and the WEC and DEC are always fulfilled. The mass function of this solution is given by
+
+\begin{equation}
+M(x) = c_1 \left(\frac{c_3(4+\alpha)}{\alpha}\right)^{-(4+\alpha)/\alpha} \Biggl\{ \frac{c_3}{3} x^\alpha {}_2F_1\left[\frac{3}{\alpha}, \frac{4+\alpha}{\alpha}, \frac{3+\alpha}{\alpha}, -\frac{\alpha x^{-\alpha}}{c_3(4+\alpha)}\right] + \frac{1}{3+\alpha} {}_2F_1\left[\frac{3+\alpha}{\alpha}, \frac{4+\alpha}{\alpha}, 2 + \frac{3}{\alpha}, -\frac{\alpha x^{-\alpha}}{c_3(4+\alpha)}\right]\Biggr\}.
+\tag{3.19}
+\end{equation}
+
+Let's check the properties for the particular case where $\alpha = 1$. The curvature scalar, the Kretschmann scalar and the mass function are given by
+
+\begin{equation}
+M(x) = \frac{c_1(4+5c_3x)}{75c_3(1+5c_3x)^2},
+\tag{3.21}
+\end{equation}
+
+\begin{equation}
+R(x) = -\frac{8c_1c_3x^2(6+5c_3x)}{(1+5c_3x)^6},
+\tag{3.22}
+\end{equation}
+
+\begin{equation}
+\mathcal{K}(x) = \frac{32c_1^2x^6}{1875c_3^3}\left(\frac{8-120c_3x+2325c_3^2x^2+22500c_3^2x^4+37500c_3^5x^5+15625c_3^6x^6}{(1+5c_3x)^{12}}\right).
+\end{equation}
+
+We then have the following limits
+
+\begin{equation}
+\lim_{x \to 0} \{M(x), R(x), \mathcal{K}(x)\} = \left\{\frac{4c_1}{75c_3}, 0, 0\right\},
+\tag{3.23}
+\end{equation}
+
+\begin{equation}
+\lim_{x \to +\infty} \{M(x), R(x), \mathcal{K}(x)\} = \left\{0, -\frac{8c_1}{3125c_3^2}, \frac{32c_1^2}{29296875c_3^3}\right\}.
+\tag{3.24}
+\end{equation}
+
+We see here that this is a regular solution in all space-time and asymptotically flat. We can expand the mass function on Taylor series to $x << 1$","≤ ≥ a constant for c c . So let’s do c = c + k, with k 0, this ensures that the solution is regular at → ∞ 4 7 7 4 x + . ≥ ≥ Let’s now check the energy co(cid:18)nditions(cid:19)for c4 c6 and c7 = c4 + k, with k 0 − − − − − (cid:18)xα d2(cid:19) WEC (x) = c c d2x c4 k 1 + (1 + c xc4 + c xc6), (3.16) 2 1 2 c 3 5 2 − − c cd2 − − xα d2 − − WEC (x) = 1 2 x c4 k 1 + [4 c (c + k)xα + c xc4(4 + c c kxα) + 3 (1 + c xα) (cid:18) c(cid:19) 2 4 3 4 2 2− 2 +c xc6(4 + c + c (c (c + k))xα)] (3.17) 5 6 2 6 4 − − c c d2 − − xα d2 − − DEC (x) = 1 2 x c4 k 1 + [c (4 + c + k)xα c xc4(c c (4 + k)xα) + 3 (1 + c xα) c 2 4 3 4 2 − −2 2 c xc6(c + c (c (4 + c + k))xα)]. (3.18) 5 6 2 6 4 − We can see that the WEC2(x) is always satisﬁed. However, in the WEC3(x), the term [ c2c3kxα+c4] can never be compensated, when k > 0, for it be satisﬁed. Then we take k = 0, which implies c = c . − 7 4 Now is the term [ c c xα] which must be compensated, which is solved for the choice c = c = α. 2 4 ≥ ≥ 7 4 So the WEC and DEC can be fulﬁlled to (4 + α)c αc and c α, but previously we imposed ≥ 3 2 6 c = α c , which implies c = c = c = α, what is not interesting. Then we have the only possibility 4 6 6 4 7 ≤ ≤ more appreciable in that c = 0 the WEC and DEC are satisﬁed for [α/(4+α)]c c [(4+α)/α]c . 5 3 2 3 Then we take c = [(4 + α)/α]c , and the WEC and DEC are always fulﬁlled. The mass function of 2 3 this solution is given by(cid:18) (cid:19) (cid:110) (cid:20) (cid:21) − − (cid:20)c (4 + α) (4+α)/α c (cid:21)3 (cid:111)4 + α 3 + α − αx α M(x) = c 3 3 xα F , , , + 1 α 3 2 1 α α α c (4 + α) 3 − 1 3 + α 4 + α 3 − αx α + F , , 2 + , . (3.19) 3 + α 2 1 α α α c (4 + α) 3 Let’s check the properties for the particular case where α = 1. The curvature scalar, the Kretschmann scalar and the mass function are given by c (4 + 5c x) M(x) = 1 3 , (3.20) 75c (1 + 5c x)4 3 3 −8c c x(cid:18)5(6 + 5c x) (cid:19) R(x) = 1 3 3 , (3.21) (1 + 5c x)6 3 − K 32c2x6 8 120c x + 2325c2x2 + 22500c4x4 + 37500c5x5 + 15625c6x6 (x) = 1 3 3 3 3 3 . (3.22) 1875c2 (1 + 5c x)12 3 3 We then have the following limits (cid:26) (cid:27) { K } (cid:26)4c (cid:27) lim M(x), R(x), (x) = 1 , 0, 0 , (3.23) → x 0 75c3 { K } − 8c 32c2 lim M(x), R(x), (x) = 0, 1 , 1 . (3.24) x→+∞ 3125c4 29296875c8 3 3 We see here that this is a regular solution in all space-time and asymptotically ﬂat. We can expand the mass function on Taylor series to x << 1 – 6 – ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine## ##LTLine##",64.99503375099994,1515,False,False,0.759954921111946,0.6865671641791045,0.5361305361305362,0.34328358208955223,0.41856232939035487,670,429,
