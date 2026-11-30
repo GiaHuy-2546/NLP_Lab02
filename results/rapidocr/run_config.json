@@ -1,0 +1,18 @@
+{
+  "environment": "Kaggle",
+  "num_gpus_per_worker": 2,
+  "model": "RapidOCR (PP-OCRv4 PyTorch)",
+  "model_category": "OCR Model",
+  "approx_params_millions": 15.0,
+  "latest_part_range": "0-9000",
+  "metrics": {
+    "mean_cer": 0.33914046373414847,
+    "mean_wer": 0.4394045958112747,
+    "mean_token_precision": 0.8659065710243165,
+    "mean_token_recall": 0.7058717259368013,
+    "mean_token_f1": 0.7643716699925489,
+    "mean_latency_sec": 0.8125476929898898,
+    "n_success": 9000,
+    "n_errors": 0
+  }
+}
