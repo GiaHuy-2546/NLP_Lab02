@@ -9,6 +9,7 @@
 - `OPRB_EasyOCR_Evaluation.ipynb`: **Model #3 (OCR Model: EasyOCR `CRAFT` + `english_g2`)** — chạy song song 2 tiến trình GPU độc lập (`CUDA_VISIBLE_DEVICES=0/1`) tránh lỗi DataParallel, lưu kết quả vào `results/easyocr/`.
 - `OPRB_RapidOCR_Evaluation.ipynb`: **Model #4 (OCR Model: RapidOCR `PP-OCRv4`)** — chạy bằng PyTorch backend (`EngineType.TORCH`) trên cả 2 GPU T4 tránh lỗi CUDA 13, lưu kết quả vào `results/rapidocr/`.
 - `OPRB_SmolVLM_500M_Evaluation.ipynb`: **Model #5 (Lightweight VLM: `HuggingFaceTB/SmolVLM-500M-Instruct`)** — chạy Native FP16, `batch=4/GPU`, AntiLoop + Time-Guard 11.2h, lưu kết quả vào `results/smolvlm_500m/`.
+- `OPRB_Florence2_Large_Evaluation.ipynb`: **Model #6 (Lightweight VLM: `florence-community/Florence-2-large`)** — chạy Native FP16 với task prompt `<OCR>`, `batch=4/GPU`, lưu kết quả vào `results/florence2_large/`.
 - `OPRB_Qwen2_5_VL_3B_Fast_Evaluation.ipynb`: Notebook bản thử nghiệm tối ưu FP16 + stratified sharding.
 - `OPRB_Qwen2_5_VL_3B_Sample_Evaluation.ipynb`: Notebook bản thử nghiệm 4-bit NF4 ban đầu.
 - `OPRB_Qwen2_5_VL_3B_Test_Evaluation.ipynb`: Notebook tham khảo gốc của môn học.
