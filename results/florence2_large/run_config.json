@@ -1,0 +1,21 @@
+{
+  "environment": "Kaggle",
+  "num_gpus_per_worker": 2,
+  "model": "florence-community/Florence-2-large",
+  "model_category": "VLM",
+  "approx_params_millions": 776.51,
+  "precision": "Native FP16 (torch.float16)",
+  "batch_size_per_gpu": 4,
+  "latest_part_range": "0-9000",
+  "metrics": {
+    "mean_cer": 2.439178052999485,
+    "mean_wer": 0.7649961666822167,
+    "mean_token_precision": 0.562174819814566,
+    "mean_token_recall": 0.4283119656578854,
+    "mean_token_f1": 0.4726233062742081,
+    "mean_latency_sec": 5.5422338621611145,
+    "n_success": 9000,
+    "n_errors": 0,
+    "n_possibly_truncated": 3090
+  }
+}
