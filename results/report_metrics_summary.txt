@@ -1,0 +1,124 @@
+=== DATASET STATISTICS ===
+{
+  "total_images": 9000,
+  "category_counts": {
+    "text": 6000,
+    "nontext": 3000
+  },
+  "occlusion_type_by_category": {
+    "nontext": {
+      "Through_Dust": 537,
+      "White_Burnt": 537,
+      "Black_Ink": 537,
+      "White_Whitener": 537,
+      "Through_Stamp": 429,
+      "Sim": 423
+    },
+    "text": {
+      "Through_Dust": 1000,
+      "Black_Ink": 1000,
+      "Sim": 1000,
+      "Through_Stamp": 1000,
+      "White_Whitener": 1000,
+      "White_Burnt": 1000
+    }
+  },
+  "occlusion_type_total": {
+    "Through_Dust": 1537,
+    "Black_Ink": 1537,
+    "White_Burnt": 1537,
+    "White_Whitener": 1537,
+    "Through_Stamp": 1429,
+    "Sim": 1423
+  },
+  "occlusion_density_by_category": {
+    "nontext": {
+      "N/A": 852,
+      "1p0pct": 753,
+      "2p0pct": 710,
+      "0p5pct": 685
+    },
+    "text": {
+      "N/A": 2000,
+      "1p0pct": 1364,
+      "2p0pct": 1360,
+      "0p5pct": 1276
+    }
+  },
+  "gt_words_overall": {
+    "mean": 667.76,
+    "median": 525.0,
+    "std": 2250.76,
+    "min": 1,
+    "max": 137800
+  },
+  "gt_words_by_category": {
+    "nontext": {
+      "mean": 903.38,
+      "median": 573.5,
+      "std": 3874.62,
+      "min": 1,
+      "max": 137800
+    },
+    "text": {
+      "mean": 549.95,
+      "median": 516.0,
+      "std": 229.23,
+      "min": 1,
+      "max": 1476
+    }
+  }
+}
+
+=== QUANTITATIVE OVERALL ===
+               model category  params_m    n    cer    wer  precision  recall     f1  latency_s  median_wer  median_f1
+ RapidOCR (PP-OCRv4)      OCR      15.0 9000 0.3391 0.4394     0.8659  0.7059 0.7644      0.813      0.4396     0.8049
+  docTR (DBNet+CRNN)      OCR      41.2 9000 0.4129 0.5391     0.8090  0.6582 0.7126      0.859      0.5599     0.7511
+EasyOCR (CRAFT+CRNN)      OCR      22.2 9000 0.5993 0.8279     0.4385  0.3015 0.3501      1.466      0.8508     0.3422
+       Qwen2.5-VL-3B      VLM    3750.0 9000 0.4453 0.5045     0.8194  0.6194 0.6864     44.110      0.5095     0.7329
+    Florence-2-large      VLM     776.5 9000 2.4392 0.7650     0.5622  0.4283 0.4726      5.542      0.7521     0.5071
+        SmolVLM-500M      VLM     507.5 9000 1.0069 1.0042     0.6232  0.1014 0.1363     16.309      0.9769     0.0626
+
+=== TEXT vs NONTEXT (WER / CER / F1) ===
+RapidOCR (PP-OCRv4)    | TEXT: CER=0.2688, WER=0.3901, F1=0.7813 | NONTEXT: CER=0.4798, WER=0.5380, F1=0.7306
+docTR (DBNet+CRNN)     | TEXT: CER=0.3603, WER=0.5030, F1=0.7231 | NONTEXT: CER=0.5180, WER=0.6112, F1=0.6916
+EasyOCR (CRAFT+CRNN)   | TEXT: CER=0.5647, WER=0.8124, F1=0.3643 | NONTEXT: CER=0.6685, WER=0.8588, F1=0.3216
+Qwen2.5-VL-3B          | TEXT: CER=0.3931, WER=0.4595, F1=0.7043 | NONTEXT: CER=0.5497, WER=0.5947, F1=0.6505
+Florence-2-large       | TEXT: CER=2.6404, WER=0.7054, F1=0.5002 | NONTEXT: CER=2.0367, WER=0.8841, F1=0.4175
+SmolVLM-500M           | TEXT: CER=1.0484, WER=1.0157, F1=0.1348 | NONTEXT: CER=0.9239, WER=0.9813, F1=0.1393
+
+=== OCCLUSION TYPE (TEXT WER) ===
+                      Black_Ink     Sim  Through_Dust  Through_Stamp  White_Burnt  White_Whitener
+RapidOCR (PP-OCRv4)      0.3865  0.3703        0.3781         0.4116       0.3934          0.4009
+docTR (DBNet+CRNN)       0.4977  0.4913        0.4985         0.5311       0.4975          0.5020
+EasyOCR (CRAFT+CRNN)     0.8120  0.8094        0.8084         0.8199       0.8083          0.8168
+Qwen2.5-VL-3B            0.4452  0.4613        0.4494         0.4790       0.4586          0.4635
+Florence-2-large         0.7008  0.7023        0.6979         0.7163       0.7030          0.7121
+SmolVLM-500M             0.9710  0.9726        1.2319         0.9885       0.9706          0.9593
+
+=== OCCLUSION TYPE (OVERALL WER) ===
+                      Black_Ink     Sim  Through_Dust  Through_Stamp  White_Burnt  White_Whitener
+RapidOCR (PP-OCRv4)      0.4319  0.4139        0.4340         0.4569       0.4423          0.4567
+docTR (DBNet+CRNN)       0.5255  0.5188        0.5435         0.5608       0.5361          0.5497
+EasyOCR (CRAFT+CRNN)     0.8228  0.8234        0.8322         0.8330       0.8249          0.8311
+Qwen2.5-VL-3B            0.4820  0.4989        0.5121         0.5108       0.5133          0.5102
+Florence-2-large         0.7422  0.7415        0.7744         0.7647       0.7613          0.8042
+SmolVLM-500M             0.9687  0.9814        1.1367         0.9873       0.9789          0.9694
+
+=== DENSITY (TEXT WER) ===
+                      0p5pct  1p0pct  2p0pct
+RapidOCR (PP-OCRv4)   0.3742  0.3837  0.4104
+docTR (DBNet+CRNN)    0.4900  0.4924  0.5138
+EasyOCR (CRAFT+CRNN)  0.8105  0.8099  0.8136
+Qwen2.5-VL-3B         0.4476  0.4472  0.4673
+Florence-2-large      0.6996  0.7025  0.7081
+SmolVLM-500M          0.9667  1.1430  0.9855
+
+=== DENSITY (NONTEXT WER) ===
+                      0p5pct  1p0pct  2p0pct
+RapidOCR (PP-OCRv4)   0.5145  0.5652  0.5292
+docTR (DBNet+CRNN)    0.5904  0.6237  0.6229
+EasyOCR (CRAFT+CRNN)  0.8509  0.8688  0.8542
+Qwen2.5-VL-3B         0.5794  0.6226  0.5898
+Florence-2-large      0.8724  0.9182  0.8933
+SmolVLM-500M          0.9799  0.9786  0.9714

@@ -1,0 +1,7 @@
+model,family,params_millions,mechanism
+RapidOCR (PP-OCRv4),OCR,15.0,"PaddleOCR phát hiện vùng chữ, chỉnh hướng và nhận dạng theo dòng."
+docTR (DBNet+CRNN),OCR,41.2,Kết hợp bộ tách vùng văn bản DBNet với bộ đọc chuỗi CRNN chuyên cho tài liệu.
+EasyOCR (CRAFT+CRNN),OCR,22.2,"Phát hiện từng vùng ký tự bằng CRAFT, sau đó giải mã tuần tự theo dòng bằng CRNN."
+Qwen2.5-VL-3B,VLM nhẹ,3750.0,"Mô hình VLM xử lý ảnh đa độ phân giải, đọc chữ toàn trang theo ngữ cảnh."
+Florence-2-large,VLM nhẹ,776.5,Mô hình thị giác nhận câu lệnh OCR để sinh chuỗi văn bản toàn trang.
+SmolVLM-500M,VLM nhẹ,507.5,"Mô hình đa phương thức cỡ nhỏ tiết kiệm bộ nhớ, trích xuất chữ thông qua prompt."

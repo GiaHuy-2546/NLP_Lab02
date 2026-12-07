@@ -1,0 +1,1460 @@
+{
+  "dataset_statistics": {
+    "total_images": 9000,
+    "category_counts": {
+      "text": 6000,
+      "nontext": 3000
+    },
+    "occlusion_type_by_category": {
+      "nontext": {
+        "Through_Dust": 537,
+        "White_Burnt": 537,
+        "Black_Ink": 537,
+        "White_Whitener": 537,
+        "Through_Stamp": 429,
+        "Sim": 423
+      },
+      "text": {
+        "Through_Dust": 1000,
+        "Black_Ink": 1000,
+        "Sim": 1000,
+        "Through_Stamp": 1000,
+        "White_Whitener": 1000,
+        "White_Burnt": 1000
+      }
+    },
+    "occlusion_type_total": {
+      "Through_Dust": 1537,
+      "Black_Ink": 1537,
+      "White_Burnt": 1537,
+      "White_Whitener": 1537,
+      "Through_Stamp": 1429,
+      "Sim": 1423
+    },
+    "occlusion_density_by_category": {
+      "nontext": {
+        "N/A": 852,
+        "1p0pct": 753,
+        "2p0pct": 710,
+        "0p5pct": 685
+      },
+      "text": {
+        "N/A": 2000,
+        "1p0pct": 1364,
+        "2p0pct": 1360,
+        "0p5pct": 1276
+      }
+    },
+    "gt_words_overall": {
+      "mean": 667.76,
+      "median": 525.0,
+      "std": 2250.76,
+      "min": 1,
+      "max": 137800
+    },
+    "gt_words_by_category": {
+      "nontext": {
+        "mean": 903.38,
+        "median": 573.5,
+        "std": 3874.62,
+        "min": 1,
+        "max": 137800
+      },
+      "text": {
+        "mean": 549.95,
+        "median": 516.0,
+        "std": 229.23,
+        "min": 1,
+        "max": 1476
+      }
+    }
+  },
+  "quantitative_overall": [
+    {
+      "model": "RapidOCR (PP-OCRv4)",
+      "category": "OCR",
+      "params_m": 15.0,
+      "n": 9000,
+      "cer": 0.3391,
+      "wer": 0.4394,
+      "precision": 0.8659,
+      "recall": 0.7059,
+      "f1": 0.7644,
+      "latency_s": 0.813,
+      "median_wer": 0.4396,
+      "median_f1": 0.8049
+    },
+    {
+      "model": "docTR (DBNet+CRNN)",
+      "category": "OCR",
+      "params_m": 41.2,
+      "n": 9000,
+      "cer": 0.4129,
+      "wer": 0.5391,
+      "precision": 0.809,
+      "recall": 0.6582,
+      "f1": 0.7126,
+      "latency_s": 0.859,
+      "median_wer": 0.5599,
+      "median_f1": 0.7511
+    },
+    {
+      "model": "EasyOCR (CRAFT+CRNN)",
+      "category": "OCR",
+      "params_m": 22.2,
+      "n": 9000,
+      "cer": 0.5993,
+      "wer": 0.8279,
+      "precision": 0.4385,
+      "recall": 0.3015,
+      "f1": 0.3501,
+      "latency_s": 1.466,
+      "median_wer": 0.8508,
+      "median_f1": 0.3422
+    },
+    {
+      "model": "Qwen2.5-VL-3B",
+      "category": "VLM",
+      "params_m": 3750.0,
+      "n": 9000,
+      "cer": 0.4453,
+      "wer": 0.5045,
+      "precision": 0.8194,
+      "recall": 0.6194,
+      "f1": 0.6864,
+      "latency_s": 44.11,
+      "median_wer": 0.5095,
+      "median_f1": 0.7329
+    },
+    {
+      "model": "Florence-2-large",
+      "category": "VLM",
+      "params_m": 776.5,
+      "n": 9000,
+      "cer": 2.4392,
+      "wer": 0.765,
+      "precision": 0.5622,
+      "recall": 0.4283,
+      "f1": 0.4726,
+      "latency_s": 5.542,
+      "median_wer": 0.7521,
+      "median_f1": 0.5071
+    },
+    {
+      "model": "SmolVLM-500M",
+      "category": "VLM",
+      "params_m": 507.5,
+      "n": 9000,
+      "cer": 1.0069,
+      "wer": 1.0042,
+      "precision": 0.6232,
+      "recall": 0.1014,
+      "f1": 0.1363,
+      "latency_s": 16.309,
+      "median_wer": 0.9769,
+      "median_f1": 0.0626
+    }
+  ],
+  "by_category": {
+    "RapidOCR (PP-OCRv4)": {
+      "nontext": {
+        "n": 3000,
+        "cer": 0.4798,
+        "wer": 0.538,
+        "precision": 0.8638,
+        "recall": 0.6718,
+        "f1": 0.7306,
+        "latency_s": 0.825
+      },
+      "text": {
+        "n": 6000,
+        "cer": 0.2688,
+        "wer": 0.3901,
+        "precision": 0.867,
+        "recall": 0.7229,
+        "f1": 0.7813,
+        "latency_s": 0.806
+      }
+    },
+    "docTR (DBNet+CRNN)": {
+      "nontext": {
+        "n": 3000,
+        "cer": 0.518,
+        "wer": 0.6112,
+        "precision": 0.809,
+        "recall": 0.6411,
+        "f1": 0.6916,
+        "latency_s": 0.861
+      },
+      "text": {
+        "n": 6000,
+        "cer": 0.3603,
+        "wer": 0.503,
+        "precision": 0.8091,
+        "recall": 0.6667,
+        "f1": 0.7231,
+        "latency_s": 0.857
+      }
+    },
+    "EasyOCR (CRAFT+CRNN)": {
+      "nontext": {
+        "n": 3000,
+        "cer": 0.6685,
+        "wer": 0.8588,
+        "precision": 0.4246,
+        "recall": 0.2738,
+        "f1": 0.3216,
+        "latency_s": 1.474
+      },
+      "text": {
+        "n": 6000,
+        "cer": 0.5647,
+        "wer": 0.8124,
+        "precision": 0.4454,
+        "recall": 0.3153,
+        "f1": 0.3643,
+        "latency_s": 1.461
+      }
+    },
+    "Qwen2.5-VL-3B": {
+      "nontext": {
+        "n": 3000,
+        "cer": 0.5497,
+        "wer": 0.5947,
+        "precision": 0.8501,
+        "recall": 0.5674,
+        "f1": 0.6505,
+        "latency_s": 40.524
+      },
+      "text": {
+        "n": 6000,
+        "cer": 0.3931,
+        "wer": 0.4595,
+        "precision": 0.8041,
+        "recall": 0.6455,
+        "f1": 0.7043,
+        "latency_s": 45.903
+      }
+    },
+    "Florence-2-large": {
+      "nontext": {
+        "n": 3000,
+        "cer": 2.0367,
+        "wer": 0.8841,
+        "precision": 0.5026,
+        "recall": 0.3871,
+        "f1": 0.4175,
+        "latency_s": 5.545
+      },
+      "text": {
+        "n": 6000,
+        "cer": 2.6404,
+        "wer": 0.7054,
+        "precision": 0.592,
+        "recall": 0.4489,
+        "f1": 0.5002,
+        "latency_s": 5.541
+      }
+    },
+    "SmolVLM-500M": {
+      "nontext": {
+        "n": 3000,
+        "cer": 0.9239,
+        "wer": 0.9813,
+        "precision": 0.6206,
+        "recall": 0.0998,
+        "f1": 0.1393,
+        "latency_s": 16.068
+      },
+      "text": {
+        "n": 6000,
+        "cer": 1.0484,
+        "wer": 1.0157,
+        "precision": 0.6245,
+        "recall": 0.1022,
+        "f1": 0.1348,
+        "latency_s": 16.429
+      }
+    }
+  },
+  "by_occlusion_type_overall": {
+    "RapidOCR (PP-OCRv4)": {
+      "Black_Ink": {
+        "wer": 0.4319,
+        "cer": 0.3335,
+        "f1": 0.7693
+      },
+      "Sim": {
+        "wer": 0.4139,
+        "cer": 0.3172,
+        "f1": 0.7786
+      },
+      "Through_Dust": {
+        "wer": 0.434,
+        "cer": 0.3322,
+        "f1": 0.7662
+      },
+      "Through_Stamp": {
+        "wer": 0.4569,
+        "cer": 0.3549,
+        "f1": 0.7414
+      },
+      "White_Burnt": {
+        "wer": 0.4423,
+        "cer": 0.3445,
+        "f1": 0.7676
+      },
+      "White_Whitener": {
+        "wer": 0.4567,
+        "cer": 0.352,
+        "f1": 0.7625
+      }
+    },
+    "docTR (DBNet+CRNN)": {
+      "Black_Ink": {
+        "wer": 0.5255,
+        "cer": 0.4045,
+        "f1": 0.7177
+      },
+      "Sim": {
+        "wer": 0.5188,
+        "cer": 0.3988,
+        "f1": 0.7287
+      },
+      "Through_Dust": {
+        "wer": 0.5435,
+        "cer": 0.4188,
+        "f1": 0.7151
+      },
+      "Through_Stamp": {
+        "wer": 0.5608,
+        "cer": 0.4244,
+        "f1": 0.6855
+      },
+      "White_Burnt": {
+        "wer": 0.5361,
+        "cer": 0.4108,
+        "f1": 0.7169
+      },
+      "White_Whitener": {
+        "wer": 0.5497,
+        "cer": 0.4197,
+        "f1": 0.7107
+      }
+    },
+    "EasyOCR (CRAFT+CRNN)": {
+      "Black_Ink": {
+        "wer": 0.8228,
+        "cer": 0.5937,
+        "f1": 0.3556
+      },
+      "Sim": {
+        "wer": 0.8234,
+        "cer": 0.5913,
+        "f1": 0.3559
+      },
+      "Through_Dust": {
+        "wer": 0.8322,
+        "cer": 0.6011,
+        "f1": 0.3563
+      },
+      "Through_Stamp": {
+        "wer": 0.833,
+        "cer": 0.6087,
+        "f1": 0.337
+      },
+      "White_Burnt": {
+        "wer": 0.8249,
+        "cer": 0.5969,
+        "f1": 0.351
+      },
+      "White_Whitener": {
+        "wer": 0.8311,
+        "cer": 0.6043,
+        "f1": 0.3441
+      }
+    },
+    "Qwen2.5-VL-3B": {
+      "Black_Ink": {
+        "wer": 0.482,
+        "cer": 0.4186,
+        "f1": 0.6968
+      },
+      "Sim": {
+        "wer": 0.4989,
+        "cer": 0.4413,
+        "f1": 0.6938
+      },
+      "Through_Dust": {
+        "wer": 0.5121,
+        "cer": 0.4531,
+        "f1": 0.6941
+      },
+      "Through_Stamp": {
+        "wer": 0.5108,
+        "cer": 0.4586,
+        "f1": 0.6647
+      },
+      "White_Burnt": {
+        "wer": 0.5133,
+        "cer": 0.4491,
+        "f1": 0.6891
+      },
+      "White_Whitener": {
+        "wer": 0.5102,
+        "cer": 0.4518,
+        "f1": 0.6789
+      }
+    },
+    "Florence-2-large": {
+      "Black_Ink": {
+        "wer": 0.7422,
+        "cer": 1.6644,
+        "f1": 0.4792
+      },
+      "Sim": {
+        "wer": 0.7415,
+        "cer": 1.4615,
+        "f1": 0.478
+      },
+      "Through_Dust": {
+        "wer": 0.7744,
+        "cer": 3.781,
+        "f1": 0.4832
+      },
+      "Through_Stamp": {
+        "wer": 0.7647,
+        "cer": 1.9268,
+        "f1": 0.4598
+      },
+      "White_Burnt": {
+        "wer": 0.7613,
+        "cer": 3.5257,
+        "f1": 0.4727
+      },
+      "White_Whitener": {
+        "wer": 0.8042,
+        "cer": 2.1672,
+        "f1": 0.4623
+      }
+    },
+    "SmolVLM-500M": {
+      "Black_Ink": {
+        "wer": 0.9687,
+        "cer": 0.9107,
+        "f1": 0.1392
+      },
+      "Sim": {
+        "wer": 0.9814,
+        "cer": 0.9199,
+        "f1": 0.1324
+      },
+      "Through_Dust": {
+        "wer": 1.1367,
+        "cer": 1.4274,
+        "f1": 0.1566
+      },
+      "Through_Stamp": {
+        "wer": 0.9873,
+        "cer": 0.9371,
+        "f1": 0.1115
+      },
+      "White_Burnt": {
+        "wer": 0.9789,
+        "cer": 0.9217,
+        "f1": 0.1342
+      },
+      "White_Whitener": {
+        "wer": 0.9694,
+        "cer": 0.9134,
+        "f1": 0.142
+      }
+    }
+  },
+  "by_occlusion_type_text": {
+    "RapidOCR (PP-OCRv4)": {
+      "Black_Ink": {
+        "wer": 0.3865,
+        "cer": 0.2655,
+        "f1": 0.7866
+      },
+      "Sim": {
+        "wer": 0.3703,
+        "cer": 0.2552,
+        "f1": 0.795
+      },
+      "Through_Dust": {
+        "wer": 0.3781,
+        "cer": 0.2492,
+        "f1": 0.7785
+      },
+      "Through_Stamp": {
+        "wer": 0.4116,
+        "cer": 0.2936,
+        "f1": 0.7581
+      },
+      "White_Burnt": {
+        "wer": 0.3934,
+        "cer": 0.2722,
+        "f1": 0.7859
+      },
+      "White_Whitener": {
+        "wer": 0.4009,
+        "cer": 0.2772,
+        "f1": 0.7836
+      }
+    },
+    "docTR (DBNet+CRNN)": {
+      "Black_Ink": {
+        "wer": 0.4977,
+        "cer": 0.3575,
+        "f1": 0.7282
+      },
+      "Sim": {
+        "wer": 0.4913,
+        "cer": 0.3549,
+        "f1": 0.7389
+      },
+      "Through_Dust": {
+        "wer": 0.4985,
+        "cer": 0.3526,
+        "f1": 0.7217
+      },
+      "Through_Stamp": {
+        "wer": 0.5311,
+        "cer": 0.381,
+        "f1": 0.6961
+      },
+      "White_Burnt": {
+        "wer": 0.4975,
+        "cer": 0.3563,
+        "f1": 0.7283
+      },
+      "White_Whitener": {
+        "wer": 0.502,
+        "cer": 0.3595,
+        "f1": 0.7251
+      }
+    },
+    "EasyOCR (CRAFT+CRNN)": {
+      "Black_Ink": {
+        "wer": 0.812,
+        "cer": 0.5628,
+        "f1": 0.3705
+      },
+      "Sim": {
+        "wer": 0.8094,
+        "cer": 0.5611,
+        "f1": 0.3732
+      },
+      "Through_Dust": {
+        "wer": 0.8084,
+        "cer": 0.557,
+        "f1": 0.365
+      },
+      "Through_Stamp": {
+        "wer": 0.8199,
+        "cer": 0.5783,
+        "f1": 0.3529
+      },
+      "White_Burnt": {
+        "wer": 0.8083,
+        "cer": 0.559,
+        "f1": 0.3658
+      },
+      "White_Whitener": {
+        "wer": 0.8168,
+        "cer": 0.5702,
+        "f1": 0.3583
+      }
+    },
+    "Qwen2.5-VL-3B": {
+      "Black_Ink": {
+        "wer": 0.4452,
+        "cer": 0.3711,
+        "f1": 0.7156
+      },
+      "Sim": {
+        "wer": 0.4613,
+        "cer": 0.3979,
+        "f1": 0.712
+      },
+      "Through_Dust": {
+        "wer": 0.4494,
+        "cer": 0.3859,
+        "f1": 0.7076
+      },
+      "Through_Stamp": {
+        "wer": 0.479,
+        "cer": 0.4226,
+        "f1": 0.6775
+      },
+      "White_Burnt": {
+        "wer": 0.4586,
+        "cer": 0.3832,
+        "f1": 0.7113
+      },
+      "White_Whitener": {
+        "wer": 0.4635,
+        "cer": 0.3981,
+        "f1": 0.702
+      }
+    },
+    "Florence-2-large": {
+      "Black_Ink": {
+        "wer": 0.7008,
+        "cer": 1.5737,
+        "f1": 0.5115
+      },
+      "Sim": {
+        "wer": 0.7023,
+        "cer": 1.47,
+        "f1": 0.5062
+      },
+      "Through_Dust": {
+        "wer": 0.6979,
+        "cer": 4.8259,
+        "f1": 0.5039
+      },
+      "Through_Stamp": {
+        "wer": 0.7163,
+        "cer": 1.8348,
+        "f1": 0.4868
+      },
+      "White_Burnt": {
+        "wer": 0.703,
+        "cer": 3.7177,
+        "f1": 0.5019
+      },
+      "White_Whitener": {
+        "wer": 0.7121,
+        "cer": 2.4205,
+        "f1": 0.4909
+      }
+    },
+    "SmolVLM-500M": {
+      "Black_Ink": {
+        "wer": 0.971,
+        "cer": 0.9088,
+        "f1": 0.1349
+      },
+      "Sim": {
+        "wer": 0.9726,
+        "cer": 0.9095,
+        "f1": 0.1422
+      },
+      "Through_Dust": {
+        "wer": 1.2319,
+        "cer": 1.7128,
+        "f1": 0.1518
+      },
+      "Through_Stamp": {
+        "wer": 0.9885,
+        "cer": 0.9411,
+        "f1": 0.1119
+      },
+      "White_Burnt": {
+        "wer": 0.9706,
+        "cer": 0.9134,
+        "f1": 0.1274
+      },
+      "White_Whitener": {
+        "wer": 0.9593,
+        "cer": 0.9049,
+        "f1": 0.1409
+      }
+    }
+  },
+  "by_occlusion_type_nontext": {
+    "RapidOCR (PP-OCRv4)": {
+      "Black_Ink": {
+        "wer": 0.5164,
+        "cer": 0.4602,
+        "f1": 0.7372
+      },
+      "Sim": {
+        "wer": 0.5172,
+        "cer": 0.4639,
+        "f1": 0.7398
+      },
+      "Through_Dust": {
+        "wer": 0.5382,
+        "cer": 0.4867,
+        "f1": 0.7434
+      },
+      "Through_Stamp": {
+        "wer": 0.5627,
+        "cer": 0.498,
+        "f1": 0.7027
+      },
+      "White_Burnt": {
+        "wer": 0.5334,
+        "cer": 0.4791,
+        "f1": 0.7336
+      },
+      "White_Whitener": {
+        "wer": 0.5606,
+        "cer": 0.4912,
+        "f1": 0.7231
+      }
+    },
+    "docTR (DBNet+CRNN)": {
+      "Black_Ink": {
+        "wer": 0.5772,
+        "cer": 0.4922,
+        "f1": 0.6981
+      },
+      "Sim": {
+        "wer": 0.5836,
+        "cer": 0.5024,
+        "f1": 0.7047
+      },
+      "Through_Dust": {
+        "wer": 0.6274,
+        "cer": 0.5421,
+        "f1": 0.7027
+      },
+      "Through_Stamp": {
+        "wer": 0.6303,
+        "cer": 0.5256,
+        "f1": 0.6607
+      },
+      "White_Burnt": {
+        "wer": 0.608,
+        "cer": 0.5123,
+        "f1": 0.6957
+      },
+      "White_Whitener": {
+        "wer": 0.6387,
+        "cer": 0.5318,
+        "f1": 0.684
+      }
+    },
+    "EasyOCR (CRAFT+CRNN)": {
+      "Black_Ink": {
+        "wer": 0.8431,
+        "cer": 0.6512,
+        "f1": 0.3279
+      },
+      "Sim": {
+        "wer": 0.8566,
+        "cer": 0.6628,
+        "f1": 0.3148
+      },
+      "Through_Dust": {
+        "wer": 0.8765,
+        "cer": 0.683,
+        "f1": 0.34
+      },
+      "Through_Stamp": {
+        "wer": 0.8636,
+        "cer": 0.6797,
+        "f1": 0.2999
+      },
+      "White_Burnt": {
+        "wer": 0.8557,
+        "cer": 0.6673,
+        "f1": 0.3234
+      },
+      "White_Whitener": {
+        "wer": 0.8576,
+        "cer": 0.6679,
+        "f1": 0.3177
+      }
+    },
+    "Qwen2.5-VL-3B": {
+      "Black_Ink": {
+        "wer": 0.5506,
+        "cer": 0.5072,
+        "f1": 0.6618
+      },
+      "Sim": {
+        "wer": 0.5878,
+        "cer": 0.5439,
+        "f1": 0.6507
+      },
+      "Through_Dust": {
+        "wer": 0.6289,
+        "cer": 0.5784,
+        "f1": 0.669
+      },
+      "Through_Stamp": {
+        "wer": 0.5849,
+        "cer": 0.5423,
+        "f1": 0.6349
+      },
+      "White_Burnt": {
+        "wer": 0.6151,
+        "cer": 0.5718,
+        "f1": 0.6478
+      },
+      "White_Whitener": {
+        "wer": 0.5972,
+        "cer": 0.5519,
+        "f1": 0.6358
+      }
+    },
+    "Florence-2-large": {
+      "Black_Ink": {
+        "wer": 0.8192,
+        "cer": 1.8334,
+        "f1": 0.4191
+      },
+      "Sim": {
+        "wer": 0.8339,
+        "cer": 1.4413,
+        "f1": 0.4112
+      },
+      "Through_Dust": {
+        "wer": 0.9167,
+        "cer": 1.8351,
+        "f1": 0.4447
+      },
+      "Through_Stamp": {
+        "wer": 0.8774,
+        "cer": 2.1412,
+        "f1": 0.397
+      },
+      "White_Burnt": {
+        "wer": 0.8698,
+        "cer": 3.1681,
+        "f1": 0.4184
+      },
+      "White_Whitener": {
+        "wer": 0.9757,
+        "cer": 1.6955,
+        "f1": 0.4089
+      }
+    },
+    "SmolVLM-500M": {
+      "Black_Ink": {
+        "wer": 0.9644,
+        "cer": 0.9144,
+        "f1": 0.1472
+      },
+      "Sim": {
+        "wer": 1.0022,
+        "cer": 0.9444,
+        "f1": 0.1092
+      },
+      "Through_Dust": {
+        "wer": 0.9595,
+        "cer": 0.8959,
+        "f1": 0.1657
+      },
+      "Through_Stamp": {
+        "wer": 0.9843,
+        "cer": 0.9277,
+        "f1": 0.1107
+      },
+      "White_Burnt": {
+        "wer": 0.9944,
+        "cer": 0.937,
+        "f1": 0.1469
+      },
+      "White_Whitener": {
+        "wer": 0.9883,
+        "cer": 0.9292,
+        "f1": 0.1439
+      }
+    }
+  },
+  "by_density_text": {
+    "RapidOCR (PP-OCRv4)": {
+      "0p5pct": {
+        "wer": 0.3742,
+        "f1": 0.7908
+      },
+      "1p0pct": {
+        "wer": 0.3837,
+        "f1": 0.7916
+      },
+      "2p0pct": {
+        "wer": 0.4104,
+        "f1": 0.769
+      }
+    },
+    "docTR (DBNet+CRNN)": {
+      "0p5pct": {
+        "wer": 0.49,
+        "f1": 0.7346
+      },
+      "1p0pct": {
+        "wer": 0.4924,
+        "f1": 0.7337
+      },
+      "2p0pct": {
+        "wer": 0.5138,
+        "f1": 0.7097
+      }
+    },
+    "EasyOCR (CRAFT+CRNN)": {
+      "0p5pct": {
+        "wer": 0.8105,
+        "f1": 0.3695
+      },
+      "1p0pct": {
+        "wer": 0.8099,
+        "f1": 0.3655
+      },
+      "2p0pct": {
+        "wer": 0.8136,
+        "f1": 0.3601
+      }
+    },
+    "Qwen2.5-VL-3B": {
+      "0p5pct": {
+        "wer": 0.4476,
+        "f1": 0.7124
+      },
+      "1p0pct": {
+        "wer": 0.4472,
+        "f1": 0.7174
+      },
+      "2p0pct": {
+        "wer": 0.4673,
+        "f1": 0.6976
+      }
+    },
+    "Florence-2-large": {
+      "0p5pct": {
+        "wer": 0.6996,
+        "f1": 0.5058
+      },
+      "1p0pct": {
+        "wer": 0.7025,
+        "f1": 0.5052
+      },
+      "2p0pct": {
+        "wer": 0.7081,
+        "f1": 0.4953
+      }
+    },
+    "SmolVLM-500M": {
+      "0p5pct": {
+        "wer": 0.9667,
+        "f1": 0.1383
+      },
+      "1p0pct": {
+        "wer": 1.143,
+        "f1": 0.143
+      },
+      "2p0pct": {
+        "wer": 0.9855,
+        "f1": 0.135
+      }
+    }
+  },
+  "by_density_nontext": {
+    "RapidOCR (PP-OCRv4)": {
+      "0p5pct": {
+        "wer": 0.5145,
+        "f1": 0.7431
+      },
+      "1p0pct": {
+        "wer": 0.5652,
+        "f1": 0.7391
+      },
+      "2p0pct": {
+        "wer": 0.5292,
+        "f1": 0.7207
+      }
+    },
+    "docTR (DBNet+CRNN)": {
+      "0p5pct": {
+        "wer": 0.5904,
+        "f1": 0.7068
+      },
+      "1p0pct": {
+        "wer": 0.6237,
+        "f1": 0.7003
+      },
+      "2p0pct": {
+        "wer": 0.6229,
+        "f1": 0.6784
+      }
+    },
+    "EasyOCR (CRAFT+CRNN)": {
+      "0p5pct": {
+        "wer": 0.8509,
+        "f1": 0.3262
+      },
+      "1p0pct": {
+        "wer": 0.8688,
+        "f1": 0.3347
+      },
+      "2p0pct": {
+        "wer": 0.8542,
+        "f1": 0.3203
+      }
+    },
+    "Qwen2.5-VL-3B": {
+      "0p5pct": {
+        "wer": 0.5794,
+        "f1": 0.6565
+      },
+      "1p0pct": {
+        "wer": 0.6226,
+        "f1": 0.6545
+      },
+      "2p0pct": {
+        "wer": 0.5898,
+        "f1": 0.6499
+      }
+    },
+    "Florence-2-large": {
+      "0p5pct": {
+        "wer": 0.8724,
+        "f1": 0.4219
+      },
+      "1p0pct": {
+        "wer": 0.9182,
+        "f1": 0.4292
+      },
+      "2p0pct": {
+        "wer": 0.8933,
+        "f1": 0.4169
+      }
+    },
+    "SmolVLM-500M": {
+      "0p5pct": {
+        "wer": 0.9799,
+        "f1": 0.1506
+      },
+      "1p0pct": {
+        "wer": 0.9786,
+        "f1": 0.151
+      },
+      "2p0pct": {
+        "wer": 0.9714,
+        "f1": 0.151
+      }
+    }
+  },
+  "qualitative_examples": [
+    {
+      "label": "success_occluded_text",
+      "sample_id": "Sim__110.tar_1408.7114.gz_HED14arxiv_34_ori",
+      "category": "text",
+      "occlusion_type": "Sim",
+      "occlusion_density": "nan",
+      "gt_words": 184,
+      "ground_truth_snippet": "[30] Zitzler, E., Thiele, L., Laumanns, M., Fonseca, C. M., and Da Fonseca, V. G. (2003). Performance assessment of multiobjective optimizers: An analysis and review. Evolutionary Computation, IEEE Transactions on, 7(2), 117-132. [31] Fleischer, M. (2003, Janu",
+      "models": {
+        "RapidOCR (PP-OCRv4)": {
+          "cer": 0.0,
+          "wer": 0.0,
+          "f1": 1.0,
+          "pred_words": 184,
+          "pred_snippet": "[30] Zitzler, E., Thiele, L., Laumanns, M., Fonseca, C. M., and Da Fonseca, V. G.\r\n(2003). Performance assessment of multiobjective optimizers: An analysis and\r\nreview. Evolutionary Computation, IEEE Transactions on, 7(2"
+        },
+        "docTR (DBNet+CRNN)": {
+          "cer": 0.0198,
+          "wer": 0.0163,
+          "f1": 0.9946,
+          "pred_words": 184,
+          "pred_snippet": "[30] Zitzler, E., Thiele, L., Laumanns, M., Fonseca, C. M., and Da Fonseca, V. G.\r\n(2003). Performance assessment of multiobjective optimizers: An analysis and\r\nreview. Evolutionary Computation, IEEE Transactions on, 7(2"
+        },
+        "EasyOCR (CRAFT+CRNN)": {
+          "cer": 0.3688,
+          "wer": 0.7826,
+          "f1": 0.3039,
+          "pred_words": 178,
+          "pred_snippet": "30] Zitzler , E;, Thiel\r\nL, L#uanns: M\r\nFonseca: €\r\nand Da Fonseca. V G\r\n(2003) . Performance\r\nEvolionncy Coeucntoof \"uktiobicctive optimizers:\r\nreiew.\r\nallysis\r\nComputation. IEEE Transactions\r\nAd\r\n7(2). 17-132,\r\n[31] Fl"
+        },
+        "Qwen2.5-VL-3B": {
+          "cer": 0.0103,
+          "wer": 0.0598,
+          "f1": 0.9505,
+          "pred_words": 180,
+          "pred_snippet": "[30] Zitzler, E., Thiele, L., Laumanns, M., Fonseca, C. M., and Da Fonseca, V. G. (2003). Performance assessment of multiobjective optimizers: An analysis and review. Evolutionary Computation, IEEE Transactions on, 7(2),"
+        },
+        "Florence-2-large": {
+          "cer": 2.4541,
+          "wer": 0.3967,
+          "f1": 0.6757,
+          "pred_words": 183,
+          "pred_snippet": "[30] Zitzeler, E. Thiele, L. Laumanns, M. Fonseca, C. M, and Da Fonseca, V. G.\r\n(2003). Performance assessment of multiojective optimizers. An analysis and\r\nreview: Evolutionary Computation, IEEE Transactions on, (72). 1"
+        },
+        "SmolVLM-500M": {
+          "cer": 0.2763,
+          "wer": 0.4674,
+          "f1": 0.6328,
+          "pred_words": 170,
+          "pred_snippet": "[30] Zitzler, E., Thiele, L., Lauanns, M., Fonseca, C. M., and Da Fonseca, V. G. (2003). Performance assessment of multibjective optimizers: An analysis of review. Evolutionary computation, 7(2), 117-132. [31] Fleischer,"
+        }
+      }
+    },
+    {
+      "label": "success_occluded_text",
+      "sample_id": "Sim__110.tar_1606.03816.gz_campaign_19_ori",
+      "category": "text",
+      "occlusion_type": "Sim",
+      "occlusion_density": "nan",
+      "gt_words": 221,
+      "ground_truth_snippet": "[30] Mehrdad Farajtabar, Yichen Wang, Manuel Gomez-Rodriguez, Suang Li, Hongyuan Zha, and Le Song. Coevolve: A joint point process model for information diﬀusion and network co-evolution. In NIPS ’15: Advances in Neural Information Processing Systems, 2015. [3",
+      "models": {
+        "RapidOCR (PP-OCRv4)": {
+          "cer": 0.0006,
+          "wer": 0.0045,
+          "f1": 0.9955,
+          "pred_words": 221,
+          "pred_snippet": "[30] Mehrdad Farajtabar, Yichen Wang, Manuel Gomez-Rodriguez, Suang Li, Hongyuan Zha, and Le Song.\r\nCoevolve: A joint point process model for information diffusion and network co-evolution. In NIPS '15:\r\nAdvances in Neur"
+        },
+        "docTR (DBNet+CRNN)": {
+          "cer": 0.0044,
+          "wer": 0.0271,
+          "f1": 0.9729,
+          "pred_words": 221,
+          "pred_snippet": "[30] Mehrdad Farajtabar, Yichen Wang, Manuel Gomez-Rodriguez, Suang Li, Hongyuan Zha, and Le Song.\r\nCoevolve: AJ joint point process model for information diffusion and network co-evolution. In NIPS '15:\r\nAdvances in Neu"
+        },
+        "EasyOCR (CRAFT+CRNN)": {
+          "cer": 0.2235,
+          "wer": 0.6742,
+          "f1": 0.3781,
+          "pred_words": 218,
+          "pred_snippet": "[o]  Mehrdlad Farajtalur .\r\nWup -\r\nFiclcn\r\nManuel Gomiez-Rodlriguez. Suang Li\r\nHougyuau\r\nZha .\r\nSo1lg-\r\naid Lc\r\nCoevolte:\r\njoint point procexs molel for information diffusion #cl\r\nuetwork c-evolution\r\nIu NIPS '*15:\r\nAdvo"
+        },
+        "Qwen2.5-VL-3B": {
+          "cer": 0.0044,
+          "wer": 0.0271,
+          "f1": 0.9773,
+          "pred_words": 219,
+          "pred_snippet": "[30] Mehrdad Farajtabar, Yichen Wang, Manuel Gomez-Rodriguez, Suang Li, Hongyuan Zha, and Le Song. Coevolve: A joint point process model for information diffusion and network co-evolution. In NIPS '15: Advances in Neural"
+        },
+        "Florence-2-large": {
+          "cer": 1.72,
+          "wer": 0.4977,
+          "f1": 0.6264,
+          "pred_words": 226,
+          "pred_snippet": "[30] Melradar Farajabar, Yichen Wang, Manuel González, Suang Li, Hongguan Zha, and Le Song.\r\nCovelove: A joint point process model for information diffusion and network co-evolution. In NPS 15:\r\nAdvancees in Neural Infor"
+        },
+        "SmolVLM-500M": {
+          "cer": 0.1312,
+          "wer": 0.2127,
+          "f1": 0.8386,
+          "pred_words": 194,
+          "pred_snippet": "[30] Mehrdad Faravatabar, Yichen Wang, Manuel Gomez-Rodriguez, Suang Li, Hongyuan Zha, and Le Song. Advances in Neural Information Processing Systems, 2015. [31] Long Tran, Le Song, and Hongyuan Zha. Community detection "
+        }
+      }
+    },
+    {
+      "label": "vlm_semantic_advantage",
+      "sample_id": "Through_Stamp__110.tar_1705.08424.gz_On_Complexity_of_Holographic_Flavours_0_ori",
+      "category": "text",
+      "occlusion_type": "Through_Stamp",
+      "occlusion_density": "nan",
+      "gt_words": 154,
+      "ground_truth_snippet": "Prepared for submission to JHEP On Complexity of Holographic Flavors Francisco Jose Garcia Abad, Manuela Kulaxizi and Andrei Parnachev School of Mathematics, Trinity College Dublin, Dublin 2, Dublin Abstract: Quantum complexity of a thermoﬁeld double state in ",
+      "models": {
+        "RapidOCR (PP-OCRv4)": {
+          "cer": 0.583,
+          "wer": 0.7208,
+          "f1": 0.4492,
+          "pred_words": 82,
+          "pred_snippet": "PREPARED FOR SUBMISSION TO JHEP\r\nOn Complexity of Holographic Flavors\r\nFrancisco Jose Garcia Abad, Manuèla\r\nf Mathematics, Trinity\r\nCottege Dublin, Dublin 2, Dublin\r\nABSTRACTQuontimcomplexity\r\ntheory has been arghed\r\nohe"
+        },
+        "docTR (DBNet+CRNN)": {
+          "cer": 0.424,
+          "wer": 0.7208,
+          "f1": 0.4514,
+          "pred_words": 134,
+          "pred_snippet": "PREPARED FOR SUBMISSION TO JHEP\r\nOn\r\nComplexity of\r\nHolographic Flavors\r\nFrancisco Jose Garcia Abad,\r\nMantenkuleaz and Andr in ei Parnachev\r\nof Mathematics, Trinity Colteige I Duolin, Dublin 2, Dublin\r\nAgemacg-enarsnirnt"
+        },
+        "EasyOCR (CRAFT+CRNN)": {
+          "cer": 0.66,
+          "wer": 0.8571,
+          "f1": 0.1888,
+          "pred_words": 79,
+          "pred_snippet": "PREPARED FOR SUEMISSION To JHEP\r\nOn Complexity of Holographic Flavors\r\nFrancisco Jose\r\nGarcia Abad\r\nulaxizi and Andrei Parnachev\r\nMantiela |\r\nMathe matics\r\nJtyn\r\nDwbln, Dullin 4 Dublin\r\nASTKAC\r\nYual\r\ncOl\r\nICTI\r\nle\r\nQe\r\nh"
+        },
+        "Qwen2.5-VL-3B": {
+          "cer": 0.005,
+          "wer": 0.026,
+          "f1": 0.9772,
+          "pred_words": 153,
+          "pred_snippet": "PREPARED FOR SUBMISSION TO JHEP\r\n\r\nOn Complexity of Holographic Flavors\r\n\r\nFrancisco Jose Garcia Abad, Manuela Kulaxizi, and Andrei Parnachev\r\nSchool of Mathematics, Trinity College Dublin, Dublin 2, Dublin\r\n\r\nABSTRACT: "
+        },
+        "Florence-2-large": {
+          "cer": 3.262,
+          "wer": 0.7143,
+          "f1": 0.4982,
+          "pred_words": 131,
+          "pred_snippet": "PREPARED FOR SUBMISSION TO JHEP\r\nOn Complexity of Holographic Flavors\r\nFrancisco Jose Garcia Abad, Mamita Kulkaz and Andrés Parrichev\r\nof 2of Mathematics, Timi College Dublin, Dublin 2, Dublin\r\nABSTRACT\r\nABSTACT\r\nTheory "
+        },
+        "SmolVLM-500M": {
+          "cer": 0.963,
+          "wer": 0.974,
+          "f1": 0.0503,
+          "pred_words": 5,
+          "pred_snippet": "On Complexity of Holographic Flavors."
+        }
+      }
+    },
+    {
+      "label": "vlm_semantic_advantage",
+      "sample_id": "Through_Stamp__111.tar_1409.0417.gz_Quasi_satellite_2014_0_ori",
+      "category": "text",
+      "occlusion_type": "Through_Stamp",
+      "occlusion_density": "nan",
+      "gt_words": 302,
+      "ground_truth_snippet": "Celestial Mechanics and Dynamical Astronomy manuscript No. (will be inserted by the editor) Quasi-satellite orbits in the general context of dynamics in the 1:1 mean motion resonance. Perturbative treatment (cid:63) · Vladislav V. Sidorenko Anatoly I. · · Neis",
+      "models": {
+        "RapidOCR (PP-OCRv4)": {
+          "cer": 0.2945,
+          "wer": 0.3974,
+          "f1": 0.7929,
+          "pred_words": 263,
+          "pred_snippet": "Celestial Mechanies and Dynamical Astronomy manuscript No.\r\n(will be inserted by the editor)\r\nQuasi-satellite orbits in the general context of dynamics in\r\nthe 1:1 mean motion resonance. Perturbative treatment *\r\nVladisl"
+        },
+        "docTR (DBNet+CRNN)": {
+          "cer": 0.1993,
+          "wer": 0.3642,
+          "f1": 0.7106,
+          "pred_words": 275,
+          "pred_snippet": "Celestial Mechanics and Dynamical Astronomy manuscript No.\r\n(will be inserted by the editor)\r\nQuasi-satellite orbits in the general context of dynamics in\r\nthe 1:1 mean motion resonance. Perturbative treatment\r\nVladislav"
+        },
+        "EasyOCR (CRAFT+CRNN)": {
+          "cer": 0.6615,
+          "wer": 0.9172,
+          "f1": 0.1617,
+          "pred_words": 205,
+          "pred_snippet": "Attohonay HAnUscript\r\nOclestiul Mechanic ` ad Dynaical\r\ninseTted by tl edlitor )\r\n(will In\r\ncontext of dynamics in\r\n%esi-satellit  otiot FesOeca Perturbative treatment\r\norbits in the\r\ngeneral\r\n14\r\nthie\r\nMCAH\r\nAnton\r\nSido"
+        },
+        "Qwen2.5-VL-3B": {
+          "cer": 0.0762,
+          "wer": 0.1192,
+          "f1": 0.936,
+          "pred_words": 292,
+          "pred_snippet": "Celestial Mechanics and Dynamical Astronomy manuscript No.\r\n(Will be inserted by the editor)\r\nQuasi-satellite orbits in the general context of dynamics in the 1:1 mean motion resonance. Perturbative treatment *\r\nVladisla"
+        },
+        "Florence-2-large": {
+          "cer": 1.4678,
+          "wer": 0.6126,
+          "f1": 0.541,
+          "pred_words": 234,
+          "pred_snippet": "Celestial Mechanics and Dynamic Astronomy manuscript No.\r\n(will be inserted by the editor)\r\nQuasi-satellite orbits in the general context of dynamics in\r\nthe 1:1 mean motion resonance. Perturbative treatment *\r\nVladislav"
+        },
+        "SmolVLM-500M": {
+          "cer": 0.7959,
+          "wer": 0.8344,
+          "f1": 0.3394,
+          "pred_words": 81,
+          "pred_snippet": "Abstract: Our investigation is motivated by the recent discovery of asteroids in the general context of dynamics in the large-scale. This regime is usually called the quasi-satellite regime, and the planet can hold in th"
+        }
+      }
+    },
+    {
+      "label": "ocr_robustness_advantage",
+      "sample_id": "Sim__110.tar_1705.08165.gz_main_26_ori",
+      "category": "text",
+      "occlusion_type": "Sim",
+      "occlusion_density": "nan",
+      "gt_words": 518,
+      "ground_truth_snippet": "[38] M. Manera, R. Scoccimarro, W. J. Percival, L. Samushia, C. K. McBride, A. J. Ross et al., The clustering of galaxies in the SDSS-III Baryon Oscillation Spectroscopic Survey: a large sample of mock galaxy catalogues, MNRAS 428 (Jan., 2013) 1036–1054, [1203",
+      "models": {
+        "RapidOCR (PP-OCRv4)": {
+          "cer": 0.0461,
+          "wer": 0.0792,
+          "f1": 0.9419,
+          "pred_words": 497,
+          "pred_snippet": "[38] M. Manera, R. Scoccimarro, W. J. Percival, L. Samushia, C. K. McBride, A. J. Ross et al., The\r\nclustering of galaries in the SDSS-III Baryon Oscillation Spectroscopic Survey: a large sample\r\nof mock galary catalogue"
+        },
+        "docTR (DBNet+CRNN)": {
+          "cer": 0.1449,
+          "wer": 0.251,
+          "f1": 0.8558,
+          "pred_words": 515,
+          "pred_snippet": "[38] M. Manera, R. Scoccimarro, W.J. Percival, L. Samushia, C. K. McBride, A. J. Ross et al., The\r\nclustering of galaries in the SDSS-III Baryon Oscillation\r\nof mock galary catalogues, MNRAS 428 (Jan.,\r\nSpectroscopic Sur"
+        },
+        "EasyOCR (CRAFT+CRNN)": {
+          "cer": 0.4498,
+          "wer": 0.8726,
+          "f1": 0.2238,
+          "pred_words": 465,
+          "pred_snippet": "Mamta.\r\nScoccituatto: W\"\r\nIt Bryon Oscillashon € K McBride;\r\nclustering\r\nRox et aL The\r\nVulth Fta\r\nthe SDSS\"\r\nOscillation Spetrosconic\r\nmoxck galary cataloques, MNR.AS 428\r\nSurtty:\r\nlatge samnpk\r\n2013) [036  1054, [1203."
+        },
+        "Qwen2.5-VL-3B": {
+          "cer": 0.4547,
+          "wer": 0.4537,
+          "f1": 0.7028,
+          "pred_words": 293,
+          "pred_snippet": "[38] M. Manera, R. Scoccimarro, W. J. Percival, L. Samushia, C. K. McBride, A. J. Ross et al., The clustering of galaxies in the SDSS-III Baryon Oscillation Spectroscopic Survey: a large sample of mock galaxy catalogues,"
+        },
+        "Florence-2-large": {
+          "cer": 0.7348,
+          "wer": 1.3012,
+          "f1": 0.1203,
+          "pred_words": 712,
+          "pred_snippet": "[38] M. Manera, R. Soccimaro, W. J. Percival, L. Samshisha, C. K. McBride, A. J Ross et al ., The\r\nclustering of galaxies in the SDSS-III Beryon Oscillation Spectroscopy Survey: A.J. Ross et all ., the\r\n(39) M. Samhisha,"
+        },
+        "SmolVLM-500M": {
+          "cer": 0.3928,
+          "wer": 0.5618,
+          "f1": 0.6363,
+          "pred_words": 447,
+          "pred_snippet": "[38] M. Manera, R. Sccocimarro, W. J. Percival, L. Samshia, C. K. McBride, A. J. Ross et al., The clusters in the SSSD: III. A large sample of mock galaxies catalogues, MNRAS 428 (2013), 1036–1054. [39] M. Manera, L. Sam"
+        }
+      }
+    },
+    {
+      "label": "ocr_robustness_advantage",
+      "sample_id": "Sim__110.tar_1408.6788.gz_emnlp2014arXiv_3_ori",
+      "category": "text",
+      "occlusion_type": "Sim",
+      "occlusion_density": "nan",
+      "gt_words": 369,
+      "ground_truth_snippet": "assigning words the structures in (2). We in- clude interregnum recognition in the process, due to the inclusion of interregnum vocabulary within edit term vocabulary (Ginzburg, 2012; Hough and Purver, 2013), a useful feature for repair detection (Lease et al.",
+      "models": {
+        "RapidOCR (PP-OCRv4)": {
+          "cer": 0.2076,
+          "wer": 0.1463,
+          "f1": 0.9137,
+          "pred_words": 338,
+          "pred_snippet": "assigning words the structures in (2). We in-\r\nclude interregnum recognition in the process, due\r\nto the inclusion of interregnum vocabulary within\r\nedit term vocabulary (Ginzburg, 2012; Hough and\r\nPurver, 2013), a usefu"
+        },
+        "docTR (DBNet+CRNN)": {
+          "cer": 0.1937,
+          "wer": 0.1328,
+          "f1": 0.8989,
+          "pred_words": 343,
+          "pred_snippet": "assigning words the structures in (2). We in-\r\nclude interregnum recognition in the process, due\r\nto the inclusion of interregnum vocabulary within\r\nedit term vocabulary (Ginzburg, 2012; Hough and\r\nPurver, 2013), a usefu"
+        },
+        "EasyOCR (CRAFT+CRNN)": {
+          "cer": 0.4506,
+          "wer": 0.6667,
+          "f1": 0.5178,
+          "pred_words": 307,
+          "pred_snippet": "assigning  words the  stnuctures\r\nclucle imtetregmm recognition in the process\r\nuue\r\n(0 the inclusion of interregnum vocabulary within\r\nedit tem vocabulry (Ginzburg; 2012: Hough and\r\nuseful feature for repair dletection\r"
+        },
+        "Qwen2.5-VL-3B": {
+          "cer": 0.7584,
+          "wer": 0.8428,
+          "f1": 0.2575,
+          "pred_words": 128,
+          "pred_snippet": "assigning words the structures in (2). We include interregnum recognition in the process, due to the inclusion of interregnum vocabulary within edit term vocabulary (Ginzburg, 2012; Hough and Purver, 2013), a useful feat"
+        },
+        "Florence-2-large": {
+          "cer": 0.7079,
+          "wer": 0.9404,
+          "f1": 0.2249,
+          "pred_words": 387,
+          "pred_snippet": "assigning words the structures in (2). We in-\r\nclube intergenerum recognition in the process, due\r\nto the in-line of intergeneruum vocabulary within\r\nto include vocabulary (Ginburg, 2012; Hough and\r\nPurver, a useful feat"
+        },
+        "SmolVLM-500M": {
+          "cer": 0.9862,
+          "wer": 0.9892,
+          "f1": 0.0214,
+          "pred_words": 4,
+          "pred_snippet": "Strongly Incremental Repair Detection"
+        }
+      }
+    },
+    {
+      "label": "shared_failure_case",
+      "sample_id": "Sim__110.tar_1507.04358.gz_paper_19_ori",
+      "category": "nontext",
+      "occlusion_type": "Sim",
+      "occlusion_density": "nan",
+      "gt_words": 271,
+      "ground_truth_snippet": "The low mass MBH of NGC4395 21 Figure 10. Normalized NIFS spectrum of the NGC 4395 nucleus. The ﬁrst two CO bandheads are marked by the dashed lines. Also marked (by dotted lines) are the H2 3–2 S(2) line at 2.28703 µm and the Ca VIII line at 2.32204 µm. The H",
+      "models": {
+        "RapidOCR (PP-OCRv4)": {
+          "cer": 1.8816,
+          "wer": 2.1697,
+          "f1": 0.3323,
+          "pred_words": 656,
+          "pred_snippet": "DEN BROK, ET AL.\r\n20\r\n1.20F\r\nNGC4395\r\n1.15\r\n1.10\r\n1.05\r\n1.00\r\n0.95\r\nNornized\r\n0.85\r\n0.90\r\n1.1\r\n1.0\r\n0.9\r\n0.8\r\n0.7\r\n0.6\r\n0.5\r\nBD+141620 (K3III)\r\n0.4\r\n2.290\r\n2.295\r\n2.300\r\n2.305\r\n2.310\r\nRest wavelength [μm]\r\nFigure 9. Norm"
+        },
+        "docTR (DBNet+CRNN)": {
+          "cer": 1.8716,
+          "wer": 2.1624,
+          "f1": 0.3236,
+          "pred_words": 656,
+          "pred_snippet": "DEN BROK, ET AL.\r\n20\r\n1.20 NGC4395\r\n1.15\r\n1.10\r\n1.05\r\n1.00\r\n0.95\r\n4 0.90\r\n8 0.85\r\na\r\nHhryn\r\n0.9\r\n0.8\r\n0.7\r\n0.6\r\n0.5\r\nBD+141620 (K3III)\r\n0.4E 2.290\r\n2.295\r\n2.300\r\n2.305\r\n2.310\r\nRest wavelength [um]\r\nFigure 9. Normalized N"
+        },
+        "EasyOCR (CRAFT+CRNN)": {
+          "cer": 1.6662,
+          "wer": 1.9188,
+          "f1": 0.2512,
+          "pred_words": 565,
+          "pred_snippet": "DEN BKOk .\r\nXGC4395\r\n1.15\r\nL.10\r\n1.05\r\n1.0O\r\n0.85\r\n1\r\n1.0\r\n0.8\r\nBD +141620 (KSIII)\r\n2310\r\n2.305\r\n2,300\r\n22.205\r\n2 . 29u\r\nwavelength [pm]\r\nKest\r\nTha: wave length ot the lirst €'O bndhoad\r\n2248\r\nAGN\r\nKAMIet5\r\nlinc) and 95%"
+        },
+        "Qwen2.5-VL-3B": {
+          "cer": 1.7967,
+          "wer": 2.0812,
+          "f1": 0.343,
+          "pred_words": 627,
+          "pred_snippet": "Figure 9. Normalized NIBSPECT spectra of the NGC 4395 nucleus and a K3III star. The wavelength of the first CO bandhead is 2.2935 μm. We also show the expected spectrum of the nucleus based on modeling of the K3III star "
+        },
+        "Florence-2-large": {
+          "cer": 1.5819,
+          "wer": 1.9779,
+          "f1": 0.3075,
+          "pred_words": 594,
+          "pred_snippet": "DEN BROK, ET AL.\r\n20\r\n1.20\r\nNGC4395\r\n1:1.5\r\n1,05\r\n1-1.05\r\n0.0\r\n0,0.5-0.9\r\n0\r\n1\r\n0-0\r\nNorman J.\r\n0:0.8\r\n0 0.0.\r\nNortheast J.0-1\r\nNordic J. 0.5.0,\r\n0 -0.6\r\n0 .0.1\r\n1 0.8-0,5\r\n0 1.0 - 0.6-0-\r\n0 5\r\n0 2.0 0\r\n0 4\r\n0 6\r\n0 7\r\n0 "
+        },
+        "SmolVLM-500M": {
+          "cer": 0.9659,
+          "wer": 0.9926,
+          "f1": 0.0215,
+          "pred_words": 8,
+          "pred_snippet": "A. STELLAR VELOCITY DISPERSION: NIRSPEC & NIFS DATA."
+        }
+      }
+    },
+    {
+      "label": "shared_failure_case",
+      "sample_id": "White_Burnt__1p0pct__102.tar_1408.2856.gz_FRMNRAS_13_ori",
+      "category": "nontext",
+      "occlusion_type": "White_Burnt",
+      "occlusion_density": "1p0pct",
+      "gt_words": 260,
+      "ground_truth_snippet": "14 C. Corbett Moran, R. Teyssier, B. Li z F4 F5 F6 0 0.25 1.5 4 Figure 10. captioncolorForce for particles outside of halos or subhalos. ilar set of criterion in our high resolution simulations Formalizing this criterion per Cabr´e et al. (2012), to test their",
+      "models": {
+        "RapidOCR (PP-OCRv4)": {
+          "cer": 0.8887,
+          "wer": 1.1577,
+          "f1": 0.5914,
+          "pred_words": 369,
+          "pred_snippet": "14\r\nC. Corbett Moran, R. Teyssier, B. Li\r\n2\r\n10^1\r\nz=0, not in halos\r\nF4\r\n10\r\nz=0, not in halos\r\nF5\r\n10\r\n102\r\nz=0, not in halos\r\nF6\r\n10^\r\n10\r\n220\r\n10\r\n104\r\n10^3\r\n0\r\n10^\r\n10^\r\n10\r\n103\r\nz=0.25, not in halos\r\nstandard gravi"
+        },
+        "docTR (DBNet+CRNN)": {
+          "cer": 0.9642,
+          "wer": 1.4192,
+          "f1": 0.5232,
+          "pred_words": 409,
+          "pred_snippet": "14\r\nC. Corbett Moran, R. Teyssier, B. Li\r\nF6\r\nF5\r\nz=0. not in halos\r\nF4\r\nz=0. not in halos\r\n10\r\n-\r\nz-0. not in halos\r\n10*\r\n-\r\n10'\r\n10\"\r\n10'\r\n10\"\r\nI 10'\r\n3 a 10'\r\ni 10'\r\n€ 10*\r\nE a\r\nI 10*\r\n10 S\r\n10'\r\n10 10'\r\n10\"\r\n10'\r\n10\""
+        },
+        "EasyOCR (CRAFT+CRNN)": {
+          "cer": 0.7252,
+          "wer": 0.9423,
+          "f1": 0.1587,
+          "pred_words": 181,
+          "pred_snippet": "R. Teyssier. B.\r\nC. Corhett Morun.\r\n7eO_not In holo:\r\nnotutulge\r\nTeo noL\r\nLru Fan\r\nHandad 9ualw\r\nannla\r\nlanled Waay\r\n40.22\r\nnotIn halo?\r\n720 25\r\nnolnhalor\r\nIe075\r\nFaal Qat ,\r\nVind7t\r\n050\r\nhlo:\r\n2eL,Snolinhalot\r\nMtna 0\r\nM"
+        },
+        "Qwen2.5-VL-3B": {
+          "cer": 1.1894,
+          "wer": 1.2231,
+          "f1": 0.0646,
+          "pred_words": 328,
+          "pred_snippet": "C. Corbett Moran, R. Teyssier, B. Li\r\n\r\n14\r\n\r\nF4\r\nz = 0, not in halos\r\nF5\r\nz = 0, not in halos\r\nF6\r\nz = 0, not in halos\r\n\r\n0\r\n10^7\r\n10^8\r\n10^9\r\n10^10\r\n10^11\r\n10^12\r\n10^13\r\n10^14\r\n10^15\r\n10^16\r\n10^17\r\n10^18\r\n10^19\r\n10^20\r"
+        },
+        "Florence-2-large": {
+          "cer": 1.2126,
+          "wer": 2.2308,
+          "f1": 0.0493,
+          "pred_words": 592,
+          "pred_snippet": "14 C. Corbett Moran, R. Teyssier, B. Li\r\nF4\r\nF5\r\nF6\r\n2\r\n2.0, not in halos\r\n2-0,not in haloes\r\n10\r\n10-\r\n10.\r\n10 -\r\n10\"\r\n10*\r\n10 *\r\n10+\r\n10 +\r\n10 .\r\n10 **\r\n10 %\r\n10%\r\n10 0.25, notin halos.\r\n0\r\n10 10\r\n10 20.25. not inhalos\r"
+        },
+        "SmolVLM-500M": {
+          "cer": 0.9589,
+          "wer": 0.9769,
+          "f1": 0.0664,
+          "pred_words": 11,
+          "pred_snippet": "Figure 10: black force for particles outside of halo or subhalos."
+        }
+      }
+    }
+  ]
+}
