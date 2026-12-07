@@ -15,8 +15,8 @@ Chứa toàn bộ kết quả thực nghiệm của 6 mô hình trên 9,000 ản
   - `report_metrics_summary.txt`
 
 ## Ý nghĩa 7 file trong mỗi thư mục mô hình
-- `per_image_results.csv`: Kết quả chi tiết từng ảnh (9,000 dòng), đã gộp và lọc trùng `sample_id`.
-- `part_0000_9000.csv`: Dữ liệu thô đầy đủ từ 0 đến 9,000 ảnh (khớp với `per_image_results.csv`, dùng tương thích nếu chạy lại bước gộp trong notebook).
+- `per_image_results.csv`: Kết quả chi tiết từng ảnh (9,000 dòng).
+- `part_0000_9000.csv`: Dữ liệu thô đầy đủ từ 0 đến 9,000 ảnh.
 - `summary_by_category.csv`: Trung bình các chỉ số tách theo `text` (6,000 ảnh) và `nontext` (3,000 ảnh).
 - `summary_by_occlusion_type.csv`: Trung bình các chỉ số theo 6 kiểu che khuất (`Through_Dust`, `Black_Ink`, `White_Burnt`, `White_Whitener`, `Through_Stamp`, `Sim`).
 - `summary_by_density.csv`: Trung bình các chỉ số theo mức mật độ che khuất (`0p5pct`, `1p0pct`, `2p0pct` và nhóm không áp dụng mật độ).

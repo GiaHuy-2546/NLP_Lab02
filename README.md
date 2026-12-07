@@ -4,7 +4,7 @@
 
 ## Cấu trúc thư mục
 - `LabOCR.pdf`: Đề bài và yêu cầu báo cáo.
-- `report.tex`: Báo cáo LaTeX (bản nguồn cho Overleaf).
+- `24122004_Report.pdf`: Kết quả báo cáo.
 - `notebooks/`: 6 notebook chạy đánh giá trên Kaggle (`GPU T4 x2`, đồng bộ GitHub qua secret `GITHUB_TOKEN`):
   - `OPRB_RapidOCR_Evaluation.ipynb`: RapidOCR (`PP-OCRv4`, PyTorch backend).
   - `OPRB_DocTR_Evaluation.ipynb`: docTR (`db_resnet50` + `crnn_vgg16_bn`).
